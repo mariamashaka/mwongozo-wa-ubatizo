@@ -19,7 +19,7 @@ function state(sec,id){const qs=sec.questions.filter(q=>q.quiz);const ans=qs.map
  if(qs.length&&qs.every((q,i)=>ans[i]===q.quiz.answer))return "done";
  return M[id+":read"+sec.day]?(qs.length?"read":"done"):""}
 function lessonState(id){if(M[id+":done"])return "done";return M[id+":read"]?"read":""}
-function top(){for(const l in T)btn(app,l.toUpperCase(),()=>{M.lang=l;store();draw()},(M.lang||"sw")==l?"read":"");
+function bar(){for(const l in T)btn(app,l.toUpperCase(),()=>{M.lang=l;store();draw()},(M.lang||"sw")==l?"read":"");
  if(view.page!="home")btn(app,t().back,()=>{view={page:"home"};draw()})}
 function home(){el("h1",app,"Mwongozo wa Ubatizo");el("p",app,t().motto);
  for(const r in LIST){const d=el("details",app);d.open=M.open==r||(!M.open&&r=="4");el("summary",d,t().robo+" "+r);
@@ -36,7 +36,7 @@ function lesson(){const {id,name}=view;el("h2",app,name);
  el("b",app,t().verse+": ");L.fungu_ref.forEach(r=>ref(app,r));
  for(const k of ["fungu","kusudi","utangulizi"])if(L[k]){el("h3",app,k=="fungu"?t().verse:k=="kusudi"?"Kusudi":"Utangulizi");el("div",app,L[k],"official")}
  L.sections.forEach(sec=>{const d=el("details",app);d.open=view.sec==sec.day;
-  el("summary",d,sec.day+": "+sec.title,state(sec,id));d.ontoggle=()=>{if(d.open)view.sec=sec.day;else if(view.sec==sec.day)view.sec=null};
+  el("summary",d,sec.title,state(sec,id));d.ontoggle=()=>{if(d.open)view.sec=sec.day;else if(view.sec==sec.day)view.sec=null};
   sec.questions.forEach(q=>{const c=el("div",d,"","card");el("b",c,q.n+". "+q.swali);el("div",c);q.refs.forEach(r=>ref(c,r));
    if(q.rasmi)el("div",c,q.rasmi,"official");
    if(q.muhtasari){const s=el("details",c);el("summary",s,t().simple);el("div",s,q.muhtasari)}
@@ -47,5 +47,5 @@ function lesson(){const {id,name}=view;el("h2",app,name);
   btn(d,t().mark,()=>{M[id+":read"+sec.day]=!M[id+":read"+sec.day];store();finish(L,id);draw()},"wide "+(M[id+":read"+sec.day]?"read":""))});
  mark()}
 function finish(L,id){M[id+":done"]=L.sections.every(s=>state(s,id)=="done");store()}
-function draw(){const y=scrollY;app.textContent="";top();({home,lesson,asks})[view.page]();scrollTo(0,y)}
+function draw(){const y=scrollY;app.textContent="";bar();({home,lesson,asks})[view.page]();scrollTo(0,y)}
 fetch("data/lessons.json").then(r=>r.json()).then(j=>{LIST=j;draw()}).catch(()=>app.textContent="data/lessons.json ?");
