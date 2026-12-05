@@ -1,0 +1,255 @@
+{
+ "title": "Hukumu",
+ "fungu_ref": [
+  "2CO.5.10"
+ ],
+ "fungu": "",
+ "kusudi": "",
+ "utangulizi": "",
+ "sections": [
+  {
+   "day": "Jumapili",
+   "title": "Hukumu Itakavyoendeshwa",
+   "questions": [
+    {
+     "n": 1,
+     "swali": "Nani atahukumiwa, na kwa njia gani?",
+     "refs": [
+      "ECC.3.17",
+      "2CO.5.10",
+      "ECC.12.14",
+      "REV.20.12"
+     ],
+     "rasmi": "",
+     "muhtasari": "Wote watasimama mbele ya hukumu; matendo yaliyoandikwa katika vitabu vya mbinguni yanahusika.",
+     "quiz": {
+      "q": "Kulingana na Ufunuo 20:12, wafu walihukumiwa kwa nini?",
+      "options": [
+       "Mambo yaliyoandikwa vitabuni, sawasawa na matendo yao",
+       "Umri wao",
+       "Mali zao"
+      ],
+      "answer": 0,
+      "hint": "REV.20.12"
+     }
+    },
+    {
+     "n": 2,
+     "swali": "Kufunguliwa kwa hukumu kunaelezwaje?",
+     "refs": [
+      "DAN.7.10"
+     ],
+     "rasmi": "",
+     "muhtasari": "Hukumu inaanza na vitabu vinafunguliwa. Kitabu kinaeleza kwamba hapa si kuja kwa pili.",
+     "quiz": {
+      "q": "Katika Danieli 7:10, nini kilifunguliwa?",
+      "options": [
+       "Malango",
+       "Vitabu",
+       "Makaburi"
+      ],
+      "answer": 1,
+      "hint": "DAN.7.10"
+     }
+    },
+    {
+     "n": 3,
+     "swali": "Hukumu itafanywa kwa kipimo gani?",
+     "refs": [
+      "JAS.2.11-12"
+     ],
+     "rasmi": "",
+     "muhtasari": "Sheria ni kipimo cha hukumu. Maelezo yanataja pia watu wasiolijua Neno lakini waliotenda mema.",
+     "quiz": {
+      "q": "Yakobo 2:12 inasema tutahukumiwa kwa nini?",
+      "options": [
+       "Sheria ya uhuru",
+       "Desturi za watu",
+       "Elimu yetu"
+      ],
+      "answer": 0,
+      "hint": "JAS.2.11-12"
+     }
+    },
+    {
+     "n": 4,
+     "swali": "Je, hukumu inaanza kabla ya Yesu kurudi?",
+     "refs": [
+      "MAT.16.27"
+     ],
+     "rasmi": "",
+     "muhtasari": "Hukumu ya Upelelezi inafanyika kabla ya kurudi kwake; anakuja na ujira.",
+     "quiz": {
+      "q": "Kwa mujibu wa somo, Hukumu ya Upelelezi inafanyika lini?",
+      "options": [
+       "Kabla ya Yesu kurudi",
+       "Baada ya miaka elfu",
+       "Haifanyiki"
+      ],
+      "answer": 0,
+      "hint": "MAT.16.27"
+     }
+    }
+   ]
+  },
+  {
+   "day": "Jumatatu",
+   "title": "Maandalizi ya Hukumu",
+   "questions": [
+    {
+     "n": 5,
+     "swali": "Ulimwengu unaonywaje?",
+     "refs": [
+      "REV.14.6-7"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    },
+    {
+     "n": 6,
+     "swali": "Nani anatuombea?",
+     "refs": [
+      "1JN.2.1"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    },
+    {
+     "n": 7,
+     "swali": "Nini kinahitajika ili majina yaandikwe katika kitabu cha uzima?",
+     "refs": [],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    }
+   ]
+  },
+  {
+   "day": "Jumanne",
+   "title": "Onyo la Adhabu",
+   "questions": [
+    {
+     "n": 8,
+     "swali": "Siku hiyo iko karibu kiasi gani?",
+     "refs": [
+      "1TH.5.2"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    },
+    {
+     "n": 9,
+     "swali": "Mungu anawavumilia wenye dhambi kiasi gani?",
+     "refs": [
+      "2PE.3.9",
+      "JHN.3.16"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    },
+    {
+     "n": 10,
+     "swali": "Upendo na maonyo ya Mungu yanatangazwaje?",
+     "refs": [
+      "MAT.24.14",
+      "REV.14.6-11"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    },
+    {
+     "n": 11,
+     "swali": "Tangazo gani linatolewa mwisho wa hukumu?",
+     "refs": [
+      "REV.22.11"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    }
+   ]
+  },
+  {
+   "day": "Jumatano",
+   "title": "Kutekeleza Adhabu kwa Waovu",
+   "questions": [
+    {
+     "n": 12,
+     "swali": "Danieli anaelezaje wakati wa taabu?",
+     "refs": [
+      "DAN.12.1"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    },
+    {
+     "n": 13,
+     "swali": "Ghadhabu ya Mungu inafunuliwaje?",
+     "refs": [
+      "REV.15.1"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    },
+    {
+     "n": 14,
+     "swali": "Nini kinaonyesha hakuna atakayetubu wakati wa mapigo?",
+     "refs": [
+      "REV.16.11",
+      "REV.22.12"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    }
+   ]
+  },
+  {
+   "day": "Alhamisi",
+   "title": "Adhabu kwa Waovu",
+   "questions": [
+    {
+     "n": 15,
+     "swali": "Pigo la mwisho na kilio cha waovu ni nini?",
+     "refs": [
+      "REV.16.17-20",
+      "REV.6.16-17",
+      "JER.8.20"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    },
+    {
+     "n": 16,
+     "swali": "Watu wa Mungu wameahidiwa ulinzi gani?",
+     "refs": [
+      "PSA.91.7",
+      "PSA.91.10-11"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    },
+    {
+     "n": 17,
+     "swali": "Mahitaji ya wenye haki yatashughulikiwaje?",
+     "refs": [
+      "ISA.26.20-21",
+      "ISA.33.16-17"
+     ],
+     "rasmi": "",
+     "muhtasari": "",
+     "quiz": null
+    }
+   ]
+  }
+ ]
+}
