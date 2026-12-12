@@ -7,3 +7,7 @@ details{margin:8px 0}summary{cursor:pointer;padding:8px 0;font-weight:600}
 .card{background:#fff;border:1px solid #ddd;border-radius:12px;padding:12px;margin:10px 0}
 textarea{width:100%;box-sizing:border-box;min-height:64px;font:inherit}
 small{color:#666}.official{white-space:pre-wrap}
+
+.scripture{border:1px solid #c9d7ce;border-radius:12px;background:#f7fbf8;margin:8px 0;padding:8px}
+.scripture summary{font-weight:600;color:#24583b}
+.scripture iframe{display:block;border-radius:8px;margin-top:8px}
