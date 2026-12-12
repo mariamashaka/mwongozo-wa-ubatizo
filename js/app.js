@@ -8,7 +8,8 @@ if(!["sw","ru"].includes(M.lang))M.lang="sw";
 const store=()=>{try{localStorage.setItem("ubatizo",JSON.stringify(M))}catch(e){}},app=document.getElementById("app"),t=()=>T[M.lang||"sw"],tr=x=>typeof x==="string"?x:(x?.[M.lang||"sw"]||x?.sw||"");
 function el(tag,parent,text,cls){const e=document.createElement(tag);if(text!==undefined&&text!==null)e.textContent=text;if(cls)e.className=cls;parent.appendChild(e);return e}
 function btn(p,text,fn,cls){const b=el("button",p,text,cls);b.onclick=fn;return b}
-function ref(p,r){const [b,c,v]=r.split("."),name=BOOKS[b]?.[t().i]||b;const a=el("a",p,name+" "+c+":"+v,"ref");a.href="https://www.bible.com/bible/"+t().v+"/"+r;a.target="_blank";a.rel="noopener"}
+const BOOKURL={ECC:"ECC", "2CO":"2CO",REV:"REV",DAN:"DAN",JAS:"JAS",MAT:"MAT","1JN":"1JN","1TH":"1TH","2PE":"2PE",JHN:"JHN",JER:"JER",PSA:"PSA",ISA:"ISA"};
+function ref(p,r){const [b,c,v]=r.split("."),name=BOOKS[b]?.[t().i]||b;const box=el("details",p,"","scripture");el("summary",box,name+" "+c+":"+v);const url="https://ebible.org/"+(M.lang==="ru"?"russyn":"swhonen")+"/"+BOOKURL[b]+String(c).padStart(2,"0")+".htm";const frame=el("iframe",box);frame.src=url;frame.title=name+" "+c;frame.loading="lazy";frame.referrerPolicy="no-referrer";frame.style="width:100%;height:360px;border:0;background:white";const a=el("a",box,M.lang==="ru"?"Открыть главу на eBible.org":"Fungua sura kwenye eBible.org");a.href=url;a.target="_blank";a.rel="noopener";}
 function note(p,label,key){el("div",p,label);const a=el("textarea",p);a.value=M[key]||"";a.oninput=()=>{M[key]=a.value;store()}}
 function state(sec,id){const qs=sec.questions.filter(q=>q.quiz),ans=qs.map(q=>M[id+":a"+q.n]);if(qs.some((q,i)=>ans[i]!==undefined&&ans[i]!==q.quiz.answer))return "wrong";if(qs.length&&qs.every((q,i)=>ans[i]===q.quiz.answer))return "done";return M[id+":read"+tr(sec.day)]?(qs.length?"read":"done"):""}
 function lessonState(id){if(M[id+":done"])return "done";return M[id+":read"]?"read":""}
