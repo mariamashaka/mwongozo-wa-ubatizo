@@ -1,39 +1,46 @@
 {
   "title": {
     "sw": "Hukumu",
-    "ru": "Суд"
+    "ru": "Суд",
+    "en": "Judgment"
   },
   "fungu_ref": [
     "2CO.5.10"
   ],
   "fungu": {
     "sw": "“Kwa maana imetupasa sisi sote kudhihirishwa mbele ya kiti cha hukumu cha Kristo.” 2 Wakorintho 5:10.",
-    "ru": "«Ибо всем нам должно явиться пред судилище Христово». 2 Коринфянам 5:10."
+    "ru": "«Ибо всем нам должно явиться пред судилище Христово». 2 Коринфянам 5:10.",
+    "en": "“For we must all appear before the judgment seat of Christ.” 2 Corinthians 5:10."
   },
   "kusudi": {
     "sw": "Kufahamu sababu ya hukumu kuwekwa; kufikiria matakwa yake na kufahamu kuwa tuna wakili.",
-    "ru": "Понять, почему установлен суд, осмыслить его требования и понять, что у нас есть Ходатай."
+    "ru": "Понять, почему установлен суд, осмыслить его требования и понять, что у нас есть Ходатай.",
+    "en": "To understand why the judgment was established, consider what it requires, and understand that we have an Advocate."
   },
   "utangulizi": {
     "sw": "Kama tulivyoona katika somo lililopita, matukio ya siku ya upatanisho ni kielelezo cha awamu tatu za Hukumu ya Mungu ya mwisho. Awamu hizo ni: (1) Hukumu ya Upelelezi, (2) Hukumu ya wakati wa miaka elfu (Milenia), na (3) Hukumu ya kutekeleza adhabu kwa waovu baada ya ile miaka elfu.",
-    "ru": "Как мы увидели в предыдущем уроке, события Дня искупления являются прообразом трёх этапов окончательного Божьего суда: (1) следственный суд, (2) суд во время тысячелетия и (3) исполнение наказания над нечестивыми после этих тысячи лет."
+    "ru": "Как мы увидели в предыдущем уроке, события Дня искупления являются прообразом трёх этапов окончательного Божьего суда: (1) следственный суд, (2) суд во время тысячелетия и (3) исполнение наказания над нечестивыми после этих тысячи лет.",
+    "en": "As we saw in the previous lesson, the events of the Day of Atonement illustrate the three phases of God’s final judgment: (1) the Investigative Judgment, (2) the judgment during the thousand years (the Millennium), and (3) the execution of punishment upon the wicked after the thousand years."
   },
   "sections": [
     {
       "day": {
         "sw": "Jumapili",
-        "ru": "Воскресенье"
+        "ru": "Воскресенье",
+        "en": "Sunday"
       },
       "title": {
         "sw": "Hukumu Itakavyoendeshwa",
-        "ru": "Как будет проходить суд"
+        "ru": "Как будет проходить суд",
+        "en": "How the Judgment Will Be Conducted"
       },
       "questions": [
         {
           "n": 1,
           "swali": {
             "sw": "Nani atakayehukumiwa? Hukumu itachunguzwaje?",
-            "ru": "Кто будет судим? Как будет проходить рассмотрение дел на суде?"
+            "ru": "Кто будет судим? Как будет проходить рассмотрение дел на суде?",
+            "en": "Who will be judged? How will the judgment be conducted?"
           },
           "refs": [
             "ECC.3.17",
@@ -43,29 +50,35 @@
           ],
           "rasmi": {
             "sw": "“Vitabu vya kutunza rekodi vya mbinguni, ambavyo ndani yake majina na matendo ya watu yameandikwa, vitasaidia wakati wa hukumu. Ndivyo asemavyo Nabii Danieli, ‘Hukumu imeanzishwa na vitabu vikafunguliwa.’\n\nMwandishi wa Ufunuo, naye anaeleza juu ya jambo hili, anasema, ‘Kitabu kingine kilifunguliwa, ambacho ni kitabu cha uzima’; ... Mbele ya kila jina katika vitabu vya mbinguni matendo yote yameandikwa kwa uangalifu sana: kila neno baya, kila tendo la choyo, kila kazi ambayo haikutimizwa, na kila dhambi ya siri, pamoja na maovu yote. Maonyo ya mbinguni yaliyokataliwa, na kila nafasi iliyopotezwa, kila wakati wa kutojitayarisha, mvuto wa kufanya mema au mabaya, pamoja na matokeo yake, haya yote yanaandikwa na malaika.” GC, uk. 480, 482.",
-            "ru": "«Книги небесных записей, в которых записаны имена и дела людей, будут использованы во время суда. Именно об этом говорит пророк Даниил: “Суд начался, и раскрылись книги”.\n\nАвтор Откровения также говорит об этом: “Иная книга раскрыта, которая есть книга жизни”; … Перед каждым именем в небесных книгах с большой тщательностью записаны все поступки: каждое дурное слово, каждый корыстный поступок, каждое невыполненное дело и каждый тайный грех, а также все злые дела. Записываются отвергнутые небесные предостережения, упущенные возможности, каждый момент неподготовленности, влияние к добру или ко злу и его последствия». GC, с. 480, 482."
+            "ru": "«Книги небесных записей, в которых записаны имена и дела людей, будут использованы во время суда. Именно об этом говорит пророк Даниил: “Суд начался, и раскрылись книги”.\n\nАвтор Откровения также говорит об этом: “Иная книга раскрыта, которая есть книга жизни”; … Перед каждым именем в небесных книгах с большой тщательностью записаны все поступки: каждое дурное слово, каждый корыстный поступок, каждое невыполненное дело и каждый тайный грех, а также все злые дела. Записываются отвергнутые небесные предостережения, упущенные возможности, каждый момент неподготовленности, влияние к добру или ко злу и его последствия». GC, с. 480, 482.",
+            "en": "“The books of record in heaven, in which the names and deeds of people are written, will be used in the judgment. This is what the prophet Daniel says: ‘The judgment was set, and the books were opened.’\n\nThe writer of Revelation also describes this, saying, ‘Another book was opened, which is the book of life’; … Opposite every name in the books of heaven, all deeds are recorded with great care: every evil word, every selfish act, every neglected duty, and every secret sin, together with all wrongdoing. Rejected warnings from heaven, every wasted opportunity, every moment of unpreparedness, every influence for good or evil, and its results are all recorded by the angels.” GC, pp. 480, 482."
           },
           "muhtasari": {
             "sw": "Vitabu vya mbinguni vina kumbukumbu za majina na matendo ya watu. Kila jambo, hata maneno na nia zilizofichika, linachunguzwa.",
-            "ru": "В небесных книгах записаны имена и поступки людей. Рассматриваются все дела, включая слова и скрытые побуждения."
+            "ru": "В небесных книгах записаны имена и поступки людей. Рассматриваются все дела, включая слова и скрытые побуждения.",
+            "en": "The books of heaven contain records of people’s names and deeds. Everything is examined, including words and hidden motives."
           },
           "quiz": {
             "q": {
               "sw": "Kulingana na Ufunuo 20:12, watu walihukumiwa kwa msingi gani?",
-              "ru": "Согласно Откровению 20:12, на основании чего судили людей?"
+              "ru": "Согласно Откровению 20:12, на основании чего судили людей?",
+              "en": "According to Revelation 20:12, on what basis were the people judged?"
             },
             "options": [
               {
                 "sw": "Mambo yaliyoandikwa vitabuni, sawasawa na matendo yao",
-                "ru": "По записанному в книгах, сообразно их делам"
+                "ru": "По записанному в книгах, сообразно их делам",
+                "en": "By what was written in the books, according to their deeds"
               },
               {
                 "sw": "Umri wao",
-                "ru": "По их возрасту"
+                "ru": "По их возрасту",
+                "en": "By their age"
               },
               {
                 "sw": "Mali zao",
-                "ru": "По их имуществу"
+                "ru": "По их имуществу",
+                "en": "By their possessions"
               }
             ],
             "answer": 0,
@@ -76,36 +89,43 @@
           "n": 2,
           "swali": {
             "sw": "Kufunguliwa kwa hukumu kumeelezewaje?",
-            "ru": "Как описывается открытие суда?"
+            "ru": "Как описывается открытие суда?",
+            "en": "How is the opening of the judgment described?"
           },
           "refs": [
             "DAN.7.10"
           ],
           "rasmi": {
             "sw": "“Hapa kuja kwa Kristo si kuja kwake mara ya pili ulimwenguni. Anakuja kwa Mzee wa Siku mbinguni kuupokea ufalme, na utukufu, ambao atapewa kazi yake itakapomalizika kama mpatanishi.” GC, uk. 479, 480.",
-            "ru": "«Здесь речь идёт не о втором пришествии Христа на землю. Он приходит к Ветхому днями на небо, чтобы принять царство и славу, которые будут даны Ему после завершения Его служения Посредника». GC, с. 479, 480."
+            "ru": "«Здесь речь идёт не о втором пришествии Христа на землю. Он приходит к Ветхому днями на небо, чтобы принять царство и славу, которые будут даны Ему после завершения Его служения Посредника». GC, с. 479, 480.",
+            "en": "“Here, Christ’s coming is not His second coming to the world. He comes to the Ancient of Days in heaven to receive the kingdom and the glory that will be given to Him when His work as Mediator is finished.” GC, pp. 479, 480."
           },
           "muhtasari": {
             "sw": "Kufunguliwa kwa vitabu ni tukio la mbinguni. Kulingana na maelezo ya somo, hapa Kristo haji duniani mara ya pili, bali anakuja mbele za Mzee wa Siku.",
-            "ru": "Открытие книг — небесное событие. Согласно пояснению урока, Христос здесь не приходит на землю во Второй раз, а предстаёт перед Ветхим днями."
+            "ru": "Открытие книг — небесное событие. Согласно пояснению урока, Христос здесь не приходит на землю во Второй раз, а предстаёт перед Ветхим днями.",
+            "en": "The opening of the books is an event in heaven. According to the lesson’s explanation, Christ does not come to earth for His Second Coming here, but comes before the Ancient of Days."
           },
           "quiz": {
             "q": {
               "sw": "Katika Danieli 7:10, nini kilifunguliwa?",
-              "ru": "Что было открыто в Даниила 7:10?"
+              "ru": "Что было открыто в Даниила 7:10?",
+              "en": "According to Daniel 7:10, what was opened?"
             },
             "options": [
               {
                 "sw": "Malango",
-                "ru": "Врата"
+                "ru": "Врата",
+                "en": "The gates"
               },
               {
                 "sw": "Vitabu",
-                "ru": "Книги"
+                "ru": "Книги",
+                "en": "The books"
               },
               {
                 "sw": "Makaburi",
-                "ru": "Могилы"
+                "ru": "Могилы",
+                "en": "The graves"
               }
             ],
             "answer": 1,
@@ -116,36 +136,43 @@
           "n": 3,
           "swali": {
             "sw": "Hukumu itafanywaje?",
-            "ru": "По какому мерилу будет совершаться суд?"
+            "ru": "По какому мерилу будет совершаться суд?",
+            "en": "By what standard will the judgment be conducted?"
           },
           "refs": [
             "JAS.2.11-12"
           ],
           "rasmi": {
             "sw": "“Wale ambao wamesifiwa na Yesu katika siku ya hukumu wanaweza kujua kidogo tu juu ya sifa na kanuni zake. Kwa njia ya maisha yao wamekuwa baraka kwa wengine. Hata kama hawamjui Mungu kwa wazi, wala hawajafundishwa Neno lake, wamekuwa na roho ya wema na huruma kwa watu walio karibu nao. Kati yao kuna wanaomwabudu Mungu kwa ujinga, wale ambao hawajapelekewa Neno la Mungu kama lilivyofikishwa kwa watu wengine; lakini hawatapotea. Watu hawa wamekuwa wakisikiliza sauti ya Mungu kwa njia ya viumbe, na wamekuwa wakifanya mambo yanayotakiwa. Kazi zao zinathibitisha kuwa Roho Mtakatifu amekwisha kugusa mioyo yao, nao wanajulikana kama watoto wa Mungu.” DA, uk. 638.",
-            "ru": "«Те, кого Иисус похвалит в день суда, могут знать совсем немного о Его законе и его принципах. Своей жизнью они стали благословением для других. Хотя они, возможно, не знали Бога ясно и не были научены Его Слову, в них проявлялись доброта и милосердие к окружающим. Среди них есть люди, поклонявшиеся Богу по незнанию, которым Слово Божье не было возвещено так, как другим; однако они не погибнут. Эти люди прислушивались к голосу Бога через творение и поступали так, как было правильно. Их дела свидетельствуют о том, что Святой Дух уже коснулся их сердец, и они признаются детьми Божьими». DA, с. 638."
+            "ru": "«Те, кого Иисус похвалит в день суда, могут знать совсем немного о Его законе и его принципах. Своей жизнью они стали благословением для других. Хотя они, возможно, не знали Бога ясно и не были научены Его Слову, в них проявлялись доброта и милосердие к окружающим. Среди них есть люди, поклонявшиеся Богу по незнанию, которым Слово Божье не было возвещено так, как другим; однако они не погибнут. Эти люди прислушивались к голосу Бога через творение и поступали так, как было правильно. Их дела свидетельствуют о том, что Святой Дух уже коснулся их сердец, и они признаются детьми Божьими». DA, с. 638.",
+            "en": "“Those whom Jesus commends in the day of judgment may know very little about His law and its principles. Through their lives they have been a blessing to others. Although they may not clearly know God or have been taught His Word, they have shown kindness and compassion towards those around them. Among them are people who worshipped God in ignorance, to whom the Word of God had not been brought as it had been brought to others; yet they will not perish. These people have listened to God’s voice through His creation and have done what is right. Their deeds show that the Holy Spirit has already touched their hearts, and they are recognised as children of God.” DA, p. 638."
           },
           "muhtasari": {
             "sw": "Sheria ya Mungu ni kipimo cha hukumu. Maelezo yanataja pia watu ambao hawakupata mafundisho kamili, lakini waliitikia nuru waliyoipokea na kutenda mema.",
-            "ru": "Мерилом суда является Божий закон. В пояснении также говорится о людях, которые не получили полного наставления, но откликнулись на доступный им свет и поступали по-доброму."
+            "ru": "Мерилом суда является Божий закон. В пояснении также говорится о людях, которые не получили полного наставления, но откликнулись на доступный им свет и поступали по-доброму.",
+            "en": "God’s law is the standard of the judgment. The explanation also mentions people who did not receive full instruction but responded to the light they had and did good."
           },
           "quiz": {
             "q": {
               "sw": "Yakobo 2:12 inasema tutahukumiwa kwa sheria gani?",
-              "ru": "По какому закону, согласно Иакова 2:12, мы будем судимы?"
+              "ru": "По какому закону, согласно Иакова 2:12, мы будем судимы?",
+              "en": "According to James 2:12, by what law will we be judged?"
             },
             "options": [
               {
                 "sw": "Sheria ya uhuru",
-                "ru": "По закону свободы"
+                "ru": "По закону свободы",
+                "en": "By the law of liberty"
               },
               {
                 "sw": "Desturi za watu",
-                "ru": "По человеческим обычаям"
+                "ru": "По человеческим обычаям",
+                "en": "By human traditions"
               },
               {
                 "sw": "Elimu yetu",
-                "ru": "По уровню образования"
+                "ru": "По уровню образования",
+                "en": "By our education"
               }
             ],
             "answer": 0,
@@ -156,36 +183,43 @@
           "n": 4,
           "swali": {
             "sw": "Hukumu itaanzishwa kabla Yesu hajaja ulimwenguni mara ya pili?",
-            "ru": "Начнётся ли суд до Второго пришествия Иисуса?"
+            "ru": "Начнётся ли суд до Второго пришествия Иисуса?",
+            "en": "Will the judgment begin before Jesus comes to the world a second time?"
           },
           "refs": [
             "MAT.16.27"
           ],
           "rasmi": {
             "sw": "Yesu hawezi kutoa zawadi kabla ya kufanya uamuzi katika maisha ya wale wanaostahili uzima wa milele. Kwa maana sehemu mojawapo ya hukumu inaitwa “Hukumu ya Upelelezi.” Kazi ya hukumu ya upelelezi na kuondolewa kwa dhambi ni lazima kufanyika kabla ya kuja kwa Bwana mara ya pili. Na kwa sababu wafu ni lazima wahukumiwe kwa mambo yaliyoandikwa ndani ya vitabu, haiwezekani kwamba dhambi za watu ziondolewe kabla ya hukumu ambapo kesi zao zitapeleleza. Mtume Petro anasema wazi kuwa dhambi za waumini zitafutwa wakati zitakapokuja “nyakati za kuburudishwa kwa kuwako kwake Bwana; apate kumtuma Kristo Yesu” (Matendo 3:19, 20). Wakati hukumu ya upelelezi inapofungwa, Kristo atakuja, na ujira wake pamoja naye kumlipa kila mtu sawa sawa na kazi zake.” GC, uk. 485.",
-            "ru": "Иисус не может вручить награду, прежде чем будет принято решение о жизни тех, кто достоин вечной жизни. Одна из частей суда называется «следственным судом». Следственный суд и изглаживание грехов должны состояться до Второго пришествия Господа. Поскольку умершие должны быть судимы по записанному в книгах, грехи людей не могут быть изглажены до суда, на котором рассматриваются их дела. Апостол Пётр ясно говорит, что грехи верующих будут изглажены, когда наступят «времена отрады от лица Господа» и Он пошлёт Иисуса Христа (Деяния 3:19, 20). Когда следственный суд завершится, Христос придёт, и награда Его будет с Ним, чтобы воздать каждому по делам его». GC, с. 485."
+            "ru": "Иисус не может вручить награду, прежде чем будет принято решение о жизни тех, кто достоин вечной жизни. Одна из частей суда называется «следственным судом». Следственный суд и изглаживание грехов должны состояться до Второго пришествия Господа. Поскольку умершие должны быть судимы по записанному в книгах, грехи людей не могут быть изглажены до суда, на котором рассматриваются их дела. Апостол Пётр ясно говорит, что грехи верующих будут изглажены, когда наступят «времена отрады от лица Господа» и Он пошлёт Иисуса Христа (Деяния 3:19, 20). Когда следственный суд завершится, Христос придёт, и награда Его будет с Ним, чтобы воздать каждому по делам его». GC, с. 485.",
+            "en": "Jesus cannot give rewards before a decision has been made concerning the lives of those who are worthy of eternal life. One phase of the judgment is therefore called the “Investigative Judgment.” The work of the Investigative Judgment and the blotting out of sins must take place before the Lord’s Second Coming. Since the dead must be judged by the things written in the books, people’s sins cannot be blotted out before the judgment in which their cases are examined. The apostle Peter clearly says that the sins of believers will be blotted out when “times of refreshing” come from the presence of the Lord, and He sends Jesus Christ (Acts 3:19, 20). When the Investigative Judgment is finished, Christ will come, and His reward will be with Him, to give every person according to his or her works.” GC, p. 485."
           },
           "muhtasari": {
             "sw": "Somo linafundisha kwamba Hukumu ya Upelelezi hufanyika kabla ya Yesu kurudi. Yesu atakapokuja, ataleta ujira wa kumlipa kila mtu kulingana na matendo yake.",
-            "ru": "В уроке говорится, что следственный суд проходит до возвращения Иисуса. Когда Он придёт, Его награда будет с Ним, чтобы воздать каждому по его делам."
+            "ru": "В уроке говорится, что следственный суд проходит до возвращения Иисуса. Когда Он придёт, Его награда будет с Ним, чтобы воздать каждому по его делам.",
+            "en": "The lesson teaches that the Investigative Judgment takes place before Jesus returns. When Jesus comes, He will bring the reward to give each person according to their deeds."
           },
           "quiz": {
             "q": {
               "sw": "Kwa mujibu wa somo, Hukumu ya Upelelezi inafanyika lini?",
-              "ru": "Когда, согласно уроку, проходит следственный суд?"
+              "ru": "Когда, согласно уроку, проходит следственный суд?",
+              "en": "According to the lesson, when does the Investigative Judgment take place?"
             },
             "options": [
               {
                 "sw": "Kabla ya Yesu kurudi",
-                "ru": "До возвращения Иисуса"
+                "ru": "До возвращения Иисуса",
+                "en": "Before Jesus returns"
               },
               {
                 "sw": "Baada ya miaka elfu",
-                "ru": "После тысячи лет"
+                "ru": "После тысячи лет",
+                "en": "After the thousand years"
               },
               {
                 "sw": "Haifanyiki",
-                "ru": "Он не происходит"
+                "ru": "Он не происходит",
+                "en": "It does not take place"
               }
             ],
             "answer": 0,
@@ -197,18 +231,21 @@
     {
       "day": {
         "sw": "Jumatatu",
-        "ru": "Понедельник"
+        "ru": "Понедельник",
+        "en": "Monday"
       },
       "title": {
         "sw": "Maandalizi ya Hukumu",
-        "ru": "Подготовка к суду"
+        "ru": "Подготовка к суду",
+        "en": "Preparation for the Judgment"
       },
       "questions": [
         {
           "n": 5,
           "swali": {
             "sw": "Ulimwengu utaonywaje juu ya kuanzishwa kwa hukumu?",
-            "ru": "Как мир будет предупреждён о начале суда?"
+            "ru": "Как мир будет предупреждён о начале суда?",
+            "en": "How will the world be informed that the judgment has begun?"
           },
           "refs": [
             "REV.14.6-7"
@@ -216,7 +253,8 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "Soma ujumbe wa malaika katika Ufunuo 14:6–7. Ujumbe huu unatangaza saa ya hukumu ya Mungu na kumwita kila mtu amwabudu Muumba.",
-            "ru": "Прочитайте весть ангела в Откровении 14:6–7. Она возвещает час Божьего суда и призывает каждого поклониться Творцу."
+            "ru": "Прочитайте весть ангела в Откровении 14:6–7. Она возвещает час Божьего суда и призывает каждого поклониться Творцу.",
+            "en": "Read the angel’s message in Revelation 14:6–7. This message announces the hour of God’s judgment and calls everyone to worship the Creator."
           },
           "quiz": null
         },
@@ -224,7 +262,8 @@
           "n": 6,
           "swali": {
             "sw": "Nani amekubali kutuombea katika hukumu?",
-            "ru": "Кто согласился ходатайствовать за нас на суде?"
+            "ru": "Кто согласился ходатайствовать за нас на суде?",
+            "en": "Who has agreed to intercede for us in the judgment?"
           },
           "refs": [
             "1JN.2.1"
@@ -232,7 +271,8 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "1 Yohana 2:1 inamtaja Yesu Kristo mwenye haki kuwa Mwombezi wetu kwa Baba.",
-            "ru": "В 1 Иоанна 2:1 Иисус Христос, Праведник, назван нашим Ходатаем перед Отцом."
+            "ru": "В 1 Иоанна 2:1 Иисус Христос, Праведник, назван нашим Ходатаем перед Отцом.",
+            "en": "1 John 2:1 identifies Jesus Christ the Righteous as our Advocate with the Father."
           },
           "quiz": null
         },
@@ -240,16 +280,19 @@
           "n": 7,
           "swali": {
             "sw": "Jambo la lazima ni lipi ikiwa tunataka majina yetu yaandikwe katika kitabu cha uzima?",
-            "ru": "Что необходимо, если мы хотим, чтобы наши имена были записаны в книге жизни?"
+            "ru": "Что необходимо, если мы хотим, чтобы наши имена были записаны в книге жизни?",
+            "en": "What is necessary if we want our names to be written in the book of life?"
           },
           "refs": [],
           "rasmi": {
             "sw": "“Kristo anasema juu ya washindaji kuwa, ‘Sitaliondoa jina lake kutoka katika kitabu cha uzima.’ Majina ya wale wote ambao waliwahi kujitoa kwa Mungu yameandikwa katika kitabu cha uzima, na tabia zao sasa zinapita mbele za Mungu kwa uchunguzi. Malaika wa Mungu wanapima kustahili kwao. Wanachunguza kukua kwa tabia za wale walio hai bado, kuona kama majina yao yanaweza kubakizwa katika kitabu cha uzima. Tumepewa wakati wa rehema tunaopaswa kuutumia kusafisha mavazi ya tabia zetu na kuyafanya meupe katika damu ya Mwana-Kondoo. Ni nani anayefanya kazi hii? Ni nani anayejitenga na dhambi na ubinafsi?” 7BC, uk. 960.",
-            "ru": "«Христос говорит о победителях: “Не изглажу имени его из книги жизни”. Имена всех, кто посвятил себя Богу, записаны в книге жизни, и теперь их характер рассматривается перед Богом. Ангелы Божьи оценивают их готовность. Они наблюдают за развитием характера тех, кто ещё жив, чтобы увидеть, могут ли их имена остаться в книге жизни. Нам дано время благодати, которое следует использовать, чтобы очистить одежду нашего характера и убелить её кровью Агнца. Кто совершает эту работу? Кто отделяется от греха и эгоизма?» 7BC, с. 960."
+            "ru": "«Христос говорит о победителях: “Не изглажу имени его из книги жизни”. Имена всех, кто посвятил себя Богу, записаны в книге жизни, и теперь их характер рассматривается перед Богом. Ангелы Божьи оценивают их готовность. Они наблюдают за развитием характера тех, кто ещё жив, чтобы увидеть, могут ли их имена остаться в книге жизни. Нам дано время благодати, которое следует использовать, чтобы очистить одежду нашего характера и убелить её кровью Агнца. Кто совершает эту работу? Кто отделяется от греха и эгоизма?» 7BC, с. 960.",
+            "en": "“Christ says of the overcomers, ‘I will not blot out his name from the book of life.’ The names of all who have ever given themselves to God are written in the book of life, and their characters are now being examined before God. God’s angels are weighing their fitness. They are observing the development of the characters of those who are still living, to see whether their names may remain in the book of life. We have been given a time of mercy, which we should use to cleanse the garments of our characters and make them white in the blood of the Lamb. Who is doing this work? Who is separating from sin and selfishness?” 7BC, p. 960."
           },
           "muhtasari": {
             "sw": "Tumia wakati wa rehema kusafisha tabia, kuacha dhambi na ubinafsi, na kudumu katika kujitoa kwa Mungu.",
-            "ru": "Используйте время благодати для очищения характера, отказа от греха и эгоизма и верности посвящению Богу."
+            "ru": "Используйте время благодати для очищения характера, отказа от греха и эгоизма и верности посвящению Богу.",
+            "en": "Use the time of mercy to purify your character, turn away from sin and selfishness, and remain faithful in your commitment to God."
           },
           "quiz": null
         }
@@ -258,18 +301,21 @@
     {
       "day": {
         "sw": "Jumanne",
-        "ru": "Вторник"
+        "ru": "Вторник",
+        "en": "Tuesday"
       },
       "title": {
         "sw": "Onyo la Adhabu",
-        "ru": "Предупреждение о наказании"
+        "ru": "Предупреждение о наказании",
+        "en": "The Warning of Punishment"
       },
       "questions": [
         {
           "n": 8,
           "swali": {
             "sw": "Siku ya kutekeleza adhabu kwa waovu iko karibu kiasi gani?",
-            "ru": "Насколько близок день исполнения наказания над нечестивыми?"
+            "ru": "Насколько близок день исполнения наказания над нечестивыми?",
+            "en": "How near is the day when punishment will be carried out upon the wicked?"
           },
           "refs": [
             "1TH.5.2"
@@ -277,7 +323,8 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "Soma 1 Wathesalonike 5:2 kuhusu siku ya Bwana, ambayo itakuja kama mwivi usiku.",
-            "ru": "Прочитайте 1 Фессалоникийцам 5:2 о дне Господнем, который придёт как тать ночью."
+            "ru": "Прочитайте 1 Фессалоникийцам 5:2 о дне Господнем, который придёт как тать ночью.",
+            "en": "Read 1 Thessalonians 5:2 about the day of the Lord, which will come like a thief in the night."
           },
           "quiz": null
         },
@@ -285,7 +332,8 @@
           "n": 9,
           "swali": {
             "sw": "Mungu amewavumilia wenye dhambi kwa kiasi gani?",
-            "ru": "Как долго Бог проявляет долготерпение к грешникам?"
+            "ru": "Как долго Бог проявляет долготерпение к грешникам?",
+            "en": "How patient has God been with sinners?"
           },
           "refs": [
             "2PE.3.9",
@@ -294,7 +342,8 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "2 Petro 3:9 inaonyesha kwamba Bwana huvumilia, kwa kuwa hataki mtu yeyote apotee. Yohana 3:16 inaeleza upendo wa Mungu kwa ulimwengu.",
-            "ru": "2 Петра 3:9 говорит, что Господь долготерпит, не желая, чтобы кто погиб. Иоанна 3:16 раскрывает любовь Бога к миру."
+            "ru": "2 Петра 3:9 говорит, что Господь долготерпит, не желая, чтобы кто погиб. Иоанна 3:16 раскрывает любовь Бога к миру.",
+            "en": "2 Peter 3:9 shows that the Lord is patient because He does not want anyone to perish. John 3:16 explains God’s love for the world."
           },
           "quiz": null
         },
@@ -302,7 +351,8 @@
           "n": 10,
           "swali": {
             "sw": "Mungu ameueleza ulimwengu habari ya upendo wake kwa njia gani? Wakati huo huo ametoa maonyo gani?",
-            "ru": "Каким образом Бог сообщил миру о Своей любви? Какие предупреждения Он одновременно дал?"
+            "ru": "Каким образом Бог сообщил миру о Своей любви? Какие предупреждения Он одновременно дал?",
+            "en": "In what way has God made the world aware of His love? At the same time, what warnings has He given?"
           },
           "refs": [
             "MAT.24.14",
@@ -310,11 +360,13 @@
           ],
           "rasmi": {
             "sw": "Jina hili Babeli lilianzia kwenye mnara wa Babeli. Mwanzo 11:1–9. Maana yake ni machafuko. Katika kitabu cha Ufunuo jina hili linatumiwa kwa makanisa yale yafundishayo mafundisho ya wanadamu. Mnyama na sanamu yake ni mamlaka zinazopendelea mafundisho haya ya uongo. Kila mtu anaonywa kutoka kati yao. Angalia Ufunuo 18:1, 3, 4.",
-            "ru": "Название Вавилон связано с Вавилонской башней (Бытие 11:1–9). Его значение — смешение, замешательство. В книге Откровение это название применяется к церквам, которые преподают человеческие учения. Зверь и его образ обозначают власти, поддерживающие эти ложные учения. Каждый человек предупреждается и призывается выйти из их среды. См. Откровение 18:1, 3, 4."
+            "ru": "Название Вавилон связано с Вавилонской башней (Бытие 11:1–9). Его значение — смешение, замешательство. В книге Откровение это название применяется к церквам, которые преподают человеческие учения. Зверь и его образ обозначают власти, поддерживающие эти ложные учения. Каждый человек предупреждается и призывается выйти из их среды. См. Откровение 18:1, 3, 4.",
+            "en": "The name Babylon originated with the Tower of Babel (Genesis 11:1–9). It means confusion. In the book of Revelation, this name is used for churches that teach human doctrines. The beast and its image are powers that support these false teachings. Everyone is warned to come out from among them. See Revelation 18:1, 3, 4."
           },
           "muhtasari": {
             "sw": "Ujumbe wa Mungu kuhusu upendo wake unaambatana na maonyo ya Ufunuo 14 na mwito wa kutoka Babeli ya kiroho.",
-            "ru": "Весть о Божьей любви сопровождается предупреждениями из Откровения 14 и призывом выйти из духовного Вавилона."
+            "ru": "Весть о Божьей любви сопровождается предупреждениями из Откровения 14 и призывом выйти из духовного Вавилона.",
+            "en": "God’s message about His love is accompanied by the warnings in Revelation 14 and the call to come out of spiritual Babylon."
           },
           "quiz": null
         },
@@ -322,7 +374,8 @@
           "n": 11,
           "swali": {
             "sw": "Yesu atatoa tangazo gani muhimu wakati wa mwisho wa hukumu?",
-            "ru": "Какое важное провозглашение сделает Иисус в конце суда?"
+            "ru": "Какое важное провозглашение сделает Иисус в конце суда?",
+            "en": "What important announcement will Jesus make at the end of the judgment?"
           },
           "refs": [
             "REV.22.11"
@@ -330,7 +383,8 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "Ufunuo 22:11 unaeleza tangazo la mwisho kuhusu hali ya wenye haki na wasio haki.",
-            "ru": "Откровение 22:11 передаёт окончательное провозглашение о состоянии праведных и неправедных."
+            "ru": "Откровение 22:11 передаёт окончательное провозглашение о состоянии праведных и неправедных.",
+            "en": "Revelation 22:11 describes the final pronouncement concerning the condition of the righteous and the unrighteous."
           },
           "quiz": null
         }
@@ -339,29 +393,34 @@
     {
       "day": {
         "sw": "Jumatano",
-        "ru": "Среда"
+        "ru": "Среда",
+        "en": "Wednesday"
       },
       "title": {
         "sw": "Kutekeleza Adhabu kwa Waovu",
-        "ru": "Исполнение наказания над нечестивыми"
+        "ru": "Исполнение наказания над нечестивыми",
+        "en": "The Punishment of the Wicked"
       },
       "questions": [
         {
           "n": 12,
           "swali": {
             "sw": "Danieli anauelezaje wakati wa taabu utakaotokea mara baada ya mwisho wa hukumu?",
-            "ru": "Как Даниил описывает время скорби, которое наступит сразу после окончания суда?"
+            "ru": "Как Даниил описывает время скорби, которое наступит сразу после окончания суда?",
+            "en": "How does Daniel describe the time of trouble that will come immediately after the judgment ends?"
           },
           "refs": [
             "DAN.12.1"
           ],
           "rasmi": {
             "sw": "“Wakati wa taabu, ambao mfano wake haukuwapo, uko karibu kutufikia; nasi tutahitaji uzoefu ambao sasa hatuna, na ambao wengi ni wavivu kuupata. Mara nyingi taabu huonekana kuwa ni kubwa zaidi inapotarajiwa kuliko uhalisi wake; lakini hii si kweli kuhusu taabu iliyo mbele yetu. Maelezo yaliyo wazi sana hayawezi kufikia ukubwa wa majaribu haya makali. Katika wakati huo wa kujaribiwa, kila mtu atasimama mwenyewe mbele za Mungu.” GC, uk. 622.",
-            "ru": "«Время скорби, подобного которому ещё не бывало, приближается; и нам понадобится опыт, которого у нас сейчас нет и который многие не стремятся приобрести. Часто ожидаемая скорбь кажется больше, чем оказывается на деле; но это не относится к скорби, которая ожидает нас впереди. Самое ясное описание не может передать всей тяжести этих суровых испытаний. В то время испытания каждый человек будет стоять один перед Богом». GC, с. 622."
+            "ru": "«Время скорби, подобного которому ещё не бывало, приближается; и нам понадобится опыт, которого у нас сейчас нет и который многие не стремятся приобрести. Часто ожидаемая скорбь кажется больше, чем оказывается на деле; но это не относится к скорби, которая ожидает нас впереди. Самое ясное описание не может передать всей тяжести этих суровых испытаний. В то время испытания каждый человек будет стоять один перед Богом». GC, с. 622.",
+            "en": "“The time of trouble, such as never was, is soon to come upon us; and we shall need an experience which we do not now possess, and which many are too indolent to obtain. It is often the case that trouble is greater in anticipation than in reality; but this is not true of the crisis before us. The most vivid presentation cannot reach the magnitude of the ordeal. In that time of trial, every person must stand individually before God.” GC, p. 622."
           },
           "muhtasari": {
             "sw": "Maelezo yanaonya kuhusu majira ya taabu kubwa na umuhimu wa kuwa na uzoefu wa kiroho na maandalizi kabla hayajafika.",
-            "ru": "Пояснение предупреждает о времени великой скорби и подчёркивает необходимость духовного опыта и подготовки до его наступления."
+            "ru": "Пояснение предупреждает о времени великой скорби и подчёркивает необходимость духовного опыта и подготовки до его наступления.",
+            "en": "The explanation warns of a time of great trouble and stresses the importance of having spiritual experience and being prepared before it comes."
           },
           "quiz": null
         },
@@ -369,18 +428,21 @@
           "n": 13,
           "swali": {
             "sw": "Mwishowe ghadhabu ya Mungu itafunuliwaje juu ya wenye dhambi wasiotubu?",
-            "ru": "Как в конце концов откроется гнев Божий над нераскаявшимися грешниками?"
+            "ru": "Как в конце концов откроется гнев Божий над нераскаявшимися грешниками?",
+            "en": "How will God’s wrath finally be revealed against unrepentant sinners?"
           },
           "refs": [
             "REV.15.1"
           ],
           "rasmi": {
             "sw": "“Mapigo haya hayataipiga dunia yote, vinginevyo wakaaji wa ulimwengu wangekatiliwa mbali. Hata hivyo yatakuwa mapigo ya kutisha kuliko yote ambayo wanadamu wamewahi kuyaona. Hukumu zote kwa wanadamu, ambazo zilitolewa kabla ya kufungwa kwa mlango wa rehema, zimekuwa zikichanganywa na rehema. Damu ya Kristo ya upatanisho imemkinga mdhambi ili asipokee kipimo kamili cha hatia yake; lakini katika hukumu ya mwisho, ghadhabu itamwagwa pasipo kuchanganywa na rehema.” GC, uk. 628, 629.",
-            "ru": "«Эти язвы не поразят всю землю, иначе жители мира были бы полностью уничтожены. И всё же это будут самые страшные язвы из всех, которые когда-либо видел человек. Все суды, постигавшие людей до закрытия двери благодати, были смешаны с милостью. Искупительная кровь Христа защищала грешника от получения полной меры заслуженного наказания; но в последнем суде гнев будет излит без примеси милости». GC, с. 628, 629."
+            "ru": "«Эти язвы не поразят всю землю, иначе жители мира были бы полностью уничтожены. И всё же это будут самые страшные язвы из всех, которые когда-либо видел человек. Все суды, постигавшие людей до закрытия двери благодати, были смешаны с милостью. Искупительная кровь Христа защищала грешника от получения полной меры заслуженного наказания; но в последнем суде гнев будет излит без примеси милости». GC, с. 628, 629.",
+            "en": "“These plagues are not to be universal, or the inhabitants of the earth would be wholly cut off. Yet they will be the most awful scourges that have ever been known to mortals. All the judgments upon people before the close of probation have been mingled with mercy. The atoning blood of Christ has shielded the sinner from receiving the full measure of his guilt; but in the final judgment, wrath is poured out without being mingled with mercy.” GC, pp. 628, 629."
           },
           "muhtasari": {
             "sw": "Kabla ya kufungwa kwa mlango wa rehema, hukumu zilichanganywa na rehema. Katika hukumu ya mwisho ghadhabu itamwagwa bila kuchanganywa na rehema.",
-            "ru": "До закрытия двери благодати суды были смягчены милостью. В последнем суде гнев будет излит без примеси милости."
+            "ru": "До закрытия двери благодати суды были смягчены милостью. В последнем суде гнев будет излит без примеси милости.",
+            "en": "Before the close of probation, judgments were mingled with mercy. In the final judgment, wrath will be poured out without being mingled with mercy."
           },
           "quiz": null
         },
@@ -388,7 +450,8 @@
           "n": 14,
           "swali": {
             "sw": "Ni amri gani inayoonyesha kwamba hakuna atakayetubu wakati wa mapigo haya?",
-            "ru": "Какое повеление показывает, что во время этих язв уже никто не раскается?"
+            "ru": "Какое повеление показывает, что во время этих язв уже никто не раскается?",
+            "en": "What command shows that no one will repent during these plagues?"
           },
           "refs": [
             "REV.16.11",
@@ -397,7 +460,8 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "Soma Ufunuo 16:11 na 22:12. Linganisha hali ya watu wakati wa mapigo na tangazo la Kristo kuhusu kuja kwake na ujira wake.",
-            "ru": "Прочитайте Откровение 16:11 и 22:12. Сопоставьте состояние людей во время язв с провозглашением Христа о Своём пришествии и воздаянии."
+            "ru": "Прочитайте Откровение 16:11 и 22:12. Сопоставьте состояние людей во время язв с провозглашением Христа о Своём пришествии и воздаянии.",
+            "en": "Read Revelation 16:11 and 22:12. Compare the condition of people during the plagues with Christ’s announcement of His coming and His reward."
           },
           "quiz": null
         }
@@ -406,18 +470,21 @@
     {
       "day": {
         "sw": "Alhamisi",
-        "ru": "Четверг"
+        "ru": "Четверг",
+        "en": "Thursday"
       },
       "title": {
         "sw": "Adhabu kwa Waovu",
-        "ru": "Наказание нечестивых"
+        "ru": "Наказание нечестивых",
+        "en": "Punishment for the Wicked"
       },
       "questions": [
         {
           "n": 15,
           "swali": {
             "sw": "Pigo la mwisho ni kamili jinsi gani? Kilio cha mwisho cha waovu ni nini?",
-            "ru": "Насколько полной будет последняя язва? Каким будет последний вопль нечестивых?"
+            "ru": "Насколько полной будет последняя язва? Каким будет последний вопль нечестивых?",
+            "en": "How complete will the final plague be? What will be the final cry of the wicked?"
           },
           "refs": [
             "REV.16.17-20",
@@ -426,11 +493,13 @@
           ],
           "rasmi": {
             "sw": "“Mwisho utakuja upesi zaidi kuliko watu watakavyotazamia.” GC, uk. 631.",
-            "ru": "«Конец придёт быстрее, чем ожидают люди». GC, с. 631."
+            "ru": "«Конец придёт быстрее, чем ожидают люди». GC, с. 631.",
+            "en": "“The end will come more quickly than people expect.” GC, p. 631."
           },
           "muhtasari": {
             "sw": "Maelezo yanasisitiza kwamba mwisho utakuja kwa haraka kuliko watu wanavyotarajia. Soma marejeo ya Ufunuo na Yeremia yaliyoorodheshwa.",
-            "ru": "Пояснение подчёркивает, что конец придёт быстрее, чем ожидают люди. Прочитайте приведённые места из Откровения и Иеремии."
+            "ru": "Пояснение подчёркивает, что конец придёт быстрее, чем ожидают люди. Прочитайте приведённые места из Откровения и Иеремии.",
+            "en": "The explanation emphasises that the end will come more quickly than people expect. Read the listed references from Revelation and Jeremiah."
           },
           "quiz": null
         },
@@ -438,7 +507,8 @@
           "n": 16,
           "swali": {
             "sw": "Watu wa Mungu wamepewa ahadi gani ya ulinzi?",
-            "ru": "Какое обещание защиты дано народу Божьему?"
+            "ru": "Какое обещание защиты дано народу Божьему?",
+            "en": "What promise of protection has been given to God’s people?"
           },
           "refs": [
             "PSA.91.7",
@@ -447,7 +517,8 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "Zaburi 91:7, 10–11 inaeleza kuhusu ulinzi na utunzaji wa Mungu kwa watu wake.",
-            "ru": "Псалом 90:7, 10–11 (в нумерации Синодального перевода) говорит о Божьей защите и попечении о Его народе."
+            "ru": "Псалом 90:7, 10–11 (в нумерации Синодального перевода) говорит о Божьей защите и попечении о Его народе.",
+            "en": "Psalm 91:7, 10–11 describes God’s protection and care for His people."
           },
           "quiz": null
         },
@@ -455,7 +526,8 @@
           "n": 17,
           "swali": {
             "sw": "Mahitaji ya wenye haki yatahurumiwaje?",
-            "ru": "Как будут обеспечены нужды праведных?"
+            "ru": "Как будут обеспечены нужды праведных?",
+            "en": "How will the needs of the righteous be provided for?"
           },
           "refs": [
             "ISA.26.20-21",
@@ -463,11 +535,13 @@
           ],
           "rasmi": {
             "sw": "“Mwokozi wa thamani ataleta msaada wakati tunapouhitaji. Njia ya mbinguni imewekwa wakfu na nyayo zake. Kila mwiba unaojeruhi miguu yetu, umejeruhi miguu yake pia. Kila msalaba tunaoitwa kuubeba, ametangulia kuubeba kabla yetu. Bwana huruhusu migongano ili kutuandaa kwa wakati wa amani. Wakati wa taabu ni wakati wa shida ya kutisha kwa watu wa Mungu; lakini pia ni wakati wa kila muumini wa kweli kutazama juu, na kwa imani kuona upinde wa ahadi ukimzungukia.” GC, uk. 633.",
-            "ru": "«Драгоценный Спаситель придёт на помощь именно тогда, когда она нам понадобится. Небесный путь освящён Его следами. Каждый шип, ранящий наши ноги, ранил и Его ноги. Каждый крест, который нам предстоит нести, Он уже понёс прежде нас. Господь допускает испытания, чтобы подготовить нас ко времени мира. Время скорби станет временем страшных страданий для народа Божьего; но это также время, когда каждый истинно верующий сможет взглянуть вверх и верой увидеть окружающую его радугу обетования». GC, с. 633."
+            "ru": "«Драгоценный Спаситель придёт на помощь именно тогда, когда она нам понадобится. Небесный путь освящён Его следами. Каждый шип, ранящий наши ноги, ранил и Его ноги. Каждый крест, который нам предстоит нести, Он уже понёс прежде нас. Господь допускает испытания, чтобы подготовить нас ко времени мира. Время скорби станет временем страшных страданий для народа Божьего; но это также время, когда каждый истинно верующий сможет взглянуть вверх и верой увидеть окружающую его радугу обетования». GC, с. 633.",
+            "en": "“The precious Saviour will send help just when we need it. The way to heaven has been consecrated by His footsteps. Every thorn that wounds our feet has wounded His also. Every cross that we are called to bear, He has borne before us. The Lord permits conflicts to prepare us for the time of peace. The time of trouble will be a time of terrible distress for the people of God; but it is also the time for every true believer to look up and, by faith, see the rainbow of promise surrounding them.” GC, p. 633."
           },
           "muhtasari": {
             "sw": "Mungu anaahidi kuwasaidia watu wake. Kristo alitangulia kupitia mateso, na waumini wanaweza kutazama kwa imani ahadi zake.",
-            "ru": "Бог обещает помогать Своему народу. Христос прежде нас прошёл через страдания, и верующие могут с верой смотреть на Его обетования."
+            "ru": "Бог обещает помогать Своему народу. Христос прежде нас прошёл через страдания, и верующие могут с верой смотреть на Его обетования.",
+            "en": "God promises to help His people. Christ suffered before us, and believers can look to His promises in faith."
           },
           "quiz": null
         }
@@ -476,11 +550,13 @@
     {
       "day": {
         "sw": "Ijumaa",
-        "ru": "Пятница"
+        "ru": "Пятница",
+        "en": "Friday"
       },
       "title": {
         "sw": "MARUDIO",
-        "ru": "ПОВТОРЕНИЕ"
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
       },
       "questions": []
     }
