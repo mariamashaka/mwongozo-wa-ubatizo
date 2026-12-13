@@ -62,44 +62,54 @@
     "7": {
       "title": {
         "sw": "Ishara za Kurudi kwa Yesu",
-        "ru": "Признаки возвращения Иисуса"
+        "ru": "Признаки возвращения Иисуса",
+        "en": "Signs of Jesus’ Return"
       },
       "points": [
         {
           "sw": "Mungu alitoa ishara na maonyo kabla ya kurudi kwa Kristo; hata wanafunzi wa Yesu waliuliza kuhusu ishara ya kuja kwake na mwisho wa ulimwengu.",
-          "ru": "Бог дал знамения и предупреждения перед возвращением Христа; даже ученики Иисуса спрашивали о знамении Его пришествия и конца мира."
+          "ru": "Бог дал знамения и предупреждения перед возвращением Христа; даже ученики Иисуса спрашивали о знамении Его пришествия и конца мира.",
+          "en": "God gave signs and warnings before Christ’s return. Even Jesus’ disciples asked about the sign of His coming and of the end of the world."
         },
         {
           "sw": "Yesu aliwakemea Mafarisayo waliotaka ishara, lakini hawakukubali ishara zilizotolewa kuhusu kuja kwake mara ya kwanza.",
-          "ru": "Иисус укорил фарисеев, которые требовали знамений, но не приняли знамения, данные о Его первом пришествии."
+          "ru": "Иисус укорил фарисеев, которые требовали знамений, но не приняли знамения, данные о Его первом пришествии.",
+          "en": "Jesus rebuked the Pharisees who demanded signs but refused to accept the signs given concerning His first coming."
         },
         {
           "sw": "Ishara zilizotajwa zinahusisha jua, mwezi na nyota; somo linataja giza la jua la Mei 19, 1780 na kuanguka kwa nyota za Novemba 13, 1833.",
-          "ru": "Среди знамений названы солнце, луна и звёзды; урок указывает на потемнение солнца 19 мая 1780 года и падение звёзд 13 ноября 1833 года."
+          "ru": "Среди знамений названы солнце, луна и звёзды; урок указывает на потемнение солнца 19 мая 1780 года и падение звёзд 13 ноября 1833 года.",
+          "en": "The signs mentioned include the sun, the moon, and the stars. The lesson refers to the darkening of the sun on May 19, 1780, and the falling of the stars on November 13, 1833."
         },
         {
           "sw": "Luka 21:25 na Mathayo 24:7 zinahusisha mataifa na misiba, hofu, maandalizi ya silaha na majanga ya asili.",
-          "ru": "Луки 21:25 и Матфея 24:7 связывают знамения с бедствиями среди народов, страхом, приготовлением оружия и природными катастрофами."
+          "ru": "Луки 21:25 и Матфея 24:7 связывают знамения с бедствиями среди народов, страхом, приготовлением оружия и природными катастрофами.",
+          "en": "Luke 21:25 and Matthew 24:7 connect the signs with distress among nations, fear, preparations for war, and natural disasters."
         },
         {
           "sw": "Injili itahubiriwa ulimwenguni pote kabla ya mwisho; somo linataja kuenea kwa Biblia katika lugha zaidi ya 1,200.",
-          "ru": "Перед концом Евангелие будет проповедано по всему миру; урок упоминает распространение Библии более чем на 1200 языках."
+          "ru": "Перед концом Евангелие будет проповедано по всему миру; урок упоминает распространение Библии более чем на 1200 языках.",
+          "en": "The Gospel will be preached throughout the world before the end. The lesson mentions the spread of the Bible in more than 1,200 languages."
         },
         {
           "sw": "Danieli 12:4 inataja kuongezeka kwa maarifa; somo linahusisha hilo na maendeleo ya maarifa ya kisayansi na usafiri.",
-          "ru": "Даниила 12:4 говорит об умножении знания; урок связывает это с развитием научных знаний и транспорта."
+          "ru": "Даниила 12:4 говорит об умножении знания; урок связывает это с развитием научных знаний и транспорта.",
+          "en": "Daniel 12:4 speaks of an increase in knowledge. The lesson connects this with advances in scientific knowledge and transportation."
         },
         {
           "sw": "Yakobo 5:1–8 na 2 Timotheo 3:1–5 vinaeleza hali za jamii katika siku za mwisho, ikiwemo hali ya matajiri na uovu wa watu.",
-          "ru": "Иакова 5:1–8 и 2 Тимофею 3:1–5 описывают общество последних дней, включая положение богатых и порочность людей."
+          "ru": "Иакова 5:1–8 и 2 Тимофею 3:1–5 описывают общество последних дней, включая положение богатых и порочность людей.",
+          "en": "James 5:1–8 and 2 Timothy 3:1–5 describe conditions in society in the last days, including the situation of the rich and the wickedness of people."
         },
         {
           "sw": "Hakuna anayejua siku wala saa ya kurudi kwa Kristo; Mathayo 24:36.",
-          "ru": "Никто не знает дня и часа возвращения Христа (Матфея 24:36)."
+          "ru": "Никто не знает дня и часа возвращения Христа (Матфея 24:36).",
+          "en": "No one knows the day or the hour of Christ’s return (Matthew 24:36)."
         },
         {
           "sw": "Wale wanaoona ishara wanaitwa kuinua vichwa vyao na kuwa na tumaini, kwa kuwa ukombozi wao umekaribia.",
-          "ru": "Увидевшие знамения призваны поднять головы и сохранять надежду, потому что их избавление приближается."
+          "ru": "Увидевшие знамения призваны поднять головы и сохранять надежду, потому что их избавление приближается.",
+          "en": "Those who see the signs are called to lift up their heads and have hope, because their redemption is near."
         }
       ]
     },
