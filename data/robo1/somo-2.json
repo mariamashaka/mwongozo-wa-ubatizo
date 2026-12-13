@@ -1,0 +1,267 @@
+{
+  "title": {
+    "sw": "Kujifunza Kitabu cha Mungu",
+    "ru": "Изучение Божьей книги",
+    "en": "Studying the Book of God"
+  },
+  "fungu_ref": [
+    "2TI.2.15"
+  ],
+  "fungu": {
+    "sw": "“Jitahidi kujionyesha kuwa umekubaliwa na Mungu, mtenda kazi asiye na sababu ya kutahayari ukitumia kwa halali neno la kweli.” 2 Timotheo 2:15.",
+    "ru": "«Старайся представить себя Богу достойным, делателем неукоризненным, верно преподающим слово истины». 2 Тимофею 2:15.",
+    "en": "“Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the word of truth.” 2 Timothy 2:15."
+  },
+  "kusudi": {
+    "sw": "Kusisitiza kuwa kusudi letu ni kujifunza neno la Mungu kwa uaminifu, na kulinganisha maandiko kwa maandiko.",
+    "ru": "Подчеркнуть, что наша цель — добросовестно изучать Слово Божье и сопоставлять Писание с Писанием.",
+    "en": "To emphasize that our purpose is to study the Word of God faithfully and compare Scripture with Scripture."
+  },
+  "utangulizi": {
+    "sw": "Inaonekana wazi kuwa majibu ya kweli ya matatizo makubwa ya ulimwengu yatakuwa yakionekana, katika Neno la Mungu. Mambo mengi yamefichwa katika kitabu cha kumbusho. Kama vile Maandiko yanavyotueleza. Ni lazima yasomwe.",
+    "ru": "Очевидно, что истинные ответы на великие проблемы мира будут открываться в Слове Божьем. Многие вопросы скрыты в книге сокровищ, как говорят нам Писания. Её необходимо читать.",
+    "en": "It is evident that the true answers to the great problems of the world will be found in the Word of God. Many things are hidden in this book of treasure, as the Scriptures tell us. It must be read."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Sifa za Wanafunzi wazuri wa Biblia",
+        "ru": "Качества хороших исследователей Библии",
+        "en": "Qualities of Good Bible Students"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Mtu mwenye mtazamo upi anaweza kuyaelewa maandiko? Mithali 2:3-5.",
+            "ru": "Какой настрой помогает человеку понимать Писания? Притчи 2:3–5.",
+            "en": "What attitude enables a person to understand the Scriptures? Proverbs 2:3–5."
+          },
+          "refs": [
+            "PRO.2.3",
+            "PRO.2.4",
+            "PRO.2.5"
+          ],
+          "rasmi": {
+            "sw": "“Kuelewa ukweli wa Biblia hakutegemei sana uwezo mkubwa wa akili katika kazi ya utafiti, bali kunategemea mwelekeo uliyonayo kwenye lengo na kusudi moja, shauku ya dhati ya kutafuta haki.” GC, uk., 599.",
+            "ru": "«Понимание библейской истины зависит не столько от больших интеллектуальных способностей в исследовательской работе, сколько от направленности на одну цель и одно намерение — искреннего стремления искать правду». GC, с. 599.",
+            "en": "“A comprehension of Bible truth depends not so much on the power of intellect brought to the search as on the singleness of purpose, the earnest longing after righteousness.” GC, p. 599."
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Yesu Kristo alisema nini kwa Wayahudi kuhusu kusiana na kujifunza Maandiko? Yohana 5:39.",
+            "ru": "Что Иисус Христос сказал иудеям об исследовании и изучении Писаний? Иоанна 5:39.",
+            "en": "What did Jesus Christ say to the Jews about searching and studying the Scriptures? John 5:39."
+          },
+          "refs": [
+            "JHN.5.39"
+          ],
+          "rasmi": {
+            "sw": "Wayahudi walichunguza Maandiko ili kuzipima njia zao za maisha, lakini walishindwa kumwona Mwokozi aliyesemwa na hayo maandiko. Kwa hivyo hawakuweza kuwa tayari kumpokea, wakati wa kuja kwake ulipowadia.",
+            "ru": "Иудеи исследовали Писания, чтобы оценивать свой образ жизни, но не увидели Спасителя, о Котором говорили эти Писания. Поэтому они не были готовы принять Его, когда пришло время Его пришествия.",
+            "en": "The Jews searched the Scriptures to examine their way of life, but they failed to see the Saviour of whom those Scriptures spoke. Therefore, they were not ready to receive Him when the time of His coming arrived."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Namna ya Kujifunza Neno la Mungu",
+        "ru": "Как изучать Слово Божье",
+        "en": "How to Study the Word of God"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Wakristo wa Beroya walikuwa na sifa gani? Matendo 17:11.",
+            "ru": "Каким качеством отличались верующие в Верии? Деяния 17:11.",
+            "en": "What quality distinguished the Christians in Berea? Acts 17:11."
+          },
+          "refs": [
+            "ACT.17.11"
+          ]
+        },
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Ni kwa njia gani tunaweza kujifunza neno la Mungu? Isaya 28:9-10.",
+            "ru": "Каким способом мы можем изучать Слово Божье? Исаия 28:9–10.",
+            "en": "In what way can we study the Word of God? Isaiah 28:9–10."
+          },
+          "refs": [
+            "ISA.28.9",
+            "ISA.28.10"
+          ],
+          "rasmi": {
+            "sw": "Japokuwa Biblia iliandikwa na waandishi mbalimbali, Mungu ndiye aliyewaongoza wote hao kuandika; kwa hiyo maandiko yao yanakubaliana. Basi, ili kuelewa fungu moja, ni vizuri kulinganisha na mafungu mengine ya waandishi wengine yanayogusia jambo hilo hilo.",
+            "ru": "Хотя Библия была написана разными авторами, Бог руководил каждым из них; поэтому их писания согласуются между собой. Чтобы понять один отрывок, полезно сопоставить его с другими отрывками, в которых другие авторы затрагивают ту же тему.",
+            "en": "Although the Bible was written by different authors, God guided them all in writing; therefore, their writings agree. To understand a passage, it is helpful to compare it with other passages in which other writers address the same subject."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Namna ya Kujifunza Mambo Magumu",
+        "ru": "Как изучать трудные места Писания",
+        "en": "How to Study Difficult Subjects"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Je, sehemu zote za Maandiko ni rahisi kueleweka? Waebrania 5:12-15; 2 Petro 3:15-16.",
+            "ru": "Легко ли понять все места Писания? Евреям 5:12–15; 2 Петра 3:15–16.",
+            "en": "Are all parts of Scripture easy to understand? Hebrews 5:12–15; 2 Peter 3:15–16."
+          },
+          "refs": [
+            "HEB.5.12",
+            "HEB.5.13",
+            "HEB.5.14",
+            "HEB.5.15",
+            "2PE.3.15",
+            "2PE.3.16"
+          ],
+          "rasmi": {
+            "sw": "“Neno la Mungu, kama tabia ya Mtunzi wake wa kimungu, linakuwa na mambo ya siri ambayo hayawezi kueleweka kabisa kwa mwanadamu. Dhambi kuingia ulimwenguni, Kristo kufanyika binadamu, kuzaliwa upya, kufufuka kwa wafu, mafundisho mengi yaliyofundishwa katika Biblia, ni mafumbo makubwa mno kuweza kufafanuliwa na akili za kibinadamu na kueleweka kabisa. Lakini hatuna sababu ya kuwa na mashaka juu ya neno la Mungu kwa sababu ya kutokuelewa maajabu yake. Katika ulimwengu wa asili tumezungukwa na mafumbo ambayo hatuwezi kuyafumbua....Je, tushutushwe kutambua kwamba katika ulimwengu wa kiroho kuna mafumbo ambayo hatuwezi kuyapambanua? Mungu ametupa Maandiko kama ushahidi wa kutosha wa tabia yake. Ni lazima tusiwe na shaka kwa neno lake kwa kisingizio kwamba hatuwezi kuelewa siri za utendaji wake.” SC, uk., 106.",
+            "ru": "«Слово Божье, подобно характеру своего Божественного Автора, содержит тайны, которые человек не может полностью постичь. Вхождение греха в мир, воплощение Христа, новое рождение, воскресение мёртвых и многие библейские учения — настолько великие тайны, что человеческий разум не может полностью объяснить и понять их. Но у нас нет причины сомневаться в Слове Божьем из-за того, что мы не понимаем его тайн. В мире природы мы окружены загадками, которых не можем разгадать… Должны ли мы удивляться тому, что и в духовном мире есть тайны, которых мы не можем постичь? Бог дал нам Писания как достаточное свидетельство Своего характера. Мы не должны сомневаться в Его Слове под предлогом, что не можем понять тайны Его действий». SC, с. 106.",
+            "en": "“The word of God, like the character of its divine Author, presents mysteries that can never be fully comprehended by finite beings. The entrance of sin into the world, the incarnation of Christ, regeneration, the resurrection, and many other subjects presented in the Bible, are mysteries too deep for the human mind to explain or fully comprehend. But we have no reason to doubt God’s word because we cannot understand the mysteries of His providence. In the world of nature we are constantly surrounded with mysteries that we cannot fathom. Should we then be surprised to find that in the spiritual world also there are mysteries that we cannot comprehend? God has given us in the Scriptures sufficient evidence of their divine character. We are not to doubt His word because we cannot understand all the mysteries of His providence.” SC, p. 106."
+          }
+        },
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Nani ambaye ni msaada wetu kwa kufahamu neno la Mungu? 1 Wakorintho 2:10; Yohana 14:26.",
+            "ru": "Кто помогает нам понимать Слово Божье? 1 Коринфянам 2:10; Иоанна 14:26.",
+            "en": "Who helps us understand the Word of God? 1 Corinthians 2:10; John 14:26."
+          },
+          "refs": [
+            "1CO.2.10",
+            "JHN.14.26"
+          ],
+          "rasmi": {
+            "sw": "“Kuna mambo mengi magumu ambayo Mungu angeweza kuyaweka wazi na kuyarahisisha kwa wale wanaotafuta kuyaelewa. Lakini bila uongozi wa Roho Mtakatifu, tunawaza tukabakia katika hatari ya kushindana na Maandiko na kuyatafsiri vibaya. Kuna kusoma mwingi katika Biblia, ambako hakuna faida na mara nyingi kuna madhara. Wakati neno la Mungu linafunguliwa bila heshima wala maombi, wakati ambapo mawazo na upendo haukuelekezwa kwa Mungu, au kulingana na mapenzi yake, mawazo hufunikwa na mawazo ya mashaka; na katika kujifunza kwenyewe Biblia kutoamini kunatiwa nguvu. Adui anatawala mawazo, na kuambukiza tafsiri zisizo sahihi. Wakati wote mtu anapoacha kutafuta kufanana na Mungu kwa usemi na matendo, basi, bila kujali amesoma kiasi gani, ana hatari ya kukosea kuyaelewa Maandiko, na si salama kuamini maelezo yake. Wale ambao wanachunguza Maandiko wakitazamia kasoro, hawana utambuzi wa kiroho. Wakiwa na macho yenye upofu wataona sababu nyingi za kuwa na mashaka na kutoamini vitu ambavyo ni wazi na rahisi.” SC, uk., 110.",
+            "ru": "«Есть много трудных вопросов, которые Бог мог бы сделать ясными и понятными для тех, кто стремится их понять. Но без руководства Святого Духа мы постоянно рискуем спорить с Писанием и неверно его истолковывать. Многие читают Библию так, что это не приносит пользы, а часто даже причиняет вред. Когда Слово Божье открывают без благоговения и молитвы, когда мысли и чувства не направлены к Богу и не согласованы с Его волей, разум омрачается сомнениями; и само изучение Библии укрепляет неверие. Враг овладевает мыслями и внушает неправильные толкования. Если человек не стремится уподобляться Богу в словах и поступках, он, сколько бы ни читал, рискует неверно понять Писание, и его объяснениям нельзя доверять. Те, кто исследует Писания в поисках недостатков, лишены духовного понимания. С ослеплёнными глазами они увидят множество причин сомневаться и не верить даже в то, что ясно и просто». SC, с. 110.",
+            "en": "“There are many things apparently difficult or obscure, which God will make plain and simple to those who thus seek an understanding of them. But without the guidance of the Holy Spirit we shall be continually liable to wrest the Scriptures or to misinterpret them. There is much reading of the Bible that is without profit and in many cases a positive injury. When the word of God is opened without reverence and without prayer; when the thoughts and affections are not fixed upon God, or in harmony with His will, the mind is clouded with doubts; and in the very study of the Bible, skepticism strengthens. The enemy takes control of the thoughts, and suggests interpretations that are not correct. Whenever people are not seeking, in word and deed, to be in harmony with God, then, however learned they may be, they are liable to err in their understanding of Scripture, and it is not safe to trust to their explanations. Those who study the Scriptures to find discrepancies have no spiritual insight. With distorted vision they will see many causes for doubt and unbelief in things that are really plain and simple.” SC, p. 110."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Matokeo ya Kujifunza Biblia",
+        "ru": "Результаты изучения Библии",
+        "en": "Results of Studying the Bible"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Kujifunza Biblia kunaweza kukusaidiaje? 2 Timotheo 3:15.",
+            "ru": "Чем может помочь изучение Библии? 2 Тимофею 3:15.",
+            "en": "How can studying the Bible help you? 2 Timothy 3:15."
+          },
+          "refs": [
+            "2TI.3.15"
+          ],
+          "rasmi": {
+            "sw": "“Hebu mwanafunzi ajichukue Biblia kama kiongozi wake na kusimama kama mwamba imara kwa kanuni, na anaweza kunuia kufikia kimo chochote....Kadri wema Wake, neema Yake na upendo Wake unapofikiriwa, wazi na wazi zaidi atakuwa na utambuzi wa ukweli; shauku yake ya usafi wa moyo na usafi wa mawazo itakuwa juu zaidi na takatifu zaidi.” 8T, uk., 322.",
+            "ru": "«Пусть ученик примет Библию как своего наставника и твёрдо стоит на её принципах, как на скале, — тогда он сможет стремиться к самым высоким целям… Чем больше он размышляет о Божьей благости, благодати и любви, тем яснее становится его понимание истины; тем выше и святее становится его стремление к чистоте сердца и мыслей». 8T, с. 322.",
+            "en": "“Let the student take the Bible as his guide, and stand firm for principle, and he may aspire to any height of attainment. ... As the goodness, mercy, and love of God are dwelt upon, clearer and still clearer will be the perception of truth; higher, holier, will be the desire for purity of heart and purity of thought.” 8T, p. 322."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Matokeo ya Kujifunza Biblia",
+        "ru": "Результаты изучения Библии",
+        "en": "Results of Studying the Bible"
+      },
+      "questions": [
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Ni hali gani itakuwezesha kulielewa neno la Mungu? Yohana 7:17.",
+            "ru": "Какое условие позволит тебе понять Слово Божье? Иоанна 7:17.",
+            "en": "What condition will enable you to understand the Word of God? John 7:17."
+          },
+          "refs": [
+            "JHN.7.17"
+          ],
+          "rasmi": {
+            "sw": "Ili kwamba tuweze kufikia katika kuelewa ukweli ni lazima tuwe na hamu ya kweli ya kujua ukweli kuwa na hiari ya kutii huo ukweli. Na wote wanaojifunza Biblia wakiwa na roho hii watapata ushahidi wa wazi kwamba ni neno la Mungu, na wanaweza kuelewa kweli zake zinazoweza kuwawezesha katika mambo ya wokovu. Yesu alisema, “Mtu anayependa kufanya yale anayotaka Mungu, atajua kama mafundisho yangu yametoka kwa Mungu, au mimi najisemea tu mwenyewe.” Yohana 7:17.",
+            "ru": "Чтобы прийти к пониманию истины, необходимо искренне желать знать её и быть готовым повиноваться ей. Все, кто изучает Библию с таким настроем, получат ясное свидетельство того, что это Слово Божье, и смогут понять его истины, ведущие к спасению. Иисус сказал: «Кто хочет творить волю Его, тот узнает о сем учении, от Бога ли оно, или Я Сам от Себя говорю». Иоанна 7:17.",
+            "en": "To understand the truth, we must sincerely desire to know it and be willing to obey it. All who study the Bible in this spirit will receive clear evidence that it is the Word of God and will understand its saving truths. Jesus said, “If anyone wants to do His will, he will know about the teaching, whether it is from God, or whether I speak from myself.” John 7:17."
+          }
+        },
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Ni mambo gani ya kiroho ambayo kila mtu anapaswa kuyaomba? Zaburi 119:18.",
+            "ru": "О каких духовных вещах каждый человек должен молиться? Псалом 118:18.",
+            "en": "What spiritual things should everyone pray for? Psalm 119:18."
+          },
+          "refs": [
+            "PSA.119.18"
+          ]
+        },
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Ni jambo gani la lazima kujifunza kando ya neno la Mungu? Yakobo 1:22-25.",
+            "ru": "Что необходимо делать наряду с изучением Слова Божьего? Иакова 1:22–25.",
+            "en": "What is it necessary to do alongside studying the Word of God? James 1:22–25."
+          },
+          "refs": [
+            "JAS.1.22",
+            "JAS.1.23",
+            "JAS.1.24",
+            "JAS.1.25"
+          ]
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
