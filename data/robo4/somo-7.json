@@ -1,53 +1,62 @@
 {
   "title": {
     "sw": "Ishara za Kurudi kwa Yesu",
-    "ru": "Признаки возвращения Иисуса"
+    "ru": "Признаки возвращения Иисуса",
+    "en": "Signs of Jesus’ Return"
   },
   "fungu_ref": [
     "LUK.21.28"
   ],
   "fungu": {
     "sw": "“Basi mambo hayo yaanzapo kutokea, changamkeni, mkaviinue vichwa vyenu, kwa kuwa ukombozi wenu umekaribia” Luka 21:28.",
-    "ru": "«Когда же начнет это сбываться, тогда восклонитесь и поднимите головы ваши, потому что приближается избавление ваше». Луки 21:28."
+    "ru": "«Когда же начнет это сбываться, тогда восклонитесь и поднимите головы ваши, потому что приближается избавление ваше». Луки 21:28.",
+    "en": "“When these things begin to happen, look up and lift up your heads, because your redemption is near.” Luke 21:28."
   },
   "kusudi": {
     "sw": "Kuonyesha kuwa Mungu ni mwaminifu katika kuwaonyesha wanadamu na kuzitimiza ishara zinazoonyesha kuwa kurudi kwa Kristo ni karibu.",
-    "ru": "Показать, что Бог верен: Он открывает людям знамения и исполняет их, указывая на близость возвращения Христа."
+    "ru": "Показать, что Бог верен: Он открывает людям знамения и исполняет их, указывая на близость возвращения Христа.",
+    "en": "To show that God is faithful in revealing signs to humanity and fulfilling the signs that indicate that Christ’s return is near."
   },
   "utangulizi": {
     "sw": "Ishara na maonyo yanakuja kabla ya tukio kubwa na baya kuwajia mataifa na makabila. Hata wanafunzi wa Yesu walikuwa wanaamini kuwa kutakuwa na ishara zinazoshuhudia mwisho wa ulimwengu.",
-    "ru": "Знамения и предупреждения появляются прежде великого и страшного события, которое постигнет народы и племена. Даже ученики Иисуса верили, что будут знамения, свидетельствующие о конце мира."
+    "ru": "Знамения и предупреждения появляются прежде великого и страшного события, которое постигнет народы и племена. Даже ученики Иисуса верили, что будут знамения, свидетельствующие о конце мира.",
+    "en": "Signs and warnings come before a great and terrible event that will affect nations and peoples. Even Jesus’ disciples believed that there would be signs pointing to the end of the world."
   },
   "sections": [
     {
       "day": {
         "sw": "Jumapili",
-        "ru": "Воскресенье"
+        "ru": "Воскресенье",
+        "en": "Sunday"
       },
       "title": {
         "sw": "Jinsi Ishara Zilivyoonyeshwa",
-        "ru": "Как были показаны знамения"
+        "ru": "Как были показаны знамения",
+        "en": "How the Signs Were Shown"
       },
       "questions": [
         {
           "n": 1,
           "swali": {
             "sw": "Yesu aliwakemeaje Mafarisayo wa wakati wake? Mathayo 12:38-39.",
-            "ru": "Как Иисус укорил фарисеев Своего времени? Матфея 12:38–39."
+            "ru": "Как Иисус укорил фарисеев Своего времени? Матфея 12:38–39.",
+            "en": "How did Jesus rebuke the Pharisees of His time? Matthew 12:38–39."
           },
           "refs": [
             "MAT.12.38-39"
           ],
           "rasmi": {
             "sw": "Watu hawa kila mara walimwomba Yesu ili awaonyeshe ishara za kuthibitisha mamlaka ya kazi zake. Lakini hawakutaka ishara ambazo walipewa kuhusu kuja kwa Yesu mara ya kwanza. Ishara za kuzaliwa kwake na Bikira (Isaya 7:14); Mahali pa kuzaliwa kwake (Mika 5:2); na Namna ambavyo angaliingia Yerusalemu (Zekaria 9:9) na mambo mengi yaliyosemwa juu ya maisha yake.",
-            "ru": "Эти люди постоянно просили Иисуса показать им знамения, подтверждающие полномочия Его служения. Но они не желали принимать знамения, данные относительно Его первого пришествия: рождение от Девы (Исаия 7:14), место Его рождения (Михея 5:2), то, как Он должен был войти в Иерусалим (Захария 9:9), и многое другое, сказанное о Его жизни."
+            "ru": "Эти люди постоянно просили Иисуса показать им знамения, подтверждающие полномочия Его служения. Но они не желали принимать знамения, данные относительно Его первого пришествия: рождение от Девы (Исаия 7:14), место Его рождения (Михея 5:2), то, как Он должен был войти в Иерусалим (Захария 9:9), и многое другое, сказанное о Его жизни.",
+            "en": "These people repeatedly asked Jesus to show them signs to prove the authority of His work. But they were unwilling to accept the signs that had been given concerning His first coming: His birth of a virgin (Isaiah 7:14); the place of His birth (Micah 5:2); the manner in which He would enter Jerusalem (Zechariah 9:9); and many other things that had been foretold about His life."
           }
         },
         {
           "n": 2,
           "swali": {
             "sw": "Swali gani wanafunzi walimuuliza Yesu kuhusu kurudi kwake mara ya pili? Mathayo 24:3.",
-            "ru": "Какой вопрос ученики задали Иисусу о Его Втором пришествии? Матфея 24:3."
+            "ru": "Какой вопрос ученики задали Иисусу о Его Втором пришествии? Матфея 24:3.",
+            "en": "What question did the disciples ask Jesus about His second coming? Matthew 24:3."
           },
           "refs": [
             "MAT.24.3"
@@ -55,14 +64,16 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "Wanafunzi walimuuliza Yesu kuhusu ishara ya kuja kwake na ya mwisho wa ulimwengu.",
-            "ru": "Ученики спросили Иисуса о знамении Его пришествия и конца мира."
+            "ru": "Ученики спросили Иисуса о знамении Его пришествия и конца мира.",
+            "en": "The disciples asked Jesus about the sign of His coming and of the end of the world."
           }
         },
         {
           "n": 3,
           "swali": {
             "sw": "Yesu alijibu swali lile? Luka 21:25,26.",
-            "ru": "Как Иисус ответил на этот вопрос? Луки 21:25–26."
+            "ru": "Как Иисус ответил на этот вопрос? Луки 21:25–26.",
+            "en": "How did Jesus answer that question? Luke 21:25–26."
           },
           "refs": [
             "LUK.21.25-26"
@@ -70,7 +81,8 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "Yesu alieleza ishara zitakazoonekana katika jua, mwezi, nyota na mataifa.",
-            "ru": "Иисус описал знамения, которые будут видны на солнце, луне, звёздах и среди народов."
+            "ru": "Иисус описал знамения, которые будут видны на солнце, луне, звёздах и среди народов.",
+            "en": "Jesus described signs that would appear in the sun, the moon, the stars, and among the nations."
           }
         }
       ]
@@ -78,25 +90,29 @@
     {
       "day": {
         "sw": "Jumatatu",
-        "ru": "Понедельник"
+        "ru": "Понедельник",
+        "en": "Monday"
       },
       "title": {
         "sw": "Jinsi Ishara Zitakavyoonyeshwa",
-        "ru": "Как будут проявляться знамения"
+        "ru": "Как будут проявляться знамения",
+        "en": "How the Signs Would Be Shown"
       },
       "questions": [
         {
           "n": 4,
           "swali": {
             "sw": "Mwezi, jua, na nyota zilitumiwaje kutoa ishara? Mathayo 24:29.",
-            "ru": "Как луна, солнце и звёзды должны были явить знамения? Матфея 24:29."
+            "ru": "Как луна, солнце и звёзды должны были явить знамения? Матфея 24:29.",
+            "en": "How were the moon, the sun, and the stars used to give signs? Matthew 24:29."
           },
           "refs": [
             "MAT.24.29"
           ],
           "rasmi": {
             "sw": "Mwanzo 1:14 husema kuwa mianga katika anga ingetumika kuwa dalili na majira na siku na miaka. Kwa kutaja dalili, inaweza kumaanisha ishara. Jua lingalitiwa giza. Jambo hili lilitokea Mei 19, 1780. Haikuwa kupatwa kwa jua. Hakupatikana mtu wa kueleza habari za giza hilo lisilo la kawaida. Nyota zitaanguka kutoka mbinguni. Hivi huitwa vimwondo “au nyota zilizotupwa”. Ishara hii ilitimizwa Novemba 13, 1833.",
-            "ru": "Бытие 1:14 говорит, что светила на небесном своде должны служить для знамений, времён, дней и годов. Упоминание знамений может означать знаки. Солнце должно было померкнуть. Это произошло 19 мая 1780 года. Это не было солнечным затмением. Не нашлось человека, который мог бы объяснить необычную тьму. Звёзды падали с неба. Это называли метеорами, или «падающими звёздами». Это знамение исполнилось 13 ноября 1833 года."
+            "ru": "Бытие 1:14 говорит, что светила на небесном своде должны служить для знамений, времён, дней и годов. Упоминание знамений может означать знаки. Солнце должно было померкнуть. Это произошло 19 мая 1780 года. Это не было солнечным затмением. Не нашлось человека, который мог бы объяснить необычную тьму. Звёзды падали с неба. Это называли метеорами, или «падающими звёздами». Это знамение исполнилось 13 ноября 1833 года.",
+            "en": "Genesis 1:14 says that the lights in the heavens were to serve as signs and to mark seasons, days, and years. The word “signs” may refer to indications of coming events. The sun would be darkened. This took place on May 19, 1780. It was not a solar eclipse. No one was able to explain that unusual darkness. The stars would fall from heaven. These are called meteors, or “shooting stars.” This sign was fulfilled on November 13, 1833."
           }
         }
       ]
@@ -104,32 +120,37 @@
     {
       "day": {
         "sw": "Jumanne",
-        "ru": "Вторник"
+        "ru": "Вторник",
+        "en": "Tuesday"
       },
       "title": {
         "sw": "Ishara Gani Zitaonekana Duniani?",
-        "ru": "Какие знамения будут видны на земле?"
+        "ru": "Какие знамения будут видны на земле?",
+        "en": "What Signs Will Be Seen on Earth?"
       },
       "questions": [
         {
           "n": 5,
           "swali": {
             "sw": "Mataifa yatakuwa kabla ya kurudi kwa Kristo mara ya pili? Luka 21:25.",
-            "ru": "Что будет происходить среди народов перед Вторым пришествием Христа? Луки 21:25."
+            "ru": "Что будет происходить среди народов перед Вторым пришествием Христа? Луки 21:25.",
+            "en": "What will be happening among the nations before Christ’s second coming? Luke 21:25."
           },
           "refs": [
             "LUK.21.25"
           ],
           "rasmi": {
             "sw": "Tunaweza kujifunza historia ya miaka hamsini iliyopita na kuona jinsi ambavyo misiba ya mataifa imeongezeka. Kila taifa leo linataayarisha silaha. Mahali pengine watu wanatumia nusu ya mali yao kwa kutayarisha silaha za vita kwa sababu ya hofu ya kutekwa na mataifa mengine.",
-            "ru": "Мы можем изучить историю последних пятидесяти лет и увидеть, как увеличились бедствия среди народов. Сегодня каждая страна готовит оружие. В некоторых местах люди используют половину своего имущества на подготовку военного оружия из-за страха быть захваченными другими странами."
+            "ru": "Мы можем изучить историю последних пятидесяти лет и увидеть, как увеличились бедствия среди народов. Сегодня каждая страна готовит оружие. В некоторых местах люди используют половину своего имущества на подготовку военного оружия из-за страха быть захваченными другими странами.",
+            "en": "We can study the history of the past fifty years and see how disasters among nations have increased. Every nation today is preparing weapons. In some places, people spend half of their resources on preparing weapons of war because they fear being conquered by other nations."
           }
         },
         {
           "n": 6,
           "swali": {
             "sw": "Mambo gani tena yanayoengeza misiba ulimwenguni? Luka 21:25; Mathayo 24:7.",
-            "ru": "Какие ещё события увеличивают бедствия в мире? Луки 21:25; Матфея 24:7."
+            "ru": "Какие ещё события увеличивают бедствия в мире? Луки 21:25; Матфея 24:7.",
+            "en": "What other things increase disasters in the world? Luke 21:25; Matthew 24:7."
           },
           "refs": [
             "LUK.21.25",
@@ -137,7 +158,8 @@
           ],
           "rasmi": {
             "sw": "“Tufani, mawimbi, dhoruba, mioto, na gharika, majanga katika bahari na katika nchi kavu, vinafuatana kimfululizo baada ya vingine kwa mfuatano wa haraka. Sayansi hujaribu kuelezea mambo haya yote. Ishara nyingi ambazo zinatuzunguka, zikituonyesha ukaribu wa kurudi kwa Mwina wa Mungu, zinashuhudia si kwa jambo lingine lolote lile isipokuwa ukweli wa kuja kwa Yesu.” 6T, uk. 408.",
-            "ru": "«Ураганы, волны, бури, пожары и наводнения, бедствия на море и на суше следуют одно за другим в быстрой последовательности. Наука пытается объяснить все эти явления. Многие знамения вокруг нас, указывающие на близость пришествия Господа, свидетельствуют не о чём-либо ином, а об истинности возвращения Иисуса». 6T, с. 408."
+            "ru": "«Ураганы, волны, бури, пожары и наводнения, бедствия на море и на суше следуют одно за другим в быстрой последовательности. Наука пытается объяснить все эти явления. Многие знамения вокруг нас, указывающие на близость пришествия Господа, свидетельствуют не о чём-либо ином, а об истинности возвращения Иисуса». 6T, с. 408.",
+            "en": "“Storms, waves, tempests, fires, and floods, disasters at sea and on land, follow one another in rapid succession. Science tries to explain all these things. The many signs around us, showing the nearness of the coming of the Lord, testify to nothing else but the truth of Jesus’ coming.” 6T, p. 408."
           }
         }
       ]
@@ -145,39 +167,45 @@
     {
       "day": {
         "sw": "Jumatano",
-        "ru": "Среда"
+        "ru": "Среда",
+        "en": "Wednesday"
       },
       "title": {
         "sw": "Ishara Nyingine",
-        "ru": "Другие знамения"
+        "ru": "Другие знамения",
+        "en": "Other Signs"
       },
       "questions": [
         {
           "n": 7,
           "swali": {
             "sw": "Yesu alisema ishara nyingine zipi? Mathayo 24:14.",
-            "ru": "О каком ещё знамении говорил Иисус? Матфея 24:14."
+            "ru": "О каком ещё знамении говорил Иисус? Матфея 24:14.",
+            "en": "What other sign did Jesus mention? Matthew 24:14."
           },
           "refs": [
             "MAT.24.14"
           ],
           "rasmi": {
             "sw": "Yesu alisema juu ya kueneza injili ulimwenguni pote kuwa ndiyo dalili itakayouletoa ulimwengu mwisho. Kutafsiriwa kwa maandiko na kuchapishwa katika lugha zaidi ya 1,200 kumefanya neno la Mungu kumwendea karibu kila mmoja.",
-            "ru": "Иисус сказал, что проповедь Евангелия по всему миру будет знамением, после которого придёт конец. Перевод Писания и его публикация более чем на 1200 языках сделали Слово Божье доступным почти каждому."
+            "ru": "Иисус сказал, что проповедь Евангелия по всему миру будет знамением, после которого придёт конец. Перевод Писания и его публикация более чем на 1200 языках сделали Слово Божье доступным почти каждому.",
+            "en": "Jesus said that the preaching of the Gospel throughout the whole world would be a sign that the end was approaching. The translation of the Scriptures and their publication in more than 1,200 languages have brought the Word of God within reach of almost everyone."
           }
         },
         {
           "n": 8,
           "swali": {
             "sw": "Ishara gani ya siku za mwisho ambayo Nabii Danieli alisema? Danieli 12:4.",
-            "ru": "О каком знамении последних дней говорил пророк Даниил? Даниила 12:4."
+            "ru": "О каком знамении последних дней говорил пророк Даниил? Даниила 12:4.",
+            "en": "What sign of the last days did the prophet Daniel mention? Daniel 12:4."
           },
           "refs": [
             "DAN.12.4"
           ],
           "rasmi": {
             "sw": "Unabii unaeleza juu ya kuongezeka kwa kulijua neno la Mungu pia huonyesha kuongezeka kwa maarifa ya sayansi ambayo yameendelea sana baada ya miaka 100 iliyopita. Maarifa haya yameleta matokeo ya kusafiri kwa vyombo vya majini, nchi kavu, na hewani. Mambo haya yote yalikuwa bado kuvumbuliwa.",
-            "ru": "Пророчество говорит об умножении знания Слова Божьего, а также указывает на увеличение научных знаний, которые значительно развились за последние сто лет. Эти знания привели к развитию путешествий по воде, суше и воздуху. Всё это ещё предстояло изобрести."
+            "ru": "Пророчество говорит об умножении знания Слова Божьего, а также указывает на увеличение научных знаний, которые значительно развились за последние сто лет. Эти знания привели к развитию путешествий по воде, суше и воздуху. Всё это ещё предстояло изобрести.",
+            "en": "The prophecy speaks of an increase in the knowledge of God’s Word. It also points to the increase of scientific knowledge, which has advanced greatly over the past one hundred years. This knowledge has brought about developments in travel by sea, land, and air. All these things were still waiting to be invented."
           }
         }
       ]
@@ -185,7 +213,8 @@
     {
       "day": {
         "sw": "Alhamisi",
-        "ru": "Четверг"
+        "ru": "Четверг",
+        "en": "Thursday"
       },
       "title": {
         "sw": "",
@@ -196,7 +225,8 @@
           "n": 9,
           "swali": {
             "sw": "Mtume Yakobo ameoneshaje juu ya hali ambazo zingalikuwapo kati ya matajiri na mali zao kabla ya kurejea kwa Yesu? Yakobo 5:1-8.",
-            "ru": "Как апостол Иаков описал положение богатых и их имущества перед возвращением Иисуса? Иакова 5:1–8."
+            "ru": "Как апостол Иаков описал положение богатых и их имущества перед возвращением Иисуса? Иакова 5:1–8.",
+            "en": "How did the apostle James describe the conditions that would exist among the rich and their possessions before Jesus returns? James 5:1–8."
           },
           "refs": [
             "JAS.5.1-8"
@@ -204,28 +234,32 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "Yakobo anaeleza hali ya matajiri na mali zao kabla ya kurudi kwa Yesu. Soma Yakobo 5:1–8.",
-            "ru": "Иаков описывает положение богатых и их имущества перед возвращением Иисуса. Прочитайте Иакова 5:1–8."
+            "ru": "Иаков описывает положение богатых и их имущества перед возвращением Иисуса. Прочитайте Иакова 5:1–8.",
+            "en": "James describes the condition of the rich and their possessions before Jesus returns. Read James 5:1–8."
           }
         },
         {
           "n": 10,
           "swali": {
             "sw": "Hali za watu zitakuwaje wakati wa mwisho kama anavyosema Paulo? 2 Tim. 3:1-5.",
-            "ru": "Какими будут люди в последнее время, согласно словам Павла? 2 Тимофею 3:1–5."
+            "ru": "Какими будут люди в последнее время, согласно словам Павла? 2 Тимофею 3:1–5.",
+            "en": "What will people be like in the last days, according to Paul? 2 Timothy 3:1–5."
           },
           "refs": [
             "2TI.3.1-5"
           ],
           "rasmi": {
             "sw": "“Ubadilifu umeenea katika kila kona ya jamii tunamoishi. Uadilifu umetolewa kafara kwa maisha ya anasa yaanaonekana. Wale wanaoukimbiilia utajiri wa haraka wanapindisha haki na kuwakandamiza maskini, na ‘watumwa na roho za watu’ bado wanauzwa na kuuawa. Udanganyifu na rushwa na wizi vinaendelea kufanywa kwenye maeneo yote ya ngazi za juu na za chini bila kukemewa. Maandishi ya magazeti yamejaa habari za mauaji—uhalifu umekuwa damu kusiko na sababu kumezidi sana kiasi kwamba inaonekana ni kama ubinadamu/utu wa kila mwanadamu umetolewa ndani ya wanadamu wote. Na ukatili huu umekuwa wa kawaida ya kutoka kiasi kwamba watu huuongea kwa nadra sana na hauamshi mshangao. Roho ya fujo imepenya ndani ya mataifa yote, na milipuko ya vurugu ambayo mara kwa mara huamsha hofu kwa ulimwengu ni udhihirisho wa mioto iliyofichika ya shauku na hali ya kutokujali sheria ambako, vitakapo patapa fursa mara moja ya kutokuwepo chini ya udhibiti, vitauazua ulimwengu majuto na ukiwa.” PP, uk. 102.",
-            "ru": "«Разложение распространилось во всех уголках общества, в котором мы живём. Нравственность принесена в жертву жизни удовольствий. Стремящиеся к быстрому обогащению искажают правосудие и угнетают бедных; “рабы и души человеческие” по-прежнему продаются и уничтожаются. Обман, взяточничество и воровство продолжают совершаться на всех уровнях общества без осуждения. Газеты полны сообщений об убийствах — преступления и кровопролитие без причины достигли такой степени, что кажется, будто человечность исчезла из людей. Эта жестокость стала настолько обычной, что люди редко говорят о ней и она уже не вызывает удивления. Дух насилия проник во все народы, а вспышки насилия, вновь и вновь приводящие мир в ужас, являются проявлением скрытого огня страстей и пренебрежения законом, которые, получив однажды возможность выйти из-под контроля, принесут миру сожаление и опустошение». PP, с. 102."
+            "ru": "«Разложение распространилось во всех уголках общества, в котором мы живём. Нравственность принесена в жертву жизни удовольствий. Стремящиеся к быстрому обогащению искажают правосудие и угнетают бедных; “рабы и души человеческие” по-прежнему продаются и уничтожаются. Обман, взяточничество и воровство продолжают совершаться на всех уровнях общества без осуждения. Газеты полны сообщений об убийствах — преступления и кровопролитие без причины достигли такой степени, что кажется, будто человечность исчезла из людей. Эта жестокость стала настолько обычной, что люди редко говорят о ней и она уже не вызывает удивления. Дух насилия проник во все народы, а вспышки насилия, вновь и вновь приводящие мир в ужас, являются проявлением скрытого огня страстей и пренебрежения законом, которые, получив однажды возможность выйти из-под контроля, принесут миру сожаление и опустошение». PP, с. 102.",
+            "en": "“Corruption has spread into every part of the society in which we live. Morality has been sacrificed for a life of pleasure. Those who rush after quick wealth pervert justice and oppress the poor, while ‘slaves and human souls’ are still bought and destroyed. Deception, bribery, and theft continue to be practised at every level, high and low, without being condemned. Newspaper pages are filled with reports of murder—crime and bloodshed without cause have increased so greatly that it seems as though humanity itself has been taken out of human beings. This cruelty has become so common that people rarely speak about it, and it no longer causes surprise. A spirit of violence has entered all nations, and outbreaks of violence that repeatedly fill the world with fear are expressions of hidden fires of passion and disregard for the law. Once these are given an opportunity to escape control, they will bring the world regret and desolation.” PP, p. 102."
           }
         },
         {
           "n": 11,
           "swali": {
             "sw": "Je siku ya kurejea kwa Kristo mara ya pili inajulikana? Mathayo 24:36.",
-            "ru": "Известен ли день Второго пришествия Христа? Матфея 24:36."
+            "ru": "Известен ли день Второго пришествия Христа? Матфея 24:36.",
+            "en": "Is the day of Christ’s second coming known? Matthew 24:36."
           },
           "refs": [
             "MAT.24.36"
@@ -233,14 +267,16 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "Mathayo 24:36 inasema kwamba siku na saa havijulikani.",
-            "ru": "Матфея 24:36 говорит, что день и час неизвестны."
+            "ru": "Матфея 24:36 говорит, что день и час неизвестны.",
+            "en": "Matthew 24:36 says that the day and the hour are not known."
           }
         },
         {
           "n": 12,
           "swali": {
             "sw": "Ushauri wa Yesu ni nini kwa wale ambao wataona ishara hizi? Luka 21:28; Mathayo 24:36.",
-            "ru": "Какой совет Иисус даёт тем, кто увидит эти знамения? Луки 21:28; Матфея 24:36."
+            "ru": "Какой совет Иисус даёт тем, кто увидит эти знамения? Луки 21:28; Матфея 24:36.",
+            "en": "What advice does Jesus give to those who will see these signs? Luke 21:28; Matthew 24:36."
           },
           "refs": [
             "LUK.21.28",
@@ -249,7 +285,8 @@
           "rasmi": "",
           "muhtasari": {
             "sw": "Yesu anawaambia wale wanaoona ishara hizi wainue vichwa vyao, kwa kuwa ukombozi wao umekaribia.",
-            "ru": "Иисус говорит тем, кто увидит эти знамения, поднять головы, потому что их избавление приближается."
+            "ru": "Иисус говорит тем, кто увидит эти знамения, поднять головы, потому что их избавление приближается.",
+            "en": "Jesus tells those who see these signs to lift up their heads, because their redemption is near."
           }
         }
       ]
@@ -257,11 +294,13 @@
     {
       "day": {
         "sw": "Ijumaa",
-        "ru": "Пятница"
+        "ru": "Пятница",
+        "en": "Friday"
       },
       "title": {
         "sw": "MARUDIO",
-        "ru": "ПОВТОРЕНИЕ"
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
       },
       "questions": []
     }
