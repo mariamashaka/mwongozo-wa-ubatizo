@@ -1,4 +1,45 @@
 {
+  "1": {
+    "2": {
+      "title": {
+        "sw": "Kujifunza Kitabu cha Mungu",
+        "ru": "Изучение Божьей книги",
+        "en": "Studying the Book of God"
+      },
+      "points": [
+        {
+          "sw": "Kujifunza Biblia kunahitaji moyo wa dhati, shauku ya kutafuta haki na nia ya kuelewa ukweli.",
+          "ru": "Изучение Библии требует искреннего сердца, стремления к правде и желания понять истину.",
+          "en": "Bible study requires sincerity, a desire for righteousness, and a commitment to understand the truth."
+        },
+        {
+          "sw": "Ni muhimu kuchunguza Maandiko kwa makini na kulinganisha mafungu yanayozungumzia jambo moja.",
+          "ru": "Важно внимательно исследовать Писание и сопоставлять отрывки, говорящие об одном и том же.",
+          "en": "It is important to examine Scripture carefully and compare passages that address the same subject."
+        },
+        {
+          "sw": "Si kila sehemu ya Maandiko ni rahisi kueleweka; tusitie shaka kwa sababu ya mambo tusiyoweza kufahamu kikamilifu.",
+          "ru": "Не все места Писания легко понять; не следует сомневаться из-за того, что некоторые вещи мы не можем постичь полностью.",
+          "en": "Not every part of Scripture is easy to understand; we should not doubt because some things are beyond our full comprehension."
+        },
+        {
+          "sw": "Roho Mtakatifu ndiye msaada wetu katika kuelewa Neno la Mungu; tunapaswa kujifunza kwa heshima na maombi.",
+          "ru": "Святой Дух помогает нам понимать Слово Божье; изучать его следует с благоговением и молитвой.",
+          "en": "The Holy Spirit helps us understand God’s Word; we should study it with reverence and prayer."
+        },
+        {
+          "sw": "Kujifunza Biblia huimarisha utambuzi wa ukweli, usafi wa moyo na mawazo.",
+          "ru": "Изучение Библии укрепляет понимание истины, чистоту сердца и мыслей.",
+          "en": "Studying the Bible strengthens our understanding of truth and encourages purity of heart and thought."
+        },
+        {
+          "sw": "Ili kuelewa ukweli, tunahitaji kuwa tayari kuujua na kuutii; kujifunza Neno kunapaswa kuambatana na kulitenda.",
+          "ru": "Чтобы понять истину, нужно желать знать её и быть готовым повиноваться ей; изучение Слова должно сопровождаться исполнением прочитанного.",
+          "en": "To understand the truth, we must want to know it and be willing to obey it; studying the Word should be accompanied by putting it into practice."
+        }
+      ]
+    }
+  },
   "4": {
     "6": {
       "title": {
