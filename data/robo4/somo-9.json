@@ -1,0 +1,274 @@
+{
+  "title": {
+    "sw": "Hali ya Wafu",
+    "ru": "Состояние мёртвых",
+    "en": "The State of the Dead"
+  },
+  "fungu_ref": [
+    "ECC.9.5"
+  ],
+  "fungu": {
+    "sw": "“Wafu hawajui neno lo lote.” Mhubiri 9:5.",
+    "ru": "«Мёртвые ничего не знают». Екклесиаст 9:5.",
+    "en": "“The dead know nothing.” Ecclesiastes 9:5."
+  },
+  "kusudi": {
+    "sw": "Kuona vile Biblia ifundishavyo kuhusu uzima baada ya mauti.",
+    "ru": "Узнать, чему Библия учит о жизни после смерти.",
+    "en": "To see what the Bible teaches about life after death."
+  },
+  "utangulizi": {
+    "sw": "Tumejifunza sana jinsi mwanadamu apaswavyo kuishi maisha yake ulimwenguni, na katika somo hili tutaona kile kimpatichacho anapokufa. Je, anaendelea kuishi katika hali nyingine?",
+    "ru": "Мы много изучали, как человеку следует жить в этом мире, а в этом уроке рассмотрим, что происходит с ним, когда он умирает. Продолжает ли он жить в каком-либо другом состоянии?",
+    "en": "We have studied much about how a human being should live in this world. In this lesson we will consider what happens to a person when he dies. Does he continue to live in another state?"
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Asili ya Mwanadamu",
+        "ru": "Природа человека",
+        "en": "The Nature of Man"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Mtu aliumbwaje? Mwanzo 2:7, sehemu ya kwanza.",
+            "ru": "Как был сотворён человек? Бытие 2:7, первая часть.",
+            "en": "How was man created? Genesis 2:7, first part."
+          },
+          "refs": [
+            "GEN.2.7"
+          ]
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Mungu alimfanyia mtu nini hata akawa nafsi hai? Mwanzo 2:7, sehemu ya mwisho.",
+            "ru": "Что Бог сделал для человека, чтобы он стал живым существом? Бытие 2:7, последняя часть.",
+            "en": "What did God do for man so that he became a living being? Genesis 2:7, last part."
+          },
+          "refs": [
+            "GEN.2.7"
+          ],
+          "rasmi": {
+            "sw": "“Nafsi hai” ni jumla ya mwili na pumzi ya Mungu. Mungu alipompulizia Adamu pumzi yake, ndipo “akawa” nafsi hai. Kwa maneno mengine, hakukuwa na kitu kilichofanya kazi katika mwili wake mpya mpaka pumzi ya uhai ilipoingia ndani na kuyafanya mapafu yapanuke, damu kutembea, na moyo kupiga, ubongo kufikiri, macho kuona, n.k. Hakukuwa na “nafsi ya kuishi milele” iliyotiwa ndani ya mtu.",
+            "ru": "«Живое существо» — это соединение тела и дыхания от Бога. Когда Бог вдохнул в Адама дыхание жизни, тогда он «стал» живым существом. Иными словами, в его новом теле ничего не действовало, пока дыхание жизни не вошло в него и не заставило лёгкие расшириться, кровь циркулировать, сердце биться, мозг мыслить, глаза видеть и так далее. В человека не была вложена отдельная «душа, живущая вечно».",
+            "en": "A “living being” is the union of the body and the breath from God. When God breathed into Adam, he then “became” a living being. In other words, nothing functioned in his new body until the breath of life entered it and caused the lungs to expand, the blood to circulate, the heart to beat, the brain to think, the eyes to see, and so on. No separate “immortal soul” was placed inside man."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Je, wengine pia, wana pumzi ya uhai kama mwanadamu? Je, hii inawafanya kuishi milele? Mwanzo 7:21,22; Mhubiri 3:19.",
+            "ru": "Есть ли и у других дыхание жизни, как у человека? Делает ли это их бессмертными? Бытие 7:21, 22; Екклесиаст 3:19.",
+            "en": "Do other creatures also have the breath of life as human beings do? Does this make them live forever? Genesis 7:21, 22; Ecclesiastes 3:19."
+          },
+          "refs": [
+            "GEN.7.21-22",
+            "ECC.3.19"
+          ]
+        },
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Ni neno gani lingine litumiwalo kwa “pumzi ya uhai”? Ayubu 27:3.",
+            "ru": "Какое ещё слово используется для обозначения «дыхания жизни»? Иова 27:3.",
+            "en": "What other word is used for “the breath of life”? Job 27:3."
+          },
+          "refs": [
+            "JOB.27.3"
+          ]
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Hali ya Mwanadamu Katika Mauti",
+        "ru": "Состояние человека в смерти",
+        "en": "The State of Man in Death"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Mtu anapokufa, anakua ni nini, pumzi, au roho? Mhubiri 12:7.",
+            "ru": "Когда человек умирает, что происходит с его дыханием, или духом? Екклесиаст 12:7.",
+            "en": "When a person dies, what happens to the breath, or spirit? Ecclesiastes 12:7."
+          },
+          "refs": [
+            "ECC.12.7"
+          ],
+          "rasmi": {
+            "sw": "Pumzi, au roho, hutoka mwilini mwa mtu wakati wa kufa. Pumzi haijitambui: ni kanuni ya uzima. Kumbuka tena kwamba kama vile mwili si nafsi hai mpaka pumzi ya uhai iwe ndani yake. Mwili hauwezi kuendelea kuishi pasipokuwepo na pumzi hii kwa hivyo hurudi mavumbini. Basi mtu anakoma kuishi. Ni Mungu pekee ndiye anayeweza kumuumba tena au kumfufua kama akiona yafaa kufanya hivyo.",
+            "ru": "Дыхание, или дух, покидает тело человека в момент смерти. Дыхание не обладает сознанием: это принцип жизни. Вспомним ещё раз: тело не является живым существом, пока в нём нет дыхания жизни. Без этого дыхания тело не может продолжать жить, поэтому возвращается в прах. Таким образом, человек перестаёт жить. Только Бог может сотворить его вновь или воскресить, если сочтёт это нужным.",
+            "en": "The breath, or spirit, leaves a person’s body at death. The breath is not conscious; it is the principle of life. Remember again that the body is not a living being until the breath of life is in it. Without this breath the body cannot continue to live, and therefore returns to dust. Thus the person ceases to live. God alone can create the person again or resurrect him, if He sees fit to do so."
+          }
+        },
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Je, mtu anajua kitu cho chote akiwa katika hali yake ya mauti? Zaburi 6:5; Zaburi 115:17; Zaburi 146:4.",
+            "ru": "Знает ли человек что-либо в состоянии смерти? Псалом 6:6; Псалом 113:25; Псалом 145:4.",
+            "en": "Does a person know anything while in the state of death? Psalm 6:5; Psalm 115:17; Psalm 146:4."
+          },
+          "refs": [
+            "PSA.6.5",
+            "PSA.115.17",
+            "PSA.146.4"
+          ],
+          "rasmi": {
+            "sw": "Biblia haifundishi kwamba, mtu huenda mbinguni au mahali pa ahera pa kutakasia dhambi ndogo, akiwa mauti. Mafundisho kama haya yanafanana na kauli ya nyoka katika bustani ya Edeni (nyoka aliwadanganya Adamu na Hawa kwamba hawatakufa). Kama mtu angekwenda mbinguni au mahali pa ahera pa kutakasia dhambi ndogo wakati wa kufa, hakungalikuwa na haja ya kuwa na hukumu au ufufuo wakati wa kurudi kwa Kristo. Biblia inafundisha kwamba mtu anangoja kaburini mpaka wakati wake ulio wekwa kuhukumiwa. Angalia Ayubu 14:14.",
+            "ru": "Библия не учит, что после смерти человек отправляется на небо или в место очищения от малых грехов. Подобные учения напоминают слова змея в Эдемском саду (змей обманул Адама и Еву, сказав, что они не умрут). Если бы человек после смерти отправлялся на небо или в место очищения от малых грехов, тогда не было бы необходимости в суде или воскресении при возвращении Христа. Библия учит, что человек ожидает в могиле назначенного ему времени суда. См. Иова 14:14.",
+            "en": "The Bible does not teach that a person goes to heaven or to a place where minor sins are purged after death. Such teachings resemble the serpent’s statement in the Garden of Eden (the serpent deceived Adam and Eve by telling them that they would not die). If a person went to heaven or to a place where minor sins are purged at death, there would be no need for a judgment or a resurrection at Christ’s return. The Bible teaches that a person waits in the grave until the appointed time to be judged. See Job 14:14."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Utulivu wa mauti ni kamili jinsi gani? Mhubiri 9:5, 6.",
+            "ru": "Насколько полным является покой смерти? Екклесиаст 9:5, 6.",
+            "en": "How complete is the rest of death? Ecclesiastes 9:5, 6."
+          },
+          "refs": [
+            "ECC.9.5-6"
+          ]
+        },
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Biblia inatumia neno gani kuelezea hali ya mtu akiwa mauti? Yohana 11:11-14; Danieli 12:2; 1 Wathesalonike 4:13.",
+            "ru": "Какое слово Библия использует, чтобы описать состояние человека в смерти? Иоанна 11:11–14; Даниила 12:2; 1 Фессалоникийцам 4:13.",
+            "en": "What word does the Bible use to describe a person’s state in death? John 11:11–14; Daniel 12:2; 1 Thessalonians 4:13."
+          },
+          "refs": [
+            "JHN.11.11-14",
+            "DAN.12.2",
+            "1TH.4.13"
+          ],
+          "rasmi": {
+            "sw": "Kama, Lazaro angekwenda mbinguni alipokufa, Kristo asingehesabiwa kuwa mwenye huruma kwa tendo la kumtoa Lazaro mbinguni, mahali pazuri pasipo na dhambi wala shida, na kumrudisha katika ulimwengu huu, wa dhambi na huzuni. Hata hivyo alipomwita, alimwita kutoka kaburini huku akiwa amezingirwa na sanda mikononi na miguu. Je, Lazaro alisimulia aliyokuwa “ameuona huko mbinguni” alipotoka kaburini? La. Hakuwa ameona kitu. Alikuwa amekufa, bila kufahamu, kwa siku nne. Biblia inataja kufa kuwa ni “kulala”. Kufa ni hali ya asili ifuatayo baada ya uzima. Si jambo la siri kama kulala kufuatavyo kupoteza fahamu.",
+            "ru": "Если бы Лазарь отправился на небо после смерти, Христа нельзя было бы считать милосердным за то, что Он вывел Лазаря с неба, из прекрасного места без греха и страданий, и вернул его в этот мир греха и печали. Однако, когда Иисус позвал его, Он вызвал его из могилы; руки и ноги Лазаря были обвиты погребальными пеленами. Рассказал ли Лазарь о том, что он «видел на небе», выйдя из могилы? Нет. Он ничего не видел. Он был мёртв и ничего не осознавал в течение четырёх дней. Библия называет смерть «сном». Смерть — естественное состояние, следующее за жизнью. В ней нет тайны, подобной сну, который следует за потерей сознания.",
+            "en": "If Lazarus had gone to heaven when he died, Christ could hardly be considered compassionate for bringing Lazarus down from heaven, a beautiful place without sin or suffering, and returning him to this world of sin and sorrow. Yet when Jesus called him, He called him out of the tomb, with burial cloths wrapped around his hands and feet. Did Lazarus tell what he had “seen in heaven” when he came out of the tomb? No. He had seen nothing. He had been dead and unaware for four days. The Bible refers to death as “sleep.” Death is the natural state that follows life. It is not a mystery, just as sleep follows the loss of consciousness."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Upatikanaji wa Uzima wa Milele",
+        "ru": "Обретение вечной жизни",
+        "en": "The Gift of Eternal Life"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Ni nani pekee yake aishiye milele? 1 Timotheo 6:15, 16.",
+            "ru": "Кто один только живёт вечно? 1 Тимофею 6:15, 16.",
+            "en": "Who alone lives forever? 1 Timothy 6:15, 16."
+          },
+          "refs": [
+            "1TI.6.15-16"
+          ],
+          "rasmi": {
+            "sw": "Mungu peke yake ndiye kwa asili mwenye uzima wa milele, usio wa kuazimwa—ni wake mwenyewe. Ni Mungu tu ndiye kwa kujitegemea anaweza kuishi tena bila kukoma. Watu wengine wote walioumbwa – malaika au wanadamu – inawapasa kumtegemea Mungu ili waishi.",
+            "ru": "Только Бог по Своей природе обладает вечной жизнью, которая не дана Ему взаймы, а принадлежит Ему Самому. Только Бог может существовать независимо и бесконечно. Все остальные сотворённые существа — ангелы или люди — должны зависеть от Бога, чтобы жить.",
+            "en": "God alone is, by nature, the possessor of eternal life, which is not borrowed but is His own. God alone is self-existent and can live without end. All other created beings—angels or human beings—must depend on God in order to live."
+          }
+        },
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Tunapataje uzima wa milele? 2 Timotheo 1:10.",
+            "ru": "Как мы получаем вечную жизнь? 2 Тимофею 1:10.",
+            "en": "How do we obtain eternal life? 2 Timothy 1:10."
+          },
+          "refs": [
+            "2TI.1.10"
+          ]
+        },
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Ni akina nani waahidiwao uzima wa milele? Warumi 2:7.",
+            "ru": "Кому обещана вечная жизнь? Римлянам 2:7.",
+            "en": "To whom is eternal life promised? Romans 2:7."
+          },
+          "refs": [
+            "ROM.2.7"
+          ]
+        },
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Ni nani atakayewetupatia uzima wa milele? Yohana 14:6; Yohana 10:27,28; 1 Yohana 5:11,12.",
+            "ru": "Кто даст нам вечную жизнь? Иоанна 14:6; Иоанна 10:27, 28; 1 Иоанна 5:11, 12.",
+            "en": "Who will give us eternal life? John 14:6; John 10:27, 28; 1 John 5:11, 12."
+          },
+          "refs": [
+            "JHN.14.6",
+            "JHN.10.27-28",
+            "1JN.5.11-12"
+          ]
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
