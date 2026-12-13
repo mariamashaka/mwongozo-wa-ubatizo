@@ -53,6 +53,32 @@
             "sw": "Kumjua Mungu hakupatikani kwa kutegemea ubongo wa mwanadamu bali moyo wa mwanadamu. Ujuzi wa masuala ya kidunia hutegemea uwezo wa kiakili wa mtu, lakini kumfahamu Mungu hakutafutiki kwa njia za kibinadamu. Kutumia akili za kibinadamu kujaribu kumjua Mungu kunafananisha na kujaribu kutumia tochi kulichunguza jua, jambo lisilowezekana kabisa. Wasioamini hawawezi kabisa kumjua Mungu. Ujuzi wa Mungu unapatikana pale mtu anapoamini na kufuatia kazi kila alizozifanya. (Yohana 7:17).\n\n“Hakuna mawazo ya mwanadamu yanayoweza kumtambua Mungu. Hebu mwenye hekima akome asijaribu kumtafsiri au kubashiri habari za Mungu… Hapa kuna kimya kwa wenye uwezo wa kushawishi. Mwenye maarifa yote hajadiliwi. Kadri tunavyojifunza zaidi na zaidi jinsi Mungu alivyo, na jinsi sisi wenyewe tulivyo mbele zake, tutaweza kuogopa na kutetemeka mbele zake.” 8T, uk. 279, 283.",
             "ru": "Познать Бога невозможно, полагаясь на человеческий интеллект; это происходит через сердце человека. Знание земных предметов зависит от умственных способностей человека, но Бога нельзя познать человеческими методами. Попытка познать Бога только человеческим разумом подобна попытке исследовать солнце с помощью фонарика — это совершенно невозможно. Неверующие не могут по-настоящему познать Бога. Познание Бога приходит тогда, когда человек верит и следует Его делам. (Иоанна 7:17).\n\n«Никакие человеческие мысли не могут постичь Бога. Пусть мудрый перестанет пытаться объяснять Бога или строить догадки о Нём… Здесь умолкают те, кто привык убеждать других. Тот, Кто обладает всем знанием, не подлежит человеческому суду. Чем больше мы узнаём о том, каков Бог и кем мы сами являемся перед Ним, тем больше будем благоговеть и трепетать перед Ним». 8T, с. 279, 283.",
             "en": "Knowing God is not attained by relying on the human intellect, but through the human heart. Knowledge of earthly matters depends on a person’s intellectual ability, but God cannot be known by human methods. Trying to know God by human reasoning is like trying to examine the sun with a flashlight—something entirely impossible. Unbelievers cannot truly know God. The knowledge of God is found when a person believes and follows His works. (John 7:17).\n\n“No human mind can comprehend God. Let not finite man attempt to interpret or speculate concerning Him… Here silence is eloquence. The Omniscient One is above discussion. The more we learn of what God is, and what we ourselves are before Him, the more we shall fear and tremble before Him.” 8T, pp. 279, 283."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na somo, kumjua Mungu kunapatikanaje?",
+              "ru": "Согласно уроку, как человек приходит к познанию Бога?",
+              "en": "According to the lesson, how does a person come to know God?"
+            },
+            "options": [
+              {
+                "sw": "Kwa kutegemea akili ya kibinadamu pekee",
+                "ru": "Только полагаясь на человеческий разум",
+                "en": "By relying on human intellect alone"
+              },
+              {
+                "sw": "Kwa imani na kufuatia kazi zake",
+                "ru": "Через веру и следование Его делам",
+                "en": "Through faith and following His works"
+              },
+              {
+                "sw": "Kwa kujifunza majina yake tu",
+                "ru": "Только изучая Его имена",
+                "en": "Only by studying His names"
+              }
+            ],
+            "answer": 1,
+            "hint": "JHN.7.17"
           }
         },
         {
@@ -77,6 +103,32 @@
             "sw": "Viumbe vya asili na Maandiko Matakatifu ni vyanzo vikubwa viwili vya ushahidi wa uwepo wa Mungu.",
             "ru": "Природа и Священное Писание — два великих источника свидетельства о существовании Бога.",
             "en": "Nature and the Holy Scriptures are the two great sources of evidence for the existence of God."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni vyanzo gani viwili vikubwa vya ushahidi wa uwepo wa Mungu?",
+              "ru": "Какие два великих источника свидетельствуют о существовании Бога?",
+              "en": "What are the two great sources of evidence for God's existence?"
+            },
+            "options": [
+              {
+                "sw": "Asili na Maandiko Matakatifu",
+                "ru": "Природа и Священное Писание",
+                "en": "Nature and the Holy Scriptures"
+              },
+              {
+                "sw": "Historia na mila",
+                "ru": "История и традиitions",
+                "en": "History and traditions"
+              },
+              {
+                "sw": "Ndoto na hekima ya watu",
+                "ru": "Сны и человеческая мудрость",
+                "en": "Dreams and human wisdom"
+              }
+            ],
+            "answer": 0,
+            "hint": "PSA.19.1; ROM.1.20"
           }
         }
       ]
@@ -105,7 +157,33 @@
             "EPH.4.4",
             "EPH.4.5",
             "EPH.4.6"
-          ]
+          ],
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na Kumbukumbu la Torati 6:4, Mungu ni wangapi?",
+              "ru": "Согласно Второзаконию 6:4, сколько Богов?",
+              "en": "According to Deuteronomy 6:4, how many Gods are there?"
+            },
+            "options": [
+              {
+                "sw": "Miungu wengi",
+                "ru": "Много богов",
+                "en": "Many gods"
+              },
+              {
+                "sw": "Mungu mmoja",
+                "ru": "Один Бог",
+                "en": "One God"
+              },
+              {
+                "sw": "Miungu wawili",
+                "ru": "Два бога",
+                "en": "Two gods"
+              }
+            ],
+            "answer": 1,
+            "hint": "DEU.6.4"
+          }
         },
         {
           "n": 4,
@@ -126,6 +204,32 @@
             "sw": "Maandiko Matakatifu yanasisitiza juu ya kuwepo kwa Mungu mmoja: Baba, Mwana, na Roho Mtakatifu, umoja wa Nafsi tatu za milele. “Katika mashirika ya kibinadamu madaraka ya mwisho huwa juu ya mtu mmoja—Raisi, Mfalme, au Waziri Mkuu. Katika Utatu Mtakatifu, madaraka ya mwisho yapo kwa wote watatu. Pamoja na kwamba Utatu Mtakatifu si nafsi moja, Mungu ni mmoja katika kukusudia, akili, na tabia. Umoja huu hauondoi nafsi tatu huru zinazojitegemea za Baba, Mwana, na Roho Mtakatifu. Na pia tofauti ya nafsi za Uungu haziharibu ukweli wa maandiko matakatifu kwamba Baba, Mwana, na Roho Mtakatifu ni Mungu mmoja.” Seventh-day Adventists Believe, toleo la pili la mwaka 2005, uk. 30.",
             "ru": "Священное Писание подчёркивает существование одного Бога: Отца, Сына и Святого Духа — единства трёх вечных Личностей. «В человеческих организациях высшая власть принадлежит одному человеку — президенту, королю или премьер-министру. В Святой Троице высшая власть принадлежит всем Троим. Хотя Святая Троица — не одна Личность, Бог един в намерении, разуме и характере. Это единство не отменяет существования трёх самостоятельных Личностей — Отца, Сына и Святого Духа. Различие Личностей Божества также не отменяет библейской истины о том, что Отец, Сын и Святой Дух — один Бог». Seventh-day Adventists Believe, второе издание, 2005, с. 30.",
             "en": "The Holy Scriptures emphasize the existence of one God: the Father, the Son, and the Holy Spirit—the unity of three eternal Persons. “In human organizations, ultimate authority rests with one person—a president, king, or prime minister. In the Holy Trinity, ultimate authority rests with all Three. Although the Holy Trinity is not one Person, God is one in purpose, mind, and character. This unity does not eliminate the three independent, self-existing Persons of the Father, the Son, and the Holy Spirit. Nor does the distinction between the Persons of the Godhead destroy the biblical truth that the Father, the Son, and the Holy Spirit are one God.” Seventh-day Adventists Believe, second edition, 2005, p. 30."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Somo linaelezaje umoja wa Baba, Mwana na Roho Mtakatifu?",
+              "ru": "Как урок описывает единство Отца, Сына и Святого Духа?",
+              "en": "How does the lesson describe the unity of the Father, Son, and Holy Spirit?"
+            },
+            "options": [
+              {
+                "sw": "Ni nafsi moja yenye majina matatu",
+                "ru": "Это одна Личность с тремя именами",
+                "en": "One Person with three names"
+              },
+              {
+                "sw": "Ni Mungu mmoja: Nafsi tatu za milele",
+                "ru": "Один Бог: три вечные Личности",
+                "en": "One God: three eternal Persons"
+              },
+              {
+                "sw": "Ni miungu watatu wasiohusiana",
+                "ru": "Три не связанных друг с другом бога",
+                "en": "Three unrelated gods"
+              }
+            ],
+            "answer": 1,
+            "hint": "EPH.4.4–6; Seventh-day Adventists Believe, p. 30"
           }
         }
       ]
@@ -219,6 +323,32 @@
             "sw": "(a) Uhai wake hautoki kwa nguvu au mtu yoyote, unatoka ndani yake. (Yohana 5:26).\n(b) Anajua kila kitu. (Zaburi 139:1–18).\n(c) Yuko kila mahali. (Zaburi 139:7–12; Waebrania 4:13).\n(d) Ana nguvu zote, hakuna linalomshinda. (Mathayo 19:26).",
             "ru": "(a) Его жизнь не зависит от какой-либо силы или другого существа; жизнь заключена в Нём Самом. (Иоанна 5:26).\n(b) Он знает всё. (Псалом 138:1–18).\n(c) Он присутствует повсюду. (Псалом 138:7–12; Евреям 4:13).\n(d) Он всемогущ, и для Него нет ничего невозможного. (Матфея 19:26).",
             "en": "(a) His life is not derived from any power or from another being; life is in Himself. (John 5:26).\n(b) He knows everything. (Psalm 139:1–18).\n(c) He is everywhere. (Psalm 139:7–12; Hebrews 4:13).\n(d) He has all power; nothing is impossible for Him. (Matthew 19:26)."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni sifa gani ya Mungu iliyotajwa katika Zaburi 139:1–18?",
+              "ru": "Какое качество Бога упоминается в Псалме 138:1–18?",
+              "en": "Which attribute of God is mentioned in Psalm 139:1–18?"
+            },
+            "options": [
+              {
+                "sw": "Anajua kila kitu",
+                "ru": "Он знает всё",
+                "en": "He knows everything"
+              },
+              {
+                "sw": "Anachoka",
+                "ru": "Он устаёт",
+                "en": "He becomes tired"
+              },
+              {
+                "sw": "Anaishi mahali pamoja tu",
+                "ru": "Он находится только в одном месте",
+                "en": "He is present in only one place"
+              }
+            ],
+            "answer": 0,
+            "hint": "PSA.139.1–18"
           }
         }
       ]
