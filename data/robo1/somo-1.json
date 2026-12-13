@@ -61,7 +61,33 @@
           },
           "refs": [
             "2TI.3.16"
-          ]
+          ],
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na 2 Timotheo 3:16, Maandiko yalitolewaje?",
+              "ru": "Согласно 2 Тимофею 3:16, каким образом было дано Писание?",
+              "en": "According to 2 Timothy 3:16, how was Scripture given?"
+            },
+            "options": [
+              {
+                "sw": "Kwa uvuvio wa Mungu",
+                "ru": "По вдохновению Бога",
+                "en": "By inspiration of God"
+              },
+              {
+                "sw": "Kwa kura ya watu",
+                "ru": "По решению людей",
+                "en": "By a vote of people"
+              },
+              {
+                "sw": "Kwa mapokeo ya wafalme",
+                "ru": "Через царские предания",
+                "en": "Through the traditions of kings"
+              }
+            ],
+            "answer": 0,
+            "hint": "2TI.3.16"
+          }
         }
       ]
     },
@@ -91,6 +117,32 @@
             "sw": "“Watu watakatifu wa Mungu” waliohusika kuandika Biblia walitoka katika taifa la Waebrania, taifa lililochaguliwa na Mungu, kumwakilisha katika ulimwengu huu. Mungu hakuwacha waandike kwa kutegemea utashi wao pekee isipokuwa aliwaongoza kuandika kama alivyopenda.",
             "ru": "«Святые люди Божьи», участвовавшие в написании Библии, происходили из еврейского народа — народа, избранного Богом представлять Его в этом мире. Бог не оставлял их писать, полагаясь только на собственную волю, но направлял их писать так, как Ему было угодно.",
             "en": "The “holy men of God” who took part in writing the Bible came from the Hebrew nation, the people chosen by God to represent Him in this world. God did not leave them to write solely according to their own will, but guided them to write as He desired."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Nani aliwaongoza waandishi wa Biblia?",
+              "ru": "Кто руководил авторами Библии?",
+              "en": "Who guided the writers of the Bible?"
+            },
+            "options": [
+              {
+                "sw": "Watawala wa mataifa",
+                "ru": "Правители народов",
+                "en": "Rulers of nations"
+              },
+              {
+                "sw": "Roho Mtakatifu",
+                "ru": "Святой Дух",
+                "en": "The Holy Spirit"
+              },
+              {
+                "sw": "Walimu wa lugha",
+                "ru": "Учителя языков",
+                "en": "Language teachers"
+              }
+            ],
+            "answer": 1,
+            "hint": "2PE.1.21"
           }
         },
         {
@@ -148,7 +200,33 @@
             "ru": "Библию написали сорок человек. Они жили на протяжении примерно 4000 лет. … Здесь представлены слова царей, царевичей, поэтов, мудрецов, людей, знавших языки, рыбаков и людей, сведущих в управлении. Среди авторов были люди, получившие образование в Египте, обучавшиеся в вавилонской школе и получившие наставление в Иерусалиме. Писали люди, изгнанные далеко от дома, жившие в пустынях, в пастушеских шатрах и на зелёных пастбищах. Среди авторов были также сборщики налогов, пастухи, сборщики плодов, бедные и богатые люди, правители, проповедники, судьи — люди всех положений и сословий, ставшие Его представителями в этом мире. В Библии представлены разные виды письменности; это собрание, составляющее 66 книг, написанных для обычных людей». W. Hastings, с. 19.",
             "en": "Forty people wrote the Bible. They lived over a period of 4,000 years. … Here we have words written by kings, princes, poets, wise men, people skilled in languages, fishermen, and people knowledgeable in government. Some had studied the learning of Egypt; others had been educated in the schools of Babylon or taught in Jerusalem. It was written by people exiled far from home, in deserts, in shepherds’ tents, and in green pastures. Among the writers we also find tax collectors, shepherds, fruit gatherers, poor people, rich people, rulers, preachers, judges—people of every rank and class, serving as His representatives in this world. It contains every kind of writing; it is a collection comprising 66 books written for ordinary people.” W. Hastings, p. 19."
           },
-          "refs": []
+          "refs": [],
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na maelezo ya somo, ni watu wangapi waliandika Biblia?",
+              "ru": "Согласно пояснению урока, сколько человек написали Библию?",
+              "en": "According to the lesson explanation, how many people wrote the Bible?"
+            },
+            "options": [
+              {
+                "sw": "Watu kumi na wawili",
+                "ru": "Двенадцать человек",
+                "en": "Twelve people"
+              },
+              {
+                "sw": "Watu arobaini",
+                "ru": "Сорок человек",
+                "en": "Forty people"
+              },
+              {
+                "sw": "Watu sitini na sita",
+                "ru": "Шестьдесят шесть человек",
+                "en": "Sixty-six people"
+              }
+            ],
+            "answer": 1,
+            "hint": "W. Hastings, uk. 19"
+          }
         }
       ]
     },
@@ -189,6 +267,32 @@
             "sw": "“Kama uwezo unaoelimisha—Biblia haina mpinzani. Katika neno la Mungu, akili hukutana na somo lenye hoja za kina kirefu, matamanio ya juu. Biblia ni historia yenye mafundisho ambayo wanadamu wanaweza kuwa nayo. Ilikuwa safi kutoka katika chemichemi ya kweli yenye uzima, na mkono wa Mungu umeuhifadhi usafi wake katika zama zote. Inaangaza zama za kale, ambazo mwanadamu anatafuta kuzifikia lakini bila mafanikio. Katika neno la Mungu tunaona uwezo ule ulioiweka misingi ya dunia na kuzitandaza mbingu. Hapa tunaweza kupata historia ya wanadamu ambayo haijatafsiriwa kulingana na upendeleo mfupi wa kibinadamu au wa majivuno. Hapa yameandikwa mashindano, kushindwa, na kushinda kwa watu waliowahi kujulikana ulimwenguni. Hapa matatizo makubwa ya uwajibikaji, na hatima ya baadaye yanafunuliwa. Pazia linalotenganisha ulimwengu unaoonekana na usioonekana hufunuliwa, na tunatazama shindano la nguvu za wema na uovu zinazopingana, kuanzia dhambi ilipoingia mpaka ushindi wa mwisho wa haki na ukweli; na yote hayo si kingine bali ni ufunuo wa tabia ya Mungu. Katika kutafakari kwa kichwa ukweli kama ulivyoelezewa katika neno lake, mawazo ya mwanafunzi yanakutana na akili isiyo na kikomo katika ushirika wa karibu. Kujifunza kwa namna hiyo hakukuzi tu na kuboresha tabia, bali pia hakutashindwa kupanua na kuhamasisha nguvu za kiakili. PP, uk., 598,599.",
             "ru": "«Как источник просвещения, Библия не имеет себе равных. В Слове Божьем разум встречается с предметами глубокого содержания и высокими стремлениями. Библия — это история, содержащая наставления, доступные людям. Она берёт начало из чистого источника живой истины, и рука Божья сохраняла её чистоту во все века. Она освещает древние времена, к которым человек стремится приблизиться, но безуспешно. В Слове Божьем мы видим силу, заложившую основания земли и распростёршую небеса. Здесь мы можем найти историю человечества, не истолкованную с точки зрения узких человеческих предубеждений или тщеславия. Здесь записаны борьба, поражения и победы людей, известных миру. Здесь раскрываются великие вопросы ответственности и будущая участь. Завеса, отделяющая видимый мир от невидимого, приподнимается, и мы наблюдаем борьбу противостоящих сил добра и зла, начиная с появления греха и до окончательной победы праведности и истины; и всё это является не чем иным, как откровением характера Бога. Размышляя о истине, изложенной в Его Слове, разум ученика вступает в тесное общение с Бесконечным Разумом. Такое изучение не только развивает и улучшает характер, но и расширяет и укрепляет умственные способности». PP, с. 598–599.",
             "en": "“As an educating power, the Bible has no rival. In the Word of God, the mind encounters subjects of profound depth and lofty aspirations. The Bible is a history containing instruction for humanity. It came from the pure fountain of living truth, and the hand of God has preserved its purity through all ages. It sheds light on ancient times, which people seek to reach but without success. In the Word of God we see the power that laid the foundations of the earth and spread out the heavens. Here we can find the history of humanity, not interpreted according to narrow human prejudice or pride. Here are recorded the struggles, defeats, and victories of people who have been known in the world. Here the great questions of responsibility and future destiny are revealed. The veil separating the visible from the invisible world is lifted, and we behold the conflict between opposing forces of good and evil, from the entrance of sin to the final triumph of righteousness and truth; and all this is nothing other than a revelation of the character of God. As the student thoughtfully considers truth as presented in His Word, the mind enters into close fellowship with the Infinite Mind. Such study not only develops and improves character, but also expands and strengthens intellectual powers.” PP, pp. 598–599."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na Waebrania 4:12, Neno la Mungu linaelezwaje?",
+              "ru": "Как в Евреям 4:12 описывается Слово Божье?",
+              "en": "How is the Word of God described in Hebrews 4:12?"
+            },
+            "options": [
+              {
+                "sw": "Kama neno lisilobadilika",
+                "ru": "Как неизменяемое слово",
+                "en": "As an unchanging word"
+              },
+              {
+                "sw": "Kama lenye uzima na nguvu, lenye kupenya",
+                "ru": "Как живое и действенное, проникающее",
+                "en": "As living and active, and piercing"
+              },
+              {
+                "sw": "Kama historia ya wafalme pekee",
+                "ru": "Только как история царей",
+                "en": "Only as the history of kings"
+              }
+            ],
+            "answer": 1,
+            "hint": "HEB.4.12"
           }
         }
       ]
@@ -227,7 +331,33 @@
           },
           "refs": [
             "ISA.40.8"
-          ]
+          ],
+          "quiz": {
+            "q": {
+              "sw": "Neno la Mungu litadumu kwa muda gani?",
+              "ru": "Как долго пребудет Слово Божье?",
+              "en": "How long will the Word of God endure?"
+            },
+            "options": [
+              {
+                "sw": "Hadi mwisho wa kizazi kimoja",
+                "ru": "До конца одного поколения",
+                "en": "Until the end of one generation"
+              },
+              {
+                "sw": "Kwa miaka elfu moja",
+                "ru": "Тысячу лет",
+                "en": "For a thousand years"
+              },
+              {
+                "sw": "Milele",
+                "ru": "Вечно",
+                "en": "Forever"
+              }
+            ],
+            "answer": 2,
+            "hint": "ISA.40.8"
+          }
         }
       ]
     },
