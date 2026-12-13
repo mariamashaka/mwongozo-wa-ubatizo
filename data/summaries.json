@@ -38,6 +38,45 @@
           "en": "To understand the truth, we must want to know it and be willing to obey it; studying the Word should be accompanied by putting it into practice."
         }
       ]
+    },
+    "3": {
+      "title": {
+        "sw": "Kumfahamu Mungu",
+        "ru": "Познать Бога",
+        "en": "Knowing God"
+      },
+      "points": [
+        {
+          "sw": "Mungu anaweza kujulikana kwa njia ya ufunuo wake na kwa kumwamini na kufuata mapenzi yake; maarifa ya kibinadamu pekee hayawezi kumfikia.",
+          "ru": "Бога можно познать через Его откровение, веру в Него и следование Его воле; одного человеческого разума для этого недостаточно.",
+          "en": "God can be known through His revelation, faith in Him, and following His will; human reasoning alone cannot attain this knowledge."
+        },
+        {
+          "sw": "Uumbaji na Maandiko Matakatifu ni ushahidi muhimu wa uwepo wa Mungu.",
+          "ru": "Творение и Священное Писание — важные свидетельства существования Бога.",
+          "en": "Creation and the Holy Scriptures are important witnesses to God’s existence."
+        },
+        {
+          "sw": "Maandiko yanafundisha kuwa Mungu ni mmoja: Baba, Mwana, na Roho Mtakatifu, nafsi tatu za milele zilizo umoja.",
+          "ru": "Писание учит, что Бог един: Отец, Сын и Святой Дух — три вечные Личности в единстве.",
+          "en": "Scripture teaches that God is one: Father, Son, and Holy Spirit—three eternal Persons in unity."
+        },
+        {
+          "sw": "Majina ya Mungu katika Agano la Kale yanaonyesha ukuu, uweza, utawala, uaminifu na neema yake.",
+          "ru": "Имена Бога в Ветхом Завете раскрывают Его величие, силу, власть, верность и благодать.",
+          "en": "God’s names in the Old Testament reveal His greatness, power, sovereignty, faithfulness, and grace."
+        },
+        {
+          "sw": "Jina la Mungu linapaswa kutajwa kwa heshima na kicho, si kwa mazoea au kutokujali.",
+          "ru": "Имя Бога следует произносить с уважением и благоговением, а не небрежно и привычно.",
+          "en": "God’s name should be spoken with respect and reverence, not carelessly or thoughtlessly."
+        },
+        {
+          "sw": "Mungu ni mwenye uzima ndani yake, anajua yote, yuko kila mahali na ana nguvu zote.",
+          "ru": "Бог имеет жизнь в Самом Себе, всеведущ, вездесущ и всемогущ.",
+          "en": "God has life in Himself, is all-knowing, present everywhere, and all-powerful."
+        }
+      ]
     }
   },
   "4": {
