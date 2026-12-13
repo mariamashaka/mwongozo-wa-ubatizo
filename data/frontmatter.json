@@ -7,121 +7,145 @@
   "abbreviations": [
     [
       "BR",
+      "Kusoma Biblia katika Mduara wa Nyumbani",
       "Bible Reading from the Home Circle",
       "Чтение Библии в семейном кругу"
     ],
     [
       "AA",
+      "Matendo ya Mitume",
       "Acts of the Apostles",
       "Деяния апостолов"
     ],
     [
       "CG",
+      "Malezi ya Mtoto",
       "Child Guidance",
       "Воспитание детей"
     ],
     [
       "COL",
+      "Mafundisho ya Kristo kwa Mifano",
       "Christ’s Object Lessons",
       "Наглядные уроки Христа"
     ],
     [
       "ChS",
+      "Huduma ya Kikristo",
       "Christian Service",
       "Служение христианина"
     ],
     [
       "CM",
+      "Huduma ya Uinjilisti wa Vitabu",
       "Colporteur Ministry",
       "Служение книгоноши"
     ],
     [
       "CSSW",
+      "Mashauri kuhusu Kazi ya Shule ya Sabato",
       "Counsels on Sabbath School Work",
       "Советы о работе субботней школы"
     ],
     [
       "CS",
+      "Mashauri kuhusu Uw Stewardship",
       "Counsels on Stewardship",
       "Советы по управлению ресурсами"
     ],
     [
       "DA",
+      "Tumaini la Vizazi Vyote",
       "The Desire of Ages",
       "Желание веков"
     ],
     [
       "EW",
+      "Maandishi ya Awali",
       "Early Writings",
       "Ранние произведения"
     ],
     [
       "Ed",
+      "Elimu",
       "Education",
       "Воспитание"
     ],
     [
       "Ev",
+      "Uinjilisti",
       "Evangelism",
       "Евангелизм"
     ],
     [
       "GW",
+      "Wafanyakazi wa Injili",
       "Gospel Workers",
       "Служители Евангелия"
     ],
     [
       "GC",
+      "Pambano Kuu",
       "The Great Controversy",
       "Великая борьба"
     ],
     [
       "MYP",
+      "Ujumbe kwa Vijana",
       "Messages to Young People",
       "Вести для молодёжи"
     ],
     [
       "MH",
+      "Huduma ya Uponyaji",
       "The Ministry of Healing",
       "Служение исцеления"
     ],
     [
       "PP",
+      "Wazee na Manabii",
       "Patriarchs and Prophets",
       "Патриархи и пророки"
     ],
     [
       "PK",
+      "Manabii na Wafalme",
       "Prophets and Kings",
       "Пророки и цари"
     ],
     [
       "1SM",
+      "Ujumbe Uliochaguliwa, Juzuu ya 1",
       "Selected Messages, Volume 1",
       "Избранные вести, том 1"
     ],
     [
       "6BC",
+      "Ufafanuzi wa Biblia wa Waadventista Wasabato, Juzuu ya 6",
       "Seventh-day Adventist Bible Commentary, Vol. 6",
       "Библейский комментарий адвентистов седьмого дня, том 6"
     ],
     [
       "SC",
+      "Hatua za Kumfuata Kristo",
       "Steps to Christ",
       "Путь ко Христу"
     ],
     [
       "6T",
+      "Shuhuda kwa Kanisa, Juzuu ya 6",
       "Testimonies to the Church, Vol. 6",
       "Свидетельства для Церкви, том 6"
     ],
     [
       "TM",
+      "Shuhuda kwa Wahudumu na Wafanyakazi wa Injili",
       "Testimonies to Ministers and Gospel Workers",
       "Свидетельства для служителей и работников Евангелия"
     ],
     [
       "MB",
+      "Mawazo kutoka Mlima wa Baraka",
       "Thoughts from the Mount of Blessing",
       "Нагорная проповедь"
     ]
