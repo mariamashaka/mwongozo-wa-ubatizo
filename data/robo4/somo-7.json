@@ -58,11 +58,6 @@
             },
             "options": [
               {
-                "sw": "Aliwakemea kwa kutafuta ishara, huku wakipuuza ushahidi waliokuwa wamepewa.",
-                "ru": "Он укорил их за требование знамений, хотя они пренебрегали уже данными им свидетельствами.",
-                "en": "He rebuked them for demanding signs while ignoring the evidence already given to them."
-              },
-              {
                 "sw": "Aliwaahidi kufanya ishara yoyote waliyoomba.",
                 "ru": "Он обещал совершить любое знамение, о котором они попросят.",
                 "en": "He promised to perform any sign they requested."
@@ -71,9 +66,14 @@
                 "sw": "Aliwaambia wasome historia ya Roma.",
                 "ru": "Он велел им изучать историю Рима.",
                 "en": "He told them to study Roman history."
+              },
+              {
+                "sw": "Aliwakemea kwa kutafuta ishara, huku wakipuuza ushahidi waliokuwa wamepewa.",
+                "ru": "Он укорил их за требование знамений, хотя они пренебрегали уже данными им свидетельствами.",
+                "en": "He rebuked them for demanding signs while ignoring the evidence already given to them."
               }
             ],
-            "answer": 0,
+            "answer": 2,
             "hint": "MAT.12.38-39"
           }
         },
@@ -144,14 +144,14 @@
             },
             "options": [
               {
-                "sw": "Kutakuwa na ishara katika jua, mwezi na nyota, na mataifa yataingiwa na hofu.",
-                "ru": "Будут знамения на солнце, луне и звёздах, а народы охватит страх.",
-                "en": "There will be signs in the sun, moon and stars, and the nations will be distressed."
-              },
-              {
                 "sw": "Hakutakuwa na mabadiliko yoyote angani.",
                 "ru": "На небе не произойдёт никаких изменений.",
                 "en": "There will be no changes in the sky."
+              },
+              {
+                "sw": "Kutakuwa na ishara katika jua, mwezi na nyota, na mataifa yataingiwa na hofu.",
+                "ru": "Будут знамения на солнце, луне и звёздах, а народы охватит страх.",
+                "en": "There will be signs in the sun, moon and stars, and the nations will be distressed."
               },
               {
                 "sw": "Watu wote wataacha kuogopa.",
@@ -159,7 +159,7 @@
                 "en": "All people will stop being afraid."
               }
             ],
-            "answer": 0,
+            "answer": 1,
             "hint": "LUK.21.25-26"
           }
         }
@@ -200,11 +200,6 @@
             },
             "options": [
               {
-                "sw": "Jua litatiwa giza, mwezi hautatoa nuru yake, na nyota zitaanguka kutoka mbinguni.",
-                "ru": "Солнце померкнет, луна не даст света, и звёзды падут с неба.",
-                "en": "The sun will be darkened, the moon will not give its light, and the stars will fall from heaven."
-              },
-              {
                 "sw": "Jua na mwezi vitatoweka milele.",
                 "ru": "Солнце и луна исчезнут навсегда.",
                 "en": "The sun and moon will disappear forever."
@@ -213,9 +208,14 @@
                 "sw": "Nyota zote zitasimama bila kusogea.",
                 "ru": "Все звёзды остановятся и перестанут двигаться.",
                 "en": "All the stars will stop moving."
+              },
+              {
+                "sw": "Jua litatiwa giza, mwezi hautatoa nuru yake, na nyota zitaanguka kutoka mbinguni.",
+                "ru": "Солнце померкнет, луна не даст света, и звёзды падут с неба.",
+                "en": "The sun will be darkened, the moon will not give its light, and the stars will fall from heaven."
               }
             ],
-            "answer": 0,
+            "answer": 2,
             "hint": "MAT.24.29"
           }
         }
@@ -256,14 +256,14 @@
             },
             "options": [
               {
-                "sw": "Mataifa yatakuwa na dhiki na mashaka; kutakuwa na hofu na msukosuko.",
-                "ru": "Народы будут в бедствии и недоумении; будут страх и потрясения.",
-                "en": "The nations will experience distress and perplexity, with fear and turmoil."
-              },
-              {
                 "sw": "Mataifa yote yataishi bila migogoro.",
                 "ru": "Все народы будут жить без конфликтов.",
                 "en": "All nations will live without conflict."
+              },
+              {
+                "sw": "Mataifa yatakuwa na dhiki na mashaka; kutakuwa na hofu na msukosuko.",
+                "ru": "Народы будут в бедствии и недоумении; будут страх и потрясения.",
+                "en": "The nations will experience distress and perplexity, with fear and turmoil."
               },
               {
                 "sw": "Hakutakuwa na dalili zozote miongoni mwa mataifa.",
@@ -271,7 +271,7 @@
                 "en": "There will be no signs among the nations."
               }
             ],
-            "answer": 0,
+            "answer": 1,
             "hint": "LUK.21.25"
           }
         },
