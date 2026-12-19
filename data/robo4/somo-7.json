@@ -49,6 +49,32 @@
             "sw": "Watu hawa kila mara walimwomba Yesu ili awaonyeshe ishara za kuthibitisha mamlaka ya kazi zake. Lakini hawakutaka ishara ambazo walipewa kuhusu kuja kwa Yesu mara ya kwanza. Ishara za kuzaliwa kwake na Bikira (Isaya 7:14); Mahali pa kuzaliwa kwake (Mika 5:2); na Namna ambavyo angaliingia Yerusalemu (Zekaria 9:9) na mambo mengi yaliyosemwa juu ya maisha yake.",
             "ru": "Эти люди постоянно просили Иисуса показать им знамения, подтверждающие полномочия Его служения. Но они не желали принимать знамения, данные относительно Его первого пришествия: рождение от Девы (Исаия 7:14), место Его рождения (Михея 5:2), то, как Он должен был войти в Иерусалим (Захария 9:9), и многое другое, сказанное о Его жизни.",
             "en": "These people repeatedly asked Jesus to show them signs to prove the authority of His work. But they were unwilling to accept the signs that had been given concerning His first coming: His birth of a virgin (Isaiah 7:14); the place of His birth (Micah 5:2); the manner in which He would enter Jerusalem (Zechariah 9:9); and many other things that had been foretold about His life."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Yesu aliwakemeaje Mafarisayo wa wakati wake? Mathayo 12:38-39.",
+              "ru": "Как Иисус укорил фарисеев Своего времени? Матфея 12:38–39.",
+              "en": "How did Jesus rebuke the Pharisees of His time? Matthew 12:38–39."
+            },
+            "options": [
+              {
+                "sw": "Aliwakemea kwa kutafuta ishara, huku wakipuuza ushahidi waliokuwa wamepewa.",
+                "ru": "Он укорил их за требование знамений, хотя они пренебрегали уже данными им свидетельствами.",
+                "en": "He rebuked them for demanding signs while ignoring the evidence already given to them."
+              },
+              {
+                "sw": "Aliwaahidi kufanya ishara yoyote waliyoomba.",
+                "ru": "Он обещал совершить любое знамение, о котором они попросят.",
+                "en": "He promised to perform any sign they requested."
+              },
+              {
+                "sw": "Aliwaambia wasome historia ya Roma.",
+                "ru": "Он велел им изучать историю Рима.",
+                "en": "He told them to study Roman history."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.12.38-39"
           }
         },
         {
@@ -66,6 +92,32 @@
             "sw": "Wanafunzi walimuuliza Yesu kuhusu ishara ya kuja kwake na ya mwisho wa ulimwengu.",
             "ru": "Ученики спросили Иисуса о знамении Его пришествия и конца мира.",
             "en": "The disciples asked Jesus about the sign of His coming and of the end of the world."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Swali gani wanafunzi walimuuliza Yesu kuhusu kurudi kwake mara ya pili? Mathayo 24:3.",
+              "ru": "Какой вопрос ученики задали Иисусу о Его Втором пришествии? Матфея 24:3.",
+              "en": "What question did the disciples ask Jesus about His second coming? Matthew 24:3."
+            },
+            "options": [
+              {
+                "sw": "Ni ishara gani ya kuja Kwako na ya mwisho wa dunia?",
+                "ru": "Какое будет знамение Твоего пришествия и кончины века?",
+                "en": "What will be the sign of Your coming and of the end of the age?"
+              },
+              {
+                "sw": "Ni nani atakuwa mtawala wa Yerusalemu?",
+                "ru": "Кто будет правителем Иерусалима?",
+                "en": "Who will be the ruler of Jerusalem?"
+              },
+              {
+                "sw": "Wanafunzi wataenda wapi baada ya Pasaka?",
+                "ru": "Куда ученики отправятся после Пасхи?",
+                "en": "Where would the disciples go after Passover?"
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.24.3"
           }
         },
         {
@@ -83,6 +135,32 @@
             "sw": "Yesu alieleza ishara zitakazoonekana katika jua, mwezi, nyota na mataifa.",
             "ru": "Иисус описал знамения, которые будут видны на солнце, луне, звёздах и среди народов.",
             "en": "Jesus described signs that would appear in the sun, the moon, the stars, and among the nations."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Yesu alijibu swali lile? Luka 21:25,26.",
+              "ru": "Как Иисус ответил на этот вопрос? Луки 21:25–26.",
+              "en": "How did Jesus answer that question? Luke 21:25–26."
+            },
+            "options": [
+              {
+                "sw": "Kutakuwa na ishara katika jua, mwezi na nyota, na mataifa yataingiwa na hofu.",
+                "ru": "Будут знамения на солнце, луне и звёздах, а народы охватит страх.",
+                "en": "There will be signs in the sun, moon and stars, and the nations will be distressed."
+              },
+              {
+                "sw": "Hakutakuwa na mabadiliko yoyote angani.",
+                "ru": "На небе не произойдёт никаких изменений.",
+                "en": "There will be no changes in the sky."
+              },
+              {
+                "sw": "Watu wote wataacha kuogopa.",
+                "ru": "Все люди перестанут испытывать страх.",
+                "en": "All people will stop being afraid."
+              }
+            ],
+            "answer": 0,
+            "hint": "LUK.21.25-26"
           }
         }
       ]
@@ -113,6 +191,32 @@
             "sw": "Mwanzo 1:14 husema kuwa mianga katika anga ingetumika kuwa dalili na majira na siku na miaka. Kwa kutaja dalili, inaweza kumaanisha ishara. Jua lingalitiwa giza. Jambo hili lilitokea Mei 19, 1780. Haikuwa kupatwa kwa jua. Hakupatikana mtu wa kueleza habari za giza hilo lisilo la kawaida. Nyota zitaanguka kutoka mbinguni. Hivi huitwa vimwondo “au nyota zilizotupwa”. Ishara hii ilitimizwa Novemba 13, 1833.",
             "ru": "Бытие 1:14 говорит, что светила на небесном своде должны служить для знамений, времён, дней и годов. Упоминание знамений может означать знаки. Солнце должно было померкнуть. Это произошло 19 мая 1780 года. Это не было солнечным затмением. Не нашлось человека, который мог бы объяснить необычную тьму. Звёзды падали с неба. Это называли метеорами, или «падающими звёздами». Это знамение исполнилось 13 ноября 1833 года.",
             "en": "Genesis 1:14 says that the lights in the heavens were to serve as signs and to mark seasons, days, and years. The word “signs” may refer to indications of coming events. The sun would be darkened. This took place on May 19, 1780. It was not a solar eclipse. No one was able to explain that unusual darkness. The stars would fall from heaven. These are called meteors, or “shooting stars.” This sign was fulfilled on November 13, 1833."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mwezi, jua, na nyota zilitumiwaje kutoa ishara? Mathayo 24:29.",
+              "ru": "Как луна, солнце и звёзды должны были явить знамения? Матфея 24:29.",
+              "en": "How were the moon, the sun, and the stars used to give signs? Matthew 24:29."
+            },
+            "options": [
+              {
+                "sw": "Jua litatiwa giza, mwezi hautatoa nuru yake, na nyota zitaanguka kutoka mbinguni.",
+                "ru": "Солнце померкнет, луна не даст света, и звёзды падут с неба.",
+                "en": "The sun will be darkened, the moon will not give its light, and the stars will fall from heaven."
+              },
+              {
+                "sw": "Jua na mwezi vitatoweka milele.",
+                "ru": "Солнце и луна исчезнут навсегда.",
+                "en": "The sun and moon will disappear forever."
+              },
+              {
+                "sw": "Nyota zote zitasimama bila kusogea.",
+                "ru": "Все звёзды остановятся и перестанут двигаться.",
+                "en": "All the stars will stop moving."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.24.29"
           }
         }
       ]
@@ -143,6 +247,32 @@
             "sw": "Tunaweza kujifunza historia ya miaka hamsini iliyopita na kuona jinsi ambavyo misiba ya mataifa imeongezeka. Kila taifa leo linataayarisha silaha. Mahali pengine watu wanatumia nusu ya mali yao kwa kutayarisha silaha za vita kwa sababu ya hofu ya kutekwa na mataifa mengine.",
             "ru": "Мы можем изучить историю последних пятидесяти лет и увидеть, как увеличились бедствия среди народов. Сегодня каждая страна готовит оружие. В некоторых местах люди используют половину своего имущества на подготовку военного оружия из-за страха быть захваченными другими странами.",
             "en": "We can study the history of the past fifty years and see how disasters among nations have increased. Every nation today is preparing weapons. In some places, people spend half of their resources on preparing weapons of war because they fear being conquered by other nations."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mataifa yatakuwa kabla ya kurudi kwa Kristo mara ya pili? Luka 21:25.",
+              "ru": "Что будет происходить среди народов перед Вторым пришествием Христа? Луки 21:25.",
+              "en": "What will be happening among the nations before Christ’s second coming? Luke 21:25."
+            },
+            "options": [
+              {
+                "sw": "Mataifa yatakuwa na dhiki na mashaka; kutakuwa na hofu na msukosuko.",
+                "ru": "Народы будут в бедствии и недоумении; будут страх и потрясения.",
+                "en": "The nations will experience distress and perplexity, with fear and turmoil."
+              },
+              {
+                "sw": "Mataifa yote yataishi bila migogoro.",
+                "ru": "Все народы будут жить без конфликтов.",
+                "en": "All nations will live without conflict."
+              },
+              {
+                "sw": "Hakutakuwa na dalili zozote miongoni mwa mataifa.",
+                "ru": "Среди народов не будет никаких признаков.",
+                "en": "There will be no signs among the nations."
+              }
+            ],
+            "answer": 0,
+            "hint": "LUK.21.25"
           }
         },
         {
