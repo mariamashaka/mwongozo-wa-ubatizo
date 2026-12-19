@@ -1,0 +1,425 @@
+{
+  "title": {
+    "sw": "Tabia na Uwezo wa Yesu Kristo",
+    "ru": "Характер и сила Иисуса Христа",
+    "en": "The Character and Power of Jesus Christ"
+  },
+  "fungu_ref": [
+    "JHN.1.1",
+    "JHN.1.14"
+  ],
+  "fungu": {
+    "sw": "“Hapo mwanzo kulikuwako Neno, naye Neno alikuwako kwa Mungu... naye Neno alifanyika mwili.” Yohana 1:1, 14.",
+    "ru": "«В начале было Слово, и Слово было у Бога... И Слово стало плотию». Иоанна 1:1, 14.",
+    "en": "“In the beginning was the Word, and the Word was with God... And the Word became flesh.” John 1:1, 14."
+  },
+  "utangulizi": {
+    "sw": "Tumekwisha kuona katika somo lililopita kuwa Mungu wa kweli anajulikana kupitia kazi za mikono yake. Juma hili tutaona ya kuwa Mungu anajifunua kwetu zaidi ya hapo. Hebu tuone anavyojitamblisha kwetu katika umbile la kibinadamu; yaani, Yesu Kristo.",
+    "ru": "В предыдущем уроке мы уже увидели, что истинный Бог открывается через дела Своих рук. На этой неделе мы увидим, что Бог открывает Себя нам ещё полнее. Посмотрим, как Он явил Себя нам в человеческом облике, то есть в Иисусе Христе.",
+    "en": "In the previous lesson, we saw that the true God is known through the works of His hands. This week we will see that God reveals Himself to us even more fully. Let us see how He revealed Himself to us in human form—that is, in Jesus Christ."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Tunajifunza nini katika maandiko kuhusu kuwapo kwa Kristo? Yohana 1:1–3, 14.",
+            "ru": "Что мы узнаём из Писания о существовании Христа? Иоанна 1:1–3, 14.",
+            "en": "What do we learn from the Scriptures about the existence of Christ? John 1:1–3, 14."
+          },
+          "refs": [
+            "JHN.1.1",
+            "JHN.1.2",
+            "JHN.1.3",
+            "JHN.1.14"
+          ],
+          "rasmi": {
+            "sw": "Alikuwako tangu mwanzo. Japo aliishi pamoja na Mungu, lakini alikuwa Mungu. Alishiriki katika uumbaji. Alitumwa katika ulimwengu huu kumthibitisha Mungu Baba. Alijulikana kama Mungu mwana.",
+            "ru": "Он существовал от начала. Хотя Он был вместе с Богом, Он Сам был Богом. Он участвовал в творении. Он был послан в этот мир, чтобы явить Бога Отца. Он был известен как Бог Сын.",
+            "en": "He existed from the beginning. Although He was with God, He Himself was God. He took part in creation. He was sent into this world to reveal God the Father. He was known as God the Son."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Tunajifunza nini katika maandiko kuhusu kuwapo kwa Kristo? Yohana 1:1–3, 14.",
+              "ru": "Что мы узнаём из Писания о существовании Христа? Иоанна 1:1–3, 14.",
+              "en": "What do we learn from the Scriptures about the existence of Christ? John 1:1–3, 14."
+            },
+            "options": [
+              {
+                "sw": "Alianza kuwapo alipozaliwa Bethlehemu.",
+                "ru": "Он начал существовать, когда родился в Вифлееме.",
+                "en": "He began to exist when He was born in Bethlehem."
+              },
+              {
+                "sw": "Alikuwako tangu mwanzo, alikuwa Mungu na alishiriki katika uumbaji.",
+                "ru": "Он существовал от начала, был Богом и участвовал в творении.",
+                "en": "He existed from the beginning, was God, and took part in creation."
+              },
+              {
+                "sw": "Alikuwa nabii tu, hakuwa na sehemu katika uumbaji.",
+                "ru": "Он был только пророком и не участвовал в творении.",
+                "en": "He was only a prophet and had no part in creation."
+              }
+            ],
+            "answer": 1,
+            "hint": "JHN.1.1–3,14"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Kulikuwa na tofauti gani kati ya Mungu Baba na Mungu Mwana? Waebrania 1:1–3; 1:13–14.",
+            "ru": "В чём состояло различие между Богом Отцом и Богом Сыном? Евреям 1:1–3; 1:13–14.",
+            "en": "What was the difference between God the Father and God the Son? Hebrews 1:1–3; 1:13–14."
+          },
+          "refs": [
+            "HEB.1.1",
+            "HEB.1.2",
+            "HEB.1.3",
+            "HEB.1.13",
+            "HEB.1.14"
+          ],
+          "rasmi": {
+            "sw": "Kristo anaelezewa kama mwangaza wa utukufu wa Baba yake. Yesu anaelezewa kama mhudumu aliyetumwa kuwahudumia wale wote wenye nia ya kuokolewa. Ni mwakilishi wa Mungu asiyeonekana.",
+            "ru": "Христос представлен как сияние славы Отца. Иисус описан как Служитель, посланный служить всем, кто желает получить спасение. Он — представитель невидимого Бога.",
+            "en": "Christ is described as the radiance of His Father’s glory. Jesus is described as a minister sent to serve all who desire to be saved. He is the representative of the invisible God."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kulikuwa na tofauti gani kati ya Mungu Baba na Mungu Mwana? Waebrania 1:1–3; 1:13–14.",
+              "ru": "В чём состояло различие между Богом Отцом и Богом Сыном? Евреям 1:1–3; 1:13–14.",
+              "en": "What was the difference between God the Father and God the Son? Hebrews 1:1–3; 1:13–14."
+            },
+            "options": [
+              {
+                "sw": "Kristo ni mwangaza wa utukufu wa Baba na mwakilishi wa Mungu asiyeonekana.",
+                "ru": "Христос — сияние славы Отца и представитель невидимого Бога.",
+                "en": "Christ is the radiance of the Father’s glory and the representative of the invisible God."
+              },
+              {
+                "sw": "Mwana ni malaika aliyeumbwa na Baba.",
+                "ru": "Сын — ангел, сотворённый Отцом.",
+                "en": "The Son is an angel created by the Father."
+              },
+              {
+                "sw": "Baba na Mwana hawana uhusiano wowote.",
+                "ru": "Отец и Сын никак не связаны друг с другом.",
+                "en": "The Father and the Son have no relationship with one another."
+              }
+            ],
+            "answer": 0,
+            "hint": "HEB.1.1–3,13–14"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Je, hadithi ya uumbaji kinadokeza nini juu ya uhusiano wa Baba na Kristo? Mwanzo 1:26.",
+            "ru": "На что указывает рассказ о творении относительно отношений Отца и Христа? Бытие 1:26.",
+            "en": "What does the creation account suggest about the relationship between the Father and Christ? Genesis 1:26."
+          },
+          "refs": [
+            "GEN.1.26"
+          ],
+          "rasmi": {
+            "sw": "Matumizi ya kiwakilishi “sisi” inashiria kuwa Mungu alikuwa zaidi ya nafsi moja alipokuwa akiumba. Kwa kuwa kuwepo kwa Roho wa Mungu juu ya uumbaji kumekwishatajwa katika Mwanzo 1:2, Wakristo wanaamini kuwa Mungu anajumuisha nafsi tatu; yaani, Mungu Baba, Mungu Mwana, na Mungu Roho.",
+            "ru": "Использование местоимения «мы» указывает на то, что при творении Бог был не одной Личностью. Поскольку в Бытии 1:2 уже упоминается Дух Божий над творением, христиане верят, что Божество включает три Личности: Бога Отца, Бога Сына и Бога Духа.",
+            "en": "The use of the pronoun “Us” indicates that God was more than one Person when He created. Since the Spirit of God is mentioned in Genesis 1:2 in connection with creation, Christians believe that God includes three Persons: God the Father, God the Son, and God the Spirit."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, hadithi ya uumbaji kinadokeza nini juu ya uhusiano wa Baba na Kristo? Mwanzo 1:26.",
+              "ru": "На что указывает рассказ о творении относительно отношений Отца и Христа? Бытие 1:26.",
+              "en": "What does the creation account suggest about the relationship between the Father and Christ? Genesis 1:26."
+            },
+            "options": [
+              {
+                "sw": "Baba aliumba peke yake bila Mwana.",
+                "ru": "Отец творил один, без Сына.",
+                "en": "The Father created alone, without the Son."
+              },
+              {
+                "sw": "Baba na Kristo hawakuwa na uhusiano kabla ya uumbaji.",
+                "ru": "Отец и Христос не имели отношений до творения.",
+                "en": "The Father and Christ had no relationship before creation."
+              },
+              {
+                "sw": "Matumizi ya “sisi” yanaonyesha umoja wa nafsi zaidi ya moja katika uumbaji.",
+                "ru": "Использование слова «мы» указывает на единство более чем одной Личности в творении.",
+                "en": "The use of “Us” points to the unity of more than one Person in creation."
+              }
+            ],
+            "answer": 2,
+            "hint": "GEN.1.26; GEN.1.2"
+          }
+        },
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Je, Biblia inafundisha nini kuhusu kuwako kwa Yesu Kristo zamani zilizopita? Mika 5:2.",
+            "ru": "Чему Библия учит о существовании Иисуса Христа в древности? Михея 5:2.",
+            "en": "What does the Bible teach about the existence of Jesus Christ in the distant past? Micah 5:2."
+          },
+          "refs": [
+            "MIC.5.2"
+          ],
+          "rasmi": {
+            "sw": "Mika 5:2 inafundisha kuwa asili ya Mtawala atakayezaliwa Bethlehemu ni ya zamani za kale, tangu milele.",
+            "ru": "Михей 5:2 учит, что происхождение Правителя, Который должен родиться в Вифлееме, — от начала, от дней вечных.",
+            "en": "Micah 5:2 teaches that the origin of the Ruler who would be born in Bethlehem is from ancient times, from everlasting."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Je, Mungu wa Yesu ulitangazwa alipozaliwa katika ulimwengu huu? Luka 1:35; Mathayo 3:17.",
+            "ru": "Как было провозглашено Божество Иисуса, когда Он пришёл в этот мир? Луки 1:35; Матфея 3:17.",
+            "en": "How was the divinity of Jesus declared when He came into this world? Luke 1:35; Matthew 3:17."
+          },
+          "refs": [
+            "LUK.1.35",
+            "MAT.3.17"
+          ],
+          "rasmi": {
+            "sw": "“Kristo hakuacha kuwa Mungu alipokuwa mwanadamu. Ungu uliendelea kuwa wake ijapokuwa alijinyenyekeza na kuwa mwanadamu. Ni Kristo pekee ndiye ambaye angeweza kumwakilisha Baba kwa wanadamu, na wanadamu wa Yesu walipata nafasi ya kutazama uakilishi huu kwa zaidi ya miaka mitatu.” DA, uk., 663.",
+            "ru": "«Христос не перестал быть Богом, когда стал человеком. Божество оставалось Ему присущим, хотя Он смирил Себя и стал человеком. Только Христос мог представить Отца людям, и люди имели возможность наблюдать это откровение более трёх лет». DA, с. 663.",
+            "en": "“Christ did not cease to be God when He became man. The divinity remained His, although He humbled Himself and became man. Christ alone could represent the Father to humanity, and people had the opportunity to observe this representation for more than three years.” DA, p. 663."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, Mungu wa Yesu ulitangazwa alipozaliwa katika ulimwengu huu? Luka 1:35; Mathayo 3:17.",
+              "ru": "Как было провозглашено Божество Иисуса, когда Он пришёл в этот мир? Луки 1:35; Матфея 3:17.",
+              "en": "How was the divinity of Jesus declared when He came into this world? Luke 1:35; Matthew 3:17."
+            },
+            "options": [
+              {
+                "sw": "Malaika alisema atakuwa nabii wa kawaida tu.",
+                "ru": "Ангел сказал, что Он будет лишь обычным пророком.",
+                "en": "The angel said He would be only an ordinary prophet."
+              },
+              {
+                "sw": "Alitangazwa kuwa Mwana wa Mungu; sauti kutoka mbinguni ilimtambua kuwa Mwana mpendwa.",
+                "ru": "Он был назван Сыном Божьим; голос с неба назвал Его возлюбленным Сыном.",
+                "en": "He was declared to be the Son of God; a voice from heaven identified Him as the beloved Son."
+              },
+              {
+                "sw": "Hakukuwa na tangazo lolote kuhusu utambulisho wake.",
+                "ru": "О Его личности не было сделано никакого заявления.",
+                "en": "No declaration was made about His identity."
+              }
+            ],
+            "answer": 1,
+            "hint": "LUK.1.35; MAT.3.17"
+          }
+        },
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Je, Kristo anadai Umoja na Baba yake? Yohana 10:30; 14:9.",
+            "ru": "Утверждает ли Христос Своё единство с Отцом? Иоанна 10:30; 14:9.",
+            "en": "Does Christ claim unity with His Father? John 10:30; 14:9."
+          },
+          "refs": [
+            "JHN.10.30",
+            "JHN.14.9"
+          ],
+          "rasmi": {
+            "sw": "Yesu alisema, “Mimi na Baba tu umoja.” Pia alisema kwamba aliyemwona Yeye amemwona Baba. Kwa maneno hayo Kristo alionyesha umoja wake na Baba na kwamba anamfunua Baba.",
+            "ru": "Иисус сказал: «Я и Отец — одно». Он также сказал, что видевший Его видел Отца. Этими словами Христос показал Своё единство с Отцом и то, что Он открывает Отца.",
+            "en": "Jesus said, “I and My Father are one.” He also said that whoever had seen Him had seen the Father. By these words Christ showed His unity with the Father and that He reveals the Father."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Kwa namna gani upendo Mungu kwa mwanadamu ulidhihirishwa kupitia Kristo? Warumi 5:8; Yohana 3:16.",
+            "ru": "Каким образом любовь Бога к человеку была явлена через Христа? Римлянам 5:8; Иоанна 3:16.",
+            "en": "In what way was God’s love for humanity revealed through Christ? Romans 5:8; John 3:16."
+          },
+          "refs": [
+            "ROM.5.8",
+            "JHN.3.16"
+          ],
+          "rasmi": {
+            "sw": "“Hakuna hata mmoja isipokuwa Mwana wa Mungu ambaye angeweza kuukamilisha ukombozi wetu; kwa sababu ni Yeye tu ambaye alikuwa kwenye kifua cha Baba ndiye ambaye angeweza kumtangaza Baba. Ni Yeye tu ambaye alijua urefu na kina cha upendo wa Mungu ambaye angeweza kuudhihirisha upendo huo. Hakuna chochote pungufu ya kafara isiyo na kikomo iliyotolewa na Kristo kwa ajili ya mwanadamu aliyeanguka dhambini kinachoweza kueleza upendo wa Baba kwa wanadamu waliopotea.” SC, uk., 14.",
+            "ru": "«Никто, кроме Сына Божьего, не мог совершить наше искупление, потому что только Тот, Кто пребывал у Отца, мог открыть Отца. Только Тот, Кто знал высоту и глубину Божьей любви, мог явить эту любовь. Ничто меньше бесконечной жертвы, принесённой Христом ради падшего человека, не могло выразить любовь Отца к погибающему человечеству». SC, с. 14.",
+            "en": "“None but the Son of God could accomplish our redemption; for only He who was in the bosom of the Father could declare Him. Only He who knew the height and depth of the love of God could make it manifest. Nothing less than the infinite sacrifice made by Christ for fallen humanity could express the Father’s love for lost mankind.” SC, p. 14."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kwa namna gani upendo Mungu kwa mwanadamu ulidhihirishwa kupitia Kristo? Warumi 5:8; Yohana 3:16.",
+              "ru": "Каким образом любовь Бога к человеку была явлена через Христа? Римлянам 5:8; Иоанна 3:16.",
+              "en": "In what way was God’s love for humanity revealed through Christ? Romans 5:8; John 3:16."
+            },
+            "options": [
+              {
+                "sw": "Kwa kumtuma Mwana wake afe kwa ajili ya wanadamu.",
+                "ru": "Тем, что Он послал Своего Сына умереть за людей.",
+                "en": "By sending His Son to die for humanity."
+              },
+              {
+                "sw": "Kwa kuwaacha wanadamu bila tumaini.",
+                "ru": "Тем, что оставил людей без надежды.",
+                "en": "By leaving humanity without hope."
+              },
+              {
+                "sw": "Kwa kuonyesha upendo kwa watu wasio na dhambi tu.",
+                "ru": "Тем, что проявил любовь только к безгрешным людям.",
+                "en": "By showing love only to sinless people."
+              }
+            ],
+            "answer": 0,
+            "hint": "ROM.5.8; JHN.3.16"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "questions": [
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Kwa nini Yesu alikuja katika ulimwengu huu? Mathayo 1:21; 1 Timotheo 1:15.",
+            "ru": "Почему Иисус пришёл в этот мир? Матфея 1:21; 1 Тимофею 1:15.",
+            "en": "Why did Jesus come into this world? Matthew 1:21; 1 Timothy 1:15."
+          },
+          "refs": [
+            "MAT.1.21",
+            "1TI.1.15"
+          ],
+          "rasmi": {
+            "sw": "Kristo anapopokelewa kama Mwokozi, roho huokolewa. Zakayo alimpokea Yesu, si tu kama mgeni wa kupitia nyumbani kwake, bali kama Mwokozi atakayemwokoa katika hekalu la roho. Waandishi na Mafarisayo walimlaumu kama mwenye dhambi, wakamnung’unikia Kristo kwa kuwa mgeni wa Zakayo, lakini Bwana alimtambua kama mwana wa Ibrahimu. Kwa sababu “Fahamu basi, ya kuwa wale walio wa imani, hao ndio wana wa Ibrahimu.” Wagalatia 3:7.",
+            "ru": "Когда Христа принимают как Спасителя, душа получает спасение. Закхей принял Иисуса не просто как гостя в своём доме, но как Спасителя. Книжники и фарисеи осуждали Его за то, что Он вошёл в дом Закхея, считавшегося грешником, но Господь признал Закхея сыном Авраама. «Познайте же, что верующие суть сыны Авраама» (Галатам 3:7).",
+            "en": "When Christ is received as Saviour, the soul is saved. Zacchaeus received Jesus not merely as a guest passing through his home, but as the Saviour. The scribes and Pharisees criticized Him for visiting Zacchaeus, whom they regarded as a sinner, but the Lord recognized him as a son of Abraham. “Know ye therefore that they which are of faith, the same are the children of Abraham” (Galatians 3:7)."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kwa nini Yesu alikuja katika ulimwengu huu? Mathayo 1:21; 1 Timotheo 1:15.",
+              "ru": "Почему Иисус пришёл в этот мир? Матфея 1:21; 1 Тимофею 1:15.",
+              "en": "Why did Jesus come into this world? Matthew 1:21; 1 Timothy 1:15."
+            },
+            "options": [
+              {
+                "sw": "Kuwatawala watu kwa nguvu.",
+                "ru": "Чтобы править людьми силой.",
+                "en": "To rule people by force."
+              },
+              {
+                "sw": "Kuwafundisha watu desturi mpya tu.",
+                "ru": "Только чтобы научить людей новым обычаям.",
+                "en": "Only to teach people new customs."
+              },
+              {
+                "sw": "Kuwaokoa watu na dhambi zao na kuwaita wenye dhambi kwenye wokovu.",
+                "ru": "Чтобы спасти людей от их грехов и призвать грешников к спасению.",
+                "en": "To save people from their sins and call sinners to salvation."
+              }
+            ],
+            "answer": 2,
+            "hint": "MAT.1.21; 1TI.1.15"
+          }
+        },
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Je, uwezo wa Mungu unaonekana bado katika Kristo hata baada ya kusulubishwa kwake? Waebrania 4:15, 16; 1:8.",
+            "ru": "Видна ли сила Божья во Христе и после Его распятия? Евреям 4:15, 16; 1:8.",
+            "en": "Is the power of God still seen in Christ even after His crucifixion? Hebrews 4:15, 16; 1:8."
+          },
+          "refs": [
+            "HEB.4.15",
+            "HEB.4.16",
+            "HEB.1.8"
+          ],
+          "rasmi": {
+            "sw": "“Uungu wa Kristo ndio unaompa muumini uhakika wa uzima wa milele.” DA, uk., 530.",
+            "ru": "«Божественность Христа даёт верующему уверенность в вечной жизни». DA, с. 530.",
+            "en": "“The divinity of Christ is the believer’s assurance of eternal life.” DA, p. 530."
+          }
+        }
+      ]
+    }
+  ],
+  "review_notes": [
+    {
+      "marker": "[REVIEW]",
+      "page": 21,
+      "location": "Utangulizi",
+      "issue": "Neno la mwisho la sentensi ya mwisho linaonekana kama «umbile»; picha inatosha kusoma, lakini warto kuthibitisha tahajia katika nakala ya karatasi.",
+      "current": "Использовано «umbile la kibinadamu»."
+    },
+    {
+      "marker": "[REVIEW]",
+      "page": 22,
+      "location": "Jumanne, swali la 6",
+      "issue": "Marejeo baada ya Yohana 10:30 yamefunikwa kiasi na ukingo; Yohana 14:9 inaonekana lakini alama ya mwisho haionekani kikamilifu.",
+      "current": "Сохранены две видимые ссылки: Yohana 10:30; 14:9."
+    },
+    {
+      "marker": "[REVIEW]",
+      "page": 22,
+      "location": "Alhamisi, swali la 8",
+      "issue": "Mwisho wa marejeo baada ya Mathayo 1:21 umefunikwa na ukingo. Sehemu inayoonekana inaonyesha mwanzo «1…».",
+      "current": "Для цифровой версии использована ссылка 1 Timotheo 1:15, соответствующая теме и читаемому началу; обязательно сверить по бумажному оригиналу."
+    },
+    {
+      "marker": "[REVIEW]",
+      "page": 22,
+      "location": "Alhamisi, swali la 8, Maelezo",
+      "issue": "Maelezo yana sehemu kadhaa zilizofunikwa upande wa kulia; baadhi ya maneno yamejengwa upya kutokana na muktadha.",
+      "current": "Перенесён связный текст по видимым строкам и смыслу; цитату Галатам 3:7 оставили."
+    },
+    {
+      "marker": "[REVIEW]",
+      "page": 22,
+      "location": "Jumatano, swali la 7, Maelezo",
+      "issue": "Sehemu za mwisho wa mistari zimefunikwa na ukingo; nukuu ya SC, uk. 14 inasomeka kwa sehemu.",
+      "current": "Восстановлена связная цитата по читаемым фрагментам; требуется сверка."
+    },
+    {
+      "marker": "[REVIEW]",
+      "page": 22,
+      "location": "Alhamisi, swali la 9, Maelezo",
+      "issue": "Mstari wa maelezo na nukuu ya DA una ukingo uliofunika sehemu ya maneno.",
+      "current": "Сохранена видимая цитата о Uungu wa Kristo и uzima wa milele."
+    }
+  ]
+}
