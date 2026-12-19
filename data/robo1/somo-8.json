@@ -1,0 +1,505 @@
+{
+  "title": {
+    "sw": "Silika na Anguko la Mwanadamu",
+    "ru": "Природа человека и грехопадение",
+    "en": "The Nature and Fall of Humanity"
+  },
+  "fungu_ref": [
+    "ROM.5.12"
+  ],
+  "fungu": {
+    "sw": "Kwa hiyo, kama kwa mtu mmoja dhambi iliingia ulimwenguni, na kwa dhambi hiyo mauti; na hivyo mauti ikawafikia watu wote kwa sababu wote wamefanya dhambi. Warumi 5:12.",
+    "ru": "Посему, как одним человеком грех вошёл в мир, и грехом смерть, так и смерть перешла во всех людей, потому что в нём все согрешили. Римлянам 5:12.",
+    "en": "Therefore, just as sin entered the world through one man, and death through sin, in this way death spread to all people, because all sinned. Romans 5:12."
+  },
+  "kusudi": {
+    "sw": "Kuonyesha kuwa mwanadamu aliumbwa vyema ili aishi milele, na kwamba kifo ni matokeo ya kutokutii amri za Mungu.",
+    "ru": "Показать, что человек был сотворён совершенным, чтобы жить вечно, а смерть стала следствием непослушания Божьим заповедям.",
+    "en": "To show that humanity was created good to live forever, and that death is the result of disobeying God’s commands."
+  },
+  "utangulizi": {
+    "sw": "Kazi ya uumbaji kwa siku sita ilimalizika kwa kuumbwa kwa mwanadamu. Ulikuwa mpango wa Mungu mwanadamu aweze kufurahia ulimwengu milele. Lakini ilitegemea utii wake na kuwa na dini ya uongozi wa Mungu.",
+    "ru": "Шестидневное творение завершилось созданием человека. Божий замысел состоял в том, чтобы человек мог вечно наслаждаться миром. Но это зависело от его послушания и следования Божьему руководству.",
+    "en": "The work of creation over six days culminated in the creation of humanity. God’s plan was for human beings to enjoy the world forever. This depended on their obedience and acceptance of God’s guidance."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Asili ya Mwanadamu",
+        "ru": "Природа человека",
+        "en": "The Nature of Humanity"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Nini tofauti ya uumbaji wa mwanadamu na viumbe wengine? Mwanzo 1:3, 6, 9, 14, 20, 24; linganisha na Mwanzo 1:26-28; 2:7.",
+            "ru": "В чём различие между сотворением человека и сотворением других живых существ? Бытие 1:3, 6, 9, 14, 20, 24; сравните с Бытие 1:26–28; 2:7.",
+            "en": "What was the difference between the creation of human beings and that of the other creatures? Genesis 1:3, 6, 9, 14, 20, 24; compare with Genesis 1:26–28; 2:7."
+          },
+          "refs": [
+            "GEN.1.3",
+            "GEN.1.6",
+            "GEN.1.9",
+            "GEN.1.14",
+            "GEN.1.20",
+            "GEN.1.24",
+            "GEN.1.26",
+            "GEN.1.27",
+            "GEN.1.28",
+            "GEN.2.7"
+          ],
+          "rasmi": {
+            "sw": "Mungu aliumba viumbe wengine kwa amri ya neno lake, lakini alimwumba mwanadamu kwa namna ya pekee: alimfanya kwa mfano wake na kumuumba kwa mavumbi ya ardhi, kisha akampulizia pumzi ya uhai. Mwanadamu pia alipewa nafasi na wajibu wa pekee katika uumbaji.",
+            "ru": "Других существ Бог сотворил Своим повелением, а человека создал особым образом: по Своему образу, из праха земного, после чего вдохнул в него дыхание жизни. Человеку также было дано особое место и поручение в творении.",
+            "en": "God brought the other creatures into being by His command, but He created human beings in a special way: in His image, from the dust of the ground, and then breathed into them the breath of life. Humanity was also given a special place and responsibility in creation."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Nini tofauti ya uumbaji wa mwanadamu na viumbe wengine? Mwanzo 1:3, 6, 9, 14, 20, 24; linganisha na Mwanzo 1:26-28; 2:7.",
+              "ru": "В чём различие между сотворением человека и сотворением других живых существ? Бытие 1:3, 6, 9, 14, 20, 24; сравните с Бытие 1:26–28; 2:7.",
+              "en": "What was the difference between the creation of human beings and that of the other creatures? Genesis 1:3, 6, 9, 14, 20, 24; compare with Genesis 1:26–28; 2:7."
+            },
+            "options": [
+              {
+                "sw": "Kwa amri ya neno pekee, bila pumzi ya uhai",
+                "ru": "Словом повеления, без дыхания жизни",
+                "en": "By a spoken command only, without the breath of life"
+              },
+              {
+                "sw": "Kwa mfano wa Mungu, kwa mavumbi, na kwa pumzi ya uhai",
+                "ru": "По образу Божьему, из праха и через дыхание жизни",
+                "en": "In God’s image, from dust, and through the breath of life"
+              },
+              {
+                "sw": "Kwa kutumia viumbe wengine",
+                "ru": "С помощью других существ",
+                "en": "By using other creatures"
+              }
+            ],
+            "answer": 1,
+            "hint": "GEN.1.26–28; GEN.2.7"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Nini vilitumika kumuumba mwanadamu? Mwanzo 2:7.",
+            "ru": "Что было использовано для сотворения человека? Бытие 2:7.",
+            "en": "What was used to create the human being? Genesis 2:7."
+          },
+          "refs": [
+            "GEN.2.7"
+          ],
+          "rasmi": {
+            "sw": "Mungu alitumia mavumbi ya ardhi kumfanya mwanadamu, kisha akampulizia puani pumzi ya uhai; ndipo mwanadamu akawa nafsi hai.",
+            "ru": "Бог образовал человека из праха земного, затем вдохнул в его ноздри дыхание жизни, и человек стал живым существом.",
+            "en": "God formed the human being from the dust of the ground and breathed the breath of life into his nostrils; then the human being became a living being."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Nini vilitumika kumuumba mwanadamu? Mwanzo 2:7.",
+              "ru": "Что было использовано для сотворения человека? Бытие 2:7.",
+              "en": "What was used to create the human being? Genesis 2:7."
+            },
+            "options": [
+              {
+                "sw": "Mavumbi ya ardhi na pumzi ya uhai",
+                "ru": "Прах земной и дыхание жизни",
+                "en": "The dust of the ground and the breath of life"
+              },
+              {
+                "sw": "Maji na moto",
+                "ru": "Вода и огонь",
+                "en": "Water and fire"
+              },
+              {
+                "sw": "Miti na majani",
+                "ru": "Деревья и трава",
+                "en": "Trees and grass"
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.2.7"
+          }
+        },
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Nini maana ya “Pumzi ya Mungu”, iliyoletea “Nafsi hai” katika Mwanzo 2:7?",
+            "ru": "Что означает «дыхание Бога», благодаря которому человек стал «живой душой» в Бытие 2:7?",
+            "en": "What is meant by the “breath of God” that resulted in a “living soul” in Genesis 2:7?"
+          },
+          "refs": [
+            "GEN.2.7",
+            "ACT.17.28"
+          ],
+          "rasmi": {
+            "sw": "“Pumzi ya Mungu” ni pumzi ya uhai ambayo Mungu alimpa mwanadamu. Maelezo yanaifananisha na uhai unaotolewa na Mungu na unaomwezesha mwanadamu kuishi; si kiumbe tofauti kinachoishi ndani ya mwili.",
+            "ru": "«Дыхание Бога» — это дыхание жизни, которое Бог дал человеку. В пояснении оно рассматривается как дарованная Богом жизнь, благодаря которой человек стал живым; это не отдельное живое существо внутри тела.",
+            "en": "The “breath of God” is the breath of life God gave to the human being. The explanation presents it as life given by God, through which the human became alive; it is not a separate living being residing inside the body."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Nini maana ya “Pumzi ya Mungu”, iliyoletea “Nafsi hai” katika Mwanzo 2:7?",
+              "ru": "Что означает «дыхание Бога», благодаря которому человек стал «живой душой» в Бытие 2:7?",
+              "en": "What is meant by the “breath of God” that resulted in a “living soul” in Genesis 2:7?"
+            },
+            "options": [
+              {
+                "sw": "Roho tofauti iliyo hai ndani ya mwili",
+                "ru": "Отдельный дух, живущий внутри тела",
+                "en": "A separate spirit living inside the body"
+              },
+              {
+                "sw": "Pumzi ya uhai inayotoka kwa Mungu",
+                "ru": "Дыхание жизни, исходящее от Бога",
+                "en": "The breath of life given by God"
+              },
+              {
+                "sw": "Nguvu ya mwanadamu kujiumba mwenyewe",
+                "ru": "Способность человека создать самого себя",
+                "en": "A human power to create oneself"
+              }
+            ],
+            "answer": 1,
+            "hint": "GEN.2.7"
+          }
+        },
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Kuna tofauti gani kati ya nafsi (“Soul”) na roho (“Spirit”)? Mwanzo 2:7; Ezekieli 18:20; Mathayo 10:28; linganisha na Mhubiri 12:7.",
+            "ru": "В чём разница между душой (Soul) и духом (Spirit)? Бытие 2:7; Иезекииль 18:20; Матфея 10:28; сравните с Екклесиастом 12:7.",
+            "en": "What is the difference between the “soul” and the “spirit”? Genesis 2:7; Ezekiel 18:20; Matthew 10:28; compare with Ecclesiastes 12:7."
+          },
+          "refs": [
+            "GEN.2.7",
+            "EZK.18.20",
+            "MAT.10.28",
+            "ECC.12.7"
+          ],
+          "rasmi": {
+            "sw": "Katika maelezo ya somo, “nafsi” (nephesh) humaanisha mtu kamili au kiumbe hai, si sehemu isiyokufa inayojitenga na mwili. “Roho” (ruach) humaanisha pumzi au upepo, na katika muktadha huu pumzi/uwezo wa uhai unaotoka kwa Mungu. Mwanzo 2:7 hueleza kuwa mtu alifanywa kwa mavumbi, akapuliziwa pumzi ya uhai, naye akawa nafsi hai.",
+            "ru": "В объяснении урока «душа» (neфеш) означает человека целиком, живое существо, а не бессмертную часть, отделимую от тела. «Дух» (руах) означает дыхание или ветер; в данном контексте — дыхание/жизненную силу, исходящую от Бога. Бытие 2:7 говорит, что человек был создан из праха, получил дыхание жизни и стал живым существом.",
+            "en": "In the lesson’s explanation, “soul” (nephesh) means the whole person, a living being, not an immortal part separable from the body. “Spirit” (ruach) means breath or wind; in this context, the breath or life-giving power that comes from God. Genesis 2:7 says that the human was formed from dust, received the breath of life, and became a living being."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kuna tofauti gani kati ya nafsi (“Soul”) na roho (“Spirit”)? Mwanzo 2:7; Ezekieli 18:20; Mathayo 10:28; linganisha na Mhubiri 12:7.",
+              "ru": "В чём разница между душой (Soul) и духом (Spirit)? Бытие 2:7; Иезекииль 18:20; Матфея 10:28; сравните с Екклесиастом 12:7.",
+              "en": "What is the difference between the “soul” and the “spirit”? Genesis 2:7; Ezekiel 18:20; Matthew 10:28; compare with Ecclesiastes 12:7."
+            },
+            "options": [
+              {
+                "sw": "Nafsi ni mtu kamili; roho ni pumzi/upepo wa uhai",
+                "ru": "Душа — это человек целиком; дух — дыхание/ветер жизни",
+                "en": "The soul is the whole person; the spirit is the breath/wind of life"
+              },
+              {
+                "sw": "Nafsi na roho ni viumbe viwili vinavyoishi ndani ya mwili",
+                "ru": "Душа и дух — два существа внутри тела",
+                "en": "The soul and spirit are two beings living inside the body"
+              },
+              {
+                "sw": "Nafsi ni mwili tu, roho ni akili",
+                "ru": "Душа — только тело, дух — разум",
+                "en": "The soul is only the body, and the spirit is the mind"
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.2.7; EZK.18.20; MAT.10.28; ECC.12.7"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Kuanguka Kwa Mwanadamu Katika Dhambi",
+        "ru": "Грехопадение человека",
+        "en": "The Fall of Humanity into Sin"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Mwanadamu aliwekwa wapi alipoumbwa? Mwanzo 2:8.",
+            "ru": "Где Бог поселил человека после его сотворения? Бытие 2:8.",
+            "en": "Where was the human being placed after being created? Genesis 2:8."
+          },
+          "refs": [
+            "GEN.2.8"
+          ],
+          "rasmi": {
+            "sw": "Mungu alimweka mwanadamu katika bustani ya Edeni, upande wa mashariki, ili aishi humo na kuitunza bustani.",
+            "ru": "Бог поселил человека в Едемском саду, на востоке, чтобы он жил там и возделывал сад.",
+            "en": "God placed the human being in the Garden of Eden, in the east, to live there and care for the garden."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mwanadamu aliwekwa wapi alipoumbwa? Mwanzo 2:8.",
+              "ru": "Где Бог поселил человека после его сотворения? Бытие 2:8.",
+              "en": "Where was the human being placed after being created? Genesis 2:8."
+            },
+            "options": [
+              {
+                "sw": "Katika bustani ya Edeni",
+                "ru": "В Едемском саду",
+                "en": "In the Garden of Eden"
+              },
+              {
+                "sw": "Katika jangwa",
+                "ru": "В пустыне",
+                "en": "In the wilderness"
+              },
+              {
+                "sw": "Katika mji wa Babeli",
+                "ru": "В городе Вавилоне",
+                "en": "In the city of Babylon"
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.2.8"
+          }
+        },
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Ni miti gani iliyopandwa katika bustani ya Edeni? Mwanzo 2:9.",
+            "ru": "Какие деревья были посажены в Едемском саду? Бытие 2:9.",
+            "en": "What trees were planted in the Garden of Eden? Genesis 2:9."
+          },
+          "refs": [
+            "GEN.2.9"
+          ],
+          "rasmi": {
+            "sw": "Mungu alifanya miti ya kila namna, yenye kupendeza kwa macho na inayofaa kwa chakula. Katikati ya bustani kulikuwa na mti wa uzima na mti wa ujuzi wa mema na mabaya.",
+            "ru": "Бог произрастил всякие деревья, приятные на вид и пригодные в пищу. Посреди сада находились дерево жизни и дерево познания добра и зла.",
+            "en": "God caused every kind of tree to grow—pleasant to look at and good for food. In the middle of the garden were the tree of life and the tree of the knowledge of good and evil."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Amri ya Mungu na Uasi",
+        "ru": "Божье повеление и непослушание",
+        "en": "God’s Command and Disobedience"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Ni sharti gani alilopewa mwanadamu ili aishi bila kufa? Mwanzo 2:17.",
+            "ru": "Какое условие было дано человеку, чтобы он жил и не умер? Бытие 2:17.",
+            "en": "What condition was given to the human being so that he might live and not die? Genesis 2:17."
+          },
+          "refs": [
+            "GEN.2.17"
+          ],
+          "rasmi": {
+            "sw": "Mwanadamu alipaswa kutii amri ya Mungu na kutokula matunda ya mti wa ujuzi wa mema na mabaya. Kutotii amri hiyo kungeleta kifo.",
+            "ru": "Человек должен был повиноваться Божьему повелению и не есть плод дерева познания добра и зла. Непослушание этому повелению привело бы к смерти.",
+            "en": "The human being was to obey God’s command and not eat from the tree of the knowledge of good and evil. Disobedience to that command would bring death."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Dhambi Iliingiaje Edeni?",
+        "ru": "Как грех вошёл в Едем?",
+        "en": "How Did Sin Enter Eden?"
+      },
+      "questions": [
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Je, yule nyoka alimwulizaje yule mwanamke kuhusu sheria ya Mungu? Mwanzo 3:1; Mwanamke alijibuje? Mwanzo 3:2-3; Je, nyoka alisema nini baadaye? Mwanzo 3:4-5.",
+            "ru": "Как змей спросил женщину о Божьем повелении? Бытие 3:1. Что она ответила? Бытие 3:2–3. Что змей сказал затем? Бытие 3:4–5.",
+            "en": "How did the serpent question the woman about God’s command? Genesis 3:1. How did the woman answer? Genesis 3:2–3. What did the serpent say next? Genesis 3:4–5."
+          },
+          "refs": [
+            "GEN.3.1",
+            "GEN.3.2",
+            "GEN.3.3",
+            "GEN.3.4",
+            "GEN.3.5"
+          ],
+          "rasmi": {
+            "sw": "Nyoka aliuliza kama kweli Mungu alisema wasile matunda ya miti yote ya bustani. Mwanamke alijibu kuwa wangeweza kula matunda ya miti ya bustani, isipokuwa mti uliokuwa katikati; hawakupaswa kula wala kuugusa wasije wakafa. Nyoka akapinga onyo la Mungu, akasema hawatakufa, na kudai kuwa macho yao yatafunguliwa na watakuwa kama Mungu, wakijua mema na mabaya.",
+            "ru": "Змей спросил, действительно ли Бог запретил есть плоды всех деревьев сада. Женщина ответила, что они могут есть плоды деревьев, кроме дерева посреди сада; к его плоду нельзя прикасаться и есть его, чтобы не умереть. Тогда змей опроверг Божье предупреждение, сказав, что они не умрут, а их глаза откроются и они будут, как Бог, знающие добро и зло.",
+            "en": "The serpent asked whether God had really forbidden them to eat from every tree in the garden. The woman replied that they could eat the fruit of the garden trees, except the tree in the middle; they were not to eat or touch it, lest they die. The serpent then contradicted God’s warning, saying they would not die, but their eyes would be opened and they would be like God, knowing good and evil."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, yule nyoka alimwulizaje yule mwanamke kuhusu sheria ya Mungu? Mwanzo 3:1; Mwanamke alijibuje? Mwanzo 3:2-3; Je, nyoka alisema nini baadaye? Mwanzo 3:4-5.",
+              "ru": "Как змей спросил женщину о Божьем повелении? Бытие 3:1. Что она ответила? Бытие 3:2–3. Что змей сказал затем? Бытие 3:4–5.",
+              "en": "How did the serpent question the woman about God’s command? Genesis 3:1. How did the woman answer? Genesis 3:2–3. What did the serpent say next? Genesis 3:4–5."
+            },
+            "options": [
+              {
+                "sw": "Nyoka alithibitisha amri ya Mungu na kumtia moyo mwanamke aitii",
+                "ru": "Змей подтвердил Божье повеление и призвал женщину повиноваться",
+                "en": "The serpent confirmed God’s command and urged the woman to obey"
+              },
+              {
+                "sw": "Nyoka alikana matokeo ya kifo na kusema watakuwa kama Mungu",
+                "ru": "Змей отрицал угрозу смерти и сказал, что они будут как Бог",
+                "en": "The serpent denied the warning of death and said they would be like God"
+              },
+              {
+                "sw": "Nyoka alisema bustani ilikuwa mali yake",
+                "ru": "Змей сказал, что сад принадлежит ему",
+                "en": "The serpent said the garden belonged to him"
+              }
+            ],
+            "answer": 1,
+            "hint": "GEN.3.1–5"
+          }
+        },
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Ilikuwaje mwanamume na mwanamke hawakumtii Mungu? Yalikuwa matokeo gani? Mwanzo 3:6, 7, 16, 17.",
+            "ru": "Как мужчина и женщина проявили непослушание Богу? Каковы были последствия? Бытие 3:6, 7, 16, 17.",
+            "en": "How did the man and the woman disobey God? What were the consequences? Genesis 3:6, 7, 16, 17."
+          },
+          "refs": [
+            "GEN.3.6",
+            "GEN.3.7",
+            "GEN.3.16",
+            "GEN.3.17"
+          ],
+          "rasmi": {
+            "sw": "Mwanamke alichukua tunda, akala, akampa mumewe naye akala. Walitambua kuwa wako uchi, wakaona aibu na hofu. Dhambi ikaingiza maumivu, taabu katika maisha, na ardhi ikalaaniwa; mwanadamu angekabiliwa na kazi ngumu na hatimaye kifo.",
+            "ru": "Женщина взяла плод и съела его, а затем дала мужу, и он тоже ел. Они осознали свою наготу, испытали стыд и страх. Грех принёс боль и трудности в жизнь, земля была проклята, а человек столкнулся с тяжёлым трудом и в конечном итоге со смертью.",
+            "en": "The woman took the fruit and ate it, then gave it to her husband, and he ate too. They became aware of their nakedness and felt shame and fear. Sin brought pain and hardship into life, the ground was cursed, and humanity faced toil and ultimately death."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ilikuwaje mwanamume na mwanamke hawakumtii Mungu? Yalikuwa matokeo gani? Mwanzo 3:6, 7, 16, 17.",
+              "ru": "Как мужчина и женщина проявили непослушание Богу? Каковы были последствия? Бытие 3:6, 7, 16, 17.",
+              "en": "How did the man and the woman disobey God? What were the consequences? Genesis 3:6, 7, 16, 17."
+            },
+            "options": [
+              {
+                "sw": "Walitii amri na wakapata uzima wa milele",
+                "ru": "Они повиновались и получили вечную жизнь",
+                "en": "They obeyed and received eternal life"
+              },
+              {
+                "sw": "Mwanamke na mwanamume walikula tunda walilokatazwa; dhambi na matokeo yake vikaingia",
+                "ru": "Мужчина и женщина съели запрещённый плод; в мир вошли грех и его последствия",
+                "en": "The man and woman ate the forbidden fruit; sin and its consequences entered"
+              },
+              {
+                "sw": "Nyoka aliwaondoa bustanini bila wao kula",
+                "ru": "Змей изгнал их из сада, не дав им съесть плод",
+                "en": "The serpent drove them out without their eating"
+              }
+            ],
+            "answer": 1,
+            "hint": "GEN.3.6–7,16–17"
+          }
+        },
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Ni matokeo gani ya dhambi kwa taifa lote? Warumi 5:12.",
+            "ru": "Каковы последствия греха для всего человечества? Римлянам 5:12.",
+            "en": "What are the consequences of sin for all humanity? Romans 5:12."
+          },
+          "refs": [
+            "ROM.5.12"
+          ],
+          "rasmi": {
+            "sw": "Kupitia mtu mmoja dhambi iliingia ulimwenguni, na kwa dhambi hiyo mauti. Kwa kuwa wote wamefanya dhambi, mauti imewafikia watu wote. Hivyo dhambi na kifo vimeathiri jamii yote ya wanadamu.",
+            "ru": "Через одного человека грех вошёл в мир, а через грех — смерть. Поскольку согрешили все, смерть перешла во всех людей. Таким образом, грех и смерть затронули всё человечество.",
+            "en": "Through one person sin entered the world, and death came through sin. Because all have sinned, death spread to all people. Thus sin and death have affected the whole human race."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Matokeo ya Dhambi Katika Uumbaji",
+        "ru": "Последствия греха для творения",
+        "en": "The Effects of Sin on Creation"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Je, laana iliwezaje kudhuru kabisa uumbaji? Warumi 8:22.",
+            "ru": "Как проклятие повредило всему творению? Римлянам 8:22.",
+            "en": "How did the curse affect all creation? Romans 8:22."
+          },
+          "refs": [
+            "ROM.8.22"
+          ],
+          "rasmi": {
+            "sw": "Uumbaji wote unaugua pamoja na kuteseka. Bahari, maziwa, mito, ardhi na viumbe vinaonyesha madhara ya dhambi kupitia uharibifu, majanga, magonjwa na mauti. Ulimwengu uliumbwa ukiwa mzuri, lakini sasa unaathiriwa na matokeo ya dhambi.",
+            "ru": "Всё творение совокупно стенает и мучается. Моря, озёра, реки, земля и живые существа испытывают последствия греха: разрушение, бедствия, болезни и смерть. Мир был создан прекрасным, но теперь страдает от последствий греха.",
+            "en": "All creation groans and suffers together. Seas, lakes, rivers, the land, and living creatures show the effects of sin through destruction, disasters, disease, and death. The world was created good, but it now suffers the consequences of sin."
+          }
+        },
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Je, Mungu anayofuraha kwa kifo cha mwenye dhambi? Inampasa afanye nini? Ezekieli 18:32; Isaya 45:22.",
+            "ru": "Радуется ли Бог смерти грешника? Что человеку следует сделать? Иезекииль 18:32; Исаия 45:22.",
+            "en": "Does God take pleasure in the death of a sinner? What should a person do? Ezekiel 18:32; Isaiah 45:22."
+          },
+          "refs": [
+            "EZK.18.32",
+            "ISA.45.22"
+          ],
+          "rasmi": {
+            "sw": "Hapana. Mungu hafurahii kifo cha mwenye dhambi; anataka watu wageuke na kuishi. Anawaita wamgeukie na kupata wokovu. Hivyo mtu anapaswa kumrudia Mungu kwa toba na imani.",
+            "ru": "Нет. Бог не радуется смерти грешника; Он желает, чтобы люди обратились и жили. Он призывает их обратиться к Нему и получить спасение. Поэтому человеку следует вернуться к Богу с покаянием и верой.",
+            "en": "No. God takes no pleasure in the death of the sinner; He desires people to turn and live. He calls them to turn to Him and receive salvation. Therefore, a person should return to God in repentance and faith."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
