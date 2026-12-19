@@ -44,7 +44,33 @@
           },
           "refs": [
             "JHN.14.3"
-          ]
+          ],
+          "quiz": {
+            "q": {
+              "sw": "Tunayo hakika kiasi gani kuwa Yesu atakuja mara ya pili? Yohana 14:3.",
+              "ru": "Насколько мы можем быть уверены, что Иисус придёт во второй раз? Иоанна 14:3.",
+              "en": "How certain can we be that Jesus will come a second time? John 14:3."
+            },
+            "options": [
+              {
+                "sw": "Yesu mwenyewe alisema atarudi tena na kuwachukua walio wake.",
+                "ru": "Сам Иисус сказал, что вернётся и возьмёт Своих.",
+                "en": "Jesus Himself said He would return and receive His own."
+              },
+              {
+                "sw": "Kurudi kwake ni wazo la wanadamu tu.",
+                "ru": "Его пришествие — лишь человеческая идея.",
+                "en": "His coming is only a human idea."
+              },
+              {
+                "sw": "Biblia inasema hatarudi tena.",
+                "ru": "Библия говорит, что Он больше не вернётся.",
+                "en": "The Bible says He will not return again."
+              }
+            ],
+            "answer": 0,
+            "hint": "JHN.14.3"
+          }
         },
         {
           "n": 2,
@@ -55,7 +81,33 @@
           },
           "refs": [
             "HEB.9.28"
-          ]
+          ],
+          "quiz": {
+            "q": {
+              "sw": "Jambo gani kuu ambalo limeshikamana na kuja kwa Kristo mara ya pili? Waebrania 9:28.",
+              "ru": "Какое великое событие связано со Вторым пришествием Христа? Евреям 9:28.",
+              "en": "What great event is connected with Christ’s second coming? Hebrews 9:28."
+            },
+            "options": [
+              {
+                "sw": "Kristo atatokea mara ya pili kwa ajili ya wokovu wa wale wanaomngojea.",
+                "ru": "Христос явится во второй раз для спасения ожидающих Его.",
+                "en": "Christ will appear a second time to save those who are waiting for Him."
+              },
+              {
+                "sw": "Atakuja tena ili kuanzisha huduma yake ya kwanza duniani.",
+                "ru": "Он вернётся, чтобы начать Своё первое служение на земле.",
+                "en": "He will return to begin His first ministry on earth."
+              },
+              {
+                "sw": "Atakuja kwa siri ili watu wasimwone.",
+                "ru": "Он придёт тайно, чтобы люди Его не увидели.",
+                "en": "He will come secretly so that people will not see Him."
+              }
+            ],
+            "answer": 0,
+            "hint": "HEB.9.28"
+          }
         },
         {
           "n": 3,
@@ -73,6 +125,32 @@
             "sw": "“Moja ya ukweli makini kuliko wote, na wenye utukufu mwingi ndani ya Biblia ni ule wa kuja kwake mara ya pili, ili kuimaliza kazi kubwa ya ukombozi. Kwa watu wa Mungu wasafiri, ambao wameachwa kwa muda mrefu kama wageni na wapitaji katika ‘nchi na uvuli wa mauti,’ wamepewa tumaini la furaha na lenye thamani katika ahadi ya kuja Kwake, yeye aliye ‘Ufufuo na Uzima,’ ‘kuwarudisha tena nyumbani wale waliofukuzwa’. Mafundisho juu ya kuja kwake mara ya pili ndiyo msingi wa maandiko. Tokea siku ile ambayo wazazi wa kwanza walipogeuza hatua zao za huzuni kutoka nje ya Edeni, watoto wa imani wamekuwa wakisubiri wakingojea kuja kwa Aliyeahidiwa ili kuvunja nguvu za waharibifu na kuwachukua watakatifu katika Paradiso iliyopotea. Watakatifu wa zamani walitamani kurejea kwa Masihi katika utukufu, kwa kuwa ni kilele cha matumaini yao.” GC. uk. 299.",
             "ru": "«Одна из самых торжественных и славных истин Библии — это истина о Втором пришествии Христа, которое завершит великое дело искупления. Народу Божьему, странствующему и долго остававшемуся пришельцами и странниками в “земле и тени смертной”, дана радостная и драгоценная надежда в обещании Его пришествия — Того, Кто есть “воскресение и жизнь”, чтобы “возвратить изгнанных домой”. Учение о Втором пришествии — основа Писания. С того дня, когда первые родители со скорбью покинули Эдем, дети веры ожидали пришествия Обещанного, Который сокрушит силу губителя и возвратит святых в потерянный Рай. Древние святые желали возвращения Мессии во славе, ибо оно было вершиной их надежды». GC, с. 299.",
             "en": "“One of the most solemn and yet most glorious truths revealed in the Bible is that of the second coming of Christ, to complete the great work of redemption. To God’s pilgrim people, so long left to sojourn in ‘the region and shadow of death,’ a precious, joy-inspiring hope is given in the promise of His appearing, who is ‘the resurrection and the life,’ to ‘bring home again His banished.’ The doctrine of the second advent is the very keynote of the Sacred Scriptures. From the day when the first pair turned their sorrowing steps from Eden, the children of faith have waited the coming of the Promised One to break the destroyer’s power and bring them again to the lost Paradise. The ancient saints looked forward to the advent of the Messiah in glory, as the consummation of their hope.” GC, p. 299."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kuna watu wengine pia waliotabiri juu ya kuja kwake mara ya pili? Yuda 14, 15; Ayubu 19:25-27; Zaburi 50:3.",
+              "ru": "Предсказывали ли другие люди Его Второе пришествие? Иуды 14, 15; Иова 19:25–27; Псалом 49:3.",
+              "en": "Did other people also foretell His second coming? Jude 14, 15; Job 19:25–27; Psalm 50:3."
+            },
+            "options": [
+              {
+                "sw": "Henoko, Ayubu na Daudi pia walizungumza kuhusu kuja kwake.",
+                "ru": "Енох, Иов и Давид также говорили о Его пришествии.",
+                "en": "Enoch, Job and David also spoke about His coming."
+              },
+              {
+                "sw": "Ni mitume wa Agano Jipya pekee waliofundisha jambo hilo.",
+                "ru": "Только апостолы Нового Завета учили об этом.",
+                "en": "Only the New Testament apostles taught this."
+              },
+              {
+                "sw": "Hakuna mtu kabla ya Yesu aliyetabiri kuja kwake.",
+                "ru": "До Иисуса никто не пророчествовал о Его пришествии.",
+                "en": "No one before Jesus prophesied about His coming."
+              }
+            ],
+            "answer": 0,
+            "hint": "JUD.1.14-15; JOB.19.25-27; PSA.50.3"
           }
         }
       ]
@@ -98,7 +176,33 @@
           },
           "refs": [
             "PSA.50.5"
-          ]
+          ],
+          "quiz": {
+            "q": {
+              "sw": "Sababu inayomleta Kristo ni nini? Zaburi 50:5.",
+              "ru": "Какова причина пришествия Христа? Псалом 49:5.",
+              "en": "What is the reason for Christ’s coming? Psalm 50:5."
+            },
+            "options": [
+              {
+                "sw": "Atawakusanya watu wake walioweka agano naye kwa dhabihu.",
+                "ru": "Он соберёт Свой народ, заключивший с Ним завет через жертву.",
+                "en": "He will gather His people who made a covenant with Him by sacrifice."
+              },
+              {
+                "sw": "Atakusanya majeshi ya mataifa tu.",
+                "ru": "Он соберёт только армии народов.",
+                "en": "He will gather only the armies of the nations."
+              },
+              {
+                "sw": "Atakuja bila kusudi la kuwakusanya watu wake.",
+                "ru": "Он придёт без цели собрать Свой народ.",
+                "en": "He will come without the purpose of gathering His people."
+              }
+            ],
+            "answer": 0,
+            "hint": "PSA.50.5"
+          }
         },
         {
           "n": 5,
@@ -110,7 +214,33 @@
           "refs": [
             "MAT.24.31",
             "1TH.4.16-17"
-          ]
+          ],
+          "quiz": {
+            "q": {
+              "sw": "Watakatifu watakusanywaje mbele zake? Mathayo 24:31; 1 Wathesalonike 4:16-17.",
+              "ru": "Как будут собраны святые перед Ним? Матфея 24:31; 1 Фессалоникийцам 4:16–17.",
+              "en": "How will the saints be gathered before Him? Matthew 24:31; 1 Thessalonians 4:16–17."
+            },
+            "options": [
+              {
+                "sw": "Malaika watawakusanya wateule kutoka pande nne za dunia.",
+                "ru": "Ангелы соберут избранных от четырёх ветров земли.",
+                "en": "The angels will gather the elect from the four winds of the earth."
+              },
+              {
+                "sw": "Wateule watajikusanya wenyewe bila msaada.",
+                "ru": "Избранные соберутся сами, без помощи.",
+                "en": "The elect will gather themselves without help."
+              },
+              {
+                "sw": "Ni viongozi wa dunia watakaowakusanya.",
+                "ru": "Их соберут земные правители.",
+                "en": "They will be gathered by earthly rulers."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.24.31; 1TH.4.16-17"
+          }
         }
       ]
     },
