@@ -1,0 +1,437 @@
+{
+  "title": {
+    "sw": "Kuongoka na Kuzaliwa Upya",
+    "ru": "Обращение и новое рождение",
+    "en": "Conversion and the New Birth"
+  },
+  "fungu_ref": [
+    "MAT.18.3"
+  ],
+  "fungu": {
+    "sw": "“Msipoongoka… hamtaingia kamwe katika ufalme wa mbinguni.” Mathayo 18:3.",
+    "ru": "«Если не обратитесь… не войдёте в Царство Небесное». Матфея 18:3.",
+    "en": "“Unless you are converted… you will by no means enter the kingdom of heaven.” Matthew 18:3."
+  },
+  "kusudi": {
+    "sw": "Kuonyesha kuwa kuongoka ni badiliko la kiroho, na kukimbia kutoka dhambini kwenda kwenye haki, kuzaliwa upya.",
+    "ru": "Показать, что обращение — это духовное изменение, оставление греха ради праведности и новое рождение.",
+    "en": "To show that conversion is a spiritual change: turning away from sin toward righteousness and experiencing the new birth."
+  },
+  "utangulizi": {
+    "sw": "Mwenye dhambi humjia Mungu wakati anapong’amua kosa lake, huziungama na kuziacha kabisa dhambi zake. Ndipo anafikiria ahadi ya Mungu asemayo kuwa yuko tayari kusamehe.",
+    "ru": "Грешник приходит к Богу, когда осознаёт свою вину, исповедует свои грехи и полностью оставляет их. Тогда он вспоминает Божье обещание о том, что Бог готов простить.",
+    "en": "The sinner comes to God when becoming aware of his or her guilt, confessing and completely forsaking sin. Then the sinner considers God’s promise that He is ready to forgive."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Hali ya Roho ya Mwanadamu",
+        "ru": "Состояние человеческого сердца",
+        "en": "The Condition of the Human Heart"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "JER.17.9"
+          ],
+          "swali": {
+            "sw": "Mwanadamu ana roho ya namna gani? Yeremia 17:9.",
+            "ru": "Каково сердце человека? Иеремия 17:9.",
+            "en": "What is the human heart like? Jeremiah 17:9."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mwanadamu ana roho ya namna gani? Yeremia 17:9.",
+              "ru": "Каково сердце человека? Иеремия 17:9.",
+              "en": "What is the human heart like? Jeremiah 17:9."
+            },
+            "options": [
+              {
+                "sw": "Moyo wa mwanadamu ni mdanganyifu kuliko vitu vyote na una ugonjwa wa kufisha.",
+                "ru": "Сердце человека лукаво более всего и крайне испорчено.",
+                "en": "The human heart is deceitful above all things and desperately wicked."
+              },
+              {
+                "sw": "Moyo wa mwanadamu daima ni safi na wa haki.",
+                "ru": "Сердце человека всегда чисто и праведно.",
+                "en": "The human heart is always pure and righteous."
+              },
+              {
+                "sw": "Moyo wa mwanadamu hauathiriwi na dhambi.",
+                "ru": "Грех не влияет на сердце человека.",
+                "en": "The human heart is unaffected by sin."
+              }
+            ],
+            "answer": 0,
+            "hint": "JER.17.9"
+          },
+          "muhtasari": {
+            "sw": "Moyo wa mwanadamu ni mdanganyifu kuliko vitu vyote, una ugonjwa wa kufisha; mwanadamu hawezi kuutegemea moyo wake mwenyewe.",
+            "ru": "Сердце человека лукаво более всего и крайне испорчено; человек не может полагаться на собственное сердце.",
+            "en": "The human heart is deceitful above all things and desperately wicked; a person cannot rely on their own heart."
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "ISA.64.6"
+          ],
+          "swali": {
+            "sw": "Mwanadamu ni mchafu kiasi gani? Isaya 64:6.",
+            "ru": "Насколько нечист человек? Исаия 64:6.",
+            "en": "How unclean is humanity? Isaiah 64:6."
+          },
+          "muhtasari": {
+            "sw": "Hata matendo yetu ya haki yanafananishwa na nguo iliyotiwa unajisi; sisi sote tumekuwa kama kitu kilicho najisi.",
+            "ru": "Даже наши праведные дела подобны запачканной одежде; все мы стали нечистыми.",
+            "en": "Even our righteous deeds are like a polluted garment; we have all become unclean."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "ROM.3.10"
+          ],
+          "swali": {
+            "sw": "Kuna anayeweza kuhesabiwa kuwa mwenye haki? Warumi 3:10.",
+            "ru": "Есть ли кто-нибудь, кого можно признать праведным? Римлянам 3:10.",
+            "en": "Is there anyone who can be considered righteous? Romans 3:10."
+          },
+          "muhtasari": {
+            "sw": "Hakuna mwenye haki, hata mmoja; hakuna mwanadamu anayeweza kujihesabia haki mbele za Mungu kwa nguvu zake mwenyewe.",
+            "ru": "Нет праведного ни одного; никто не может признать себя праведным перед Богом собственными силами.",
+            "en": "There is none righteous, not even one; no person can make themselves righteous before God by their own power."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Matokeo ya Hali ya Dhambi",
+        "ru": "Последствия греховного состояния",
+        "en": "The Consequences of the Sinful Condition"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "JAS.1.15"
+          ],
+          "swali": {
+            "sw": "Matokeo ya mtu anayeshikilia hali hii yatakuwa nini? Yakobo 1:15.",
+            "ru": "Каковы будут последствия для человека, который продолжает пребывать в таком состоянии? Иакова 1:15.",
+            "en": "What will be the result for a person who continues in this condition? James 1:15."
+          },
+          "muhtasari": {
+            "sw": "Tamaa ikichukua mimba huzaa dhambi; nayo dhambi ikiisha kukomaa huzaa mauti.",
+            "ru": "Похоть, зачав, рождает грех, а совершённый грех рождает смерть.",
+            "en": "When desire has conceived, it gives birth to sin; and sin, when it is full-grown, brings forth death."
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "JOB.14.4",
+            "JER.2.22",
+            "JER.13.23"
+          ],
+          "swali": {
+            "sw": "Je, mtu anaweza kubadili hali yake kwa nguvu zake mwenyewe? Ayubu 14:4; Yeremia 2:22; 13:23.",
+            "ru": "Может ли человек изменить своё состояние собственными силами? Иов 14:4; Иеремия 2:22; 13:23.",
+            "en": "Can a person change their condition by their own power? Job 14:4; Jeremiah 2:22; 13:23."
+          },
+          "rasmi": {
+            "sw": "“Vita dhidi ya nafsi ndiyo vita kubwa kuliko zote ambazo zimewahi kupiganwa. Kuitoa nafsi, na kusalimisha vyote katika matakwa ya Mungu, huhitaji mapambano; lakini ni lazima roho ya mtu iwe imesalimishwa kwa Mungu ili iwe tayari kufanywa upya katika utakatifu.” SC, uk. 43.",
+            "ru": "«Борьба с самим собой — величайшая из всех когда-либо происходивших битв. Отречься от себя и подчинить всё воле Божьей требует борьбы; однако человек должен покориться Богу, чтобы быть обновлённым в святости». SC, с. 43.",
+            "en": "“The battle against self is the greatest battle ever fought. Surrendering self and submitting everything to the will of God requires a struggle; yet a person must surrender to God in order to be renewed in holiness.” SC, p. 43."
+          },
+          "muhtasari": {
+            "sw": "Mwanadamu hawezi kujisafisha mwenyewe wala kubadili asili yake ya dhambi kwa nguvu zake. Anahitaji msaada na nguvu zitokazo kwa Mungu.",
+            "ru": "Человек не может самостоятельно очистить себя или изменить свою греховную природу. Ему необходима помощь и сила от Бога.",
+            "en": "A human being cannot cleanse themselves or change their sinful nature by their own power. They need help and power from God."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Jinsi Roho Inavyofanywa Upya",
+        "ru": "Как обновляется сердце",
+        "en": "How the Heart Is Made New"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "refs": [
+            "HEB.7.25"
+          ],
+          "swali": {
+            "sw": "Ikiwa mwanadamu hawezi kujiongo[a] mwenyewe, ni nani basi anaweza kumwokoa? Waebrania 7:25.",
+            "ru": "Если человек не может спасти самого себя, кто же может его спасти? Евреям 7:25.",
+            "en": "If a human being cannot save themselves, who then can save them? Hebrews 7:25."
+          },
+          "muhtasari": {
+            "sw": "Yesu Kristo ndiye anayeweza kuwaokoa kabisa wale wanaomjia Mungu kwa njia yake, kwa kuwa yu hai sikuzote ili kuwaombea.",
+            "ru": "Иисус Христос может совершенно спасать приходящих через Него к Богу, потому что Он всегда жив, чтобы ходатайствовать за них.",
+            "en": "Jesus Christ is able to save completely those who come to God through Him, because He always lives to make intercession for them."
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "EZK.36.26",
+            "EZK.36.27"
+          ],
+          "swali": {
+            "sw": "Yesu anatuokoaje? Ezekieli 36:26, 27.",
+            "ru": "Как Иисус спасает нас? Иезекииль 36:26, 27.",
+            "en": "How does Jesus save us? Ezekiel 36:26, 27."
+          },
+          "rasmi": {
+            "sw": "“Wengi wanajiuliza, ‘Ninawezaje kujisalimisha mimi mwenyewe kwa Mungu?’ Una shauku ya kujitoa Kwake, lakini una udhaifu katika nguvu zako za kiakili, uko kwenye utumwa wa mashaka, na unatawaliwa na mienendo ya maisha yako ya dhambi. Ahadi na maazimio yako ni kama kamba za mchanga. Huwezi kuyatawala mawazo yako, misukumo yako, hisia zako. Kule kuzijua ahadi zako ulizozivunja na maagano yako uliyoshindwa kuyatekeleza kumedhoofisha kujiamini kwako katika uaminifu wako, na kumekufanya ujisikie kwamba Mungu hawezi kukukubali; lakini huna haja ya kukata tamaa. Unachopaswa kukielewa ni nguvu ya kweli ya nia. Hii ni nguvu inayotawala asili ya mwanadamu, nguvu ya maamuzi, au uchaguzi. Kila kitu kinategemea matendo sahihi ya nia. Mungu amewapa watu nguvu ya kuchagua; na wanapaswa kuitumia. Huwezi kuubadilisha moyo wako, huwezi kumpa Mungu hisia za moyo; lakini unaweza kuchagua kumtumikia Mungu. Unaweza kumpa nia yako; ndipo atakapofanya kazi ndani yako kutaka na kutenda sawasawa na mapenzi yake mema. Kwa jinsi hii, asili yako yote itakuwa chini ya utawala wa Roho wa Kristo; hisia zako zitajikita Kwake, mawazo yako yatapatana na Yake.” SC, uk. 47.",
+            "ru": "«Многие спрашивают: “Как мне отдать себя Богу?” Вы желаете посвятить себя Ему, но слабы в своих нравственных силах, находитесь в рабстве сомнений и подчинены привычкам греховной жизни. Ваши обещания и решения подобны песочным верёвкам. Вы не можете управлять своими мыслями, побуждениями и чувствами. Осознание нарушенных обещаний и невыполненных обязательств ослабило вашу уверенность в собственной искренности и заставило думать, что Бог не может принять вас; но вам не нужно отчаиваться. Вам следует понять истинную силу воли. Это сила, управляющая природой человека, сила решения, или выбора. Всё зависит от правильного действия воли. Бог дал людям способность выбирать, и они должны ею пользоваться. Вы не можете изменить своё сердце и не можете сами вызвать в себе чувства, но можете выбрать служение Богу. Вы можете отдать Ему свою волю; тогда Он будет действовать в вас, чтобы вы желали и поступали по Его благой воле. Так всё ваше естество окажется под властью Духа Христа; ваши чувства сосредоточатся на Нём, а мысли будут согласованы с Его мыслями». SC, с. 47.",
+            "en": "“Many are asking, ‘How am I to make the surrender of myself to God?’ You desire to give yourself to Him, but you are weak in moral power, in slavery to doubt, and controlled by the habits of your life of sin. Your promises and resolutions are like ropes of sand. You cannot control your thoughts, your impulses, your affections. The knowledge of your broken promises and forfeited pledges weakens your confidence in your own sincerity and makes you feel that God cannot accept you; but you need not despair. What you need to understand is the true force of the will. This is the governing power in the nature of man, the power of decision, or of choice. Everything depends on the right action of the will. God has given men the power of choice; it is theirs to exercise. You cannot change your heart, you cannot of yourself give to God its affections; but you can choose to serve Him. You can give Him your will; He will then work in you to will and to do according to His good pleasure. Thus your whole nature will be brought under the control of the Spirit of Christ; your affections will be centered upon Him, your thoughts will be in harmony with His.” SC, p. 47."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Yesu anatuokoaje? Ezekieli 36:26, 27.",
+              "ru": "Как Иисус спасает нас? Иезекииль 36:26, 27.",
+              "en": "How does Jesus save us? Ezekiel 36:26, 27."
+            },
+            "options": [
+              {
+                "sw": "Kwa kutupa moyo mpya, roho mpya na kuweka Roho yake ndani yetu.",
+                "ru": "Даруя новое сердце и новый дух и вкладывая в нас Своего Духа.",
+                "en": "By giving us a new heart and a new spirit and putting His Spirit within us."
+              },
+              {
+                "sw": "Kwa kutufundisha tu kuboresha tabia zetu kwa juhudi binafsi.",
+                "ru": "Лишь обучая нас улучшать характер собственными усилиями.",
+                "en": "Only by teaching us to improve our character through personal effort."
+              },
+              {
+                "sw": "Kwa kuondoa wajibu wetu wa kuchagua na kutenda.",
+                "ru": "Лишая нас ответственности выбирать и поступать.",
+                "en": "By removing our responsibility to choose and act."
+              }
+            ],
+            "answer": 0,
+            "hint": "EZK.36.26-27"
+          },
+          "muhtasari": {
+            "sw": "Mungu hutupa moyo mpya na kuweka roho mpya ndani yetu. Huondoa moyo wa jiwe na kutupa moyo wa nyama; huweka Roho yake ndani yetu na kutusaidia kutembea katika njia zake.",
+            "ru": "Бог даёт нам новое сердце и новый дух. Он удаляет каменное сердце и даёт сердце живое; вкладывает в нас Свой Дух и помогает поступать по Его заповедям.",
+            "en": "God gives us a new heart and puts a new spirit within us. He removes the heart of stone and gives us a heart of flesh; He puts His Spirit within us and enables us to walk in His ways."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Maisha Mapya",
+        "ru": "Новая жизнь",
+        "en": "The New Life"
+      },
+      "questions": [
+        {
+          "n": 8,
+          "refs": [
+            "JHN.3.3",
+            "JHN.3.5",
+            "MAT.18.3"
+          ],
+          "swali": {
+            "sw": "Yesu alielelezaje juu ya maisha mapya? Yohana 3:3, 5; Mathayo 18:3.",
+            "ru": "Как Иисус объяснял, что такое новая жизнь? Иоанна 3:3, 5; Матфея 18:3.",
+            "en": "How did Jesus explain the new life? John 3:3, 5; Matthew 18:3."
+          },
+          "rasmi": {
+            "sw": "“Ni lazima upokee maisha mapya kutoka juu kwanza ndipo utakapopenda mambo ya mbinguni.” DA, uk. 171.",
+            "ru": "«Сначала необходимо получить новую жизнь свыше, и только тогда вы полюбите небесное». DA, с. 171.",
+            "en": "“You must receive a new life from above before you can love heavenly things.” DA, p. 171."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Yesu alielelezaje juu ya maisha mapya? Yohana 3:3, 5; Mathayo 18:3.",
+              "ru": "Как Иисус объяснял, что такое новая жизнь? Иоанна 3:3, 5; Матфея 18:3.",
+              "en": "How did Jesus explain the new life? John 3:3, 5; Matthew 18:3."
+            },
+            "options": [
+              {
+                "sw": "Ni lazima mtu apokee maisha mapya kutoka juu kabla ya kupenda mambo ya mbinguni.",
+                "ru": "Человек должен сначала получить новую жизнь свыше, прежде чем полюбит небесное.",
+                "en": "A person must first receive new life from above before loving heavenly things."
+              },
+              {
+                "sw": "Maisha mapya huja kwa kubadili mazingira pekee.",
+                "ru": "Новая жизнь приходит только через изменение внешних обстоятельств.",
+                "en": "New life comes only by changing one’s surroundings."
+              },
+              {
+                "sw": "Mtu huzaliwa upya kwa kufuata desturi za kidini tu.",
+                "ru": "Человек рождается свыше, просто соблюдая религиозные обычаи.",
+                "en": "A person is born again simply by following religious customs."
+              }
+            ],
+            "answer": 0,
+            "hint": "JHN.3.3-5"
+          },
+          "muhtasari": {
+            "sw": "Yesu alifundisha kwamba mtu lazima azaliwe mara ya pili, kwa maji na kwa Roho, ili aingie katika ufalme wa Mungu. Lazima ageuke na kuwa kama mtoto mdogo.",
+            "ru": "Иисус учил, что человек должен родиться свыше, от воды и Духа, чтобы войти в Царство Божье. Он должен обратиться и стать как дитя.",
+            "en": "Jesus taught that a person must be born again, of water and the Spirit, to enter the kingdom of God. They must be converted and become like a little child."
+          }
+        },
+        {
+          "n": 9,
+          "refs": [
+            "1PE.1.23"
+          ],
+          "swali": {
+            "sw": "Mabadiliko haya yanatokeaje? 1 Petro 1:23.",
+            "ru": "Как происходит это изменение? 1 Петра 1:23.",
+            "en": "How does this change take place? 1 Peter 1:23."
+          },
+          "rasmi": {
+            "sw": "“Hakuna usalama kwa mtu ambaye ana dini ya kufuata masharti tu (a legal religion), mfano wa utawa. Maisha ya Mkristo si uboreshaji au ukarabati wa maisha ya zamani, bali ni badiliko la asili. Kuna kifo cha kufia nafsi na dhambi, pamoja na maisha mapya kabisa. Badiliko hili laweza kuletwa tu na utendaji thabiti wa Roho Mtakatifu.” DA, uk. 172.",
+            "ru": "«Нет безопасности для человека, чья религия сводится лишь к соблюдению правил, то есть к формальному благочестию. Христианская жизнь — не улучшение или ремонт прежней жизни, а изменение самой природы. Это смерть для себя и греха и совершенно новая жизнь. Такое изменение может быть произведено только действенным служением Святого Духа». DA, с. 172.",
+            "en": "“There is no safety for one who has merely a legal religion, a form of godliness. The Christian life is not a modification or improvement of the old, but a transformation of the nature. There is a death to self and sin, and a new life altogether. This change can be brought about only by the effectual working of the Holy Spirit.” DA, p. 172."
+          },
+          "muhtasari": {
+            "sw": "Mabadiliko hutokea kwa kuzaliwa upya kwa njia ya Neno la Mungu lililo hai na lidumulo milele, kupitia utendaji wa Roho Mtakatifu.",
+            "ru": "Изменение происходит через новое рождение от живого и пребывающего вовек Слова Божьего, благодаря действию Святого Духа.",
+            "en": "This change takes place through being born again by the living and enduring Word of God, through the work of the Holy Spirit."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Kuongoka Ni Nini?",
+        "ru": "Что такое обращение?",
+        "en": "What Is Conversion?"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "refs": [
+            "2CO.5.17"
+          ],
+          "swali": {
+            "sw": "Jambo gani linatokea wakati mtu ameongoka kabisa? 2 Wakor. 5:17.",
+            "ru": "Что происходит, когда человек полностью обратился? 2 Коринфянам 5:17.",
+            "en": "What happens when a person is fully converted? 2 Corinthians 5:17."
+          },
+          "rasmi": {
+            "sw": "“Kuhuzunika kwenyewe hakuletei maana ya neno ‘kuongoka’ au mabadiliko ya nia. Mabadiliko ya kidini huonekana kwenye yale unayoyafanya na katika tabia za mtu.” L. E. Elliot, DD.",
+            "ru": "«Само по себе сожаление не передаёт значения слова “обращение” или изменения мышления. Религиозное изменение проявляется в том, что человек делает, и в его характере». L. E. Elliot, DD.",
+            "en": "“Sorrow itself does not convey the meaning of the word ‘conversion’ or a change of mind. Religious change is seen in what a person does and in the traits of character.” L. E. Elliot, DD."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Jambo gani linatokea wakati mtu ameongoka kabisa? 2 Wakor. 5:17.",
+              "ru": "Что происходит, когда человек полностью обратился? 2 Коринфянам 5:17.",
+              "en": "What happens when a person is fully converted? 2 Corinthians 5:17."
+            },
+            "options": [
+              {
+                "sw": "Mtu huwa kiumbe kipya; mambo ya kale hupita na yote huwa mapya.",
+                "ru": "Человек становится новым творением; прежнее проходит, теперь всё новое.",
+                "en": "A person becomes a new creation; old things pass away and all things become new."
+              },
+              {
+                "sw": "Mtu hubaki vilevile, lakini huhuzunika kwa muda.",
+                "ru": "Человек остаётся прежним, но некоторое время испытывает сожаление.",
+                "en": "A person remains unchanged but feels regret for a while."
+              },
+              {
+                "sw": "Mabadiliko huonekana kwa maneno tu, si katika maisha.",
+                "ru": "Изменение проявляется только в словах, но не в жизни.",
+                "en": "Change appears only in words, not in life."
+              }
+            ],
+            "answer": 0,
+            "hint": "2CO.5.17"
+          },
+          "muhtasari": {
+            "sw": "Mtu akiwa ndani ya Kristo huwa kiumbe kipya; mambo ya kale hupita na yote huwa mapya. Kuongoka huonekana katika mabadiliko ya nia, matendo na tabia.",
+            "ru": "Кто во Христе, тот новая тварь: древнее прошло, теперь всё новое. Обращение проявляется в изменении мышления, поступков и характера.",
+            "en": "If anyone is in Christ, they are a new creation; old things have passed away and all things have become new. Conversion is seen in changed thinking, actions, and character."
+          }
+        },
+        {
+          "n": 11,
+          "refs": [
+            "1JN.3.14"
+          ],
+          "swali": {
+            "sw": "Ni jambo gani linaloshuhudia kule kuongoka? 1 Yohana 3:14.",
+            "ru": "Что свидетельствует об обращении? 1 Иоанна 3:14.",
+            "en": "What testifies to conversion? 1 John 3:14."
+          },
+          "muhtasari": {
+            "sw": "Upendo kwa ndugu ni ushahidi wa kuvuka kutoka mautini kuingia uzimani. Mtu aliyeongoka huonyesha upendo wa kweli kwa wengine.",
+            "ru": "Любовь к братьям свидетельствует о переходе от смерти в жизнь. Обратившийся человек проявляет настоящую любовь к другим.",
+            "en": "Love for the brethren is evidence of having passed from death to life. A converted person shows genuine love toward others."
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "1PE.2.1",
+            "1PE.2.2"
+          ],
+          "swali": {
+            "sw": "Mambo ya namna gani yangalionekana katika maisha ya mtu ambaye ameongoka? 1 Petro 2:1, 2.",
+            "ru": "Какие качества должны проявляться в жизни обращённого человека? 1 Петра 2:1, 2.",
+            "en": "What things should be seen in the life of a converted person? 1 Peter 2:1, 2."
+          },
+          "muhtasari": {
+            "sw": "Mtu aliyeongoka huweka mbali uovu wote, hila, unafiki, husuda na masingizio; hutamani maziwa ya Neno la Mungu ili akue katika wokovu.",
+            "ru": "Обратившийся человек отвергает всякую злобу, коварство, лицемерие, зависть и злословие; он жаждет чистого словесного молока, чтобы возрастать во спасение.",
+            "en": "A converted person puts away all malice, deceit, hypocrisy, envy, and evil speaking; they desire the pure milk of the Word so that they may grow in salvation."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
