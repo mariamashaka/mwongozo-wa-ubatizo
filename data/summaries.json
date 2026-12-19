@@ -585,6 +585,67 @@
       ]
     }
   },
+  "2": {
+    "1": {
+      "title": {
+        "sw": "Imani na Neema",
+        "ru": "Вера и благодать",
+        "en": "Faith and Grace"
+      },
+      "points": [
+        {
+          "sw": "Neema ni huruma, upendo na fadhili za Mungu kwa wenye dhambi wasiostahili kuokolewa.",
+          "ru": "Благодать — это милость, любовь и благоволение Бога к грешникам, недостойным спасения.",
+          "en": "Grace is God’s mercy, love, and favor toward sinners who do not deserve salvation."
+        },
+        {
+          "sw": "Imani ni kumtumaini Mungu, tukiamini kwamba anatupenda na anajua yaliyo na faida kwetu.",
+          "ru": "Вера — это доверие Богу и уверенность, что Он любит нас и знает, что для нас полезно.",
+          "en": "Faith is trusting God, believing that He loves us and knows what is beneficial for us."
+        },
+        {
+          "sw": "Imani iletayo wokovu si kukubali ukweli juu juu tu; inatia mizizi moyoni na kumpokea Kristo kama Mwokozi binafsi.",
+          "ru": "Спасительная вера — не поверхностное признание истины; она укореняется в сердце и принимает Христа как личного Спасителя.",
+          "en": "Saving faith is not merely superficial agreement with truth; it is rooted in the heart and receives Christ as personal Savior."
+        },
+        {
+          "sw": "Imani ya kweli humtegemea Yesu kama tumaini pekee la wokovu, si kuamini tu kwamba atawaokoa wengine.",
+          "ru": "Истинная вера полагается на Иисуса как на единственную надежду спасения, а не просто верит, что Он спасёт других.",
+          "en": "Genuine faith relies on Jesus as the only hope of salvation, not merely believing that He will save others."
+        },
+        {
+          "sw": "Wokovu hutolewa na Mungu kwa neema; mwanadamu haustahili kwa juhudi zake mwenyewe.",
+          "ru": "Спасение даётся Богом по благодати; человек не заслуживает его собственными усилиями.",
+          "en": "Salvation is given by God through grace; a person does not earn it through personal effort."
+        },
+        {
+          "sw": "Mwanadamu hupokea zawadi ya neema kwa imani, kwa kumwamini Yesu Kristo; anaweza kuipokea au kuikataa.",
+          "ru": "Человек принимает дар благодати верой в Иисуса Христа; он может принять или отвергнуть спасение.",
+          "en": "A person receives the gift of grace through faith in Jesus Christ and may accept or reject salvation."
+        },
+        {
+          "sw": "Neema ndiyo inayotoa wokovu, na imani ndiyo inayoupokea.",
+          "ru": "Благодать даёт спасение, а вера принимает его.",
+          "en": "Grace provides salvation, and faith receives it."
+        },
+        {
+          "sw": "Imani huja kwa kusikia Neno la Kristo; mtu huamini moyoni na kukiri kwa kinywa kwamba Yesu ni Bwana.",
+          "ru": "Вера приходит от слышания Слова Христова; человек верует сердцем и исповедует устами, что Иисус — Господь.",
+          "en": "Faith comes by hearing the word of Christ; a person believes in the heart and confesses with the mouth that Jesus is Lord."
+        },
+        {
+          "sw": "Matendo mema ni matunda ya imani iletayo wokovu, si bei ya kununua wokovu.",
+          "ru": "Добрые дела — плод спасительной веры, а не цена, которой покупают спасение.",
+          "en": "Good works are the fruit of saving faith, not a price paid to purchase salvation."
+        },
+        {
+          "sw": "Injili ni uweza wa Mungu uletao wokovu kwa kila aaminiye.",
+          "ru": "Евангелие — сила Божья ко спасению каждого верующего.",
+          "en": "The Gospel is the power of God for salvation to everyone who believes."
+        }
+      ]
+    }
+  },
   "4": {
     "6": {
       "title": {
