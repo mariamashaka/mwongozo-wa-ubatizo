@@ -135,6 +135,32 @@
             "sw": "Tunamhitaji Kristo akae ndani ya moyo kwa njia ya imani na haki yake. Uwepo wake hutulinda dhidi ya uovu na kutuwezesha kushinda.",
             "ru": "Нам необходимо, чтобы Христос пребывал в сердце через веру и Свою праведность. Его присутствие защищает нас от зла и даёт возможность побеждать.",
             "en": "We need Christ to dwell in our hearts through faith and His righteousness. His presence guards us against evil and enables us to overcome."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Tunahitaji nini, ili tushinde ulimwengu? 1 Yohana 5:4, sehemu ya mwisho.",
+              "ru": "Что нам необходимо, чтобы победить мир? 1 Иоанна 5:4, последняя часть.",
+              "en": "What do we need in order to overcome the world? 1 John 5:4, last part."
+            },
+            "options": [
+              {
+                "sw": "Uwepo wa Kristo moyoni kwa njia ya imani na haki yake",
+                "ru": "Присутствие Христа в сердце через веру и Его праведность",
+                "en": "Christ’s presence in the heart through faith and His righteousness"
+              },
+              {
+                "sw": "Kutegemea nguvu za mwanadamu pekee",
+                "ru": "Полагаться только на человеческие силы",
+                "en": "Relying only on human strength"
+              },
+              {
+                "sw": "Kujitenga na Kristo",
+                "ru": "Отделиться от Христа",
+                "en": "Separating oneself from Christ"
+              }
+            ],
+            "answer": 0,
+            "hint": "1JN.5.4"
           }
         }
       ]
