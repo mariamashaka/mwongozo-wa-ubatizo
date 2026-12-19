@@ -72,7 +72,11 @@
       "ru": "Вера и благодать",
       "en": "Faith and Grace"
     },
-    "Kutubu, Kuungama na Msamaha",
+    {
+      "sw": "Kutubu, Kuungama na Msamaha",
+      "ru": "Покаяние, исповедание и прощение",
+      "en": "Repentance, Confession and Forgiveness"
+    },
     "Kuongoka na Kuzaliwa Upya",
     "Maisha katika Kristo",
     "Kuzungumza na Mungu",
