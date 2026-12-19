@@ -308,6 +308,55 @@
           "en": "The doctrine of creation teaches us to respect all people, care for the environment, value marriage, and be faithful stewards of resources."
         }
       ]
+    },
+    "8": {
+      "title": {
+        "sw": "Silika na Anguko la Mwanadamu",
+        "ru": "Природа человека и грехопадение",
+        "en": "The Nature and Fall of Humanity"
+      },
+      "points": [
+        {
+          "sw": "Mwanadamu aliumbwa kwa namna ya pekee: kwa mfano wa Mungu, kwa mavumbi ya ardhi, na kwa pumzi ya uhai kutoka kwa Mungu.",
+          "ru": "Человек был сотворён особым образом: по образу Божьему, из праха земного, с дыханием жизни от Бога.",
+          "en": "Humanity was created in a special way: in God’s image, from the dust of the ground, with the breath of life from God."
+        },
+        {
+          "sw": "Mwanadamu alipokea uhai kutoka kwa Mungu na akawa nafsi hai; nafsi humaanisha mtu kamili, si kiumbe kisichokufa kilicho tofauti na mwili.",
+          "ru": "Человек получил жизнь от Бога и стал живым существом; душа означает человека целиком, а не отдельное бессмертное существо.",
+          "en": "Humanity received life from God and became a living being; the soul means the whole person, not a separate immortal entity."
+        },
+        {
+          "sw": "Mungu alimweka mwanadamu katika bustani ya Edeni, ambamo kulikuwa na miti ya kupendeza na yenye kufaa kwa chakula, pamoja na mti wa uzima na mti wa ujuzi wa mema na mabaya.",
+          "ru": "Бог поселил человека в Едемском саду, где росли красивые и пригодные в пищу деревья, а также дерево жизни и дерево познания добра и зла.",
+          "en": "God placed humanity in the Garden of Eden, where there were beautiful trees good for food, including the tree of life and the tree of the knowledge of good and evil."
+        },
+        {
+          "sw": "Mwanadamu alipewa amri ya kutokula matunda ya mti wa ujuzi wa mema na mabaya; utii kwa Mungu ulikuwa muhimu kwa maisha yake.",
+          "ru": "Человеку было запрещено есть плод дерева познания добра и зла; послушание Богу было условием его жизни.",
+          "en": "Humanity was commanded not to eat from the tree of the knowledge of good and evil; obedience to God was essential to life."
+        },
+        {
+          "sw": "Nyoka alitilia shaka neno la Mungu na kupinga onyo lake, akiahidi kuwa mwanadamu angekuwa kama Mungu. Mwanamume na mwanamke walikula tunda walilokatazwa.",
+          "ru": "Змей поставил под сомнение Божье слово и отверг Его предупреждение, пообещав, что люди станут как Бог. Мужчина и женщина съели запрещённый плод.",
+          "en": "The serpent questioned God’s word and contradicted His warning, promising that the humans would become like God. The man and woman ate the forbidden fruit."
+        },
+        {
+          "sw": "Dhambi iliingia ulimwenguni kupitia mtu mmoja, na kifo kikaenea kwa wanadamu wote kwa sababu wote wamefanya dhambi.",
+          "ru": "Через одного человека грех вошёл в мир, и смерть распространилась на всех людей, потому что все согрешили.",
+          "en": "Sin entered the world through one person, and death spread to all humanity because all have sinned."
+        },
+        {
+          "sw": "Uumbaji wote unaugua na kuteseka kwa sababu ya matokeo ya dhambi; dunia haiko tena katika hali yake ya awali ya ukamilifu.",
+          "ru": "Всё творение стенает и страдает от последствий греха; мир уже не пребывает в первоначальном совершенном состоянии.",
+          "en": "All creation groans and suffers because of sin’s effects; the world is no longer in its original perfect condition."
+        },
+        {
+          "sw": "Mungu hafurahii kifo cha mwenye dhambi. Anataka watu wageuke na kuishi, na anawaita wamgeukie ili wapate wokovu.",
+          "ru": "Бог не радуется смерти грешника. Он желает, чтобы люди обратились и жили, и призывает их прийти к Нему за спасением.",
+          "en": "God takes no pleasure in the death of the sinner. He wants people to turn and live, and calls them to turn to Him for salvation."
+        }
+      ]
     }
   },
   "4": {
