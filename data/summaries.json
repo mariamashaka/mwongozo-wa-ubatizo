@@ -752,6 +752,60 @@
           "en": "A converted person puts away evil and longs for God’s Word in order to grow spiritually."
         }
       ]
+    },
+    "4": {
+      "title": {
+        "sw": "Maisha katika Kristo",
+        "ru": "Жизнь во Христе",
+        "en": "Life in Christ"
+      },
+      "points": [
+        {
+          "sw": "Kwa kuanguka katika dhambi, wanadamu waliingia chini ya hukumu ya mauti; kwa njia ya Adamu dhambi na mauti viliingia ulimwenguni (Warumi 5:12).",
+          "ru": "Вследствие грехопадения человечество оказалось под приговором смерти; через Адама грех и смерть вошли в мир (Римлянам 5:12).",
+          "en": "Through the fall into sin, humanity came under the sentence of death; through Adam, sin and death entered the world (Romans 5:12)."
+        },
+        {
+          "sw": "Watu wote wamefanya dhambi na kupungukiwa na utukufu wa Mungu; hakuna anayeweza kujifanya mwenye haki kwa nguvu zake mwenyewe (Warumi 3:23).",
+          "ru": "Все согрешили и лишены славы Божьей; никто не может сделать себя праведным собственными силами (Римлянам 3:23).",
+          "en": "All have sinned and fall short of God’s glory; no one can make themselves righteous by their own strength (Romans 3:23)."
+        },
+        {
+          "sw": "Yesu Kristo, akiwa sawa na Mungu, alijinyenyekeza, akachukua namna ya mtumishi na kuwa mwanadamu (Wafilipi 2:5–7).",
+          "ru": "Иисус Христос, будучи равным Богу, смирил Себя, принял образ раба и стал человеком (Филиппийцам 2:5–7).",
+          "en": "Jesus Christ, being equal with God, humbled Himself, took the form of a servant, and became human (Philippians 2:5–7)."
+        },
+        {
+          "sw": "Kifo cha Kristo kilikuwa njia ya upatanisho wetu na Mungu; alijinyenyekeza hata kufa msalibani (Warumi 5:10; Wafilipi 2:8).",
+          "ru": "Смерть Христа стала путём нашего примирения с Богом; Он смирил Себя даже до смерти крестной (Римлянам 5:10; Филиппийцам 2:8).",
+          "en": "Christ’s death was the means of our reconciliation with God; He humbled Himself even to death on the cross (Romans 5:10; Philippians 2:8)."
+        },
+        {
+          "sw": "Kristo alishiriki katika mwili na damu ya kibinadamu ili kwa mauti amshinde mwenye nguvu za mauti na kuwaokoa wanadamu (Waebrania 2:9, 14–16).",
+          "ru": "Христос разделил человеческую плоть и кровь, чтобы Своей смертью победить имеющего власть смерти и спасти людей (Евреям 2:9, 14–16).",
+          "en": "Christ shared in human flesh and blood so that through death He might defeat the one who holds the power of death and save humanity (Hebrews 2:9, 14–16)."
+        },
+        {
+          "sw": "Mungu alimtoa Mwanawe ili wanadamu wawe na uzima tele; uzima wa kweli unapatikana katika Kristo (Yohana 10:10).",
+          "ru": "Бог дал Своего Сына, чтобы люди имели жизнь с избытком; истинная жизнь находится во Христе (Иоанна 10:10).",
+          "en": "God gave His Son so that humanity may have life abundantly; true life is found in Christ (John 10:10)."
+        },
+        {
+          "sw": "Anayemwamini Mwana ana uzima wa milele na amevuka kutoka mautini kuingia uzimani (Yohana 3:36; 5:24).",
+          "ru": "Верующий в Сына имеет жизнь вечную и перешёл от смерти в жизнь (Иоанна 3:36; 5:24).",
+          "en": "Whoever believes in the Son has eternal life and has passed from death into life (John 3:36; 5:24)."
+        },
+        {
+          "sw": "Yesu Kristo ndiye ufufuo na uzima; ana mamlaka juu ya kifo (Yohana 11:25).",
+          "ru": "Иисус Христос — воскресение и жизнь; Он имеет власть над смертью (Иоанна 11:25).",
+          "en": "Jesus Christ is the resurrection and the life; He has authority over death (John 11:25)."
+        },
+        {
+          "sw": "Uzima wa milele utatolewa katika ufufuo na kubadilishwa wakati wa parapanda ya mwisho, Kristo atakapokuja (1 Wakorintho 15:51–52).",
+          "ru": "Вечная жизнь будет дарована при воскресении и преображении во время последней трубы, когда придёт Христос (1 Коринфянам 15:51–52).",
+          "en": "Eternal life will be given at the resurrection and transformation at the last trumpet, when Christ comes (1 Corinthians 15:51–52)."
+        }
+      ]
     }
   },
   "4": {
