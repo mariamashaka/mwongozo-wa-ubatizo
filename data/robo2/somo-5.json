@@ -1,0 +1,427 @@
+{
+  "title": {
+    "sw": "Kuzungumza na Mungu",
+    "ru": "Общение с Богом",
+    "en": "Talking with God"
+  },
+  "fungu_ref": [
+    "JHN.14.13"
+  ],
+  "fungu": {
+    "sw": "“Nanyi mkiomba lo lote kwa jina langu, hilo nitalifanya, ili Baba atukuzwe ndani ya Mwana.” Yohana 14:13.",
+    "ru": "«И если чего попросите у Отца во имя Моё, то сделаю, да прославится Отец в Сыне». Иоанна 14:13.",
+    "en": "“And whatever you ask in My name, that I will do, that the Father may be glorified in the Son.” John 14:13."
+  },
+  "kusudi": {
+    "sw": "Mungu anapenda kusema nasi. Tungependa kusema naye. Kwa njia ya sala na maombi.",
+    "ru": "Бог желает говорить с нами. И мы хотим говорить с Ним — посредством молитвы и прошения.",
+    "en": "God desires to speak with us, and we desire to speak with Him through prayer and supplication."
+  },
+  "utangulizi": {
+    "sw": "Kama tukijifunza Neno la Mungu kwa uaminifu, tutajifunza mapenzi yake kwetu. Roho Mtakatifu ameahidiwa kuwa kiongozi wetu kutuongoza katika kweli. Lakini hatusikilizi tu kwa Mungu, isipokuwa pia tunazungumza naye.",
+    "ru": "Если мы будем добросовестно изучать Слово Божье, то узнаем Его волю для нас. Святой Дух обещан нам как Наставник, Который будет вести нас к истине. Но мы не только слушаем Бога — мы также разговариваем с Ним.",
+    "en": "If we faithfully study the Word of God, we will learn His will for us. The Holy Spirit has been promised as our Guide to lead us into truth. But we do not only listen to God; we also speak with Him."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Umuhimu wa Sala",
+        "ru": "Важность молитвы",
+        "en": "The Importance of Prayer"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "LUK.18.1",
+            "EPH.6.18",
+            "1TH.5.17"
+          ],
+          "swali": {
+            "sw": "Je, maisha yetu kila siku yanapaswa kuongozwa na maombi? Luka 18:1; Waefeso 6:18; 1 Wathesalonike 5:17.",
+            "ru": "Должна ли наша повседневная жизнь быть руководима молитвой? Луки 18:1; Ефесянам 6:18; 1 Фессалоникийцам 5:17.",
+            "en": "Should our daily lives be guided by prayer? Luke 18:1; Ephesians 6:18; 1 Thessalonians 5:17."
+          },
+          "rasmi": {
+            "sw": "“Omba lililotolewa kwa wazazi wetu wa kwanza... Kwa maana siku utakapo...” [Maelezo ya ukurasa huu yanaendelea kwa nukuu kadhaa.] “Maombi si kwa ajili ya kubadilisha mawazo ya Mungu kwa namna yo yote, isipokuwa yanatuleta kupatana na mapenzi ya Mungu.” COL, uk. 143. “Kama tunamweka Bwana mbele yetu, na kuruhusu mioyo yetu itoe shukrani na kumsifu yeye, tunaweza kuendelea kuwa watu wema katika maisha yetu kama Wakristo. Maombi yetu yatachukua mfano wa mazungumzo na Mungu kama tunavyozungumza na rafiki yetu.” COL, uk. 129.",
+            "ru": "«Молитва не предназначена для того, чтобы каким-либо образом изменить мысли Бога; она приводит нас в согласие с Божьей волей». COL, с. 143. «Если мы поставим Господа перед собой и позволим нашим сердцам выражать благодарность и хвалу Ему, то сможем продолжать жить как добрые христиане. Наша молитва станет подобна беседе с Богом, как мы беседуем с другом». COL, с. 129.",
+            "en": "“Prayer is not for the purpose of changing the mind of God in any way; it brings us into harmony with the will of God.” COL, p. 143. “As we set the Lord before us and allow our hearts to express gratitude and praise to Him, we may continue to live as good Christians. Our prayers will become like conversation with God, as we talk with our friend.” COL, p. 129."
+          },
+          "muhtasari": {
+            "sw": "Maombi yanapaswa kuwa sehemu ya maisha ya kila siku na ya kudumu; yanatuunganisha na Mungu na kutuleta kupatana na mapenzi yake.",
+            "ru": "Молитва должна быть постоянной частью повседневной жизни; она соединяет нас с Богом и приводит в согласие с Его волей.",
+            "en": "Prayer should be a continual part of daily life; it connects us with God and brings us into harmony with His will."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, maisha yetu kila siku yanapaswa kuongozwa na maombi? Luka 18:1; Waefeso 6:18; 1 Wathesalonike 5:17.",
+              "ru": "Должна ли наша повседневная жизнь быть руководима молитвой? Луки 18:1; Ефесянам 6:18; 1 Фессалоникийцам 5:17.",
+              "en": "Should our daily lives be guided by prayer? Luke 18:1; Ephesians 6:18; 1 Thessalonians 5:17."
+            },
+            "options": [
+              {
+                "sw": "Ndiyo, tunapaswa kuomba bila kukoma na kudumu katika maombi.",
+                "ru": "Да, нужно непрестанно молиться и быть постоянными в молитве.",
+                "en": "Yes. We should pray without ceasing and remain constant in prayer."
+              },
+              {
+                "sw": "Hapana, maombi yanahitajika tu wakati wa shida.",
+                "ru": "Нет, молитва нужна только во время трудностей.",
+                "en": "No. Prayer is needed only in times of trouble."
+              },
+              {
+                "sw": "Maombi yanapaswa kufanywa mara moja tu kwa wiki.",
+                "ru": "Молиться следует только один раз в неделю.",
+                "en": "Prayer should be offered only once a week."
+              }
+            ],
+            "answer": 0,
+            "hint": "LUK.18.1; EPH.6.18; 1TH.5.17"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "PSA.55.17",
+            "PSA.63.6",
+            "DAN.6.10",
+            "ACT.10.2"
+          ],
+          "swali": {
+            "sw": "Ni mara ngapi watu wengine huomba? Zaburi 55:17; 63:6; Danieli 6:10; Matendo 10:2.",
+            "ru": "Как часто молились некоторые люди? Псалом 54:18; 62:7; Даниила 6:10; Деяния 10:2.",
+            "en": "How often did some people pray? Psalm 55:17; 63:6; Daniel 6:10; Acts 10:2."
+          },
+          "rasmi": {
+            "sw": "“Maombi ni ufunguo katika mkono wa mwamini, wa kufungua ghala ya mbinguni ambayo pana hazina ya mbinguni.” SC, uk. 49.",
+            "ru": "«Молитва — это ключ в руке верующего, открывающий небесную сокровищницу, в которой находятся небесные сокровища». SC, с. 49.",
+            "en": "“Prayer is the key in the hand of faith to unlock heaven’s storehouse, where are treasured the boundless resources of Omnipotence.” SC, p. 49."
+          },
+          "muhtasari": {
+            "sw": "Mifano ya Biblia inaonyesha maombi ya asubuhi, jioni na nyakati nyingine; Danieli aliomba mara tatu kwa siku, na Kornelio alikuwa mtu wa sala.",
+            "ru": "Библейские примеры показывают молитву утром, вечером и в другое время; Даниил молился трижды в день, а Корнилий был человеком молитвы.",
+            "en": "Biblical examples show prayer in the morning, evening, and at other times; Daniel prayed three times a day, and Cornelius was a man of prayer."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "refs": [
+            "MAT.7.7",
+            "MAT.7.8",
+            "MAT.7.9",
+            "MAT.7.10",
+            "MAT.7.11",
+            "HEB.11.6",
+            "PSA.65.2"
+          ],
+          "swali": {
+            "sw": "Je, Mungu anafurahia maombi yetu? Mathayo 7:7–11; Waebrania 11:6; Zaburi 65:2.",
+            "ru": "Радуется ли Бог нашим молитвам? Матфея 7:7–11; Евреям 11:6; Псалом 64:3.",
+            "en": "Does God delight in our prayers? Matthew 7:7–11; Hebrews 11:6; Psalm 65:2."
+          },
+          "rasmi": {
+            "sw": "Sala ni njia ya kufungua mioyo kwa Mungu. Tukisukumwa na mahitaji ya dhati ya moyoni tusisite kumwambia Mungu; maana anatamani kumbariki mhitaji.",
+            "ru": "Молитва — это путь, посредством которого мы открываем Богу своё сердце. Когда нас побуждают искренние сердечные нужды, не будем медлить рассказать о них Богу, ибо Он желает благословить нуждающегося.",
+            "en": "Prayer is a way of opening our hearts to God. When we are moved by sincere needs of the heart, we should not hesitate to tell God, for He desires to bless those in need."
+          },
+          "muhtasari": {
+            "sw": "Mungu anaalika watu kumwomba na ameahidi kusikia; anawapa mema wale wanaomwomba kwa imani.",
+            "ru": "Бог приглашает людей обращаться к Нему и обещает слышать их; Он даёт добро просящим Его с верой.",
+            "en": "God invites people to ask Him and promises to hear them; He gives good things to those who ask in faith."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, Mungu anafurahia maombi yetu? Mathayo 7:7–11; Waebrania 11:6; Zaburi 65:2.",
+              "ru": "Радуется ли Бог нашим молитвам? Матфея 7:7–11; Евреям 11:6; Псалом 64:3.",
+              "en": "Does God delight in our prayers? Matthew 7:7–11; Hebrews 11:6; Psalm 65:2."
+            },
+            "options": [
+              {
+                "sw": "Hapana, Mungu hataki watu wamwombe.",
+                "ru": "Нет, Бог не хочет, чтобы люди обращались к Нему.",
+                "en": "No. God does not want people to pray to Him."
+              },
+              {
+                "sw": "Ndiyo, Mungu husikia maombi na huwapa mema wale wanaomwomba.",
+                "ru": "Да, Бог слышит молитвы и даёт добро тем, кто просит Его.",
+                "en": "Yes. God hears prayer and gives good things to those who ask Him."
+              },
+              {
+                "sw": "Mungu husikia maombi ya watu wachache tu.",
+                "ru": "Бог слышит молитвы лишь некоторых людей.",
+                "en": "God hears the prayers of only a few people."
+              }
+            ],
+            "answer": 1,
+            "hint": "MAT.7.7–11; HEB.11.6; PSA.65.2"
+          }
+        },
+        {
+          "n": 4,
+          "refs": [
+            "MAT.7.7",
+            "MAT.7.8"
+          ],
+          "swali": {
+            "sw": "Ni ahadi gani tulizoahidiwa zinazohitaji baraka? Mathayo 7:7–8.",
+            "ru": "Какое обещание дано нам относительно получения просимого? Матфея 7:7–8.",
+            "en": "What promise are we given concerning what we ask for? Matthew 7:7–8."
+          },
+          "rasmi": {
+            "sw": "“Maombi ni ufunguo katika mkono wa mwamini, kufungua ghala ya mbinguni ambayo pana hazina ya mbinguni.” SC, uk. 49.",
+            "ru": "«Молитва — это ключ в руке верующего, открывающий небесную сокровищницу, в которой находятся небесные сокровища». SC, с. 49.",
+            "en": "“Prayer is the key in the hand of faith to unlock heaven’s storehouse, where are treasured the boundless resources of Omnipotence.” SC, p. 49."
+          },
+          "muhtasari": {
+            "sw": "Yesu anaahidi kwamba tunapoomba, kutafuta na kubisha, tutapokea, tutapata na tutafunguliwa.",
+            "ru": "Иисус обещает: просящий получает, ищущий находит, и стучащему отворят.",
+            "en": "Jesus promises that those who ask will receive, those who seek will find, and to those who knock it will be opened."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Namna ya Kuomba",
+        "ru": "Как молиться",
+        "en": "How to Pray"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "refs": [
+            "JHN.15.7",
+            "MRK.11.24"
+          ],
+          "swali": {
+            "sw": "Ni jambo gani la lazima kuwepo katika sala ya kweli? Yohana 15:7; Marko 11:24.",
+            "ru": "Что обязательно должно присутствовать в истинной молитве? Иоанна 15:7; Марка 11:24.",
+            "en": "What is essential in true prayer? John 15:7; Mark 11:24."
+          },
+          "rasmi": {
+            "sw": "“Omba kwa imani uwe na hakika kuleta maisha yako kwa imani na kwa mapatano na maombi yako, ili kupata baraka katika maombi yako.” 7T, uk. 274.",
+            "ru": "«Молись с верой, будучи уверенным, что приведёшь свою жизнь в соответствие с верой и своими молитвами, чтобы получить благословение в молитве». 7T, с. 274.",
+            "en": "“Pray in faith, and be sure to bring your life into harmony with your faith and your prayers, that you may receive the blessings for which you pray.” 7T, p. 274."
+          },
+          "muhtasari": {
+            "sw": "Sala ya kweli inahitaji imani, kudumu ndani ya Kristo na Neno lake, na kuishi kulingana na kile tunachoomba.",
+            "ru": "Истинная молитва требует веры, пребывания во Христе и Его слове, а также жизни в соответствии с тем, о чём мы просим.",
+            "en": "True prayer requires faith, abiding in Christ and His word, and living in harmony with what we pray for."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni jambo gani la lazima kuwepo katika sala ya kweli? Yohana 15:7; Marko 11:24.",
+              "ru": "Что обязательно должно присутствовать в истинной молитве? Иоанна 15:7; Марка 11:24.",
+              "en": "What is essential in true prayer? John 15:7; Mark 11:24."
+            },
+            "options": [
+              {
+                "sw": "Imani, na kukaa ndani ya Kristo na Neno lake.",
+                "ru": "Вера и пребывание во Христе и Его слове.",
+                "en": "Faith and abiding in Christ and His word."
+              },
+              {
+                "sw": "Kurudia maneno mengi bila imani.",
+                "ru": "Многократное повторение слов без веры.",
+                "en": "Repeating many words without faith."
+              },
+              {
+                "sw": "Kuomba tu wakati wengine wanatuona.",
+                "ru": "Молиться только тогда, когда нас видят другие.",
+                "en": "Praying only when other people see us."
+              }
+            ],
+            "answer": 0,
+            "hint": "JHN.15.7; MRK.11.24"
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "PSA.66.18",
+            "ISA.59.1",
+            "ISA.59.2",
+            "JAS.4.3"
+          ],
+          "swali": {
+            "sw": "Ni jambo gani kubwa linalozuia maombi? Zaburi 66:18; Isaya 59:1–2; Yakobo 4:3.",
+            "ru": "Что является главным препятствием для молитвы? Псалом 65:18; Исаии 59:1–2; Иакова 4:3.",
+            "en": "What is a major hindrance to prayer? Psalm 66:18; Isaiah 59:1–2; James 4:3."
+          },
+          "rasmi": {
+            "sw": "“Kumbuka maombi hayawezi kuchukua mahali pa ... au wajibu. ‘Kama unanipenda mimi,’ Yesu Kristo anasema, ‘Shika amri zangu.’ Wale ambao wanahitaji ahadi zake huku wakikiuka matakwa yake ... wanaliitia jina la Yesu kama mamlaka ya utimizo wa ahadi yake, lakini hawafanyi yale ambayo yangedhihirisha imani yao na upendo wao kwa Kristo.” COL, uk. 143.",
+            "ru": "«Помните, что молитва не может заменить ... или обязанность. “Если любите Меня, — говорит Иисус Христос, — соблюдите Мои заповеди”. Те, кто требуют исполнения Его обетований, нарушая Его требования, призывают имя Иисуса как основание для исполнения обещания, но не делают того, что свидетельствовало бы об их вере и любви ко Христу». COL, с. 143.",
+            "en": "“Remember that prayer cannot take the place of ... or duty. ‘If ye love Me,’ Jesus Christ says, ‘keep My commandments.’ Those who claim His promises while disregarding His requirements call upon the name of Jesus as authority for the fulfilment of His promise, but do not do what would demonstrate their faith and love for Christ.” COL, p. 143."
+          },
+          "muhtasari": {
+            "sw": "Dhambi inayotunzwa moyoni, kutotii Mungu na nia mbaya vinaweza kuzuia maombi; maombi hayaondoi wajibu wa kutii.",
+            "ru": "Сознательно сохраняемый грех, непослушание Богу и неправильные мотивы могут препятствовать молитве; молитва не отменяет обязанности повиноваться.",
+            "en": "Cherished sin, disobedience to God, and wrong motives can hinder prayer; prayer does not remove the duty to obey."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Maombi na Ucho",
+        "ru": "Молитва и прощение",
+        "en": "Prayer and Forgiveness"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "refs": [
+            "MAT.5.44"
+          ],
+          "swali": {
+            "sw": "Ni nani ambaye Yesu anataka tumwombee? Mathayo 5:44.",
+            "ru": "За кого Иисус хочет, чтобы мы молились? Матфея 5:44.",
+            "en": "For whom does Jesus want us to pray? Matthew 5:44."
+          },
+          "muhtasari": {
+            "sw": "Yesu anatufundisha kuwaombea adui zetu na wale wanaotuudhi au kututesa.",
+            "ru": "Иисус учит нас молиться за врагов и за тех, кто обижает или преследует нас.",
+            "en": "Jesus teaches us to pray for our enemies and for those who mistreat or persecute us."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani ambaye Yesu anataka tumwombee? Mathayo 5:44.",
+              "ru": "За кого Иисус хочет, чтобы мы молились? Матфея 5:44.",
+              "en": "For whom does Jesus want us to pray? Matthew 5:44."
+            },
+            "options": [
+              {
+                "sw": "Ni kwa ajili ya marafiki zetu tu.",
+                "ru": "Только за наших друзей.",
+                "en": "Only for our friends."
+              },
+              {
+                "sw": "Kwa ajili ya adui zetu na wale wanaotuudhi au kututesa.",
+                "ru": "За наших врагов и тех, кто обижает или преследует нас.",
+                "en": "For our enemies and those who mistreat or persecute us."
+              },
+              {
+                "sw": "Hatupaswi kuwaombea watu wengine.",
+                "ru": "Мы не должны молиться за других людей.",
+                "en": "We should not pray for other people."
+              }
+            ],
+            "answer": 1,
+            "hint": "MAT.5.44"
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "MRK.11.25",
+            "MAT.6.12"
+          ],
+          "swali": {
+            "sw": "Tunawezaje kusamehewa? Marko 11:25; Mathayo 6:12.",
+            "ru": "Как мы можем получить прощение? Марка 11:25; Матфея 6:12.",
+            "en": "How can we be forgiven? Mark 11:25; Matthew 6:12."
+          },
+          "muhtasari": {
+            "sw": "Tunapomwomba Mungu atusamehe, tunapaswa pia kuwasamehe wengine waliotukosea.",
+            "ru": "Прося Бога простить нас, мы должны и сами прощать тех, кто согрешил против нас.",
+            "en": "When we ask God to forgive us, we must also forgive those who have wronged us."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "refs": [
+            "JHN.14.13",
+            "JHN.14.14"
+          ],
+          "swali": {
+            "sw": "Ni kwa jina la nani ambalo ni lazima tutoe maombi yetu? Yohana 14:13, 14.",
+            "ru": "Во имя Кого мы должны возносить наши молитвы? Иоанна 14:13, 14.",
+            "en": "In whose name must we offer our prayers? John 14:13, 14."
+          },
+          "rasmi": {
+            "sw": "“Hatupaswi tu kuomba kwa jina la Yesu Kristo lakini maombi sharti yawe yamevuviwa na Roho Mtakatifu.” COL, uk. 147. “Kuomba katika jina la Yesu Kristo ni kama kuomba kwa mmoja ambaye ni pamoja na Kristo, mtu ambaye mawazo yake yako katika Kristo, ambaye mahitaji yake ni mahitaji ya Kristo, yule ambaye makusudi yake yako pamoja na Kristo.” Samuel Chadwick – The Path of Prayer, uk. 52.",
+            "ru": "«Мы должны не только молиться во имя Иисуса Христа, но и наши молитвы должны быть вдохновлены Святым Духом». COL, с. 147. «Молиться во имя Иисуса Христа — значит молиться как тот, кто един со Христом, чьи мысли пребывают во Христе, чьи нужды являются нуждами Христа и чьи намерения соединены с намерениями Христа». Сэмюэл Чедвик — The Path of Prayer, с. 52.",
+            "en": "“We are not only to pray in the name of Jesus Christ, but our prayers must be inspired by the Holy Spirit.” COL, p. 147. “To pray in the name of Jesus Christ is something more than a mere mention of that name at the beginning and the ending of a prayer. It is to pray in the mind and spirit of Christ, while we believe His promises, rely upon His grace, and work His works.” Samuel Chadwick – The Path of Prayer, p. 52."
+          },
+          "muhtasari": {
+            "sw": "Maombi yanapaswa kutolewa kwa jina la Yesu Kristo na kuongozwa na Roho Mtakatifu; kuomba kwa jina lake kunamaanisha kuomba kwa nia inayopatana na Kristo.",
+            "ru": "Молиться следует во имя Иисуса Христа и под водительством Святого Духа; молитва во имя Иисуса означает молитву с намерениями, согласными со Христом.",
+            "en": "Prayer should be offered in the name of Jesus Christ and guided by the Holy Spirit; praying in His name means praying with intentions aligned with Christ."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni kwa jina la nani ambalo ni lazima tutoe maombi yetu? Yohana 14:13, 14.",
+              "ru": "Во имя Кого мы должны возносить наши молитвы? Иоанна 14:13, 14.",
+              "en": "In whose name must we offer our prayers? John 14:13, 14."
+            },
+            "options": [
+              {
+                "sw": "Kwa jina la Yesu Kristo.",
+                "ru": "Во имя Иисуса Христа.",
+                "en": "In the name of Jesus Christ."
+              },
+              {
+                "sw": "Kwa jina la mtu yeyote tunayemchagua.",
+                "ru": "Во имя любого человека по нашему выбору.",
+                "en": "In the name of any person we choose."
+              },
+              {
+                "sw": "Bila jina lolote, kwa sababu jina halina umuhimu.",
+                "ru": "Без какого-либо имени, потому что имя не имеет значения.",
+                "en": "Without any name, because the name does not matter."
+              }
+            ],
+            "answer": 0,
+            "hint": "JHN.14.13–14"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
