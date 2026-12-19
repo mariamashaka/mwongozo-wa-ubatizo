@@ -54,9 +54,9 @@
           },
           "quiz": {
             "q": {
-              "sw": "Ni nini kinachosaidia mtu kuelewa ukweli wa Biblia?",
-              "ru": "Что помогает человеку понять библейскую истину?",
-              "en": "What helps a person understand Bible truth?"
+              "sw": "Mtu mwenye mtazamo upi anaweza kuyaelewa maandiko? Mithali 2:3-5.",
+              "ru": "Какой настрой помогает человеку понимать Писания? Притчи 2:3–5.",
+              "en": "What attitude enables a person to understand the Scriptures? Proverbs 2:3–5."
             },
             "options": [
               {
@@ -121,9 +121,9 @@
           ],
           "quiz": {
             "q": {
-              "sw": "Wakristo wa Beroya walifanya nini waliposikia mafundisho?",
-              "ru": "Что делали верующие в Верии, услышав учение?",
-              "en": "What did the Bereans do when they heard the teaching?"
+              "sw": "Wakristo wa Beroya walikuwa na sifa gani? Matendo 17:11.",
+              "ru": "Каким качеством отличались верующие в Верии? Деяния 17:11.",
+              "en": "What quality distinguished the Christians in Berea? Acts 17:11."
             },
             "options": [
               {
@@ -164,9 +164,9 @@
           },
           "quiz": {
             "q": {
-              "sw": "Ni njia gani inayofundishwa ya kujifunza Neno la Mungu?",
-              "ru": "Какой способ изучения Слова Божьего предлагается в уроке?",
-              "en": "What method of studying the Word of God does the lesson teach?"
+              "sw": "Ni kwa njia gani tunaweza kujifunza neno la Mungu? Isaya 28:9-10.",
+              "ru": "Каким способом мы можем изучать Слово Божье? Исаия 28:9–10.",
+              "en": "In what way can we study the Word of God? Isaiah 28:9–10."
             },
             "options": [
               {
@@ -242,9 +242,9 @@
           },
           "quiz": {
             "q": {
-              "sw": "Nani hutusaidia kufahamu Neno la Mungu?",
-              "ru": "Кто помогает нам понимать Слово Божье?",
-              "en": "Who helps us understand the Word of God?"
+              "sw": "Nani ambaye ni msaada wetu kwa kufahamu neno la Mungu? 1 Wakorintho 2:10; Yohana 14:26.",
+              "ru": "Кто помогает нам понимать Слово Божье? 1 Коринфянам 2:10; Иоанна 14:26.",
+              "en": "Who helps us understand the Word of God? 1 Corinthians 2:10; John 14:26."
             },
             "options": [
               {
@@ -328,9 +328,9 @@
           },
           "quiz": {
             "q": {
-              "sw": "Kulingana na Yohana 7:17, ni hali gani inayosaidia kuelewa mafundisho ya Mungu?",
-              "ru": "Согласно Иоанна 7:17, какое условие помогает понять Божье учение?",
-              "en": "According to John 7:17, what disposition helps a person understand God's teaching?"
+              "sw": "Ni hali gani itakuwezesha kulielewa neno la Mungu? Yohana 7:17.",
+              "ru": "Какое условие позволит тебе понять Слово Божье? Иоанна 7:17.",
+              "en": "What condition will enable you to understand the Word of God? John 7:17."
             },
             "options": [
               {
