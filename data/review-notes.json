@@ -184,6 +184,43 @@
         "issue": "The reference attribution after the quotation is not visible in the supplied image.",
         "used": "Preserved the visible quotation and its Revelation 5:12 reference; no book/page attribution added."
       }
+    ],
+    "5": [
+      {
+        "id": "robo2-somo5-p59-q2-maelezo",
+        "page": 59,
+        "location": "Jumapili, swali la 2, Maelezo",
+        "issue": "The lower part of page 59 and the continuation at the top of page 60 are blurred and distorted; several words in the quotation cannot be read confidently.",
+        "used": "A short contextual reconstruction of the prayer metaphor was used; the exact wording and bibliographic details should be checked against the printed book."
+      },
+      {
+        "id": "robo2-somo5-p60-q4-maelezo",
+        "page": 60,
+        "location": "Jumatatu, swali la 4, Maelezo",
+        "issue": "The top continuation is blurred and the right edge is curved; wording of the explanation is not fully legible.",
+        "used": "Used the visible sense of prayer as a key opening heaven’s storehouse; verify the exact quotation and source."
+      },
+      {
+        "id": "robo2-somo5-p60-q5-maelezo",
+        "page": 60,
+        "location": "Jumanne, swali la 5, Maelezo",
+        "issue": "The line endings are blurred and some words in the explanation are uncertain.",
+        "used": "Rendered the readable meaning about faith and harmony between life and prayer; verify exact wording and attribution (7T, p. 274)."
+      },
+      {
+        "id": "robo2-somo5-p60-q6-maelezo",
+        "page": 60,
+        "location": "Jumanne, swali la 6, Maelezo",
+        "issue": "Several words are obscured by page curvature and blur in the long quotation.",
+        "used": "Reconstructed the readable argument about cherished sin, obedience, and prayer; verify the omitted words and punctuation."
+      },
+      {
+        "id": "robo2-somo5-p60-q9-maelezo",
+        "page": 60,
+        "location": "Alhamisi, swali la 9, Maelezo",
+        "issue": "The English quotation is not fully legible in the scan; some words at the page edge are clipped.",
+        "used": "Translated the visible Swahili explanation and retained the attribution Samuel Chadwick, The Path of Prayer, p. 52; verify exact quotation wording."
+      }
     ]
   }
 }
