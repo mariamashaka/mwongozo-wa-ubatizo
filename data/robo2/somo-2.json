@@ -42,8 +42,8 @@
           ],
           "swali": {
             "sw": "Kutubu ni jambo ambalo ni lazima katika mpango wa wokovu? Matendo 17:30.",
-            "ru": "Что такое покаяние? Обязательно ли оно в Божьем плане спасения? Деяния 17:30.",
-            "en": "What is repentance? Is it necessary in God’s plan of salvation? Acts 17:30."
+            "ru": "Je, toba ni jambo la lazima katika mpango wa wokovu? Matendo 17:30.",
+            "en": "Is repentance necessary in the plan of salvation? Acts 17:30."
           },
           "rasmi": {
             "sw": "“Kutubu ndiyo hatua ya kwanza ambayo ni lazima kuchukuliwa na wote ambao wanataka kumrudia Mungu. Hakuna mtu awezaye kufanya kazi kwa ajili ya mwingine, inatupasa kila mtu tunyenyekeze mioyo yetu mbele za Mungu; na kuacha nia zetu. Tukishafanya yote tuwezavyo, Bwana atatudhihirishia ukombozi wake.” PP, uk., 590.",
@@ -53,8 +53,8 @@
           "quiz": {
             "q": {
               "sw": "Kutubu ni jambo ambalo ni lazima katika mpango wa wokovu? Matendo 17:30.",
-              "ru": "Что такое покаяние? Обязательно ли оно в Божьем плане спасения? Деяния 17:30.",
-              "en": "What is repentance? Is it necessary in God’s plan of salvation? Acts 17:30."
+              "ru": "Je, toba ni jambo la lazima katika mpango wa wokovu? Matendo 17:30.",
+              "en": "Is repentance necessary in the plan of salvation? Acts 17:30."
             },
             "options": [
               {
@@ -481,6 +481,11 @@
             "sw": "Tunapaswa kuwasamehe wengine; Yesu anafundisha kwamba tusiposamehe, Baba yetu wa mbinguni hatatusamehe makosa yetu.",
             "ru": "Мы должны прощать других. Иисус учит, что если мы не прощаем, Небесный Отец не простит наших согрешений.",
             "en": "We are to forgive others. Jesus teaches that if we do not forgive, our heavenly Father will not forgive our trespasses."
+          },
+          "rasmi": {
+            "sw": "“Hatusamehewi kwa sababu tunasamehe, lakini kadiri tunavyosamehe.” COL, uk., 251.",
+            "ru": "«Мы получаем прощение не потому, что прощаем, но по мере того, как прощаем». COL, с. 251.",
+            "en": "“We are not forgiven because we forgive, but as we forgive.” COL, p. 251."
           }
         }
       ]
