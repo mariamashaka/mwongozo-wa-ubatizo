@@ -300,32 +300,6 @@
             "sw": "Tunapaswa kuenenda kwa Roho. Tukiongozwa naye, hatutatii tamaa za mwili. Roho hutuwezesha kuishi kulingana na mapenzi ya Mungu badala ya kujitawala wenyewe.",
             "ru": "Мы должны поступать по Духу. Если Он ведёт нас, мы не будем исполнять желания плоти. Дух помогает нам жить согласно Божьей воле, а не руководствоваться собственными желаниями.",
             "en": "We are to walk by the Spirit. When He leads us, we will not carry out the desires of the flesh. The Spirit enables us to live according to God’s will rather than being ruled by ourselves."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Anawezaje kuongoza maisha yetu? Wagalatia 5:16.",
-              "ru": "Как Он может руководить нашей жизнью? Галатам 5:16.",
-              "en": "How can He guide our lives? Galatians 5:16."
-            },
-            "options": [
-              {
-                "sw": "Kwa kutembea kwa Roho na kutotimiza tamaa za mwili.",
-                "ru": "Поступая по Духу и не исполняя желаний плоти.",
-                "en": "By walking by the Spirit and not fulfilling the desires of the flesh."
-              },
-              {
-                "sw": "Kwa kufuata kila tamaa ya mwili.",
-                "ru": "Следуя каждому желанию плоти.",
-                "en": "By following every desire of the flesh."
-              },
-              {
-                "sw": "Kwa kujitegemea bila Mungu.",
-                "ru": "Полагаясь только на себя, без Бога.",
-                "en": "By relying on oneself without God."
-              }
-            ],
-            "answer": 0,
-            "hint": "GAL.5.16"
           }
         }
       ]
