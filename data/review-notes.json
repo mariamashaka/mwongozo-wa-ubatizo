@@ -37,5 +37,51 @@
         "used": "Translated the readable bullet points; verify exact source punctuation and any clipped words."
       }
     ]
+  },
+  "robo2": {
+    "1": [
+      {
+        "id": "robo2-somo1-p48-fungu",
+        "page": 48,
+        "location": "Fungu la Kukariri",
+        "issue": "Image blur and curved right edge obscure parts of the verse; wording is recognizable as Ephesians 2:8.",
+        "used": "Transcribed the visible wording as Ephesians 2:8; verify exact punctuation and any omitted words if a printed copy becomes available."
+      },
+      {
+        "id": "robo2-somo1-p48-kusudi",
+        "page": 48,
+        "location": "Kusudi",
+        "issue": "Several words and line endings are blurred/cut by page curvature.",
+        "used": "Prepared a concise purpose statement from the visible topic and lesson content; editorial reconstruction, not guaranteed verbatim transcription."
+      },
+      {
+        "id": "robo2-somo1-p48-utangulizi",
+        "page": 48,
+        "location": "Utangulizi",
+        "issue": "Multiple words at the right edge and in several lines are indistinct.",
+        "used": "Used a readable contextual reconstruction; exact original wording cannot be guaranteed."
+      },
+      {
+        "id": "robo2-somo1-p48-q1-maelezo",
+        "page": 48,
+        "location": "Jumapili, swali la 1, Maelezo",
+        "issue": "Some words and the bibliographic reference after the quotation are blurred.",
+        "used": "Retained the readable definition; bibliographic details require verification."
+      },
+      {
+        "id": "robo2-somo1-p49-q4",
+        "page": 49,
+        "location": "Jumanne, swali la 4, Maelezo",
+        "issue": "Text crosses the page break between the supplied photographs.",
+        "used": "Joined the visible continuation; verify punctuation and exact word at the break."
+      },
+      {
+        "id": "robo2-somo1-p50-q5-q7",
+        "page": 50,
+        "location": "Jumatano–Alhamisi, maswali 5–7",
+        "issue": "Right page edge slightly clips the final part of some Bible references.",
+        "used": "References transcribed as Romans 10:17, 9–10; James 2:17; Romans 1:16."
+      }
+    ]
   }
 }
