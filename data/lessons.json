@@ -77,7 +77,11 @@
       "ru": "Покаяние, исповедание и прощение",
       "en": "Repentance, Confession and Forgiveness"
     },
-    "Kuongoka na Kuzaliwa Upya",
+    {
+      "sw": "Kuongoka na Kuzaliwa Upya",
+      "ru": "Обращение и новое рождение",
+      "en": "Conversion and the New Birth"
+    },
     "Maisha katika Kristo",
     "Kuzungumza na Mungu",
     "Ushindi Dhidi ya Nguvu za Giza",
