@@ -113,14 +113,14 @@
             },
             "options": [
               {
-                "sw": "Vitabu vilifunguliwa mbele ya Mzee wa Siku.",
-                "ru": "Книги были раскрыты перед Ветхим днями.",
-                "en": "The books were opened before the Ancient of Days."
-              },
-              {
                 "sw": "Hekalu lilifungwa.",
                 "ru": "Храм был закрыт.",
                 "en": "The temple was closed."
+              },
+              {
+                "sw": "Vitabu vilifunguliwa mbele ya Mzee wa Siku.",
+                "ru": "Книги были раскрыты перед Ветхим днями.",
+                "en": "The books were opened before the Ancient of Days."
               },
               {
                 "sw": "Bahari iligawanyika.",
@@ -128,7 +128,7 @@
                 "en": "The sea was divided."
               }
             ],
-            "answer": 0,
+            "answer": 1,
             "hint": "DAN.7.10"
           }
         },
@@ -160,11 +160,6 @@
             },
             "options": [
               {
-                "sw": "Kwa sheria ya uhuru, kama inavyoelezwa katika Neno la Mungu.",
-                "ru": "По закону свободы, как он изложен в Слове Божьем.",
-                "en": "By the law of liberty, as explained in the Word of God."
-              },
-              {
                 "sw": "Kwa desturi za jamii.",
                 "ru": "По общественным обычаям.",
                 "en": "By social customs."
@@ -173,9 +168,14 @@
                 "sw": "Kwa sheria zilizowekwa na watawala pekee.",
                 "ru": "Только по законам, установленным правителями.",
                 "en": "Only by laws established by rulers."
+              },
+              {
+                "sw": "Kwa sheria ya uhuru, kama inavyoelezwa katika Neno la Mungu.",
+                "ru": "По закону свободы, как он изложен в Слове Божьем.",
+                "en": "By the law of liberty, as explained in the Word of God."
               }
             ],
-            "answer": 0,
+            "answer": 2,
             "hint": "JAS.2.11-12"
           }
         },
@@ -207,14 +207,14 @@
             },
             "options": [
               {
-                "sw": "Ndiyo. Hukumu ya upelelezi hufanyika kabla ya kurudi kwa Yesu.",
-                "ru": "Да. Следственный суд проходит до возвращения Иисуса.",
-                "en": "Yes. The investigative judgment takes place before Jesus returns."
-              },
-              {
                 "sw": "Hapana. Huanza baada ya kurudi kwake.",
                 "ru": "Нет. Он начинается после Его возвращения.",
                 "en": "No. It begins after His return."
+              },
+              {
+                "sw": "Ndiyo. Hukumu ya upelelezi hufanyika kabla ya kurudi kwa Yesu.",
+                "ru": "Да. Следственный суд проходит до возвращения Иисуса.",
+                "en": "Yes. The investigative judgment takes place before Jesus returns."
               },
               {
                 "sw": "Hufanyika tu baada ya miaka elfu.",
@@ -222,7 +222,7 @@
                 "en": "It takes place only after the thousand years."
               }
             ],
-            "answer": 0,
+            "answer": 1,
             "hint": "MAT.16.27"
           }
         }
