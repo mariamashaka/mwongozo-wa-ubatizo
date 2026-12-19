@@ -138,9 +138,9 @@
         "en": "Monday"
       },
       "title": {
-        "sw": "[REVIEW] Tunakuwa Kafanana Kaburi",
-        "ru": "Становясь подобными Ему",
-        "en": "Becoming Like Him"
+        "sw": "Tunakuwa Kufanana Kaburi",
+        "ru": "Становление подобным Христу",
+        "en": "Becoming Like Christ"
       },
       "questions": [
         {
@@ -287,32 +287,6 @@
             "sw": "“Wanaomwona Kristo katika tabia yake ya kweli na kumpokea katika mioyo yao wana uzima wa milele. Kristo hukaa ndani yetu kwa njia ya Roho; na Roho wa Mungu, akipokewa moyoni kwa imani, ndiye mwanzo wa uzima wa milele.” DA, uk. 388.",
             "ru": "«Те, кто видит Христа в Его истинном характере и принимает Его в своё сердце, имеют вечную жизнь. Христос пребывает в нас посредством Духа; и Дух Божий, принятый сердцем через веру, является началом вечной жизни». DA, с. 388.",
             "en": "“Those who behold Christ in His true character and receive Him into the heart have everlasting life. Christ dwells in us by the Spirit; and the Spirit of God, received into the heart by faith, is the beginning of eternal life.” DA, p. 388."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Ni zawadi gani kubwa tunapata tukimkubali Yesu Kristo wa pekee? Yohana 3:36; Yohana 5:24.",
-              "ru": "Какой величайший дар мы получаем, принимая Иисуса Христа? Иоанна 3:36; 5:24.",
-              "en": "What great gift do we receive when we accept Jesus Christ? John 3:36; John 5:24."
-            },
-            "options": [
-              {
-                "sw": "Utajiri wa duniani pekee.",
-                "ru": "Только земное богатство.",
-                "en": "Only earthly wealth."
-              },
-              {
-                "sw": "Uzima wa milele na kuvuka kutoka mautini kuingia uzimani.",
-                "ru": "Вечную жизнь и переход от смерти в жизнь.",
-                "en": "Eternal life and passing from death into life."
-              },
-              {
-                "sw": "Kutokupitia majaribu yoyote.",
-                "ru": "Полное отсутствие испытаний.",
-                "en": "Freedom from all trials."
-              }
-            ],
-            "answer": 1,
-            "hint": "JHN.3.36; JHN.5.24"
           },
           "muhtasari": {
             "sw": "Anayemwamini Mwana ana uzima wa milele; anayesikia neno la Kristo na kumwamini Baba amevuka kutoka mautini kuingia uzimani.",
