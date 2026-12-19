@@ -1,0 +1,448 @@
+{
+  "title": {
+    "sw": "Maisha katika Kristo",
+    "ru": "Жизнь во Христе",
+    "en": "Life in Christ"
+  },
+  "fungu_ref": [
+    "JHN.10.10"
+  ],
+  "fungu": {
+    "sw": "“Nimekuja ili wawe na uzima kisha wawe nao tele.” Yohana 10:10.",
+    "ru": "«Я пришёл для того, чтобы имели жизнь и имели с избытком». Иоанна 10:10.",
+    "en": "“I have come that they may have life, and that they may have it more abundantly.” John 10:10."
+  },
+  "kusudi": {
+    "sw": "Kuonyesha kuwa maisha ya milele hupatikana katika Yesu Kristo.",
+    "ru": "Показать, что вечная жизнь обретается в Иисусе Христе.",
+    "en": "To show that eternal life is found in Jesus Christ."
+  },
+  "utangulizi": {
+    "sw": "Mwanadamu kwa kuanguka katika majaribu, alifungiwa kutoka katika bustani ya Edeni, kwa sababu hawakuwa na ruhusa kula matunda ya mti wa uzima. Walipokula matunda ya mti uliokatazwa walikaribia mauti, lakini kwa ajili ya upendo wa Mungu aliwapatia njia ambayo kwayo mtu atapata tena maisha. Ile njia ilikuwa ni Kristo.",
+    "ru": "Вследствие того, что человек пал, поддавшись искушению, ему был закрыт доступ в Едемский сад, поскольку ему уже не было позволено есть плоды дерева жизни. Когда люди вкусили плод запрещённого дерева, они приблизились к смерти. Но по Своей любви Бог дал им путь, посредством которого человек мог вновь обрести жизнь. Этим путём был Христос.",
+    "en": "When humanity fell into temptation, access to the Garden of Eden was closed to them, because they were no longer permitted to eat the fruit of the tree of life. When they ate the fruit of the forbidden tree, they came under the sentence of death. But because of God’s love, He provided a way by which humanity could receive life again. That way was Christ."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Sababu ya Kifo kwa Wote",
+        "ru": "Причина смерти для всех",
+        "en": "The Cause of Death for All"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "ROM.5.12"
+          ],
+          "swali": {
+            "sw": "Makosa ya Adamu yalisababisha binadamu nini? Warumi 5:12.",
+            "ru": "К чему привёл проступок Адама для человечества? Римлянам 5:12.",
+            "en": "What did Adam’s sin bring upon humanity? Romans 5:12."
+          },
+          "rasmi": {
+            "sw": "“Onyo lililotolewa kwa wazazi wetu wa kwanza—‘Kwa maana siku utakapo kula matunda ya mti huu utakufa hakika’ (Mwanzo 2:17)—halikumaanisha kuwa walipaswa kufa siku ile waliokula tunda lililokatazwa. Lakini katika siku ile tamko lisilobadilika lililotolewa. Walipewa ahadi ya kuwa na hali ya kutokufa kwa sharti la utii; kwa kuasi wangepoteza uzima wa milele. Siku ile ambayo waliasi, walikuwa kwenye hatari ya kifo.” PP, uk. 60.",
+            "ru": "«Предупреждение, данное нашим прародителям: “В день, в который ты вкусишь от него, смертию умрёшь” (Бытие 2:17), не означало, что они должны были умереть в тот самый день, когда вкусили запретный плод. Но в тот день был произнесён неизменный приговор. Им было обещано бессмертие при условии послушания; восстав, они потеряли бы вечную жизнь. В тот день, когда они восстали, они оказались под угрозой смерти». PP, с. 60.",
+            "en": "“The warning given to our first parents—‘For in the day that thou eatest thereof thou shalt surely die’ (Genesis 2:17)—did not mean that they were to die on the very day when they ate the forbidden fruit. But on that day the irrevocable sentence was pronounced. Immortality was promised to them on condition of obedience; by disobedience they would forfeit eternal life. On the very day that they sinned they were doomed to death.” PP, p. 60."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Makosa ya Adamu yalisababisha binadamu nini? Warumi 5:12.",
+              "ru": "К чему привёл проступок Адама для человечества? Римлянам 5:12.",
+              "en": "What did Adam’s sin bring upon humanity? Romans 5:12."
+            },
+            "options": [
+              {
+                "sw": "Dhambi iliingia ulimwenguni, na kwa dhambi hiyo mauti ikaingia; mauti ikawafikia watu wote.",
+                "ru": "В мир вошёл грех, а через грех — смерть, и смерть перешла во всех людей.",
+                "en": "Sin entered the world, and through sin came death; death spread to all people."
+              },
+              {
+                "sw": "Wanadamu wote walipokea uzima wa milele.",
+                "ru": "Все люди получили вечную жизнь.",
+                "en": "All humanity received eternal life."
+              },
+              {
+                "sw": "Adamu alibaki peke yake akiwa chini ya hukumu ya mauti.",
+                "ru": "Только Адам остался под приговором смерти.",
+                "en": "Only Adam remained under the sentence of death."
+              }
+            ],
+            "answer": 0,
+            "hint": "ROM.5.12"
+          },
+          "muhtasari": {
+            "sw": "Kwa njia ya Adamu dhambi iliingia ulimwenguni, na mauti ikaingia kwa njia ya dhambi; hivyo mauti ikawafikia watu wote.",
+            "ru": "Через Адама грех вошёл в мир, а через грех — смерть; поэтому смерть перешла во всех людей.",
+            "en": "Through Adam, sin entered the world, and death came through sin; therefore death spread to all people."
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "ROM.3.23"
+          ],
+          "swali": {
+            "sw": "Wangapi wamefanya dhambi? Warumi 3:23.",
+            "ru": "Сколько людей согрешили? Римлянам 3:23.",
+            "en": "How many have sinned? Romans 3:23."
+          },
+          "rasmi": {
+            "sw": "“Hakuna mtenda mema, la! Hata mmoja” (Warumi 3:12). Wengi wanadanganywa kuhusu hali za mioyo yao. Hawatambui kuwa moyo wa asili ni mdanganyifu kuliko vitu vyote, na ni mwovu sana. Wanajifunika wenyewe na haki yao wenyewe, na wanatosheka kwa kufikia viwango vyao wenyewe vya tabia; lakini wanapata kushindwa kukubali hali yao halisi na kutambua kwamba wanahitaji msaada wa Mungu. Je, tunaweza kujisalimisha kwa nguvu zetu wenyewe? Je, tunaweza kujilinda dhidi ya dhambi? Je, tunaweza kubadilisha mioyo yetu? Je, tunaweza kujifanya wenye haki? Je, tunaweza kujiokoa? Je, moyo wetu unaweza kupatana na Mungu wa mbinguni? ISM, uk. 320.",
+            "ru": "«Нет делающего добро, нет ни одного» (Римлянам 3:12). Многие обманываются относительно состояния своего сердца. Они не понимают, что природное сердце лукаво более всего и крайне испорчено. Люди прикрываются собственной праведностью и довольствуются тем, что соответствуют своим собственным нравственным меркам; однако они не признают своего истинного состояния и того, что нуждаются в Божьей помощи. Можем ли мы покориться Богу собственными силами? Можем ли защитить себя от греха? Можем ли изменить своё сердце? Можем ли сделать себя праведными? Можем ли спасти себя? Может ли наше сердце быть в согласии с Богом Небесным? ISM, с. 320.",
+            "en": "“There is none who does good, no, not one” (Romans 3:12). Many are deceived about the condition of their hearts. They do not realize that the natural heart is deceitful above all things and desperately wicked. They cover themselves with their own righteousness and are satisfied with reaching their own standards of character; but they fail to acknowledge their true condition and recognize that they need God’s help. Can we surrender ourselves by our own strength? Can we guard ourselves against sin? Can we change our hearts? Can we make ourselves righteous? Can we save ourselves? Can our hearts be in harmony with the God of heaven? ISM, p. 320."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Wangapi wamefanya dhambi? Warumi 3:23.",
+              "ru": "Сколько людей согрешили? Римлянам 3:23.",
+              "en": "How many have sinned? Romans 3:23."
+            },
+            "options": [
+              {
+                "sw": "Ni baadhi tu ya watu.",
+                "ru": "Только некоторые люди.",
+                "en": "Only some people."
+              },
+              {
+                "sw": "Watu wote wamefanya dhambi na kupungukiwa na utukufu wa Mungu.",
+                "ru": "Все согрешили и лишены славы Божьей.",
+                "en": "All have sinned and fall short of the glory of God."
+              },
+              {
+                "sw": "Ni wale tu wasiomjua Mungu.",
+                "ru": "Только те, кто не знает Бога.",
+                "en": "Only those who do not know God."
+              }
+            ],
+            "answer": 1,
+            "hint": "ROM.3.23"
+          },
+          "muhtasari": {
+            "sw": "Warumi 3:23 inasema kuwa wote wamefanya dhambi na kupungukiwa na utukufu wa Mungu. Mwanadamu hawezi kujifanya mwenye haki au kujiokoa kwa nguvu zake mwenyewe.",
+            "ru": "Римлянам 3:23 говорит, что все согрешили и лишены славы Божьей. Человек не может сделать себя праведным или спасти собственными силами.",
+            "en": "Romans 3:23 says that all have sinned and fall short of God’s glory. Human beings cannot make themselves righteous or save themselves by their own strength."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "[REVIEW] Tunakuwa Kafanana Kaburi",
+        "ru": "Становясь подобными Ему",
+        "en": "Becoming Like Him"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "refs": [
+            "PHP.2.5",
+            "PHP.2.6",
+            "PHP.2.7"
+          ],
+          "swali": {
+            "sw": "Ingawaje alikuwa sawasawa na Mungu, Yesu alijitoa kufanya nini? Wafilipi 2:5–7.",
+            "ru": "Хотя Он был равен Богу, что Иисус смиренно согласился сделать? Филиппийцам 2:5–7.",
+            "en": "Although He was equal with God, what did Jesus humble Himself to do? Philippians 2:5–7."
+          },
+          "muhtasari": {
+            "sw": "Ingawa alikuwa katika namna ya Mungu, Kristo hakushikilia usawa wake na Mungu; alijifanya mtumishi, akachukua namna ya mwanadamu na kujinyenyekeza.",
+            "ru": "Хотя Христос пребывал в образе Божьем, Он не держался за Своё равенство с Богом, но принял образ раба, стал человеком и смирил Себя.",
+            "en": "Although Christ was in the form of God, He did not cling to His equality with God; He took the form of a servant, became human, and humbled Himself."
+          }
+        },
+        {
+          "n": 4,
+          "refs": [
+            "ROM.5.10",
+            "PHP.2.8"
+          ],
+          "swali": {
+            "sw": "Ilikuwa ni lazima kwa Kristo kufa ili kwamba awe mwokozi wa wanadamu? Warumi 5:10, Wafilipi 2:8.",
+            "ru": "Было ли необходимо Христу умереть, чтобы стать Спасителем человечества? Римлянам 5:10; Филиппийцам 2:8.",
+            "en": "Was it necessary for Christ to die in order to become the Saviour of humanity? Romans 5:10; Philippians 2:8."
+          },
+          "muhtasari": {
+            "sw": "Tulipokuwa adui za Mungu tulipatanishwa naye kwa mauti ya Mwanawe. Kristo alijinyenyekeza hata mauti ya msalabani; kwa kifo chake akawa njia ya upatanisho.",
+            "ru": "Когда мы были врагами Бога, мы примирились с Ним смертью Его Сына. Христос смирил Себя даже до смерти крестной; Его смерть стала путём примирения.",
+            "en": "While we were enemies of God, we were reconciled to Him through the death of His Son. Christ humbled Himself even to death on the cross; through His death, reconciliation was made possible."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Katika Kuja Kwake Ulimwenguni",
+        "ru": "Приходя в этот мир",
+        "en": "Coming into the World"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "refs": [
+            "HEB.2.9",
+            "HEB.2.14",
+            "HEB.2.15",
+            "HEB.2.16"
+          ],
+          "swali": {
+            "sw": "Katika kuja kwake ulimwenguni, Kristo alichukua mfano gani? Waebrania 2:9, 14–16.",
+            "ru": "Какую природу принял Христос, придя в этот мир? Евреям 2:9, 14–16.",
+            "en": "What nature did Christ take upon Himself when He came into the world? Hebrews 2:9, 14–16."
+          },
+          "rasmi": {
+            "sw": "“Katika maisha yote ya milele, Kristo alikuwa ameungana na Baba yake, alipouchukua ile hali ya kuwa mwanadamu alikuwa bado yuko pamoja na Mungu. Yeye ni Kiunganishi wa kutuunganisha sisi na Mungu. ‘Basi, kwa kuwa watoto wameshiriki damu na mwili, yeye naye vivyo hivyo alishiriki yayo hayo.’ (Waebrania 2:14). Ni kwa ajili yake tu tunaweza kuwa watoto wa Mungu. ... Ni kwa sababu Kristo alichukua hali ya mwanadamu, ndiyo maana wanaume na wanawake wanaweza kuwa washiriki wa mambo ya asili ya Mungu.” ISM, uk. 228.",
+            "ru": "«На протяжении всей вечности Христос был соединён со Своим Отцом; приняв человеческую природу, Он всё ещё пребывал с Богом. Он — Посредник, соединяющий нас с Богом. “А как дети причастны плоти и крови, то и Он также воспринял оные” (Евреям 2:14). Только благодаря Ему мы можем стать детьми Божьими. ... Именно потому, что Христос принял человеческую природу, мужчины и женщины могут стать причастниками Божественного естества». ISM, с. 228.",
+            "en": "“Throughout all eternity Christ was united with His Father; when He took upon Himself human nature, He was still one with God. He is the connecting link that unites us with God. ‘Forasmuch then as the children are partakers of flesh and blood, He also Himself likewise took part of the same’ (Hebrews 2:14). It is through Him alone that we can become children of God. ... It is because Christ took human nature that men and women may become partakers of the divine nature.” ISM, p. 228."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Katika kuja kwake ulimwenguni, Kristo alichukua mfano gani? Waebrania 2:9, 14–16.",
+              "ru": "Какую природу принял Христос, придя в этот мир? Евреям 2:9, 14–16.",
+              "en": "What nature did Christ take upon Himself when He came into the world? Hebrews 2:9, 14–16."
+            },
+            "options": [
+              {
+                "sw": "Alishiriki damu na mwili wa kibinadamu.",
+                "ru": "Он принял человеческую плоть и кровь.",
+                "en": "He partook of human flesh and blood."
+              },
+              {
+                "sw": "Alikuja kama malaika bila kuwa mwanadamu.",
+                "ru": "Он пришёл как ангел, не становясь человеком.",
+                "en": "He came as an angel without becoming human."
+              },
+              {
+                "sw": "Alibaki mbali na hali ya wanadamu.",
+                "ru": "Он остался вне человеческой природы.",
+                "en": "He remained separate from human nature."
+              }
+            ],
+            "answer": 0,
+            "hint": "HEB.2.14–16"
+          },
+          "muhtasari": {
+            "sw": "Kristo alichukua mwili na damu kama watoto wengine wa kibinadamu, ili kwa mauti amshinde mwenye nguvu za mauti na kuwaokoa waliokuwa utumwani.",
+            "ru": "Христос принял плоть и кровь, как и другие люди, чтобы Своей смертью победить имеющего власть смерти и освободить находившихся в рабстве.",
+            "en": "Christ shared in flesh and blood like other human beings so that through death He might defeat the one who holds the power of death and free those held in slavery."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Chanzo cha Maisha",
+        "ru": "Источник жизни",
+        "en": "The Source of Life"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "refs": [
+            "JHN.10.10"
+          ],
+          "swali": {
+            "sw": "Mungu alimtoa nini kwa mwanadamu? Yohana 10:10.",
+            "ru": "Что Бог дал человеку? Иоанна 10:10.",
+            "en": "What did God give to humanity? John 10:10."
+          },
+          "muhtasari": {
+            "sw": "Mungu alimtuma Mwanawe ili watu wawe na uzima, tena wawe nao tele. Katika Kristo kuna uzima wa kweli.",
+            "ru": "Бог послал Своего Сына, чтобы люди имели жизнь и имели её с избытком. Во Христе — истинная жизнь.",
+            "en": "God sent His Son so that people may have life and have it more abundantly. True life is found in Christ."
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "JHN.3.36",
+            "JHN.5.24"
+          ],
+          "swali": {
+            "sw": "Ni zawadi gani kubwa tunapata tukimkubali Yesu Kristo wa pekee? Yohana 3:36; Yohana 5:24.",
+            "ru": "Какой величайший дар мы получаем, принимая Иисуса Христа? Иоанна 3:36; 5:24.",
+            "en": "What great gift do we receive when we accept Jesus Christ? John 3:36; John 5:24."
+          },
+          "rasmi": {
+            "sw": "“Wanaomwona Kristo katika tabia yake ya kweli na kumpokea katika mioyo yao wana uzima wa milele. Kristo hukaa ndani yetu kwa njia ya Roho; na Roho wa Mungu, akipokewa moyoni kwa imani, ndiye mwanzo wa uzima wa milele.” DA, uk. 388.",
+            "ru": "«Те, кто видит Христа в Его истинном характере и принимает Его в своё сердце, имеют вечную жизнь. Христос пребывает в нас посредством Духа; и Дух Божий, принятый сердцем через веру, является началом вечной жизни». DA, с. 388.",
+            "en": "“Those who behold Christ in His true character and receive Him into the heart have everlasting life. Christ dwells in us by the Spirit; and the Spirit of God, received into the heart by faith, is the beginning of eternal life.” DA, p. 388."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni zawadi gani kubwa tunapata tukimkubali Yesu Kristo wa pekee? Yohana 3:36; Yohana 5:24.",
+              "ru": "Какой величайший дар мы получаем, принимая Иисуса Христа? Иоанна 3:36; 5:24.",
+              "en": "What great gift do we receive when we accept Jesus Christ? John 3:36; John 5:24."
+            },
+            "options": [
+              {
+                "sw": "Utajiri wa duniani pekee.",
+                "ru": "Только земное богатство.",
+                "en": "Only earthly wealth."
+              },
+              {
+                "sw": "Uzima wa milele na kuvuka kutoka mautini kuingia uzimani.",
+                "ru": "Вечную жизнь и переход от смерти в жизнь.",
+                "en": "Eternal life and passing from death into life."
+              },
+              {
+                "sw": "Kutokupitia majaribu yoyote.",
+                "ru": "Полное отсутствие испытаний.",
+                "en": "Freedom from all trials."
+              }
+            ],
+            "answer": 1,
+            "hint": "JHN.3.36; JHN.5.24"
+          },
+          "muhtasari": {
+            "sw": "Anayemwamini Mwana ana uzima wa milele; anayesikia neno la Kristo na kumwamini Baba amevuka kutoka mautini kuingia uzimani.",
+            "ru": "Верующий в Сына имеет жизнь вечную; слушающий слово Христа и верующий Пославшему Его перешёл от смерти в жизнь.",
+            "en": "Whoever believes in the Son has eternal life; whoever hears Christ’s word and believes the Father who sent Him has passed from death into life."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 8,
+          "refs": [
+            "JHN.11.25"
+          ],
+          "swali": {
+            "sw": "Ni tangazo gani la nguvu huonyesha kuwa Kristo anao uwezo juu ya kifo? Yohana 11:25.",
+            "ru": "Какое сильное заявление показывает, что Христос имеет власть над смертью? Иоанна 11:25.",
+            "en": "What powerful declaration shows that Christ has power over death? John 11:25."
+          },
+          "rasmi": {
+            "sw": "“Kwa waumini Yesu ni ufufuo na uzima. Katika Mwokozi wetu uzima uliopotea kwa njia ya dhambi unarejeshwa, kwa maana anao uzima ndani yake wa kumhuisha yeyote anayemtaka. Anayo mamlaka ya kutoa kwa watu hali ya kutokufa. Uhai ule alioutoa katika ubinadamu; Huuchukua tena na huwapa wanadamu.” DA, uk. 786–787.",
+            "ru": "«Для верующих Иисус — воскресение и жизнь. В нашем Спасителе восстанавливается жизнь, утраченная из-за греха, потому что Он имеет в Себе жизнь, чтобы оживотворить всякого, кого пожелает. Он обладает властью даровать людям бессмертие. Жизнь, которую Он отдал, приняв человеческую природу, Он вновь принимает и даёт людям». DA, с. 786–787.",
+            "en": "“To the believer, Jesus is the resurrection and the life. In our Saviour the life that was lost through sin is restored; for He has life in Himself to quicken whom He will. He is invested with the right to give immortality to men. The life that He laid down in humanity, He takes up again, and gives to humanity.” DA, pp. 786–787."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni tangazo gani la nguvu huonyesha kuwa Kristo anao uwezo juu ya kifo? Yohana 11:25.",
+              "ru": "Какое сильное заявление показывает, что Христос имеет власть над смертью? Иоанна 11:25.",
+              "en": "What powerful declaration shows that Christ has power over death? John 11:25."
+            },
+            "options": [
+              {
+                "sw": "Mimi ndimi njia, na kweli, na uzima.",
+                "ru": "Я есмь путь и истина и жизнь.",
+                "en": "I am the way, the truth, and the life."
+              },
+              {
+                "sw": "Mimi ndimi mchungaji mwema.",
+                "ru": "Я есмь пастырь добрый.",
+                "en": "I am the good shepherd."
+              },
+              {
+                "sw": "Mimi ndimi huo ufufuo na uzima.",
+                "ru": "Я есмь воскресение и жизнь.",
+                "en": "I am the resurrection and the life."
+              }
+            ],
+            "answer": 2,
+            "hint": "JHN.11.25"
+          },
+          "muhtasari": {
+            "sw": "Yesu alisema kuwa yeye ndiye ufufuo na uzima. Kwa waumini, Kristo ndiye chanzo cha uzima na mwenye mamlaka juu ya kifo.",
+            "ru": "Иисус сказал, что Он есть воскресение и жизнь. Для верующих Христос — источник жизни и Тот, Кто имеет власть над смертью.",
+            "en": "Jesus declared that He is the resurrection and the life. For believers, Christ is the source of life and the One who has authority over death."
+          }
+        },
+        {
+          "n": 9,
+          "refs": [
+            "1CO.15.51",
+            "1CO.15.52"
+          ],
+          "swali": {
+            "sw": "Ni lini wale ambao wamemwamini watakapopewa kipawa cha uzima wa milele? 1 Wakorintho 15:51–52.",
+            "ru": "Когда те, кто уверовал в Него, получат дар вечной жизни? 1 Коринфянам 15:51–52.",
+            "en": "When will those who have believed in Him receive the gift of eternal life? 1 Corinthians 15:51–52."
+          },
+          "rasmi": {
+            "sw": "“Bei ya ukombozi wa mataifa yote haiwezi kufahamika mpaka waliokombolewa watakapoketi na Mwokozi wao katika kiti cha enzi cha Mungu. Wakiwa wamejazwa na shukrani kwa zawadi ya uzima wa milele, watajazwa na nyimbo za ushindi na furaha. Watasema kwa sauti kuu, ‘Kondoo wa thamani ‘aliyechinjwa’ kuupokea uwezo na utajiri na hekima na nguvu, na heshima na utukufu na baraka.’ (Ufunuo 5:12).”",
+            "ru": "«Цена искупления всех народов не будет полностью осознана, пока искупленные не сядут со своим Спасителем на престоле Бога. Исполненные благодарности за дар вечной жизни, они будут петь песни победы и радости. Они воскликнут громким голосом: “Достоин Агнец закланный принять силу и богатство, и премудрость, и крепость, и честь, и славу, и благословение” (Откровение 5:12)».",
+            "en": "“The price of the redemption of all nations will not be understood until the redeemed sit with their Saviour on the throne of God. Filled with gratitude for the gift of eternal life, they will be filled with songs of victory and joy. They will say with a loud voice, ‘Worthy is the Lamb who was slain to receive power and riches and wisdom and strength and honour and glory and blessing’ (Revelation 5:12).”"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni lini wale ambao wamemwamini watakapopewa kipawa cha uzima wa milele? 1 Wakorintho 15:51–52.",
+              "ru": "Когда те, кто уверовал в Него, получат дар вечной жизни? 1 Коринфянам 15:51–52.",
+              "en": "When will those who have believed in Him receive the gift of eternal life? 1 Corinthians 15:51–52."
+            },
+            "options": [
+              {
+                "sw": "Wakati wa kufufuliwa na kubadilishwa Kristo atakapokuja.",
+                "ru": "При воскресении и преображении, когда придёт Христос.",
+                "en": "At the resurrection and transformation when Christ comes."
+              },
+              {
+                "sw": "Mara tu mtu anapozaliwa duniani.",
+                "ru": "Сразу после рождения человека на земле.",
+                "en": "As soon as a person is born on earth."
+              },
+              {
+                "sw": "Wakati wa kufa kwa kila mtu, bila kufufuka.",
+                "ru": "В момент смерти каждого человека, без воскресения.",
+                "en": "At each person’s death, without a resurrection."
+              }
+            ],
+            "answer": 0,
+            "hint": "1CO.15.51–52"
+          },
+          "muhtasari": {
+            "sw": "Wakati wa parapanda ya mwisho, wafu watafufuliwa wasiwe na uharibifu, nasi tutabadilishwa. Hapo waliomwamini Kristo watapokea uzima wa milele katika utimilifu wake.",
+            "ru": "При последней трубе мёртвые воскреснут нетленными, а живые изменятся. Тогда верующие во Христа получат вечную жизнь во всей её полноте.",
+            "en": "At the last trumpet, the dead will be raised incorruptible, and the living will be changed. Then those who believe in Christ will receive eternal life in its fullness."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
