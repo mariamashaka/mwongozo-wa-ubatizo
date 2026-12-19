@@ -1,0 +1,500 @@
+{
+  "title": {
+    "sw": "Mungu Baba",
+    "ru": "Бог Отец",
+    "en": "God the Father"
+  },
+  "fungu_ref": [
+    "HEB.1.1",
+    "HEB.1.2"
+  ],
+  "fungu": {
+    "sw": "“Mungu, ambaye alisema zamani na baba zetu katika manabii kwa sehemu nyingi na kwa njia nyingi, mwisho wa siku hizi amesema na sisi katika mwana, ambaye amemweka kuwa mrithi wa yote, tena kwa yeye alifanya ulimwengu.” Waebrania 1:1, 2.",
+    "ru": "«Бог, многократно и многообразно говоривший издревле отцам в пророках, в последние дни сии говорил нам в Сыне, Которого поставил наследником всего, чрез Которого и веки сотворил». Евреям 1:1, 2.",
+    "en": "“God, who at various times and in various ways spoke in time past to the fathers by the prophets, has in these last days spoken to us by His Son, whom He has appointed heir of all things, through whom also He made the worlds.” Hebrews 1:1, 2."
+  },
+  "kusudi": {
+    "sw": "Kuonyesha kuwa Mungu Baba ana sehemu katika mpango wa kumwokoa mwanadamu.",
+    "ru": "Показать, что Бог Отец участвует в плане спасения человечества.",
+    "en": "To show that God the Father has a part in the plan of human redemption."
+  },
+  "utangulizi": {
+    "sw": "Mara nyingi Mungu Baba huwa haeleweki kwa waumini wengi. Huchukuliwa kama asiyehusika na masuala ya wokovu wa mwanadamu. Kazi za Yesu Kristo na za Roho Mtakatifu zinafahamika zaidi kuliko zile za Mungu Baba. Je Mungu Baba ana sehemu gani katika maisha ya wanadamu? Je anaongea na sisi leo kama alivyofanya wakati wa agano la kale?",
+    "ru": "Часто многие верующие неправильно понимают Бога Отца. Его считают не имеющим отношения к вопросам спасения человека. Деятельность Иисуса Христа и Святого Духа известна лучше, чем деятельность Бога Отца. Какую роль Бог Отец играет в жизни людей? Говорит ли Он с нами сегодня так же, как говорил во времена Ветхого Завета?",
+    "en": "God the Father is often misunderstood by many believers. He is regarded as having no part in matters concerning human salvation. The work of Jesus Christ and the Holy Spirit is better understood than the work of God the Father. What part does God the Father have in human life? Does He speak to us today as He did in the time of the Old Testament?"
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Mungu Asiyebadilika",
+        "ru": "Неизменный Бог",
+        "en": "The Unchanging God"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Je Mungu wa agano la kale ana tofauti na yule wa agano jipya? Waebrania 1:1, 2; 2 Wakorintho 5:19.",
+            "ru": "Отличается ли Бог Ветхого Завета от Бога Нового Завета? Евреям 1:1, 2; 2 Коринфянам 5:19.",
+            "en": "Is the God of the Old Testament different from the God of the New Testament? Hebrews 1:1, 2; 2 Corinthians 5:19."
+          },
+          "refs": [
+            "HEB.1.1",
+            "HEB.1.2",
+            "2CO.5.19"
+          ],
+          "rasmi": {
+            "sw": "Mungu wa agano la kale na Mungu wa agano jipya ni Mungu yuleyule. Katika nyakati za kale alisema kwa njia nyingi kupitia manabii; katika siku hizi amesema nasi kupitia Mwana. Mungu alikuwa ndani ya Kristo akiupatanisha ulimwengu na nafsi yake (2 Wakorintho 5:19).",
+            "ru": "Бог Ветхого Завета и Бог Нового Завета — один и тот же Бог. В древности Он говорил многими способами через пророков, а в последние дни говорил с нами через Сына. Бог во Христе примирил с Собою мир (2 Коринфянам 5:19).",
+            "en": "The God of the Old Testament and the God of the New Testament are the same God. In ancient times He spoke in many ways through the prophets; in these last days He has spoken to us through His Son. God was in Christ reconciling the world to Himself (2 Corinthians 5:19)."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je Mungu wa agano la kale ana tofauti na yule wa agano jipya? Waebrania 1:1, 2; 2 Wakorintho 5:19.",
+              "ru": "Отличается ли Бог Ветхого Завета от Бога Нового Завета? Евреям 1:1, 2; 2 Коринфянам 5:19.",
+              "en": "Is the God of the Old Testament different from the God of the New Testament? Hebrews 1:1, 2; 2 Corinthians 5:19."
+            },
+            "options": [
+              {
+                "sw": "Ni Mungu yuleyule",
+                "ru": "Это один и тот же Бог",
+                "en": "He is the same God"
+              },
+              {
+                "sw": "Ni miungu wawili tofauti",
+                "ru": "Это два разных бога",
+                "en": "They are two different gods"
+              },
+              {
+                "sw": "Mungu wa agano jipya ni tofauti kabisa",
+                "ru": "Бог Нового Завета совершенно другой",
+                "en": "The God of the New Testament is completely different"
+              }
+            ],
+            "answer": 0,
+            "hint": "HEB.1.1–2; 2CO.5.19"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Je kuna yeyote aliyewahi kumwona Mungu Baba? Kutoka 33:20.",
+            "ru": "Видел ли кто-нибудь когда-либо Бога Отца? Исход 33:20.",
+            "en": "Has anyone ever seen God the Father? Exodus 33:20."
+          },
+          "refs": [
+            "EXO.33.20"
+          ],
+          "rasmi": {
+            "sw": "Kutoka 33:20 inasema kuwa mwanadamu hawezi kuuona uso wa Mungu na kuishi. Jibu linapaswa kueleweka kwa kuzingatia kauli hii ya Maandiko.",
+            "ru": "В Исходе 33:20 сказано, что человек не может увидеть лицо Бога и остаться в живых. Ответ следует понимать в свете этого библейского утверждения.",
+            "en": "Exodus 33:20 says that a human being cannot see God’s face and live. The answer should be understood in light of this biblical statement."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Tabia za Mungu Baba",
+        "ru": "Характер Бога Отца",
+        "en": "The Character of God the Father"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Mungu Baba anasemwa kuwa na tabia gani katika Kutoka 34:6, 7; Waebrania 10:26, 27.",
+            "ru": "Какими качествами обладает Бог Отец согласно Исходу 34:6, 7; Евреям 10:26, 27?",
+            "en": "What characteristics are attributed to God the Father in Exodus 34:6, 7; Hebrews 10:26, 27?"
+          },
+          "refs": [
+            "EXO.34.6",
+            "EXO.34.7",
+            "HEB.10.26",
+            "HEB.10.27"
+          ],
+          "rasmi": {
+            "sw": "Mungu anajifunua kuwa mwenye rehema na neema, si mwepesi wa hasira, mwingi wa fadhili na kweli, mwenye kusamehe uovu na dhambi; lakini pia hamhesabii mwenye hatia kuwa hana hatia. Waebrania 10:26, 27 inaonya kuhusu hukumu inayomkabili mtu anayeendelea kutenda dhambi kwa makusudi baada ya kuijua kweli.",
+            "ru": "Бог открывает Себя как милосердного и благодатного, долготерпеливого, многомилостивого и истинного, прощающего беззаконие и грех; однако Он не оставляет без наказания виновного. Евреям 10:26, 27 предупреждает о суде, ожидающем того, кто сознательно продолжает грешить после познания истины.",
+            "en": "God reveals Himself as merciful and gracious, slow to anger, abundant in goodness and truth, forgiving iniquity and sin; yet He does not clear the guilty. Hebrews 10:26, 27 warns of judgment for the person who deliberately continues sinning after receiving the knowledge of the truth."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu Baba anasemwa kuwa na tabia gani katika Kutoka 34:6, 7; Waebrania 10:26, 27.",
+              "ru": "Какими качествами обладает Бог Отец согласно Исходу 34:6, 7; Евреям 10:26, 27?",
+              "en": "What characteristics are attributed to God the Father in Exodus 34:6, 7; Hebrews 10:26, 27?"
+            },
+            "options": [
+              {
+                "sw": "Mwenye hasira tu na asiye na rehema",
+                "ru": "Только гневный и немилосердный",
+                "en": "Only angry and without mercy"
+              },
+              {
+                "sw": "Mwenye rehema na neema, lakini pia mwenye haki",
+                "ru": "Милосердный и благодатный, но также справедливый",
+                "en": "Merciful and gracious, but also just"
+              },
+              {
+                "sw": "Hajali matendo ya wanadamu",
+                "ru": "Ему безразличны поступки людей",
+                "en": "He is indifferent to human actions"
+              }
+            ],
+            "answer": 1,
+            "hint": "EXO.34.6–7; HEB.10.26–27"
+          }
+        },
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Je Mungu Baba anapenda kuwa karibu na viumbe wake? Kutoka 25:8.",
+            "ru": "Желает ли Бог Отец быть рядом со Своими творениями? Исход 25:8.",
+            "en": "Does God the Father desire to be near His creatures? Exodus 25:8."
+          },
+          "refs": [
+            "EXO.25.8"
+          ],
+          "rasmi": {
+            "sw": "Katika Kutoka 25:8 Mungu aliwaagiza watu wamfanyie patakatifu ili akae katikati yao. Hili linaonyesha hamu yake ya kukaa karibu na watu wake.",
+            "ru": "В Исходе 25:8 Бог повелел народу устроить Ему святилище, чтобы Он обитал среди них. Это показывает Его желание быть рядом со Своим народом.",
+            "en": "In Exodus 25:8, God instructed the people to make Him a sanctuary so that He might dwell among them. This shows His desire to be near His people."
+          }
+        },
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Je Mungu Baba anaoneshaje upendo na kujali kwa kupitia maagano aliyoyafanya na watu wake? Mwanzo 8:22; 9:11; 15:5-7; 15:18; 17:8.",
+            "ru": "Как Бог Отец проявляет любовь и заботу через заветы, которые Он заключил со Своим народом? Бытие 8:22; 9:11; 15:5–7; 15:18; 17:8.",
+            "en": "How does God the Father show love and care through the covenants He made with His people? Genesis 8:22; 9:11; 15:5–7; 15:18; 17:8."
+          },
+          "refs": [
+            "GEN.8.22",
+            "GEN.9.11",
+            "GEN.15.5",
+            "GEN.15.6",
+            "GEN.15.7",
+            "GEN.15.18",
+            "GEN.17.8"
+          ],
+          "rasmi": {
+            "sw": "Kupitia maagano yake, Mungu alitoa ahadi na kuonyesha uaminifu na kujali kwake: aliahidi kuendeleza mpangilio wa majira, kutoharibu tena dunia kwa gharika, kumpa Abramu uzao na kumpa yeye na uzao wake nchi. Maagano yanaonyesha kwamba Mungu hutenda kwa upendo na hushikilia ahadi zake.",
+            "ru": "Через Свои заветы Бог давал обещания и проявлял верность и заботу: Он обещал сохранить порядок времён года, больше не губить землю потопом, дать Авраму потомство и землю ему и его потомкам. Заветы показывают, что Бог действует с любовью и исполняет Свои обещания.",
+            "en": "Through His covenants, God gave promises and showed His faithfulness and care: He promised the continuing order of seasons, never again to destroy the earth by a flood, and to give Abram descendants and the land to him and his descendants. The covenants show that God acts in love and keeps His promises."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Mungu Baba na Ukombozi wa Mwanadamu",
+        "ru": "Бог Отец и спасение человечества",
+        "en": "God the Father and Human Redemption"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Ni kwa kiasi gani Mungu Baba anahusika na ukombozi wa mwanadamu? Zaburi 8:3, 4; 18:1, 2; 22:24; linganisha na 2 Wakorintho 5:19.",
+            "ru": "Насколько Бог Отец участвует в искуплении человека? Псалом 8:4, 5; 17:2, 3; 21:25; сравните с 2 Коринфянам 5:19.",
+            "en": "To what extent is God the Father involved in the redemption of humanity? Psalm 8:3, 4; 18:1, 2; 22:24; compare with 2 Corinthians 5:19."
+          },
+          "refs": [
+            "PSA.8.3",
+            "PSA.8.4",
+            "PSA.18.1",
+            "PSA.18.2",
+            "PSA.22.24",
+            "2CO.5.19"
+          ],
+          "rasmi": {
+            "sw": "Mungu Baba alishiriki maumivu aliyoyapata Kristo pale msalabani. “Mungu hakubadilisha amri yake, bali alijisulubisha Yeye Mwenyewe, ndani ya Kristo, kwa ajili ya ukombozi wa Mwanadamu” DA, uk., 762.",
+            "ru": "Бог Отец разделил страдания, которые Христос перенёс на кресте. «Бог не изменил Своего закона, но принёс Себя в жертву в лице Христа ради искупления человечества». DA, с. 762.",
+            "en": "God the Father shared in the suffering Christ experienced at the cross. “God did not change His law, but sacrificed Himself in Christ for the redemption of humanity.” DA, p. 762."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni kwa kiasi gani Mungu Baba anahusika na ukombozi wa mwanadamu? Zaburi 8:3, 4; 18:1, 2; 22:24; linganisha na 2 Wakorintho 5:19.",
+              "ru": "Насколько Бог Отец участвует в искуплении человека? Псалом 8:4, 5; 17:2, 3; 21:25; сравните с 2 Коринфянам 5:19.",
+              "en": "To what extent is God the Father involved in the redemption of humanity? Psalm 8:3, 4; 18:1, 2; 22:24; compare with 2 Corinthians 5:19."
+            },
+            "options": [
+              {
+                "sw": "Hahusiki; ni kazi ya Yesu peke yake",
+                "ru": "Он не участвует; это дело одного Иисуса",
+                "en": "He is not involved; it is Jesus’ work alone"
+              },
+              {
+                "sw": "Alishiriki katika mateso ya Kristo na kazi ya upatanisho",
+                "ru": "Он разделил страдания Христа и участвует в примирении",
+                "en": "He shared Christ’s suffering and is involved in reconciliation"
+              },
+              {
+                "sw": "Anahusika baada tu ya msalaba",
+                "ru": "Он участвует только после креста",
+                "en": "He became involved only after the cross"
+              }
+            ],
+            "answer": 1,
+            "hint": "2CO.5.19; Zaburi 22:24"
+          }
+        },
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Mtunga Zaburi anamtambua Mungu Baba kuwa yeye ni nani? Zaburi 46:1.",
+            "ru": "Кем псалмопевец признаёт Бога Отца? Псалом 45:2.",
+            "en": "Who does the psalmist recognize God the Father to be? Psalm 46:1."
+          },
+          "refs": [
+            "PSA.46.1"
+          ],
+          "rasmi": {
+            "sw": "Zaburi 46:1 inamtaja Mungu kuwa kimbilio na nguvu yetu, msaada utakaoonekana tele wakati wa mateso.",
+            "ru": "Псалом 45:2 называет Бога нашим прибежищем и силой, скорым помощником в бедах.",
+            "en": "Psalm 46:1 describes God as our refuge and strength, a very present help in trouble."
+          }
+        },
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Mungu Baba anahusika vipi na kusamehe dhambi? Zaburi 103:11-14.",
+            "ru": "Как Бог Отец участвует в прощении грехов? Псалом 102:11–14.",
+            "en": "How is God the Father involved in forgiving sins? Psalm 103:11–14."
+          },
+          "refs": [
+            "PSA.103.11",
+            "PSA.103.12",
+            "PSA.103.13",
+            "PSA.103.14"
+          ],
+          "rasmi": {
+            "sw": "Zaburi 103 inaonyesha kuwa Mungu huwa na huruma kwa wamchao kama baba awahurumiavyo watoto wake. Huondoa makosa yetu mbali nasi kama mashariki ilivyo mbali na magharibi, naye anakumbuka udhaifu wetu kwa kuwa anajua tulivyo umbo.",
+            "ru": "Псалом 102 показывает, что Бог милует боящихся Его, как отец милует детей. Он удаляет наши беззакония так далеко, как восток от запада, и помнит о нашей слабости, потому что знает наше устройство.",
+            "en": "Psalm 103 shows that God has compassion on those who fear Him as a father has compassion on his children. He removes our transgressions as far as the east is from the west and remembers our weakness because He knows our frame."
+          }
+        },
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Mungu Baba ana cheo gani kingine kwa wanadamu? Kumbukumbu la Torati 32:6; Isaya 64:8; 63:16; Malaki 2:10.",
+            "ru": "Какое ещё положение занимает Бог Отец по отношению к людям? Второзаконие 32:6; Исаия 64:8; 63:16; Малахия 2:10.",
+            "en": "What other role does God the Father have in relation to humanity? Deuteronomy 32:6; Isaiah 64:8; 63:16; Malachi 2:10."
+          },
+          "refs": [
+            "DEU.32.6",
+            "ISA.64.8",
+            "ISA.63.16",
+            "MAL.2.10"
+          ],
+          "rasmi": {
+            "sw": "Mungu ni Baba yetu kwa kuwa alituumba kisha akatukomboa. “Mungu anatu hesabu sisi kama watoto wake. Ametukomboa kutoka kwenye ulimwengu usiojali na ametuchagua ili tuwe watoto wa familia ya kifalme, wana na binti za Mfalme wa mbinguni. Anatujalika tumtumaini Yeye kwa matumaini yaliyo ya kina zaidi na yenye nguvu zaidi kuliko yale ya mtoto kwa baba yake wa kidunia. Wazazi wanawapenda watoto wao, lakini upendo wa Mungu ni mkubwa zaidi, wenye mapana zaidi, wenye kina zaidi, kuliko vile upendo wa kibinadamu unavyoweza kuwa. Haupimiki.” COL, uk., 142.",
+            "ru": "Бог — наш Отец, потому что Он сотворил нас, а затем искупил. «Бог считает нас Своими детьми. Он искупил нас из безразличного мира и избрал, чтобы мы стали детьми царственной семьи, сынами и дочерьми Небесного Царя. Он желает, чтобы мы доверяли Ему с надеждой более глубокой и сильной, чем надежда ребёнка на земного отца. Родители любят своих детей, но любовь Бога намного больше, шире и глубже, чем может быть человеческая любовь. Она неизмерима». COL, с. 142.",
+            "en": "God is our Father because He created us and then redeemed us. “God regards us as His children. He has redeemed us from the careless world and has chosen us to be members of the royal family, sons and daughters of the King of heaven. He invites us to trust Him with a confidence deeper and stronger than that of a child in an earthly father. Parents love their children, but God’s love is greater, broader, and deeper than human love can be. It is immeasurable.” COL, p. 142."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Mungu Baba Katika Agano Jipya",
+        "ru": "Бог Отец в Новом Завете",
+        "en": "God the Father in the New Testament"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Katika agano jipya Mungu Baba anaelezwaje? 1 Wakorintho 8:6; Mathayo 5:45; 6:6-15; Yohana 14:9.",
+            "ru": "Как представлен Бог Отец в Новом Завете? 1 Коринфянам 8:6; Матфея 5:45; 6:6–15; Иоанна 14:9.",
+            "en": "How is God the Father described in the New Testament? 1 Corinthians 8:6; Matthew 5:45; 6:6–15; John 14:9."
+          },
+          "refs": [
+            "1CO.8.6",
+            "MAT.5.45",
+            "MAT.6.6",
+            "MAT.6.7",
+            "MAT.6.8",
+            "MAT.6.9",
+            "MAT.6.10",
+            "MAT.6.11",
+            "MAT.6.12",
+            "MAT.6.13",
+            "MAT.6.14",
+            "MAT.6.15",
+            "JHN.14.9"
+          ],
+          "rasmi": {
+            "sw": "Agano Jipya linamwonyesha Mungu Baba kuwa Baba wa wote, chanzo cha vitu vyote, anayejali watu wake na kusikia maombi yao. Yesu alisema kuwa anayemwona Yeye amemwona Baba (Yohana 14:9).",
+            "ru": "Новый Завет показывает Бога Отца как Отца всех, источник всего сущего, заботящегося о Своих людях и слышащего их молитвы. Иисус сказал, что видевший Его видел Отца (Иоанна 14:9).",
+            "en": "The New Testament presents God the Father as the Father of all, the source of all things, who cares for His people and hears their prayers. Jesus said that whoever has seen Him has seen the Father (John 14:9)."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Katika agano jipya Mungu Baba anaelezwaje? 1 Wakorintho 8:6; Mathayo 5:45; 6:6-15; Yohana 14:9.",
+              "ru": "Как представлен Бог Отец в Новом Завете? 1 Коринфянам 8:6; Матфея 5:45; 6:6–15; Иоанна 14:9.",
+              "en": "How is God the Father described in the New Testament? 1 Corinthians 8:6; Matthew 5:45; 6:6–15; John 14:9."
+            },
+            "options": [
+              {
+                "sw": "Kama Baba anayejali, chanzo cha vitu vyote na anayesikia maombi",
+                "ru": "Как заботливый Отец, источник всего и Слышащий молитвы",
+                "en": "As a caring Father, the source of all things, who hears prayers"
+              },
+              {
+                "sw": "Kama Mungu asiyehusika na wanadamu",
+                "ru": "Как Бог, не имеющий отношения к людям",
+                "en": "As a God uninvolved with humanity"
+              },
+              {
+                "sw": "Kama Baba wa Yesu tu, si wa waumini",
+                "ru": "Как Отец только Иисуса, но не верующих",
+                "en": "As the Father of Jesus only, not of believers"
+              }
+            ],
+            "answer": 0,
+            "hint": "1CO.8.6; MAT.6.6–15; JHN.14.9"
+          }
+        },
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Mifano Luka 15 wa Yesu unatuambia nini juu ya upendo wa Mungu Baba kwa wadhambi?",
+            "ru": "Что притчи Иисуса в Луки 15 говорят нам о любви Бога Отца к грешникам?",
+            "en": "What do Jesus’ parables in Luke 15 tell us about God the Father’s love for sinners?"
+          },
+          "refs": [
+            "LUK.15.1",
+            "LUK.15.2",
+            "LUK.15.3",
+            "LUK.15.4",
+            "LUK.15.5",
+            "LUK.15.6",
+            "LUK.15.7",
+            "LUK.15.8",
+            "LUK.15.9",
+            "LUK.15.10",
+            "LUK.15.11",
+            "LUK.15.12",
+            "LUK.15.13",
+            "LUK.15.14",
+            "LUK.15.15",
+            "LUK.15.16",
+            "LUK.15.17",
+            "LUK.15.18",
+            "LUK.15.19",
+            "LUK.15.20",
+            "LUK.15.21",
+            "LUK.15.22",
+            "LUK.15.23",
+            "LUK.15.24",
+            "LUK.15.25",
+            "LUK.15.26",
+            "LUK.15.27",
+            "LUK.15.28",
+            "LUK.15.29",
+            "LUK.15.30",
+            "LUK.15.31",
+            "LUK.15.32"
+          ],
+          "rasmi": {
+            "sw": "Mifano ya kondoo aliyepotea, sarafu iliyopotea na mwana mpotevu inaonyesha upendo wa Mungu kwa waliopotea. Mungu huwatafuta wenye dhambi, hufurahi wanapotubu na kuwarudia, na huwapokea kwa huruma.",
+            "ru": "Притчи о потерянной овце, потерянной монете и блудном сыне показывают любовь Бога к погибающим. Бог ищет грешников, радуется их покаянию и возвращению и принимает их с состраданием.",
+            "en": "The parables of the lost sheep, the lost coin, and the prodigal son show God’s love for the lost. God seeks sinners, rejoices when they repent and return, and receives them with compassion."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Mungu Baba na Kurudi kwa Yesu Mara ya Pili",
+        "ru": "Бог Отец и Второе пришествие Иисуса",
+        "en": "God the Father and the Second Coming of Jesus"
+      },
+      "questions": [
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Mungu Baba atajihusishaje na tukio la kuja kwa Yesu mara ya pili? Ufunuo 6:16; Mathayo 16:27; 26:64.",
+            "ru": "Как Бог Отец будет участвовать в событии Второго пришествия Иисуса? Откровение 6:16; Матфея 16:27; 26:64.",
+            "en": "How will God the Father be involved in the event of Jesus’ second coming? Revelation 6:16; Matthew 16:27; 26:64."
+          },
+          "refs": [
+            "REV.6.16",
+            "MAT.16.27",
+            "MAT.26.64"
+          ],
+          "rasmi": {
+            "sw": "Maandiko yanaunganisha kuja kwa Yesu na utukufu wa Baba na hukumu ya Mungu. Ufunuo 6:16 unaonyesha watu wakikabili hukumu ya Mungu na ya Mwanakondoo; Mathayo 16:27 inasema Mwana wa Adamu atakuja katika utukufu wa Baba yake pamoja na malaika zake.",
+            "ru": "Писание связывает пришествие Иисуса со славой Отца и Божьим судом. Откровение 6:16 показывает людей, сталкивающихся с судом Бога и Агнца; Матфея 16:27 говорит, что Сын Человеческий придёт во славе Отца Своего с ангелами Своими.",
+            "en": "Scripture connects Jesus’ coming with the glory of the Father and God’s judgment. Revelation 6:16 portrays people facing the judgment of God and the Lamb; Matthew 16:27 says that the Son of Man will come in the glory of His Father with His angels."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu Baba atajihusishaje na tukio la kuja kwa Yesu mara ya pili? Ufunuo 6:16; Mathayo 16:27; 26:64.",
+              "ru": "Как Бог Отец будет участвовать в событии Второго пришествия Иисуса? Откровение 6:16; Матфея 16:27; 26:64.",
+              "en": "How will God the Father be involved in the event of Jesus’ second coming? Revelation 6:16; Matthew 16:27; 26:64."
+            },
+            "options": [
+              {
+                "sw": "Hatahusika kwa namna yoyote",
+                "ru": "Он никак не будет участвовать",
+                "en": "He will have no involvement"
+              },
+              {
+                "sw": "Yesu atakuja katika utukufu wa Baba yake",
+                "ru": "Иисус придёт во славе Своего Отца",
+                "en": "Jesus will come in the glory of His Father"
+              },
+              {
+                "sw": "Kuja kwa Yesu kutakuwa kwa siri na bila malaika",
+                "ru": "Пришествие Иисуса будет тайным и без ангелов",
+                "en": "Jesus’ coming will be secret and without angels"
+              }
+            ],
+            "answer": 1,
+            "hint": "MAT.16.27; REV.6.16"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDiO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
