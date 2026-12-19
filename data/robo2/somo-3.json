@@ -160,6 +160,32 @@
             "sw": "Mwanadamu hawezi kujisafisha mwenyewe wala kubadili asili yake ya dhambi kwa nguvu zake. Anahitaji msaada na nguvu zitokazo kwa Mungu.",
             "ru": "Человек не может самостоятельно очистить себя или изменить свою греховную природу. Ему необходима помощь и сила от Бога.",
             "en": "A human being cannot cleanse themselves or change their sinful nature by their own power. They need help and power from God."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, mtu anaweza kubadili hali yake kwa nguvu zake mwenyewe? Ayubu 14:4; Yeremia 2:22; 13:23.",
+              "ru": "Может ли человек изменить своё состояние собственными силами? Иов 14:4; Иеремия 2:22; 13:23.",
+              "en": "Can a person change their condition by their own power? Job 14:4; Jeremiah 2:22; 13:23."
+            },
+            "options": [
+              {
+                "sw": "Hapana. Maandiko yanaonyesha kwamba mwanadamu hawezi kujisafisha au kubadili hali yake ya dhambi kwa nguvu zake mwenyewe.",
+                "ru": "Нет. Писание показывает, что человек не может собственными силами очистить себя или изменить своё греховное состояние.",
+                "en": "No. Scripture shows that a person cannot cleanse themselves or change their sinful condition by their own power."
+              },
+              {
+                "sw": "Ndiyo. Mwanadamu anaweza kuondoa dhambi zote kwa juhudi na maazimio yake mwenyewe.",
+                "ru": "Да. Человек может удалить все грехи собственными усилиями и решениями.",
+                "en": "Yes. A person can remove all sins through personal effort and resolutions."
+              },
+              {
+                "sw": "Ndiyo. Mabadiliko ya kweli hutokea bila msaada wa Mungu.",
+                "ru": "Да. Настоящее изменение происходит без Божьей помощи.",
+                "en": "Yes. True change takes place without God’s help."
+              }
+            ],
+            "answer": 0,
+            "hint": "JOB.14.4; JER.2.22; JER.13.23"
           }
         }
       ]
