@@ -133,6 +133,57 @@
         "issue": "The author's name/abbreviation and a few words are not fully sharp.",
         "used": "Transcribed the visible attribution as L. E. Elliot, DD; verify the spelling and exact wording."
       }
+    ],
+    "4": [
+      {
+        "id": "robo2-somo4-p56-fungu-kusudi-utangulizi",
+        "page": 56,
+        "location": "Fungu la kukariri, Kusudi, Utangulizi",
+        "issue": "Right edge is clipped/curved; several endings of the memory verse and introductory lines are partially obscured.",
+        "used": "Transcribed the readable text and completed the short clipped endings contextually; compare with a printed copy if available."
+      },
+      {
+        "id": "robo2-somo4-p56-q1-maelezo",
+        "page": 56,
+        "location": "Jumapili, swali la 1, Maelezo",
+        "issue": "Several words near the right edge of the quotation are clipped; punctuation is not fully visible.",
+        "used": "Rendered the readable quotation from the visible scan; verify exact wording and punctuation."
+      },
+      {
+        "id": "robo2-somo4-p56-q2-maelezo",
+        "page": 56,
+        "location": "Jumapili, swali la 2, Maelezo",
+        "issue": "The explanation continues across the page break and is blurred/cropped at the right edge; several lines are not legible enough for verbatim transcription.",
+        "used": "Included a contextual reconstruction of the visible argument about the sinful human heart and inability to save oneself; exact wording is not guaranteed."
+      },
+      {
+        "id": "robo2-somo4-p57-q3",
+        "page": 57,
+        "location": "Jumatatu, swali la 3",
+        "issue": "The verb phrase in the question is blurred and the section heading is difficult to read.",
+        "used": "Question transcribed as “Ingawaje alikuwa sawasawa na Mungu, Yesu alijitoa kufanya nini?”; section heading rendered tentatively as “Tunakuwa Kafanana Kaburi”. Verify both."
+      },
+      {
+        "id": "robo2-somo4-p57-q5-maelezo",
+        "page": 57,
+        "location": "Jumanne, swali la 5, Maelezo",
+        "issue": "A few words in the quotation are blurred and an ellipsis indicates omitted text in the printed source.",
+        "used": "Translated the readable quotation and retained the ellipsis; verify exact wording and citation."
+      },
+      {
+        "id": "robo2-somo4-p57-q7-maelezo",
+        "page": 57,
+        "location": "Jumatano, swali la 7, Maelezo",
+        "issue": "The quotation continues across the page break; first line on page 58 is partly cut off.",
+        "used": "Used the visible continuation and the readable sentence about Christ dwelling in believers through the Spirit; verify exact first words."
+      },
+      {
+        "id": "robo2-somo4-p58-q9-maelezo",
+        "page": 58,
+        "location": "Alhamisi, swali la 9, Maelezo",
+        "issue": "The reference attribution after the quotation is not visible in the supplied image.",
+        "used": "Preserved the visible quotation and its Revelation 5:12 reference; no book/page attribution added."
+      }
     ]
   }
 }
