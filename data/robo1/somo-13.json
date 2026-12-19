@@ -1,0 +1,103 @@
+{
+  "title": {
+    "sw": "Jikumbushe Masomo ya Robo Nzima",
+    "ru": "Повторение уроков всего квартала",
+    "en": "Review of the Entire Quarter"
+  },
+  "fungu_ref": [],
+  "fungu": {
+    "sw": "",
+    "ru": "",
+    "en": ""
+  },
+  "kusudi": {
+    "sw": "Kukumbuka na kupitia masomo yote kumi na mawili ya robo hii.",
+    "ru": "Вспомнить и повторить все двенадцать уроков этого квартала.",
+    "en": "To remember and review all twelve lessons of this quarter."
+  },
+  "utangulizi": {
+    "sw": "Somo hili ni mwongozo wa kurudia masomo ya robo nzima. Fuata mpangilio wa siku kama ulivyoonyeshwa katika kitabu.",
+    "ru": "Этот урок — план повторения всего квартала. Следуйте распределению по дням, указанному в пособии.",
+    "en": "This lesson is a guide for reviewing the entire quarter. Follow the day-by-day schedule given in the booklet."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Jikumbushe somo la kwanza na la pili la robo hii.",
+        "ru": "Повторите первый и второй уроки этого квартала.",
+        "en": "Review the first and second lessons of this quarter."
+      },
+      "questions": []
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Jikumbushe somo la tatu na la nne la robo hii.",
+        "ru": "Повторите третий и четвёртый уроки этого квартала.",
+        "en": "Review the third and fourth lessons of this quarter."
+      },
+      "questions": []
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Jikumbushe somo la tano na la sita la robo hii.",
+        "ru": "Повторите пятый и шестой уроки этого квартала.",
+        "en": "Review the fifth and sixth lessons of this quarter."
+      },
+      "questions": []
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Jikumbushe somo la saba na la nane la robo hii.",
+        "ru": "Повторите седьмой и восьмой уроки этого квартала.",
+        "en": "Review the seventh and eighth lessons of this quarter."
+      },
+      "questions": []
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Jikumbushe somo la tisa na la kumi la robo hii.",
+        "ru": "Повторите девятый и десятый уроки этого квартала.",
+        "en": "Review the ninth and tenth lessons of this quarter."
+      },
+      "questions": []
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "Jikumbushe somo la kumi na moja na la kumi na mbili la robo hii.",
+        "ru": "Повторите одиннадцатый и двенадцатый уроки этого квартала.",
+        "en": "Review the eleventh and twelfth lessons of this quarter."
+      },
+      "questions": []
+    }
+  ]
+}
