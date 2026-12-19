@@ -89,32 +89,6 @@
             "sw": "Kristo anaelezewa kama mwangaza wa utukufu wa Baba yake. Yesu anaelezewa kama mhudumu aliyetumwa kuwahudumia wale wote wenye nia ya kuokolewa. Ni mwakilishi wa Mungu asiyeonekana.",
             "ru": "Христос представлен как сияние славы Отца. Иисус описан как Служитель, посланный служить всем, кто желает получить спасение. Он — представитель невидимого Бога.",
             "en": "Christ is described as the radiance of His Father’s glory. Jesus is described as a minister sent to serve all who desire to be saved. He is the representative of the invisible God."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Kulikuwa na tofauti gani kati ya Mungu Baba na Mungu Mwana? Waebrania 1:1–3; 1:13–14.",
-              "ru": "В чём состояло различие между Богом Отцом и Богом Сыном? Евреям 1:1–3; 1:13–14.",
-              "en": "What was the difference between God the Father and God the Son? Hebrews 1:1–3; 1:13–14."
-            },
-            "options": [
-              {
-                "sw": "Kristo ni mwangaza wa utukufu wa Baba na mwakilishi wa Mungu asiyeonekana.",
-                "ru": "Христос — сияние славы Отца и представитель невидимого Бога.",
-                "en": "Christ is the radiance of the Father’s glory and the representative of the invisible God."
-              },
-              {
-                "sw": "Mwana ni malaika aliyeumbwa na Baba.",
-                "ru": "Сын — ангел, сотворённый Отцом.",
-                "en": "The Son is an angel created by the Father."
-              },
-              {
-                "sw": "Baba na Mwana hawana uhusiano wowote.",
-                "ru": "Отец и Сын никак не связаны друг с другом.",
-                "en": "The Father and the Son have no relationship with one another."
-              }
-            ],
-            "answer": 0,
-            "hint": "HEB.1.1–3,13–14"
           }
         }
       ]
