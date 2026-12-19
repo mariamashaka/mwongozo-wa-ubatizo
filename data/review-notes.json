@@ -1,0 +1,41 @@
+{
+  "robo1": {
+    "7": [
+      {
+        "id": "robo1-somo7-p26-memory-verse",
+        "page": 26,
+        "location": "Somo la 7, Fungu la Kukariri",
+        "issue": "Right edge of the photograph obscures parts of the verse and reference.",
+        "used": "Reconstructed as Revelation 4:11 from the visible wording."
+      },
+      {
+        "id": "robo1-somo7-p26-intro",
+        "page": 26,
+        "location": "Utangulizi",
+        "issue": "Several words at the right edge are clipped.",
+        "used": "Completed the sentence from its visible context; compare with printed copy."
+      },
+      {
+        "id": "robo1-somo7-p27-q2-explanation",
+        "page": 27,
+        "location": "Jumapili, swali la 2, Maelezo",
+        "issue": "A few words in the explanation and the quotation are partly obscured by the curved page edge.",
+        "used": "Rendered the readable meaning; verify exact wording and quotation against the book."
+      },
+      {
+        "id": "robo1-somo7-p28-q13",
+        "page": 28,
+        "location": "Alhamisi, swali la 13",
+        "issue": "First Bible reference appears distorted in the photo (looks like 'Inyakati 16:40'); some words in the final sentence are unclear.",
+        "used": "Reference tentatively normalized to 1 Chronicles 16:40; wording completed in context."
+      },
+      {
+        "id": "robo1-somo7-p29-q14",
+        "page": 29,
+        "location": "Alhamisi, swali la 14",
+        "issue": "Some reference punctuation and wording at the page edge may be imperfect.",
+        "used": "Translated the readable bullet points; verify exact source punctuation and any clipped words."
+      }
+    ]
+  }
+}
