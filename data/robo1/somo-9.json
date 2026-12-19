@@ -1,0 +1,461 @@
+{
+  "title": {
+    "sw": "Ahadi kwa Mshindaji",
+    "ru": "Обетования победителю",
+    "en": "Promises to the Overcomer"
+  },
+  "fungu_ref": [
+    "REV.21.7"
+  ],
+  "fungu": {
+    "sw": "Yeye ashindaye atayarithi haya. Ufunuo 21:7.",
+    "ru": "Побеждающий наследует всё это. Откровение 21:7.",
+    "en": "The one who conquers will have this heritage. Revelation 21:7."
+  },
+  "kusudi": {
+    "sw": "Kuonyesha kwamba juhudi ya kushinda inafaa sana.",
+    "ru": "Показать, что стремление побеждать имеет большое значение.",
+    "en": "To show that the effort to overcome is of great importance."
+  },
+  "utangulizi": {
+    "sw": "Maisha haya yanatakiwa kuwa matayarisho ya maisha yajayo. Lakini maonyo juu ya hatari ya maisha haya ni lazima yazingatiwe. Tabia inapaswa kukamilika. Kila dhambi ni lazima ishindwe. Mungu ameweka mambo haya kama sharti, ili iwezekane kupata thawabu ya mshindaji.",
+    "ru": "Эта жизнь должна стать приготовлением к будущей жизни. Но необходимо принимать во внимание предупреждения об опасностях нынешней жизни. Характер должен быть сформирован. Каждый грех необходимо победить. Бог установил эти условия, чтобы можно было получить награду победителя.",
+    "en": "This life is to be a preparation for the life to come. The warnings about the dangers of this life must be heeded. Character must be perfected. Every sin must be overcome. God has set these conditions so that the reward of the overcomer may be received."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Je, kuwa washindaji kuna maana gani?",
+        "ru": "Что значит быть победителями?",
+        "en": "What Does It Mean to Be Overcomers?"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Tunaonywa tushinde nini? Warumi 12:21.",
+            "ru": "Что нам велено побеждать? Римлянам 12:21.",
+            "en": "What are we warned to overcome? Romans 12:21."
+          },
+          "refs": [
+            "ROM.12.21",
+            "1JN.2.16"
+          ],
+          "rasmi": {
+            "sw": "Tunapaswa kuushinda ubaya kwa wema. Ulimwenguni kuna tamaa ya mwili, tamaa ya macho na kiburi cha uzima (1 Yohana 2:16). Tunapaswa kujihadhari daima ili mambo hayo yasitushinde.",
+            "ru": "Мы должны побеждать зло добром. В мире действуют похоть плоти, похоть очей и гордость житейская (1 Иоанна 2:16). Нам следует постоянно бодрствовать, чтобы они не одолели нас.",
+            "en": "We are to overcome evil with good. The world is characterized by the lust of the flesh, the lust of the eyes, and the pride of life (1 John 2:16). We must remain watchful so that these things do not overcome us."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Tunaonywa tushinde nini? Warumi 12:21.",
+              "ru": "Что нам велено побеждать? Римлянам 12:21.",
+              "en": "What are we warned to overcome? Romans 12:21."
+            },
+            "options": [
+              {
+                "sw": "Ubaya kwa wema",
+                "ru": "Зло добром",
+                "en": "Evil with good"
+              },
+              {
+                "sw": "Wema kwa ubaya",
+                "ru": "Добро злом",
+                "en": "Good with evil"
+              },
+              {
+                "sw": "Watu wengine kwa nguvu",
+                "ru": "Других людей силой",
+                "en": "Other people by force"
+              }
+            ],
+            "answer": 0,
+            "hint": "ROM.12.21; 1JN.2.16"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Ni nani pekee yake awezaye kushinda ulimwengu? 1 Yohana 5:4, sehemu ya kwanza.",
+            "ru": "Кто один может победить мир? 1 Иоанна 5:4, первая часть.",
+            "en": "Who alone is able to overcome the world? 1 John 5:4, first part."
+          },
+          "refs": [
+            "1JN.5.4",
+            "JHN.15.5"
+          ],
+          "rasmi": {
+            "sw": "Ushindi dhidi ya ulimwengu hupatikana kwa imani. Kristo ndiye anayetuwezesha kushinda; bila Yeye hatuwezi kufanya neno lolote (Yohana 15:5).",
+            "ru": "Победа над миром достигается верой. Христос даёт нам возможность побеждать; без Него мы не можем делать ничего (Иоанна 15:5).",
+            "en": "Victory over the world comes through faith. Christ enables us to overcome; without Him we can do nothing (John 15:5)."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani pekee yake awezaye kushinda ulimwengu? 1 Yohana 5:4, sehemu ya kwanza.",
+              "ru": "Кто один может победить мир? 1 Иоанна 5:4, первая часть.",
+              "en": "Who alone is able to overcome the world? 1 John 5:4, first part."
+            },
+            "options": [
+              {
+                "sw": "Mtu mwenye nguvu zake mwenyewe",
+                "ru": "Человек собственными силами",
+                "en": "A person by their own strength"
+              },
+              {
+                "sw": "Yeye aliyezaliwa na Mungu, kwa imani",
+                "ru": "Рождённый от Бога — через веру",
+                "en": "The one born of God, through faith"
+              },
+              {
+                "sw": "Mtu asiyehitaji msaada",
+                "ru": "Тот, кому не нужна помощь",
+                "en": "A person who needs no help"
+              }
+            ],
+            "answer": 1,
+            "hint": "1JN.5.4; JHN.15.5"
+          }
+        },
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Tun ahitaji nini, ili tushinde ulimwengu? 1 Yohana 5:4, sehemu ya mwisho.",
+            "ru": "Что нам необходимо, чтобы победить мир? 1 Иоанна 5:4, последняя часть.",
+            "en": "What do we need in order to overcome the world? 1 John 5:4, last part."
+          },
+          "refs": [
+            "1JN.5.4"
+          ],
+          "rasmi": {
+            "sw": "Tunamhitaji Kristo akae ndani ya moyo kwa njia ya imani na haki yake. Uwepo wake hutulinda dhidi ya uovu na kutuwezesha kushinda.",
+            "ru": "Нам необходимо, чтобы Христос пребывал в сердце через веру и Свою праведность. Его присутствие защищает нас от зла и даёт возможность побеждать.",
+            "en": "We need Christ to dwell in our hearts through faith and His righteousness. His presence guards us against evil and enables us to overcome."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Nguvu za kushinda",
+        "ru": "Сила для победы",
+        "en": "Strength to Overcome"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Ni nani atupaye ushindi? 1 Wakorintho 15:57.",
+            "ru": "Кто даёт нам победу? 1 Коринфянам 15:57.",
+            "en": "Who gives us the victory? 1 Corinthians 15:57."
+          },
+          "refs": [
+            "1CO.15.57"
+          ],
+          "rasmi": {
+            "sw": "Mungu ndiye anayetupea ushindi kwa njia ya Bwana wetu Yesu Kristo.",
+            "ru": "Бог даёт нам победу через Господа нашего Иисуса Христа.",
+            "en": "God gives us the victory through our Lord Jesus Christ."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani atupaye ushindi? 1 Wakorintho 15:57.",
+              "ru": "Кто даёт нам победу? 1 Коринфянам 15:57.",
+              "en": "Who gives us the victory? 1 Corinthians 15:57."
+            },
+            "options": [
+              {
+                "sw": "Mungu kwa njia ya Yesu Kristo",
+                "ru": "Бог через Иисуса Христа",
+                "en": "God through Jesus Christ"
+              },
+              {
+                "sw": "Nguvu zetu wenyewe",
+                "ru": "Наши собственные силы",
+                "en": "Our own strength"
+              },
+              {
+                "sw": "Malaika bila Kristo",
+                "ru": "Ангелы без Христа",
+                "en": "Angels without Christ"
+              }
+            ],
+            "answer": 0,
+            "hint": "1CO.15.57"
+          }
+        },
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Ni nini kilicho muhimu kwetu kupata nguvu za kumshinda shetani? Ufunuo 12:10, 11.",
+            "ru": "Что необходимо нам, чтобы получить силу победить сатану? Откровение 12:10–11.",
+            "en": "What is essential for us to receive power to overcome Satan? Revelation 12:10–11."
+          },
+          "refs": [
+            "REV.12.10",
+            "REV.12.11"
+          ],
+          "rasmi": {
+            "sw": "Tunamshinda kwa damu ya Mwana-Kondoo na kwa neno la ushuhuda wetu. Tunapaswa kushikamana na Kristo, kushuhudia imani yetu na kuwa tayari kujitoa kwa uaminifu kwake.",
+            "ru": "Мы побеждаем кровью Агнца и словом свидетельства нашего. Нам следует держаться Христа, свидетельствовать о своей вере и быть готовыми верно посвятить себя Ему.",
+            "en": "We overcome by the blood of the Lamb and by the word of our testimony. We are to remain close to Christ, bear witness to our faith, and be willing to remain faithful to Him."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nini kilicho muhimu kwetu kupata nguvu za kumshinda shetani? Ufunuo 12:10, 11.",
+              "ru": "Что необходимо нам, чтобы получить силу победить сатану? Откровение 12:10–11.",
+              "en": "What is essential for us to receive power to overcome Satan? Revelation 12:10–11."
+            },
+            "options": [
+              {
+                "sw": "Kutegemea uwezo wetu pekee",
+                "ru": "Полагаться только на свои силы",
+                "en": "Relying only on our own ability"
+              },
+              {
+                "sw": "Damu ya Mwana-Kondoo na neno la ushuhuda wetu",
+                "ru": "Кровь Агнца и слово свидетельства нашего",
+                "en": "The blood of the Lamb and the word of our testimony"
+              },
+              {
+                "sw": "Kuepuka kutoa ushuhuda",
+                "ru": "Избегать свидетельства",
+                "en": "Avoiding testimony"
+              }
+            ],
+            "answer": 1,
+            "hint": "REV.12.10–11"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Ahadi kwa washindaji",
+        "ru": "Обетования победителям",
+        "en": "Promises to Overcomers"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Ni nani atakayekula matunda ya mti wa uzima? Ufunuo 2:7.",
+            "ru": "Кто будет вкушать от дерева жизни? Откровение 2:7.",
+            "en": "Who will eat from the tree of life? Revelation 2:7."
+          },
+          "refs": [
+            "REV.2.7"
+          ],
+          "rasmi": {
+            "sw": "Yeye ashindaye ndiye atakayepewa kula matunda ya mti wa uzima ulio katika Paradiso ya Mungu.",
+            "ru": "Побеждающий получит право вкушать от дерева жизни, находящегося посреди рая Божьего.",
+            "en": "The one who overcomes will be granted to eat from the tree of life in the Paradise of God."
+          }
+        },
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Mauti ya pili haina nguvu kwa watu gani? Ufunuo 2:11.",
+            "ru": "Над кем вторая смерть не будет иметь власти? Откровение 2:11.",
+            "en": "Over whom will the second death have no power? Revelation 2:11."
+          },
+          "refs": [
+            "REV.2.11"
+          ],
+          "rasmi": {
+            "sw": "Mauti ya pili haitamdhuru yeye ashindaye; atakuwa mshiriki wa uzima wa milele katika Kristo.",
+            "ru": "Вторая смерть не повредит побеждающему; он станет участником вечной жизни во Христе.",
+            "en": "The one who overcomes will not be hurt by the second death but will share in eternal life in Christ."
+          }
+        },
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Mana iliyofichwa ni ya nani? Ufunuo 2:17.",
+            "ru": "Кому предназначена сокрытая манна? Откровение 2:17.",
+            "en": "To whom is the hidden manna given? Revelation 2:17."
+          },
+          "refs": [
+            "REV.2.17"
+          ],
+          "rasmi": {
+            "sw": "Mana iliyofichwa atapewa yeye ashindaye; pia atapokea jiwe jeupe lenye jina jipya lililoandikwa ambalo hakuna alijuaye isipokuwa yeye anayelipokea.",
+            "ru": "Сокрытая манна будет дана побеждающему; он также получит белый камень с новым именем, известным только тому, кто его получает.",
+            "en": "The hidden manna will be given to the one who overcomes; that person will also receive a white stone with a new name known only to its recipient."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Ahadi za ushindi",
+        "ru": "Обетования победы",
+        "en": "Promises of Victory"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Ni nani atakayevikwa mavazi meupe? Ufunuo 3:5.",
+            "ru": "Кто будет облечён в белые одежды? Откровение 3:5.",
+            "en": "Who will be clothed in white garments? Revelation 3:5."
+          },
+          "refs": [
+            "REV.3.5"
+          ],
+          "rasmi": {
+            "sw": "Yeye ashindaye atavikwa mavazi meupe; jina lake halitafutwa katika kitabu cha uzima, na Kristo atalikiri mbele za Baba na malaika zake.",
+            "ru": "Побеждающий будет облечён в белые одежды; его имя не будет изглажено из книги жизни, и Христос исповедает его перед Отцом и Его ангелами.",
+            "en": "The one who overcomes will be clothed in white garments; their name will not be erased from the book of life, and Christ will confess their name before the Father and His angels."
+          }
+        },
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Ni nani atakayepata jina jipya? Ufunuo 3:12.",
+            "ru": "Кто получит новое имя? Откровение 3:12.",
+            "en": "Who will receive a new name? Revelation 3:12."
+          },
+          "refs": [
+            "REV.3.12"
+          ],
+          "rasmi": {
+            "sw": "Yeye ashindaye atapokea jina la Mungu, jina la mji wa Mungu, na jina jipya la Kristo lililoandikwa juu yake.",
+            "ru": "Побеждающий получит имя Бога, имя города Божьего и новое имя Христа, написанное на нём.",
+            "en": "The one who overcomes will receive the name of God, the name of the city of God, and Christ’s new name written upon them."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Thawabu ya mshindaji",
+        "ru": "Награда победителю",
+        "en": "The Reward of the Overcomer"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Kristo ataketi pamoja na nani katika kiti chake cha enzi? Ufunuo 3:21.",
+            "ru": "С кем Христос сядет на Своём престоле? Откровение 3:21.",
+            "en": "Who will sit with Christ on His throne? Revelation 3:21."
+          },
+          "refs": [
+            "REV.3.21"
+          ],
+          "rasmi": {
+            "sw": "Kristo ataketi pamoja na yeye ashindaye, kama Yeye mwenyewe alivyoshinda na kuketi pamoja na Baba yake katika kiti chake cha enzi.",
+            "ru": "Христос посадит с Собой на Своём престоле того, кто побеждает, как и Сам Он победил и сел с Отцом на Его престоле.",
+            "en": "Christ will grant the one who overcomes to sit with Him on His throne, just as He overcame and sat with His Father on His throne."
+          }
+        },
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Ni ahadi gani ijumuishayo yote ambayo mwenye kushinda atapata? Ufunuo 21:7.",
+            "ru": "Какое всеобъемлющее обетование получит побеждающий? Откровение 21:7.",
+            "en": "What all-encompassing promise will the one who overcomes receive? Revelation 21:7."
+          },
+          "refs": [
+            "REV.21.7"
+          ],
+          "rasmi": {
+            "sw": "Yeye ashindaye atayarithi yote. Mungu atakuwa Mungu wake, naye atakuwa mwana wa Mungu. Ahadi hii inajumuisha urithi wa mambo yote ambayo Mungu amewaandalia watoto wake.",
+            "ru": "Побеждающий наследует всё. Бог будет его Богом, а он будет Божьим сыном. Это обетование включает всё наследие, которое Бог приготовил Своим детям.",
+            "en": "The one who overcomes will inherit all things. God will be their God, and they will be His child. This promise includes the full inheritance God has prepared for His children."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijuma",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "Marudio",
+        "ru": "Повторение",
+        "en": "Review"
+      },
+      "questions": []
+    }
+  ],
+  "summary": [
+    {
+      "sw": "Maisha ya sasa ni maandalizi ya maisha yajayo; tunapaswa kukua katika tabia na kushinda dhambi.",
+      "ru": "Нынешняя жизнь — приготовление к будущей; нам следует формировать характер и побеждать грех.",
+      "en": "The present life is preparation for the life to come; we are to develop character and overcome sin."
+    },
+    {
+      "sw": "Tunaitwa kushinda ubaya kwa wema na kujihadhari na tamaa za mwili, tamaa ya macho na kiburi cha uzima.",
+      "ru": "Мы призваны побеждать зло добром и остерегаться похоти плоти, похоти очей и гордости житейской.",
+      "en": "We are called to overcome evil with good and guard against the lust of the flesh, the lust of the eyes, and the pride of life."
+    },
+    {
+      "sw": "Ushindi dhidi ya ulimwengu hupatikana kwa imani; bila Kristo hatuwezi kufanya neno lolote.",
+      "ru": "Победа над миром приходит через веру; без Христа мы не можем делать ничего.",
+      "en": "Victory over the world comes through faith; without Christ we can do nothing."
+    },
+    {
+      "sw": "Kristo anapaswa kukaa ndani ya moyo; uwepo wake na haki yake hutuwezesha kushinda uovu.",
+      "ru": "Христос должен пребывать в сердце; Его присутствие и праведность дают нам возможность побеждать зло.",
+      "en": "Christ must dwell in the heart; His presence and righteousness enable us to overcome evil."
+    },
+    {
+      "sw": "Mungu hutupa ushindi kwa njia ya Yesu Kristo.",
+      "ru": "Бог даёт нам победу через Иисуса Христа.",
+      "en": "God gives us victory through Jesus Christ."
+    },
+    {
+      "sw": "Tunamshinda Shetani kwa damu ya Mwana-Kondoo na kwa neno la ushuhuda wetu.",
+      "ru": "Мы побеждаем сатану кровью Агнца и словом свидетельства нашего.",
+      "en": "We overcome Satan by the blood of the Lamb and the word of our testimony."
+    },
+    {
+      "sw": "Washindaji wameahidiwa kula matunda ya mti wa uzima na hawatadhuriwa na mauti ya pili.",
+      "ru": "Побеждающим обещано вкушать от дерева жизни; вторая смерть не повредит им.",
+      "en": "Overcomers are promised the fruit of the tree of life, and the second death will not harm them."
+    },
+    {
+      "sw": "Washindaji watapokea mana iliyofichwa, jiwe jeupe na jina jipya.",
+      "ru": "Побеждающие получат сокрытую манну, белый камень и новое имя.",
+      "en": "Overcomers will receive hidden manna, a white stone, and a new name."
+    },
+    {
+      "sw": "Washindaji watavikwa mavazi meupe, majina yao yatabaki katika kitabu cha uzima, na Kristo atawakiri mbele za Baba.",
+      "ru": "Побеждающие будут облечены в белые одежды, их имена останутся в книге жизни, и Христос исповедает их перед Отцом.",
+      "en": "Overcomers will be clothed in white, their names will remain in the book of life, and Christ will confess them before the Father."
+    },
+    {
+      "sw": "Washindaji watapokea jina la Mungu na la mji wake, wataketi pamoja na Kristo katika kiti chake cha enzi, na kurithi yote.",
+      "ru": "Побеждающие получат имя Бога и имя Его города, сядут со Христом на Его престоле и наследуют всё.",
+      "en": "Overcomers will receive God’s name and the name of His city, sit with Christ on His throne, and inherit all things."
+    }
+  ]
+}
