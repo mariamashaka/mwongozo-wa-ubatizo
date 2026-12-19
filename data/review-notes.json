@@ -221,6 +221,71 @@
         "issue": "The English quotation is not fully legible in the scan; some words at the page edge are clipped.",
         "used": "Translated the visible Swahili explanation and retained the attribution Samuel Chadwick, The Path of Prayer, p. 52; verify exact quotation wording."
       }
+    ],
+    "6": [
+      {
+        "id": "robo2-somo6-p61-fungu",
+        "page": 61,
+        "location": "Somo la 6, Fungu la Kukariri",
+        "issue": "The right edge of the memory verse is clipped and the scan is slightly blurred.",
+        "used": "Reconstructed the verse as 1 Peter 5:8 from the visible text; verify exact Swahili wording and punctuation."
+      },
+      {
+        "id": "robo2-somo6-p61-kusudi",
+        "page": 61,
+        "location": "Somo la 6, Kusudi",
+        "issue": "The right side of the purpose statement is clipped.",
+        "used": "Completed the visible sentence as a statement about evil spirits and witchcraft opposing God and His truth, and having no reason to fear them; verify against the printed page."
+      },
+      {
+        "id": "robo2-somo6-p61-q2",
+        "page": 61,
+        "location": "Jumapili, swali la 2, Maelezo",
+        "issue": "The explanation begins on page 61 and continues on a curved, blurred page edge at the top of page 62.",
+        "used": "The exact quotation was not reproduced in full; the answer summary retains the clear biblical point. Restore the full quotation from the paper copy."
+      },
+      {
+        "id": "robo2-somo6-p62-q5",
+        "page": 62,
+        "location": "Jumatatu, swali la 5",
+        "issue": "The word describing what Christ did to the evil spirits is blurred and may read 'aliwawweka kizuzizi'.",
+        "used": "Rendered the question as 'Kristo aliwapa kizuizi gani?' (What restriction did Christ place on them?); verify exact original wording."
+      },
+      {
+        "id": "robo2-somo6-p62-q11",
+        "page": 62,
+        "location": "Jumatano, swali la 11, Maelezo",
+        "issue": "The explanatory quotation is readable overall but some words near the right edge are distorted.",
+        "used": "Translated the visible point that God commanded against consulting spirits and describes the biblical prohibition; verify exact quotation."
+      },
+      {
+        "id": "robo2-somo6-p62-q13",
+        "page": 62,
+        "location": "Jumatano, swali la 13, Maelezo",
+        "issue": "The explanation is partially unclear at the page edge.",
+        "used": "Rendered the clear point that witchcraft belongs to the works of the flesh and is incompatible with entering God's kingdom; verify exact wording."
+      },
+      {
+        "id": "robo2-somo6-p62-q14",
+        "page": 62,
+        "location": "Jumatano, swali la 14, Maelezo",
+        "issue": "Some words in the explanatory sentence are softened by the scan.",
+        "used": "Retained the visible list of those described as having their part in the lake of fire; verify the exact phrase."
+      },
+      {
+        "id": "robo2-somo6-p62-q15",
+        "page": 62,
+        "location": "Alhamisi, swali la 15",
+        "issue": "The right edge of the question and first reference are close to the page fold.",
+        "used": "Transcribed Isaiah 8:19, 20; Numbers 23:23; and 2 Timothy 1:7 as visible; verify punctuation."
+      },
+      {
+        "id": "robo2-somo6-p63-q19",
+        "page": 63,
+        "location": "Alhamisi, swali la 19, Maelezo",
+        "issue": "The scan is soft but the main quotation and attribution GC, pp. 624–625 are legible.",
+        "used": "Only the visible Swahili quotation was summarized; compare the complete quotation and its wording against the printed copy."
+      }
     ]
   }
 }
