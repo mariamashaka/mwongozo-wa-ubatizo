@@ -60,29 +60,29 @@
           },
           "quiz": {
             "q": {
-              "sw": "Kulingana na Ufunuo 20:12, watu walihukumiwa kwa msingi gani?",
-              "ru": "Согласно Откровению 20:12, на основании чего судили людей?",
-              "en": "According to Revelation 20:12, on what basis were the people judged?"
+              "sw": "Nani atakayehukumiwa? Hukumu itachunguzwaje?",
+              "ru": "Кто будет судим? Как будет проходить рассмотрение дел на суде?",
+              "en": "Who will be judged? How will the judgment be conducted?"
             },
             "options": [
               {
-                "sw": "Mambo yaliyoandikwa vitabuni, sawasawa na matendo yao",
-                "ru": "По записанному в книгах, сообразно их делам",
-                "en": "By what was written in the books, according to their deeds"
+                "sw": "Kila mtu atatoa hesabu mbele za Mungu; hukumu itazingatia matendo yaliyoandikwa vitabuni.",
+                "ru": "Каждый предстанет перед Богом; суд будет учитывать дела, записанные в книгах.",
+                "en": "Everyone will give account before God; the judgment will consider the deeds recorded in the books."
               },
               {
-                "sw": "Umri wao",
-                "ru": "По их возрасту",
-                "en": "By their age"
+                "sw": "Ni viongozi pekee watakaohukumiwa.",
+                "ru": "Судимы будут только руководители.",
+                "en": "Only leaders will be judged."
               },
               {
-                "sw": "Mali zao",
-                "ru": "По их имуществу",
-                "en": "By their possessions"
+                "sw": "Hukumu itategemea mali ya mtu.",
+                "ru": "Суд будет зависеть от имущества человека.",
+                "en": "The judgment will be based on a person's wealth."
               }
             ],
             "answer": 0,
-            "hint": "REV.20.12"
+            "hint": "ECC.3.17; 2CO.5.10; ECC.12.14; REV.20.12"
           }
         },
         {
@@ -107,28 +107,28 @@
           },
           "quiz": {
             "q": {
-              "sw": "Katika Danieli 7:10, nini kilifunguliwa?",
-              "ru": "Что было открыто в Даниила 7:10?",
-              "en": "According to Daniel 7:10, what was opened?"
+              "sw": "Kufunguliwa kwa hukumu kumeelezewaje?",
+              "ru": "Как описывается открытие суда?",
+              "en": "How is the opening of the judgment described?"
             },
             "options": [
               {
-                "sw": "Malango",
-                "ru": "Врата",
-                "en": "The gates"
+                "sw": "Vitabu vilifunguliwa mbele ya Mzee wa Siku.",
+                "ru": "Книги были раскрыты перед Ветхим днями.",
+                "en": "The books were opened before the Ancient of Days."
               },
               {
-                "sw": "Vitabu",
-                "ru": "Книги",
-                "en": "The books"
+                "sw": "Hekalu lilifungwa.",
+                "ru": "Храм был закрыт.",
+                "en": "The temple was closed."
               },
               {
-                "sw": "Makaburi",
-                "ru": "Могилы",
-                "en": "The graves"
+                "sw": "Bahari iligawanyika.",
+                "ru": "Море разделилось.",
+                "en": "The sea was divided."
               }
             ],
-            "answer": 1,
+            "answer": 0,
             "hint": "DAN.7.10"
           }
         },
@@ -154,25 +154,25 @@
           },
           "quiz": {
             "q": {
-              "sw": "Yakobo 2:12 inasema tutahukumiwa kwa sheria gani?",
-              "ru": "По какому закону, согласно Иакова 2:12, мы будем судимы?",
-              "en": "According to James 2:12, by what law will we be judged?"
+              "sw": "Hukumu itafanywaje?",
+              "ru": "По какому мерилу будет совершаться суд?",
+              "en": "By what standard will the judgment be conducted?"
             },
             "options": [
               {
-                "sw": "Sheria ya uhuru",
-                "ru": "По закону свободы",
-                "en": "By the law of liberty"
+                "sw": "Kwa sheria ya uhuru, kama inavyoelezwa katika Neno la Mungu.",
+                "ru": "По закону свободы, как он изложен в Слове Божьем.",
+                "en": "By the law of liberty, as explained in the Word of God."
               },
               {
-                "sw": "Desturi za watu",
-                "ru": "По человеческим обычаям",
-                "en": "By human traditions"
+                "sw": "Kwa desturi za jamii.",
+                "ru": "По общественным обычаям.",
+                "en": "By social customs."
               },
               {
-                "sw": "Elimu yetu",
-                "ru": "По уровню образования",
-                "en": "By our education"
+                "sw": "Kwa sheria zilizowekwa na watawala pekee.",
+                "ru": "Только по законам, установленным правителями.",
+                "en": "Only by laws established by rulers."
               }
             ],
             "answer": 0,
@@ -201,25 +201,25 @@
           },
           "quiz": {
             "q": {
-              "sw": "Kwa mujibu wa somo, Hukumu ya Upelelezi inafanyika lini?",
-              "ru": "Когда, согласно уроку, проходит следственный суд?",
-              "en": "According to the lesson, when does the Investigative Judgment take place?"
+              "sw": "Hukumu itaanzishwa kabla Yesu hajaja ulimwenguni mara ya pili?",
+              "ru": "Начнётся ли суд до Второго пришествия Иисуса?",
+              "en": "Will the judgment begin before Jesus comes to the world a second time?"
             },
             "options": [
               {
-                "sw": "Kabla ya Yesu kurudi",
-                "ru": "До возвращения Иисуса",
-                "en": "Before Jesus returns"
+                "sw": "Ndiyo. Hukumu ya upelelezi hufanyika kabla ya kurudi kwa Yesu.",
+                "ru": "Да. Следственный суд проходит до возвращения Иисуса.",
+                "en": "Yes. The investigative judgment takes place before Jesus returns."
               },
               {
-                "sw": "Baada ya miaka elfu",
-                "ru": "После тысячи лет",
-                "en": "After the thousand years"
+                "sw": "Hapana. Huanza baada ya kurudi kwake.",
+                "ru": "Нет. Он начинается после Его возвращения.",
+                "en": "No. It begins after His return."
               },
               {
-                "sw": "Haifanyiki",
-                "ru": "Он не происходит",
-                "en": "It does not take place"
+                "sw": "Hufanyika tu baada ya miaka elfu.",
+                "ru": "Он происходит только после тысячи лет.",
+                "en": "It takes place only after the thousand years."
               }
             ],
             "answer": 0,
@@ -256,7 +256,32 @@
             "ru": "Прочитайте весть ангела в Откровении 14:6–7. Она возвещает час Божьего суда и призывает каждого поклониться Творцу.",
             "en": "Read the angel’s message in Revelation 14:6–7. This message announces the hour of God’s judgment and calls everyone to worship the Creator."
           },
-          "quiz": null
+          "quiz": {
+            "q": {
+              "sw": "Ulimwengu utaonywaje juu ya kuanzishwa kwa hukumu?",
+              "ru": "Как мир будет предупреждён о начале суда?",
+              "en": "How will the world be informed that the judgment has begun?"
+            },
+            "options": [
+              {
+                "sw": "Kupitia tangazo la Injili ya milele linalowaalika watu kumcha Mungu na kumwabudu.",
+                "ru": "Через провозглашение вечного Евангелия, призывающего людей бояться Бога и поклоняться Ему.",
+                "en": "Through the proclamation of the everlasting gospel calling people to fear God and worship Him."
+              },
+              {
+                "sw": "Kupitia tangazo la kuanzishwa kwa mpya ya kifalme.",
+                "ru": "Через объявление о создании нового царства людей.",
+                "en": "Through an announcement of a new human kingdom."
+              },
+              {
+                "sw": "Hakuna onyo lililotolewa ulimwenguni.",
+                "ru": "Миру не было дано никакого предупреждения.",
+                "en": "No warning was given to the world."
+              }
+            ],
+            "answer": 0,
+            "hint": "REV.14.6-7"
+          }
         },
         {
           "n": 6,
