@@ -44,7 +44,33 @@
           },
           "refs": [
             "GEN.2.7"
-          ]
+          ],
+          "quiz": {
+            "q": {
+              "sw": "Mtu aliumbwaje? Mwanzo 2:7, sehemu ya kwanza.",
+              "ru": "Как был сотворён человек? Бытие 2:7, первая часть.",
+              "en": "How was man created? Genesis 2:7, first part."
+            },
+            "options": [
+              {
+                "sw": "Mungu alimfanya mtu kwa mavumbi ya ardhi.",
+                "ru": "Бог создал человека из праха земного.",
+                "en": "God formed man from the dust of the ground."
+              },
+              {
+                "sw": "Mtu alijitokeza mwenyewe bila kuumbwa.",
+                "ru": "Человек появился сам по себе, без сотворения.",
+                "en": "Man appeared by himself without being created."
+              },
+              {
+                "sw": "Mungu alimfanya mtu kwa maji pekee.",
+                "ru": "Бог создал человека только из воды.",
+                "en": "God made man from water alone."
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.2.7"
+          }
         },
         {
           "n": 2,
@@ -60,6 +86,32 @@
             "sw": "“Nafsi hai” ni jumla ya mwili na pumzi ya Mungu. Mungu alipompulizia Adamu pumzi yake, ndipo “akawa” nafsi hai. Kwa maneno mengine, hakukuwa na kitu kilichofanya kazi katika mwili wake mpya mpaka pumzi ya uhai ilipoingia ndani na kuyafanya mapafu yapanuke, damu kutembea, na moyo kupiga, ubongo kufikiri, macho kuona, n.k. Hakukuwa na “nafsi ya kuishi milele” iliyotiwa ndani ya mtu.",
             "ru": "«Живое существо» — это соединение тела и дыхания от Бога. Когда Бог вдохнул в Адама дыхание жизни, тогда он «стал» живым существом. Иными словами, в его новом теле ничего не действовало, пока дыхание жизни не вошло в него и не заставило лёгкие расшириться, кровь циркулировать, сердце биться, мозг мыслить, глаза видеть и так далее. В человека не была вложена отдельная «душа, живущая вечно».",
             "en": "A “living being” is the union of the body and the breath from God. When God breathed into Adam, he then “became” a living being. In other words, nothing functioned in his new body until the breath of life entered it and caused the lungs to expand, the blood to circulate, the heart to beat, the brain to think, the eyes to see, and so on. No separate “immortal soul” was placed inside man."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu alimfanyia mtu nini hata akawa nafsi hai? Mwanzo 2:7, sehemu ya mwisho.",
+              "ru": "Что Бог сделал для человека, чтобы он стал живым существом? Бытие 2:7, последняя часть.",
+              "en": "What did God do for man so that he became a living being? Genesis 2:7, last part."
+            },
+            "options": [
+              {
+                "sw": "Mungu akampulizia puani pumzi ya uhai, naye akawa nafsi hai.",
+                "ru": "Бог вдунул в его ноздри дыхание жизни, и человек стал живым существом.",
+                "en": "God breathed into his nostrils the breath of life, and man became a living being."
+              },
+              {
+                "sw": "Mungu akampa roho isiyoweza kufa iliyokuwa hai kabla ya mwili.",
+                "ru": "Бог вложил в него бессмертную душу, существовавшую до тела.",
+                "en": "God placed in him an immortal soul that existed before the body."
+              },
+              {
+                "sw": "Mtu akawa hai kwa nguvu zake mwenyewe.",
+                "ru": "Человек ожил собственной силой.",
+                "en": "Man became alive by his own power."
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.2.7"
           }
         }
       ]
@@ -86,7 +138,33 @@
           "refs": [
             "GEN.7.21-22",
             "ECC.3.19"
-          ]
+          ],
+          "quiz": {
+            "q": {
+              "sw": "Je, wengine pia, wana pumzi ya uhai kama mwanadamu? Je, hii inawafanya kuishi milele? Mwanzo 7:21,22; Mhubiri 3:19.",
+              "ru": "Есть ли и у других дыхание жизни, как у человека? Делает ли это их бессмертными? Бытие 7:21, 22; Екклесиаст 3:19.",
+              "en": "Do other creatures also have the breath of life as human beings do? Does this make them live forever? Genesis 7:21, 22; Ecclesiastes 3:19."
+            },
+            "options": [
+              {
+                "sw": "Ndiyo. Wanyama pia wana pumzi ya uhai, lakini hilo haliwafanyi waishi milele.",
+                "ru": "Да. Животные также имеют дыхание жизни, но это не делает их бессмертными.",
+                "en": "Yes. Animals also have the breath of life, but this does not make them immortal."
+              },
+              {
+                "sw": "Hapana. Ni mwanadamu pekee mwenye pumzi ya uhai.",
+                "ru": "Нет. Только человек имеет дыхание жизни.",
+                "en": "No. Only humans have the breath of life."
+              },
+              {
+                "sw": "Ndiyo. Kila mwenye pumzi ya uhai hawezi kufa.",
+                "ru": "Да. Все, у кого есть дыхание жизни, не могут умереть.",
+                "en": "Yes. Everyone with the breath of life cannot die."
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.7.21-22; ECC.3.19"
+          }
         },
         {
           "n": 4,
@@ -97,7 +175,33 @@
           },
           "refs": [
             "JOB.27.3"
-          ]
+          ],
+          "quiz": {
+            "q": {
+              "sw": "Ni neno gani lingine litumiwalo kwa “pumzi ya uhai”? Ayubu 27:3.",
+              "ru": "Какое ещё слово используется для обозначения «дыхания жизни»? Иова 27:3.",
+              "en": "What other word is used for “the breath of life”? Job 27:3."
+            },
+            "options": [
+              {
+                "sw": "Roho.",
+                "ru": "Дух.",
+                "en": "Spirit."
+              },
+              {
+                "sw": "Kumbukumbu.",
+                "ru": "Память.",
+                "en": "Memory."
+              },
+              {
+                "sw": "Mwili.",
+                "ru": "Тело.",
+                "en": "Body."
+              }
+            ],
+            "answer": 0,
+            "hint": "JOB.27.3"
+          }
         }
       ]
     },
@@ -127,6 +231,32 @@
             "sw": "Pumzi, au roho, hutoka mwilini mwa mtu wakati wa kufa. Pumzi haijitambui: ni kanuni ya uzima. Kumbuka tena kwamba kama vile mwili si nafsi hai mpaka pumzi ya uhai iwe ndani yake. Mwili hauwezi kuendelea kuishi pasipokuwepo na pumzi hii kwa hivyo hurudi mavumbini. Basi mtu anakoma kuishi. Ni Mungu pekee ndiye anayeweza kumuumba tena au kumfufua kama akiona yafaa kufanya hivyo.",
             "ru": "Дыхание, или дух, покидает тело человека в момент смерти. Дыхание не обладает сознанием: это принцип жизни. Вспомним ещё раз: тело не является живым существом, пока в нём нет дыхания жизни. Без этого дыхания тело не может продолжать жить, поэтому возвращается в прах. Таким образом, человек перестаёт жить. Только Бог может сотворить его вновь или воскресить, если сочтёт это нужным.",
             "en": "The breath, or spirit, leaves a person’s body at death. The breath is not conscious; it is the principle of life. Remember again that the body is not a living being until the breath of life is in it. Without this breath the body cannot continue to live, and therefore returns to dust. Thus the person ceases to live. God alone can create the person again or resurrect him, if He sees fit to do so."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mtu anapokufa, anakua ni nini, pumzi, au roho? Mhubiri 12:7.",
+              "ru": "Когда человек умирает, что происходит с его дыханием, или духом? Екклесиаст 12:7.",
+              "en": "When a person dies, what happens to the breath, or spirit? Ecclesiastes 12:7."
+            },
+            "options": [
+              {
+                "sw": "Pumzi hurudi kwa Mungu aliyeitoa.",
+                "ru": "Дыхание возвращается к Богу, Который дал его.",
+                "en": "The breath returns to God who gave it."
+              },
+              {
+                "sw": "Pumzi huendelea kuishi kama mtu mwingine.",
+                "ru": "Дыхание продолжает жить как другой человек.",
+                "en": "The breath continues living as another person."
+              },
+              {
+                "sw": "Pumzi hubaki ndani ya kaburi.",
+                "ru": "Дыхание остаётся в могиле.",
+                "en": "The breath remains in the grave."
+              }
+            ],
+            "answer": 0,
+            "hint": "ECC.12.7"
           }
         },
         {
