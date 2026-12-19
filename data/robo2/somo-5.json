@@ -48,9 +48,9 @@
             "en": "Should our daily lives be guided by prayer? Luke 18:1; Ephesians 6:18; 1 Thessalonians 5:17."
           },
           "rasmi": {
-            "sw": "“Omba lililotolewa kwa wazazi wetu wa kwanza... Kwa maana siku utakapo...” [Maelezo ya ukurasa huu yanaendelea kwa nukuu kadhaa.] “Maombi si kwa ajili ya kubadilisha mawazo ya Mungu kwa namna yo yote, isipokuwa yanatuleta kupatana na mapenzi ya Mungu.” COL, uk. 143. “Kama tunamweka Bwana mbele yetu, na kuruhusu mioyo yetu itoe shukrani na kumsifu yeye, tunaweza kuendelea kuwa watu wema katika maisha yetu kama Wakristo. Maombi yetu yatachukua mfano wa mazungumzo na Mungu kama tunavyozungumza na rafiki yetu.” COL, uk. 129.",
-            "ru": "«Молитва не предназначена для того, чтобы каким-либо образом изменить мысли Бога; она приводит нас в согласие с Божьей волей». COL, с. 143. «Если мы поставим Господа перед собой и позволим нашим сердцам выражать благодарность и хвалу Ему, то сможем продолжать жить как добрые христиане. Наша молитва станет подобна беседе с Богом, как мы беседуем с другом». COL, с. 129.",
-            "en": "“Prayer is not for the purpose of changing the mind of God in any way; it brings us into harmony with the will of God.” COL, p. 143. “As we set the Lord before us and allow our hearts to express gratitude and praise to Him, we may continue to live as good Christians. Our prayers will become like conversation with God, as we talk with our friend.” COL, p. 129."
+            "sw": "“Maombi ni njia ambayo kwayo roho au moyo hufunua siri ya mambo ya kiroho.” GW, uk. 254. “Maombi si kwa ajili ya kubadilisha mawazo ya Mungu kwa namna yo yote, isipokuwa yanatuleta kupatana na mapenzi ya Mungu.” COL, uk. 143. “Kama tunamweka Bwana mbele yetu, na kuruhusu mioyo yetu itoe shukrani na kumsifu yeye, tunaweza kuendelea kuwa watu wema katika maisha yetu kama Wakristo. Maombi yetu yatachukua mfano wa mazungumzo na Mungu kama tunavyozungumza na rafiki yetu.” COL, uk. 129.",
+            "ru": "«Молитва — это путь, посредством которого дух или сердце открывает тайны духовных вещей». GW, с. 254. «Молитва не предназначена для того, чтобы каким-либо образом изменить мысли Бога; она приводит нас в согласие с Божьей волей». COL, с. 143. «Если мы поставим Господа перед собой и позволим нашим сердцам выражать благодарность и хвалу Ему, то сможем продолжать жить как добрые христиане. Наша молитва станет подобна беседе с Богом, как мы беседуем с другом». COL, с. 129.",
+            "en": "“Prayer is the way by which the spirit or heart opens the mysteries of spiritual things.” GW, p. 254. “Prayer is not for the purpose of changing the mind of God in any way; it brings us into harmony with the will of God.” COL, p. 143. “As we set the Lord before us and allow our hearts to express gratitude and praise to Him, we may continue to live as good Christians. Our prayers will become like conversation with God, as we talk with our friend.” COL, p. 129."
           },
           "muhtasari": {
             "sw": "Maombi yanapaswa kuwa sehemu ya maisha ya kila siku na ya kudumu; yanatuunganisha na Mungu na kutuleta kupatana na mapenzi yake.",
@@ -181,11 +181,6 @@
             "ru": "Какое обещание дано нам относительно получения просимого? Матфея 7:7–8.",
             "en": "What promise are we given concerning what we ask for? Matthew 7:7–8."
           },
-          "rasmi": {
-            "sw": "“Maombi ni ufunguo katika mkono wa mwamini, kufungua ghala ya mbinguni ambayo pana hazina ya mbinguni.” SC, uk. 49.",
-            "ru": "«Молитва — это ключ в руке верующего, открывающий небесную сокровищницу, в которой находятся небесные сокровища». SC, с. 49.",
-            "en": "“Prayer is the key in the hand of faith to unlock heaven’s storehouse, where are treasured the boundless resources of Omnipotence.” SC, p. 49."
-          },
           "muhtasari": {
             "sw": "Yesu anaahidi kwamba tunapoomba, kutafuta na kubisha, tutapokea, tutapata na tutafunguliwa.",
             "ru": "Иисус обещает: просящий получает, ищущий находит, и стучащему отворят.",
@@ -287,9 +282,9 @@
         "en": "Wednesday"
       },
       "title": {
-        "sw": "Maombi na Ucho",
-        "ru": "Молитва и прощение",
-        "en": "Prayer and Forgiveness"
+        "sw": "Maombi na Uchoyo",
+        "ru": "Молитва и эгоизм",
+        "en": "Prayer and Selfishness"
       },
       "questions": [
         {
