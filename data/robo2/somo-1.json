@@ -37,41 +37,44 @@
       "questions": [
         {
           "n": 1,
-          "q": {
-            "sw": "Neema ni nini? Waefeso 2:8",
-            "ru": "Что такое благодать? Ефесянам 2:8.",
-            "en": "What is grace? Ephesians 2:8."
-          },
           "refs": [
             "EPH.2.8"
           ],
-          "a": {
+          "rasmi": {
             "sw": "Neema ni huruma, upendo na fadhili za Mungu kwa wenye dhambi wasiostahili; ni wema wa Mungu unaomfanya akubali kumsaidia na kumwokoa mwenye dhambi.",
             "ru": "Благодать — это милость, любовь и благоволение Бога к недостойным грешникам; это Божья доброта, побуждающая Его принять и спасти грешника.",
             "en": "Grace is God’s mercy, abundant love, and favor toward undeserving sinners; it is God’s goodness that moves Him to accept and help the sinner and to save."
           },
-          "opts": [
-            {
-              "sw": "Ni huruma na upendo wa Mungu kwa wenye dhambi wasiostahili.",
-              "ru": "Это милость и любовь Бога к недостойным грешникам.",
-              "en": "It is God’s mercy and love toward undeserving sinners."
+          "swali": {
+            "sw": "Neema ni nini? Waefeso 2:8",
+            "ru": "Что такое благодать? Ефесянам 2:8.",
+            "en": "What is grace? Ephesians 2:8."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Neema ni nini? Waefeso 2:8",
+              "ru": "Что такое благодать? Ефесянам 2:8.",
+              "en": "What is grace? Ephesians 2:8."
             },
-            {
-              "sw": "Ni malipo ambayo mwanadamu hupata kwa matendo yake mema.",
-              "ru": "Это награда, которую человек получает за добрые дела.",
-              "en": "It is a reward a person earns through good works."
-            },
-            {
-              "sw": "Ni uwezo wa mwanadamu kujiondoa katika dhambi mwenyewe.",
-              "ru": "Это способность человека самостоятельно освободиться от греха.",
-              "en": "It is a person’s ability to free themselves from sin."
-            }
-          ],
-          "answer": 0,
-          "rasmi": {
-            "sw": "Neema ni “huruma na upendo tele wa Mungu kwa wenye dhambi wasiostahili kupata kama ilivyodhihirika katika Kristo—Ni upendo usiobadilika, usio na mpaka, unaochukia wenye dhambi wa jinsi zote—Neema ni huruma ya Mungu inayomfanya akubali kumsaidia mwenye dhambi, bali ina nguvu ya kuokoa.” 6BC, uk. 584. Kwa maneno mengine, neema ni huruma, wema na fadhili za Mungu kwa binadamu asiyestahili kuokolewa.",
-            "ru": "Благодать — это «милость и безмерная любовь Бога к грешникам, которые не заслуживают её, как это открылось во Христе; это неизменная, безграничная любовь… Благодать — это милость Бога, побуждающая Его принять грешника и помочь ему; она обладает силой спасать». 6BC, с. 584. Иными словами, благодать — это милость, доброта и благоволение Бога к человеку, недостойному спасения.",
-            "en": "Grace is “the mercy and abundant love of God toward sinners who do not deserve it, as revealed in Christ; it is unchanging, boundless love… Grace is God’s mercy that moves Him to accept and help the sinner, and it has power to save.” 6BC, p. 584. In other words, grace is God’s mercy, goodness, and favor toward human beings who do not deserve salvation."
+            "options": [
+              {
+                "sw": "Ni huruma na upendo wa Mungu kwa wenye dhambi wasiostahili.",
+                "ru": "Это милость и любовь Бога к недостойным грешникам.",
+                "en": "It is God’s mercy and love toward undeserving sinners."
+              },
+              {
+                "sw": "Ni malipo ambayo mwanadamu hupata kwa matendo yake mema.",
+                "ru": "Это награда, которую человек получает за добрые дела.",
+                "en": "It is a reward a person earns through good works."
+              },
+              {
+                "sw": "Ni uwezo wa mwanadamu kujiondoa katika dhambi mwenyewe.",
+                "ru": "Это способность человека самостоятельно освободиться от греха.",
+                "en": "It is a person’s ability to free themselves from sin."
+              }
+            ],
+            "answer": 0,
+            "hint": "EPH.2.8"
           }
         }
       ]
@@ -90,80 +93,86 @@
       "questions": [
         {
           "n": 2,
-          "q": {
-            "sw": "Imani ni nini? Waebrania 11:1",
-            "ru": "Что такое вера? Евреям 11:1.",
-            "en": "What is faith? Hebrews 11:1."
-          },
           "refs": [
             "HEB.11.1"
           ],
-          "a": {
+          "rasmi": {
             "sw": "Imani ni sifa na hali ya kumtumaini Mungu, tukiamini kwamba anatupenda na anajua kile kilicho na faida kwetu.",
             "ru": "Вера — это качество и состояние доверия Богу, уверенность в том, что Он любит нас и знает, что для нас полезно.",
             "en": "Faith is the quality and disposition of trusting God, believing that He loves us and knows what is beneficial for us."
           },
-          "opts": [
-            {
-              "sw": "Ni kukubali tu ukweli fulani bila kumtumaini Mungu.",
-              "ru": "Это лишь признание некоторых истин без доверия Богу.",
-              "en": "It is merely accepting certain facts without trusting God."
+          "swali": {
+            "sw": "Imani ni nini? Waebrania 11:1",
+            "ru": "Что такое вера? Евреям 11:1.",
+            "en": "What is faith? Hebrews 11:1."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Imani ni nini? Waebrania 11:1",
+              "ru": "Что такое вера? Евреям 11:1.",
+              "en": "What is faith? Hebrews 11:1."
             },
-            {
-              "sw": "Ni sifa na hali ya kumtumaini Mungu, tukijua kwamba anatupenda na anajua yaliyo mema kwetu.",
-              "ru": "Это качество и состояние доверия Богу, зная, что Он любит нас и знает, что для нас лучше.",
-              "en": "It is the quality and disposition of trusting God, knowing that He loves us and knows what is best for us."
-            },
-            {
-              "sw": "Ni kutegemea uwezo na juhudi zetu wenyewe pekee.",
-              "ru": "Это упование исключительно на собственные способности и усилия.",
-              "en": "It is relying solely on our own abilities and efforts."
-            }
-          ],
-          "answer": 1,
-          "rasmi": {
-            "sw": "“Imani ni sifa na hali ya kumtumaini Mungu kwa kwamba anatupenda na anajua zaidi kile kilicho na faida kwetu.” Education, uk. 253.",
-            "ru": "«Вера — это качество и состояние доверия Богу, основанное на убеждении, что Он любит нас и лучше знает, что для нас полезно». Education, с. 253.",
-            "en": "“Faith is the quality and disposition of trusting God, believing that He loves us and knows best what is beneficial for us.” Education, p. 253."
+            "options": [
+              {
+                "sw": "Ni kukubali tu ukweli fulani bila kumtumaini Mungu.",
+                "ru": "Это лишь признание некоторых истин без доверия Богу.",
+                "en": "It is merely accepting certain facts without trusting God."
+              },
+              {
+                "sw": "Ni sifa na hali ya kumtumaini Mungu, tukijua kwamba anatupenda na anajua yaliyo mema kwetu.",
+                "ru": "Это качество и состояние доверия Богу, зная, что Он любит нас и знает, что для нас лучше.",
+                "en": "It is the quality and disposition of trusting God, knowing that He loves us and knows what is best for us."
+              },
+              {
+                "sw": "Ni kutegemea uwezo na juhudi zetu wenyewe pekee.",
+                "ru": "Это упование исключительно на собственные способности и усилия.",
+                "en": "It is relying solely on our own abilities and efforts."
+              }
+            ],
+            "answer": 1,
+            "hint": "HEB.11.1"
           }
         },
         {
           "n": 3,
-          "q": {
-            "sw": "Imani inayoleta wokovu ni ipi? Yohana 3:16",
-            "ru": "Какая вера приносит спасение? Иоанна 3:16.",
-            "en": "What kind of faith brings salvation? John 3:16."
-          },
           "refs": [
             "JHN.3.16"
           ],
-          "a": {
+          "rasmi": {
             "sw": "Ni imani inayompokea Kristo kama Mwokozi binafsi na kumtegemea Yeye pekee kama tumaini la wokovu, ikiwa na uhakika kwamba Yesu anaweza kumwokoa anayekuja kwa Mungu kupitia kwake.",
             "ru": "Это вера, принимающая Христа как личного Спасителя и полагающаяся только на Него как на надежду спасения, с уверенностью, что Иисус может спасти приходящего к Богу через Него.",
             "en": "It is faith that receives Christ as one’s personal Savior and relies on Him alone as the hope of salvation, trusting that Jesus can save those who come to God through Him."
           },
-          "opts": [
-            {
-              "sw": "Imani ya juu juu inayokubali ukweli bila kumtegemea Kristo binafsi.",
-              "ru": "Поверхностная вера, признающая истину, но не полагающаяся лично на Христа.",
-              "en": "A superficial faith that accepts facts without personally relying on Christ."
+          "swali": {
+            "sw": "Imani inayoleta wokovu ni ipi? Yohana 3:16",
+            "ru": "Какая вера приносит спасение? Иоанна 3:16.",
+            "en": "What kind of faith brings salvation? John 3:16."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Imani inayoleta wokovu ni ipi? Yohana 3:16",
+              "ru": "Какая вера приносит спасение? Иоанна 3:16.",
+              "en": "What kind of faith brings salvation? John 3:16."
             },
-            {
-              "sw": "Imani kwamba Yesu atawaokoa watu wengine, lakini si lazima aniokoe mimi.",
-              "ru": "Вера в то, что Иисус спасёт других, но не обязательно меня.",
-              "en": "Believing that Jesus will save others, but not necessarily me."
-            },
-            {
-              "sw": "Imani inayompokea Yesu kama Mwokozi binafsi na kumtegemea Yeye pekee kwa wokovu.",
-              "ru": "Вера, принимающая Иисуса как личного Спасителя и полагающаяся только на Него в вопросе спасения.",
-              "en": "Faith that receives Jesus as personal Savior and relies on Him alone for salvation."
-            }
-          ],
-          "answer": 2,
-          "rasmi": {
-            "sw": "Kwa vile zipo imani za aina nyingi, wana theolojia wanaitafsiri imani inayoleta wokovu kama: “Imani iletayo wokovu siyo imani ya kawaida ya juu juu tu, siyo ile ya kuwezesha kukubali ukweli tu, ni imani iliyosimika mizizi yake moyoni, ni imani inayompokea Kristo kama mwokozi binafsi ikiwa na uhakika kwamba Yesu anaweza kuwaokoa wote wanaokuja kwa Mungu kupitia kwake. Kuamini kwamba Yesu atawaokoa wengine, lakini hatakuokoa wewe siyo imani ya kweli; lakini mtu anapomtegemea Yesu kama tumaini lake pekee la wokovu, basi hapo imani ya kweli imejifunua.” 1SM, uk. 391.",
-            "ru": "Поскольку существуют разные виды веры, богословы определяют спасительную веру следующим образом: «Спасительная вера — это не просто обычная поверхностная вера и не только способность признать истину. Это вера, укоренившаяся в сердце; вера, принимающая Христа как личного Спасителя и уверенная, что Иисус может спасти всех приходящих через Него к Богу. Верить, что Иисус спасёт других, но не спасёт тебя, — не истинная вера. Когда же человек полагается на Иисуса как на свою единственную надежду спасения, тогда истинная вера проявляется». 1SM, с. 391.",
-            "en": "Since there are many kinds of faith, theologians describe saving faith as follows: “Saving faith is not merely ordinary, superficial belief, nor simply the ability to accept the truth. It is faith rooted in the heart; faith that receives Christ as a personal Savior, with the assurance that Jesus is able to save all who come to God through Him. To believe that Jesus will save others but will not save you is not true faith; but when a person depends on Jesus as their only hope of salvation, true faith has been revealed.” 1SM, p. 391."
+            "options": [
+              {
+                "sw": "Imani ya juu juu inayokubali ukweli bila kumtegemea Kristo binafsi.",
+                "ru": "Поверхностная вера, признающая истину, но не полагающаяся лично на Христа.",
+                "en": "A superficial faith that accepts facts without personally relying on Christ."
+              },
+              {
+                "sw": "Imani kwamba Yesu atawaokoa watu wengine, lakini si lazima aniokoe mimi.",
+                "ru": "Вера в то, что Иисус спасёт других, но не обязательно меня.",
+                "en": "Believing that Jesus will save others, but not necessarily me."
+              },
+              {
+                "sw": "Imani inayompokea Yesu kama Mwokozi binafsi na kumtegemea Yeye pekee kwa wokovu.",
+                "ru": "Вера, принимающая Иисуса как личного Спасителя и полагающаяся только на Него в вопросе спасения.",
+                "en": "Faith that receives Jesus as personal Savior and relies on Him alone for salvation."
+              }
+            ],
+            "answer": 2,
+            "hint": "JHN.3.16"
           }
         }
       ]
@@ -182,41 +191,44 @@
       "questions": [
         {
           "n": 4,
-          "q": {
-            "sw": "Neema na Imani vinahusianaje katika mchakato wa wokovu—au nini maana ya kuokolewa kwa neema kwa njia ya imani? Waefeso 2:8.",
-            "ru": "Как благодать и вера связаны в процессе спасения — или что значит быть спасённым благодатью через веру? Ефесянам 2:8.",
-            "en": "How are grace and faith related in the process of salvation—or what does it mean to be saved by grace through faith? Ephesians 2:8."
-          },
           "refs": [
             "EPH.2.8"
           ],
-          "a": {
+          "rasmi": {
             "sw": "Wokovu unatolewa na Mungu kwa neema, bila kustahiliwa na mwanadamu. Mwanadamu hupokea zawadi hiyo kwa imani, akimwamini Yesu Kristo. Neema ndiyo inayotoa wokovu; imani ndiyo inayoupokea.",
             "ru": "Спасение даётся Богом по благодати, а не как заслуженная человеком награда. Человек принимает этот дар верой, доверяя Иисусу Христу. Благодать даёт спасение, вера принимает его.",
             "en": "Salvation is given by God through grace, not earned by human merit. A person receives this gift by faith, trusting in Jesus Christ. Grace provides salvation; faith receives it."
           },
-          "opts": [
-            {
-              "sw": "Mwanadamu hupata wokovu kwa juhudi zake, kisha Mungu huongeza neema.",
-              "ru": "Человек достигает спасения собственными усилиями, а затем Бог добавляет благодать.",
-              "en": "A person earns salvation through effort, and God then adds grace."
+          "swali": {
+            "sw": "Neema na Imani vinahusianaje katika mchakato wa wokovu—au nini maana ya kuokolewa kwa neema kwa njia ya imani? Waefeso 2:8.",
+            "ru": "Как благодать и вера связаны в процессе спасения — или что значит быть спасённым благодатью через веру? Ефесянам 2:8.",
+            "en": "How are grace and faith related in the process of salvation—or what does it mean to be saved by grace through faith? Ephesians 2:8."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Neema na Imani vinahusianaje katika mchakato wa wokovu—au nini maana ya kuokolewa kwa neema kwa njia ya imani? Waefeso 2:8.",
+              "ru": "Как благодать и вера связаны в процессе спасения — или что значит быть спасённым благодатью через веру? Ефесянам 2:8.",
+              "en": "How are grace and faith related in the process of salvation—or what does it mean to be saved by grace through faith? Ephesians 2:8."
             },
-            {
-              "sw": "Mungu hutoa wokovu kwa neema; mwanadamu huupokea kwa imani kwa kumwamini Yesu.",
-              "ru": "Бог даёт спасение по благодати; человек принимает его верой, доверяя Иисусу.",
-              "en": "God provides salvation by grace; a person receives it by faith in Jesus."
-            },
-            {
-              "sw": "Neema na imani ni matendo ya mwanadamu yanayomlazimisha Mungu kuokoa.",
-              "ru": "Благодать и вера — это человеческие дела, обязывающие Бога спасти.",
-              "en": "Grace and faith are human works that compel God to save."
-            }
-          ],
-          "answer": 1,
-          "rasmi": {
-            "sw": "Pamoja na kwamba neema na imani—vyote ni karama za Mungu, moja (neema) inatoka kwa Mungu moja kwa moja na nyingine (imani) inatolewa na Mungu kwa njia ya Roho Mtakatifu anayepokelewa na mwenye dhambi. Mungu ndiye mshiriki mkuu wa kutoa neema bila mchango wowote wa binadamu. Lakini kwa upande wa imani, binadamu ndiye mshiriki mkuu kwa namna anavyoitikia kupokea zawadi ya neema.\n\nKwa hiyo kuokolewa kwa neema humaanisha kwamba kwa sababu mwenye dhambi hakustahili kuokolewa bali kufa kama adhabu ya uovu wake, ni huruma, fadhila na upendo wa Mungu tu ndiyo vimetoa fursa ya kuokolewa kwake pasipo yeye kuweka juhudi zozote za kuharamia neema hiyo.\n\nLakini ili neema ilete matokeo yaliyokusudiwa ya wokovu, sharti mwenye dhambi ashukuru kupewa hiyo neema, kisha amwamini Yesu Kristo ambaye katika yeye hiyo neema imefunuliwa kwa njia ya kifo chake msalabani. Hii humaanisha kuwa pamoja na kwamba wokovu umetolewa kwa neema ya Mungu, mwenye dhambi ana uhuru kupokea au kukataa wokovu. Akichagua kuupokea wokovu sharti akubali kwamba yeye mwenyewe hana uwezo wa kujiokoa kutoka dhambini na hivyo anapaswa kumwamini Kristo anayeokoa. Kwa hiyo imani yenyewe haiokoi; kinachookoa ni Yesu mwenye neema. Neema inatoa wokovu, imani inapokea wokovu.",
-            "ru": "Хотя благодать и вера — оба дара Бога, одно (благодать) исходит непосредственно от Бога, а другое (вера) даётся Богом через Святого Духа и принимается грешником. Бог является главным действующим лицом в даровании благодати, без какого-либо вклада человека. Но в отношении веры человек играет главную роль в том, как он отвечает на дар благодати и принимает его.\n\nПоэтому спасение благодатью означает, что грешник не заслуживал спасения, но заслуживал смерти как наказания за своё зло; только милость, благоволение и любовь Бога предоставили ему возможность быть спасённым без каких-либо усилий с его стороны, чтобы заслужить эту благодать.\n\nНо чтобы благодать принесла предназначенный результат спасения, грешник должен с благодарностью принять эту благодать, а затем поверить в Иисуса Христа, в Котором эта благодать открылась через Его смерть на кресте. Это означает, что, хотя спасение даровано Божьей благодатью, грешник свободен принять или отвергнуть его. Если он выбирает принять спасение, он должен признать, что сам не способен спасти себя от греха, и поэтому должен довериться спасающему Христу. Следовательно, сама вера не спасает; спасает Иисус, обладающий благодатью. Благодать даёт спасение, вера принимает спасение.",
-            "en": "Although grace and faith are both gifts of God, one (grace) comes directly from God, while the other (faith) is given by God through the Holy Spirit and received by the sinner. God is the principal giver of grace, without any contribution from human beings. But with regard to faith, the human being is the principal participant in responding to and receiving the gift of grace.\n\nTherefore, being saved by grace means that, because the sinner did not deserve to be saved but deserved death as the penalty for wrongdoing, only God’s mercy, favor, and love have provided the opportunity for salvation, without the sinner making any effort to earn that grace.\n\nBut for grace to produce its intended result of salvation, the sinner must gratefully receive that grace and then believe in Jesus Christ, in whom that grace was revealed through His death on the cross. This means that although salvation is provided by God’s grace, the sinner is free to accept or reject it. If the sinner chooses to accept salvation, they must acknowledge that they have no power to save themselves from sin and therefore must trust Christ, who saves. Thus faith itself does not save; it is Jesus, who is full of grace, who saves. Grace provides salvation; faith receives salvation."
+            "options": [
+              {
+                "sw": "Mwanadamu hupata wokovu kwa juhudi zake, kisha Mungu huongeza neema.",
+                "ru": "Человек достигает спасения собственными усилиями, а затем Бог добавляет благодать.",
+                "en": "A person earns salvation through effort, and God then adds grace."
+              },
+              {
+                "sw": "Mungu hutoa wokovu kwa neema; mwanadamu huupokea kwa imani kwa kumwamini Yesu.",
+                "ru": "Бог даёт спасение по благодати; человек принимает его верой, доверяя Иисусу.",
+                "en": "God provides salvation by grace; a person receives it by faith in Jesus."
+              },
+              {
+                "sw": "Neema na imani ni matendo ya mwanadamu yanayomlazimisha Mungu kuokoa.",
+                "ru": "Благодать и вера — это человеческие дела, обязывающие Бога спасти.",
+                "en": "Grace and faith are human works that compel God to save."
+              }
+            ],
+            "answer": 1,
+            "hint": "EPH.2.8"
           }
         }
       ]
@@ -235,39 +247,47 @@
       "questions": [
         {
           "n": 5,
-          "q": {
-            "sw": "Ni kwa njia gani tunapata imani? Warumi 10:17, 9-10",
-            "ru": "Каким образом мы обретаем веру? Римлянам 10:17, 9–10.",
-            "en": "How do we obtain faith? Romans 10:17, 9–10."
-          },
           "refs": [
             "ROM.10.17",
             "ROM.10.9",
             "ROM.10.10"
           ],
-          "a": {
+          "swali": {
+            "sw": "Ni kwa njia gani tunapata imani? Warumi 10:17, 9-10",
+            "ru": "Каким образом мы обретаем веру? Римлянам 10:17, 9–10.",
+            "en": "How do we obtain faith? Romans 10:17, 9–10."
+          },
+          "rasmi": {
             "sw": "Imani huja kwa kusikia Neno la Kristo. Mtu huamini moyoni na kukiri kwa kinywa kwamba Yesu ni Bwana na kwamba Mungu alimfufua kutoka kwa wafu.",
             "ru": "Вера приходит от слышания Слова Христова. Человек верует сердцем и исповедует устами, что Иисус есть Господь и что Бог воскресил Его из мёртвых.",
             "en": "Faith comes by hearing the word of Christ. A person believes in the heart and confesses with the mouth that Jesus is Lord and that God raised Him from the dead."
           },
-          "opts": [
-            {
-              "sw": "Kwa kusikia Neno la Kristo, kuamini moyoni na kukiri kwa kinywa kwamba Yesu ni Bwana.",
-              "ru": "Через слышание Слова Христова, веру сердцем и исповедание устами, что Иисус — Господь.",
-              "en": "By hearing the word of Christ, believing in the heart, and confessing with the mouth that Jesus is Lord."
+          "quiz": {
+            "q": {
+              "sw": "Ni kwa njia gani tunapata imani? Warumi 10:17, 9-10",
+              "ru": "Каким образом мы обретаем веру? Римлянам 10:17, 9–10.",
+              "en": "How do we obtain faith? Romans 10:17, 9–10."
             },
-            {
-              "sw": "Kwa kurithi imani kutoka kwa wazazi bila kuisikia Injili.",
-              "ru": "Получая веру по наследству от родителей, не слыша Евангелия.",
-              "en": "By inheriting faith from parents without hearing the Gospel."
-            },
-            {
-              "sw": "Kwa kufanya matendo mengi mema bila kumwamini Yesu.",
-              "ru": "Совершая много добрых дел без веры в Иисуса.",
-              "en": "By doing many good works without believing in Jesus."
-            }
-          ],
-          "answer": 0
+            "options": [
+              {
+                "sw": "Kwa kusikia Neno la Kristo, kuamini moyoni na kukiri kwa kinywa kwamba Yesu ni Bwana.",
+                "ru": "Через слышание Слова Христова, веру сердцем и исповедание устами, что Иисус — Господь.",
+                "en": "By hearing the word of Christ, believing in the heart, and confessing with the mouth that Jesus is Lord."
+              },
+              {
+                "sw": "Kwa kurithi imani kutoka kwa wazazi bila kuisikia Injili.",
+                "ru": "Получая веру по наследству от родителей, не слыша Евангелия.",
+                "en": "By inheriting faith from parents without hearing the Gospel."
+              },
+              {
+                "sw": "Kwa kufanya matendo mengi mema bila kumwamini Yesu.",
+                "ru": "Совершая много добрых дел без веры в Иисуса.",
+                "en": "By doing many good works without believing in Jesus."
+              }
+            ],
+            "answer": 0,
+            "hint": "ROM.10.17"
+          }
         }
       ]
     },
@@ -285,76 +305,87 @@
       "questions": [
         {
           "n": 6,
-          "q": {
-            "sw": "Imani na matendo vina nafasi gani katika wokovu? Yakobo 2:17.",
-            "ru": "Какую роль вера и дела играют в спасении? Иакова 2:17.",
-            "en": "What role do faith and works have in salvation? James 2:17."
-          },
           "refs": [
             "JAS.2.17"
           ],
-          "a": {
+          "rasmi": {
             "sw": "Matendo mema ni matunda ya imani iletayo wokovu. Imani ya kweli huonekana katika matendo; matendo si chanzo cha kustahili wokovu.",
             "ru": "Добрые дела — плод спасительной веры. Истинная вера проявляется в делах; дела не являются основанием, заслуживающим спасение.",
             "en": "Good works are the fruit of saving faith. Genuine faith is demonstrated through actions; works are not the basis on which salvation is earned."
           },
-          "opts": [
-            {
-              "sw": "Matendo mema ni matunda ya imani iletayo wokovu.",
-              "ru": "Добрые дела — плод спасительной веры.",
-              "en": "Good works are the fruit of saving faith."
+          "swali": {
+            "sw": "Imani na matendo vina nafasi gani katika wokovu? Yakobo 2:17.",
+            "ru": "Какую роль вера и дела играют в спасении? Иакова 2:17.",
+            "en": "What role do faith and works have in salvation? James 2:17."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Imani na matendo vina nafasi gani katika wokovu? Yakobo 2:17.",
+              "ru": "Какую роль вера и дела играют в спасении? Иакова 2:17.",
+              "en": "What role do faith and works have in salvation? James 2:17."
             },
-            {
-              "sw": "Matendo mema ndiyo yanayonunua wokovu kutoka kwa Mungu.",
-              "ru": "Добрые дела покупают спасение у Бога.",
-              "en": "Good works purchase salvation from God."
-            },
-            {
-              "sw": "Matendo hayana uhusiano wowote na imani ya kweli.",
-              "ru": "Дела не имеют никакого отношения к истинной вере.",
-              "en": "Works have no connection with genuine faith."
-            }
-          ],
-          "answer": 0,
-          "rasmi": {
-            "sw": "Matendo mema ni matunda ya imani iletayo wokovu.",
-            "ru": "Добрые дела — это плод веры, приносящей спасение.",
-            "en": "Good works are the fruit of saving faith."
+            "options": [
+              {
+                "sw": "Matendo mema ni matunda ya imani iletayo wokovu.",
+                "ru": "Добрые дела — плод спасительной веры.",
+                "en": "Good works are the fruit of saving faith."
+              },
+              {
+                "sw": "Matendo mema ndiyo yanayonunua wokovu kutoka kwa Mungu.",
+                "ru": "Добрые дела покупают спасение у Бога.",
+                "en": "Good works purchase salvation from God."
+              },
+              {
+                "sw": "Matendo hayana uhusiano wowote na imani ya kweli.",
+                "ru": "Дела не имеют никакого отношения к истинной вере.",
+                "en": "Works have no connection with genuine faith."
+              }
+            ],
+            "answer": 0,
+            "hint": "JAS.2.17"
           }
         },
         {
           "n": 7,
-          "q": {
+          "refs": [
+            "ROM.1.16"
+          ],
+          "swali": {
             "sw": "Imani na Injili: Ili mtu aokolewe sharti afanye nini? Warumi 1:16.",
             "ru": "Вера и Евангелие: что должен сделать человек, чтобы спастись? Римлянам 1:16.",
             "en": "Faith and the Gospel: What must a person do to be saved? Romans 1:16."
           },
-          "refs": [
-            "ROM.1.16"
-          ],
-          "a": {
+          "rasmi": {
             "sw": "Mtu anapaswa kuamini Injili, kwa maana Injili ni uweza wa Mungu uletao wokovu kwa kila aaminiye.",
             "ru": "Человек должен уверовать в Евангелие, потому что Евангелие есть сила Божья ко спасению каждого верующего.",
             "en": "A person must believe the Gospel, for the Gospel is the power of God for salvation to everyone who believes."
           },
-          "opts": [
-            {
-              "sw": "Kujitegemea na kutafuta wokovu kwa juhudi zake mwenyewe.",
-              "ru": "Полагаться на себя и искать спасение собственными усилиями.",
-              "en": "Rely on oneself and seek salvation through personal effort."
+          "quiz": {
+            "q": {
+              "sw": "Imani na Injili: Ili mtu aokolewe sharti afanye nini? Warumi 1:16.",
+              "ru": "Вера и Евангелие: что должен сделать человек, чтобы спастись? Римлянам 1:16.",
+              "en": "Faith and the Gospel: What must a person do to be saved? Romans 1:16."
             },
-            {
-              "sw": "Kusikia Injili tu bila kuiamini.",
-              "ru": "Только услышать Евангелие, не уверовав в него.",
-              "en": "Merely hear the Gospel without believing it."
-            },
-            {
-              "sw": "Kuamini Injili, ambayo ni uweza wa Mungu uletao wokovu kwa kila aaminiye.",
-              "ru": "Уверовать в Евангелие, которое есть сила Божья ко спасению каждого верующего.",
-              "en": "Believe the Gospel, which is the power of God for salvation to everyone who believes."
-            }
-          ],
-          "answer": 2
+            "options": [
+              {
+                "sw": "Kujitegemea na kutafuta wokovu kwa juhudi zake mwenyewe.",
+                "ru": "Полагаться на себя и искать спасение собственными усилиями.",
+                "en": "Rely on oneself and seek salvation through personal effort."
+              },
+              {
+                "sw": "Kusikia Injili tu bila kuiamini.",
+                "ru": "Только услышать Евангелие, не уверовав в него.",
+                "en": "Merely hear the Gospel without believing it."
+              },
+              {
+                "sw": "Kuamini Injili, ambayo ni uweza wa Mungu uletao wokovu kwa kila aaminiye.",
+                "ru": "Уверовать в Евангелие, которое есть сила Божья ко спасению каждого верующего.",
+                "en": "Believe the Gospel, which is the power of God for salvation to everyone who believes."
+              }
+            ],
+            "answer": 2,
+            "hint": "ROM.1.16"
+          }
         }
       ]
     },
