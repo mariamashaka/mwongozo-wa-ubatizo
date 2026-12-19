@@ -95,11 +95,6 @@
             },
             "options": [
               {
-                "sw": "Mungu akampulizia puani pumzi ya uhai, naye akawa nafsi hai.",
-                "ru": "Бог вдунул в его ноздри дыхание жизни, и человек стал живым существом.",
-                "en": "God breathed into his nostrils the breath of life, and man became a living being."
-              },
-              {
                 "sw": "Mungu akampa roho isiyoweza kufa iliyokuwa hai kabla ya mwili.",
                 "ru": "Бог вложил в него бессмертную душу, существовавшую до тела.",
                 "en": "God placed in him an immortal soul that existed before the body."
@@ -108,9 +103,14 @@
                 "sw": "Mtu akawa hai kwa nguvu zake mwenyewe.",
                 "ru": "Человек ожил собственной силой.",
                 "en": "Man became alive by his own power."
+              },
+              {
+                "sw": "Mungu akampulizia puani pumzi ya uhai, naye akawa nafsi hai.",
+                "ru": "Бог вдунул в его ноздри дыхание жизни, и человек стал живым существом.",
+                "en": "God breathed into his nostrils the breath of life, and man became a living being."
               }
             ],
-            "answer": 0,
+            "answer": 2,
             "hint": "GEN.2.7"
           }
         }
@@ -147,14 +147,14 @@
             },
             "options": [
               {
-                "sw": "Ndiyo. Wanyama pia wana pumzi ya uhai, lakini hilo haliwafanyi waishi milele.",
-                "ru": "Да. Животные также имеют дыхание жизни, но это не делает их бессмертными.",
-                "en": "Yes. Animals also have the breath of life, but this does not make them immortal."
-              },
-              {
                 "sw": "Hapana. Ni mwanadamu pekee mwenye pumzi ya uhai.",
                 "ru": "Нет. Только человек имеет дыхание жизни.",
                 "en": "No. Only humans have the breath of life."
+              },
+              {
+                "sw": "Ndiyo. Wanyama pia wana pumzi ya uhai, lakini hilo haliwafanyi waishi milele.",
+                "ru": "Да. Животные также имеют дыхание жизни, но это не делает их бессмертными.",
+                "en": "Yes. Animals also have the breath of life, but this does not make them immortal."
               },
               {
                 "sw": "Ndiyo. Kila mwenye pumzi ya uhai hawezi kufa.",
@@ -162,7 +162,7 @@
                 "en": "Yes. Everyone with the breath of life cannot die."
               }
             ],
-            "answer": 0,
+            "answer": 1,
             "hint": "GEN.7.21-22; ECC.3.19"
           }
         },
@@ -240,11 +240,6 @@
             },
             "options": [
               {
-                "sw": "Pumzi hurudi kwa Mungu aliyeitoa.",
-                "ru": "Дыхание возвращается к Богу, Который дал его.",
-                "en": "The breath returns to God who gave it."
-              },
-              {
                 "sw": "Pumzi huendelea kuishi kama mtu mwingine.",
                 "ru": "Дыхание продолжает жить как другой человек.",
                 "en": "The breath continues living as another person."
@@ -253,9 +248,14 @@
                 "sw": "Pumzi hubaki ndani ya kaburi.",
                 "ru": "Дыхание остаётся в могиле.",
                 "en": "The breath remains in the grave."
+              },
+              {
+                "sw": "Pumzi hurudi kwa Mungu aliyeitoa.",
+                "ru": "Дыхание возвращается к Богу, Который дал его.",
+                "en": "The breath returns to God who gave it."
               }
             ],
-            "answer": 0,
+            "answer": 2,
             "hint": "ECC.12.7"
           }
         },
