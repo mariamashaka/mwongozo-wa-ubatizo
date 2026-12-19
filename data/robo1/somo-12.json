@@ -1,0 +1,529 @@
+{
+  "title": {
+    "sw": "Maisha, Kifo na Ufufuo wa Kristo",
+    "ru": "Жизнь, смерть и воскресение Христа",
+    "en": "The Life, Death, and Resurrection of Christ"
+  },
+  "fungu_ref": [
+    "REV.5.9"
+  ],
+  "fungu": {
+    "sw": "“Nao waimba wimbo mpya wakisema, Wastahili wewe kukitwaa hicho kitabu na kuzifungua muhuri zake...” Ufunuo 5:9. [Mwisho wa fungu la kukariri hauonekani kikamilifu kwenye picha.]",
+    "ru": "«И поют новую песнь, говоря: достоин Ты взять книгу и снять с неё печати...» Откровение 5:9. [Окончание текста для запоминания на фотографии полностью не видно.]",
+    "en": "“And they sing a new song, saying, You are worthy to take the book and to open its seals...” Revelation 5:9. [The full ending of the memory text is not visible in the photograph.]"
+  },
+  "kusudi": {
+    "sw": "Kuonyesha kuwa nyanja zote tatu za ujio wa Yesu hapa duniani ambazo ni Maisha yake, Mauti yake, na Ufufuo wake vina sehemu muhimu sana katika kuukamilisha wokovu wetu, na vinamstahilisha yeye pekee kuwa Mwokozi wetu.",
+    "ru": "Показать, что все три стороны земного служения Иисуса — Его жизнь, смерть и воскресение — играют важнейшую роль в совершении нашего спасения и делают только Его достойным быть нашим Спасителем.",
+    "en": "To show that the three aspects of Jesus’ coming to earth—His life, death, and resurrection—are all essential to accomplishing our salvation and qualify Him alone to be our Saviour."
+  },
+  "utangulizi": {
+    "sw": "Swali linaweza kuulizwa; kwa nini ilikuwa ni lazima kwa Yesu kuja hapa duniani kama kitoto kichanga? Kwa nini asingekuja kama mtu mzima, kisha aende kufa kwa ajili ya dhambi za ulimwengu? Tunaona katika somo la leo kwamba ilikuwa ni muhimu kwa Yesu kuzaliwa na kuishi kama mwanadamu ili aoneshe kielelezo cha vile tunavyopaswa kuishi, na huu ndio wokovu. Alikufa ili alipe fidia ya bei ya wokovu wetu, na alifufuka kutangaza ushindi wa Mungu dhidi ya nguvu za uovu, tangazo linalotoa matumaini ya ushindi kwa wale wanaoipokea kafara ya Yesu.",
+    "ru": "Можно спросить: почему Иисусу необходимо было прийти на землю младенцем? Почему Он не мог прийти взрослым человеком, а затем умереть за грехи мира? В этом уроке мы увидим, почему Иисусу было важно родиться и жить как человеку: Он показал пример того, как нам следует жить. Он умер, чтобы заплатить цену нашего искупления, и воскрес, провозгласив победу Бога над силами зла. Эта весть даёт надежду на победу тем, кто принимает жертву Иисуса.",
+    "en": "A question may be asked: why was it necessary for Jesus to come to this earth as a little child? Why could He not have come as an adult and then died for the sins of the world? This lesson shows why it was important for Jesus to be born and live as a human being: He demonstrated the example of how we should live. He died to pay the price of our redemption, and He rose again to proclaim God’s victory over the powers of evil, a message that gives hope of victory to those who accept Jesus’ sacrifice."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Maisha ya Kristo na Wokovu",
+        "ru": "Жизнь Христа и спасение",
+        "en": "The Life of Christ and Salvation"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Je maisha au uzima wa Yesu una uhusiano gani na wokovu wetu? Warumi 5:10.",
+            "ru": "Как жизнь Иисуса связана с нашим спасением? Римлянам 5:10.",
+            "en": "What connection does the life of Jesus have with our salvation? Romans 5:10."
+          },
+          "refs": [
+            "ROM.5.10"
+          ],
+          "rasmi": {
+            "sw": "Vyote viwili, Mauti na Maisha ya Yesu vina sehemu katika wokovu wetu. Kwa mauti yake tunapatanishwa na Mungu; na kwa maisha yake tunaokolewa. Tunaweza kuwa salama kwa kupitia maisha ya Yesu “Tuna/tumeokolewa” na dhambi kwa kufuata kielelezo cha Yesu na kuwepa tabia za dhambi ndani yetu (Wagalatia 2:20), na kwa kupitia mauti yake “Tuna/tumekombo-lewa”. Fidia ya maovu na madai ya dhambi imelipwa.",
+            "ru": "И смерть, и жизнь Иисуса имеют значение для нашего спасения. Его смерть примиряет нас с Богом, а Его жизнь связана с нашим спасением. Мы следуем примеру Иисуса, чтобы жить новой жизнью и оставить греховные привычки (Галатам 2:20); Его смертью уплачена цена искупления за грех.",
+            "en": "Both the death and the life of Jesus have a part in our salvation. Through His death we are reconciled to God, and through His life we are saved. We follow Jesus’ example and leave sinful ways behind (Galatians 2:20); through His death, the price of redemption and the debt of sin have been paid."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je maisha au uzima wa Yesu una uhusiano gani na wokovu wetu? Warumi 5:10.",
+              "ru": "Как жизнь Иисуса связана с нашим спасением? Римлянам 5:10.",
+              "en": "What connection does the life of Jesus have with our salvation? Romans 5:10."
+            },
+            "options": [
+              {
+                "sw": "Vyote viwili, maisha na mauti ya Yesu vina sehemu katika wokovu wetu",
+                "ru": "И жизнь, и смерть Иисуса имеют значение для нашего спасения",
+                "en": "Both the life and death of Jesus have a part in our salvation"
+              },
+              {
+                "sw": "Wokovu unategemea mauti ya Yesu pekee",
+                "ru": "Спасение зависит только от смерти Иисуса",
+                "en": "Salvation depends only on Jesus’ death"
+              },
+              {
+                "sw": "Maisha ya Yesu hayahusiani na wokovu",
+                "ru": "Жизнь Иисуса не связана со спасением",
+                "en": "Jesus’ life is unrelated to salvation"
+              }
+            ],
+            "answer": 0,
+            "hint": "ROM.5.10"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Maisha makamilifu ya Yesu yanalinganishwa na nini katika maandiko matakatifu? Na yana faida gani kwa mdhambi? Mathayo 22:11; Isaya 61:10; Isaya 64:6; Zekaria 3:1–7.",
+            "ru": "С чем в Священном Писании сравнивается совершенная жизнь Иисуса? И какую пользу она приносит грешнику? Матфея 22:11; Исаия 61:10; 64:6; Захария 3:1–7.",
+            "en": "What is the perfect life of Jesus compared to in Scripture, and what benefit does it bring to the sinner? Matthew 22:11; Isaiah 61:10; 64:6; Zechariah 3:1–7."
+          },
+          "refs": [
+            "MAT.22.11",
+            "ISA.61.10",
+            "ISA.64.6",
+            "ZEC.3.1",
+            "ZEC.3.2",
+            "ZEC.3.3",
+            "ZEC.3.4",
+            "ZEC.3.5",
+            "ZEC.3.6",
+            "ZEC.3.7"
+          ],
+          "rasmi": {
+            "sw": "Tabia kamilifu ya Yesu imelinganishwa na vazi la arusi au vazi la haki ambalo Mungu huwapa waaminio; na vazi hili huchukua nafasi ya vazi chafu lililowakilishwa na jitihada za kibinadamu za kupata haki.",
+            "ru": "Совершенный характер Иисуса сравнивается со свадебной одеждой, или одеждой праведности, которую Бог даёт верующим. Она заменяет запятнанную одежду, символизирующую человеческие попытки обрести праведность собственными усилиями.",
+            "en": "The perfect character of Jesus is compared to a wedding garment, or a robe of righteousness, which God gives to believers. It takes the place of the filthy garment representing human efforts to obtain righteousness."
+          }
+        },
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Ni hamasa gani tunapata tunapotazama maisha makamilifu ya Yesu? 1 Petro 2:21–23; Wafilipi 4:13.",
+            "ru": "Какое вдохновение мы получаем, взирая на совершенную жизнь Иисуса? 1 Петра 2:21–23; Филиппийцам 4:13.",
+            "en": "What encouragement do we receive by looking at the perfect life of Jesus? 1 Peter 2:21–23; Philippians 4:13."
+          },
+          "refs": [
+            "1PE.2.21",
+            "1PE.2.22",
+            "1PE.2.23",
+            "PHP.4.13"
+          ],
+          "rasmi": {
+            "sw": "Maisha ya Yesu yanatupa kielelezo cha kufuata. Katika Kristo tunaweza kupata nguvu ya kuishi kwa uaminifu na kuvumilia, kwa kuwa yeye ndiye anayetutia nguvu.",
+            "ru": "Жизнь Иисуса даёт нам пример для подражания. Во Христе мы можем получать силу жить верно и переносить трудности, потому что Он укрепляет нас.",
+            "en": "The life of Jesus gives us an example to follow. In Christ we can receive strength to live faithfully and endure, because He strengthens us."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Mauti ya Kristo na Wokovu",
+        "ru": "Смерть Христа и спасение",
+        "en": "The Death of Christ and Salvation"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Kristo alikufa kwa niaba ya nani? Kifo chake kilikamilisha nini? Isaya 53:5; Yohana 3:16, 36.",
+            "ru": "За кого умер Христос? Что совершила Его смерть? Исаия 53:5; Иоанна 3:16, 36.",
+            "en": "On whose behalf did Christ die? What did His death accomplish? Isaiah 53:5; John 3:16, 36."
+          },
+          "refs": [
+            "ISA.53.5",
+            "JHN.3.16",
+            "JHN.3.36"
+          ],
+          "rasmi": {
+            "sw": "Haki ya Mungu inadai kwamba dhambi ipelekwe hukumuni. Mungu basi, ni lazima atoe hukumu kwa dhambi na kwa mdhambi. Katika hukumu hii Mwana wa Mungu alichukua nafasi yetu, nafsi ya mdhambi, kwa kulingana na mapenzi ya Mungu. Upatanisho ulikuwa ni wa muhimu kwa sababu mwanadamu alikuwa amesimama mbele ya ghadhabu halali ya Mungu. Hapa ndipo penye kiini cha injili ya msamaha wa dhambi na siri ya msalaba wa Kristo: haki kamilifu ya Kristo ilitimiza kwa ukamilifu haki ya Mungu, na Mungu yu tayari kuikubali kafara binafsi ya Kristo badala ya kifo cha mwanadamu.",
+            "ru": "Праведность Бога требует, чтобы грех был осуждён. Поэтому Бог должен вынести суд над грехом и грешником. В этом суде Сын Божий занял наше место — место грешника, согласно Божьей воле. Примирение было необходимо, потому что человек находился перед лицом справедливого Божьего гнева. Здесь — суть Евангелия прощения и тайна креста Христова: совершенная праведность Христа полностью удовлетворила требования Божьей справедливости, и Бог готов принять личную жертву Христа вместо смерти человека.",
+            "en": "God’s justice requires sin to be judged. Therefore, God must pronounce judgment on sin and the sinner. In this judgment the Son of God took our place—the place of the sinner—in accordance with God’s will. Reconciliation was necessary because humanity stood under God’s righteous judgment. Here lies the heart of the gospel of forgiveness and the mystery of Christ’s cross: Christ’s perfect righteousness fully met the demands of God’s justice, and God is willing to accept Christ’s personal sacrifice in place of the sinner’s death."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kristo alikufa kwa niaba ya nani? Kifo chake kilikamilisha nini? Isaya 53:5; Yohana 3:16, 36.",
+              "ru": "За кого умер Христос? Что совершила Его смерть? Исаия 53:5; Иоанна 3:16, 36.",
+              "en": "On whose behalf did Christ die? What did His death accomplish? Isaiah 53:5; John 3:16, 36."
+            },
+            "options": [
+              {
+                "sw": "Kwa niaba ya wanadamu; alitimiza upatanisho na kubeba dhambi",
+                "ru": "За людей; Он совершил примирение и понёс грех",
+                "en": "On behalf of humanity; He accomplished reconciliation and bore sin"
+              },
+              {
+                "sw": "Kwa ajili ya malaika pekee",
+                "ru": "Только ради ангелов",
+                "en": "For angels only"
+              },
+              {
+                "sw": "Ili kuonyesha mfano bila kuokoa",
+                "ru": "Чтобы показать пример, но не спасти",
+                "en": "To set an example without saving"
+              }
+            ],
+            "answer": 0,
+            "hint": "ISA.53.5; JHN.3.16,36"
+          }
+        },
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Mtume Paulo anataja nini kingine kilichokamilishwa na mauti ya Kristo? Warumi 3:25.",
+            "ru": "Что ещё, по словам апостола Павла, совершила смерть Христа? Римлянам 3:25.",
+            "en": "What else does the apostle Paul say was accomplished by the death of Christ? Romans 3:25."
+          },
+          "refs": [
+            "ROM.3.25"
+          ],
+          "rasmi": {
+            "sw": "Kifo cha Yesu kilileta upatanisho. Kwa sababu ya kifo cha Yesu mdhambi anaweza kupata msamaha, anaweza kuondolewa hatia ya dhambi, na anaweza kutakaswa dhambi zake. “Kifo cha Kristo huleta ghadhabu na hukumu ya Mungu, isiyochanganywa na rehema, kwa wale watakaoikataa rehema yake. Hii ni ghadhabu ya mwanakondoo. Lakini kifo cha Kristo ni tumaini na uzima wa milele kwa wote wanaompokea na kumwamini.” TM, uk., 139.",
+            "ru": "Смерть Иисуса принесла примирение. Благодаря ей грешник может получить прощение, освобождение от вины и очищение от греха. Смерть Христа означает суд Божий для отвергающих Его милость, но для принимающих и верующих в Него она является надеждой и залогом вечной жизни.",
+            "en": "The death of Jesus brought reconciliation. Because of His death, the sinner can receive forgiveness, be freed from the guilt of sin, and be cleansed from sin. Christ’s death means divine judgment for those who reject His mercy, but it is hope and eternal life for all who receive and believe in Him."
+          }
+        },
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Maneno aliyoyatamkia Yohana Mbatizaji alipomtambulisha Yesu kwa wasikilizaji wake yalitimiaje? Yohana 1:29, 45; Isaya 53:5, 6, 10, 12; 1 Wakorintho 1:4; Wagalatia 1:4.",
+            "ru": "Как исполнились слова Иоанна Крестителя, когда он представил Иисуса своим слушателям? Иоанна 1:29, 45; Исаия 53:5, 6, 10, 12; 1 Коринфянам 1:4; Галатам 1:4.",
+            "en": "How were the words of John the Baptist fulfilled when he introduced Jesus to his listeners? John 1:29, 45; Isaiah 53:5, 6, 10, 12; 1 Corinthians 1:4; Galatians 1:4."
+          },
+          "refs": [
+            "JHN.1.29",
+            "JHN.1.45",
+            "ISA.53.5",
+            "ISA.53.6",
+            "ISA.53.10",
+            "ISA.53.12",
+            "1CO.1.4",
+            "GAL.1.4"
+          ],
+          "rasmi": {
+            "sw": "Yohana alimtambulisha Yesu kama Mwana-Kondoo wa Mungu aichukuaye dhambi ya ulimwengu. Unabii wa Isaya unaonyesha kuwa Kristo aliteseka kwa ajili ya makosa yetu na kubeba maovu yetu; alijitoa ili atuokoe kutoka katika dhambi.",
+            "ru": "Иоанн представил Иисуса как Агнца Божьего, Который берёт на Себя грех мира. Пророчество Исаии показывает, что Христос пострадал за наши беззакония и понёс наши грехи; Он отдал Себя, чтобы спасти нас от греха.",
+            "en": "John introduced Jesus as the Lamb of God who takes away the sin of the world. Isaiah’s prophecy shows that Christ suffered for our transgressions and bore our sins; He gave Himself to save us from sin."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Umuhimu wa Damu na Ukomb...,",
+        "ru": "Значение крови и искупление",
+        "en": "The Importance of the Blood and Redemption"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Maandiko matakatifu yanatoa tafsiri gani ya damu? Je, hiyo ina uhusiano gani na kazi ya upatanisho? Walawi 17:11; linganisha na Waebrania 9:13–14, 22.",
+            "ru": "Какое значение придаёт кровь Священное Писание? Как это связано с делом примирения? Левит 17:11; сравните с Евреям 9:13–14, 22.",
+            "en": "What meaning does Scripture give to blood? How is this connected with the work of atonement? Leviticus 17:11; compare Hebrews 9:13–14, 22."
+          },
+          "refs": [
+            "LEV.17.11",
+            "HEB.9.13",
+            "HEB.9.14",
+            "HEB.9.22"
+          ],
+          "rasmi": {
+            "sw": "Damu inawakilisha uhai. Katika mpango wa Mungu, damu iliyotolewa katika dhabihu ilionyesha kuwa uhai umetolewa kwa ajili ya upatanisho na utakaso wa dhambi.",
+            "ru": "Кровь символизирует жизнь. В Божьем плане пролитая в жертве кровь указывала на то, что жизнь отдаётся ради примирения и очищения от греха.",
+            "en": "Blood represents life. In God’s plan, the blood offered in sacrifice showed that life was given for atonement and cleansing from sin."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Maandiko matakatifu yanatoa tafsiri gani ya damu? Je, hiyo ina uhusiano gani na kazi ya upatanisho? Walawi 17:11; linganisha na Waebrania 9:13–14, 22.",
+              "ru": "Какое значение придаёт кровь Священное Писание? Как это связано с делом примирения? Левит 17:11; сравните с Евреям 9:13–14, 22.",
+              "en": "What meaning does Scripture give to blood? How is this connected with the work of atonement? Leviticus 17:11; compare Hebrews 9:13–14, 22."
+            },
+            "options": [
+              {
+                "sw": "Damu inawakilisha uhai uliotolewa kwa ajili ya upatanisho",
+                "ru": "Кровь символизирует жизнь, отданную ради примирения",
+                "en": "Blood represents life given for atonement"
+              },
+              {
+                "sw": "Damu ni ishara ya utajiri",
+                "ru": "Кровь — символ богатства",
+                "en": "Blood is a symbol of wealth"
+              },
+              {
+                "sw": "Damu haina uhusiano na msamaha",
+                "ru": "Кровь не связана с прощением",
+                "en": "Blood has no connection with forgiveness"
+              }
+            ],
+            "answer": 0,
+            "hint": "LEV.17.11; HEB.9.22"
+          }
+        },
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Mdhambi analinganishwa na nani? Warumi 6:17.",
+            "ru": "С кем сравнивается грешник? Римлянам 6:17.",
+            "en": "To whom is the sinner compared? Romans 6:17."
+          },
+          "refs": [
+            "ROM.6.17"
+          ],
+          "rasmi": {
+            "sw": "Mtu anayetawaliwa na dhambi yuko katika hali ya utumwa; lakini kwa kumtii Mungu kutoka moyoni anaweza kuishi katika utii wa haki.",
+            "ru": "Человек, находящийся под властью греха, пребывает в рабстве; но, повинуясь Богу от сердца, он может жить в послушании праведности.",
+            "en": "A person ruled by sin is in a state of slavery; but by obeying God from the heart, that person can live in obedience to righteousness."
+          }
+        },
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Ni nani pekee mwenye uwezo wa kumkomboa mdhambi kutoka kwenye utumwa wa dhambi? Zaburi 49:7; Hosea 13:14.",
+            "ru": "Кто единственный способен искупить грешника из рабства греха? Псалом 49:7; Осия 13:14.",
+            "en": "Who alone has the power to redeem the sinner from the slavery of sin? Psalm 49:7; Hosea 13:14."
+          },
+          "refs": [
+            "PSA.49.7",
+            "HOS.13.14"
+          ],
+          "rasmi": {
+            "sw": "Hakuna mwanadamu anayeweza kumkomboa mwingine au kulipa fidia kwa Mungu kwa ajili ya maisha yake. Mungu ndiye mwenye uwezo wa kukomboa kutoka katika mauti na nguvu za kaburi.",
+            "ru": "Ни один человек не может искупить другого или заплатить Богу выкуп за его жизнь. Только Бог обладает силой избавить от смерти и власти могилы.",
+            "en": "No human being can redeem another or pay God a ransom for another person’s life. God alone has the power to redeem from death and the power of the grave."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Wokovu",
+        "ru": "Спасение",
+        "en": "Salvation"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Je Mungu aliukamilishaje ukombozi wa mwanadamu? Mathayo 20:28; 1 Timotheo 2:6; Matendo 20:28.",
+            "ru": "Как Бог совершил искупление человечества? Матфея 20:28; 1 Тимофею 2:6; Деяния 20:28.",
+            "en": "How did God accomplish the redemption of humanity? Matthew 20:28; 1 Timothy 2:6; Acts 20:28."
+          },
+          "refs": [
+            "MAT.20.28",
+            "1TI.2.6",
+            "ACT.20.28"
+          ],
+          "rasmi": {
+            "sw": "Mungu alikamilisha ukombozi kwa kumtoa Kristo kuwa fidia kwa ajili ya wanadamu. Kristo alijitoa mwenyewe kwa ajili yetu.",
+            "ru": "Бог совершил искупление, отдав Христа как выкуп за людей. Христос Сам отдал Себя за нас.",
+            "en": "God accomplished redemption by giving Christ as a ransom for humanity. Christ gave Himself for us."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je Mungu aliukamilishaje ukombozi wa mwanadamu? Mathayo 20:28; 1 Timotheo 2:6; Matendo 20:28.",
+              "ru": "Как Бог совершил искупление человечества? Матфея 20:28; 1 Тимофею 2:6; Деяния 20:28.",
+              "en": "How did God accomplish the redemption of humanity? Matthew 20:28; 1 Timothy 2:6; Acts 20:28."
+            },
+            "options": [
+              {
+                "sw": "Kwa kumtoa Kristo kuwa fidia kwa ajili ya wanadamu",
+                "ru": "Отдав Христа как выкуп за человечество",
+                "en": "By giving Christ as a ransom for humanity"
+              },
+              {
+                "sw": "Kwa kuondoa sheria",
+                "ru": "Отменив закон",
+                "en": "By abolishing the law"
+              },
+              {
+                "sw": "Kwa juhudi za wanadamu",
+                "ru": "Благодаря человеческим усилиям",
+                "en": "Through human effort"
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.20.28; 1TI.2.6"
+          }
+        },
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Ni badiliko gani la maisha linalopaswa kuwatokea waliokombolewa? Kuna ahadi gani kwa waliokombolewa? Warumi 6:22; 1 Wakorintho 6:19–20; 1 Petro 1:18; Ufunuo 5:9–10.",
+            "ru": "Какая перемена в жизни должна произойти с искупленными? Какое обещание дано искупленным? Римлянам 6:22; 1 Коринфянам 6:19–20; 1 Петра 1:18; Откровение 5:9–10.",
+            "en": "What change of life should take place in those who have been redeemed? What promise is given to the redeemed? Romans 6:22; 1 Corinthians 6:19–20; 1 Peter 1:18; Revelation 5:9–10."
+          },
+          "refs": [
+            "ROM.6.22",
+            "1CO.6.19",
+            "1CO.6.20",
+            "1PE.1.18",
+            "REV.5.9",
+            "REV.5.10"
+          ],
+          "rasmi": {
+            "sw": "Waliokombolewa wanapaswa kuacha utumwa wa dhambi na kuwa watumishi wa Mungu, wakizaa matunda ya utakatifu. Wao si mali yao wenyewe, kwa maana wamenunuliwa kwa gharama; wameitwa kuwa ufalme na makuhani wa Mungu.",
+            "ru": "Искупленные должны оставить рабство греха и стать служителями Бога, принося плод святости. Они уже не принадлежат себе, потому что куплены дорогой ценой; они призваны быть царством и священниками Бога.",
+            "en": "The redeemed are to leave the slavery of sin and become servants of God, bearing the fruit of holiness. They are not their own, for they were bought at a price; they are called to be a kingdom and priests to God."
+          }
+        },
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Ni nini kinachomfanya Kristo astahili kuwa Mwokozi wa ulimwengu? Ufunuo 5:9, 12.",
+            "ru": "Что делает Христа достойным быть Спасителем мира? Откровение 5:9, 12.",
+            "en": "What makes Christ worthy to be the Saviour of the world? Revelation 5:9, 12."
+          },
+          "refs": [
+            "REV.5.9",
+            "REV.5.12"
+          ],
+          "rasmi": {
+            "sw": "Kristo anastahili kwa sababu alichinjwa na kwa damu yake aliwakomboa watu kwa ajili ya Mungu kutoka kila kabila, lugha, jamaa na taifa. Anastahili kupokea uweza, utajiri, hekima, nguvu, heshima, utukufu na sifa.",
+            "ru": "Христос достоин, потому что был заклан и Своей кровью искупил для Бога людей из всякого колена, языка, народа и племени. Он достоин принять силу, богатство, премудрость, крепость, честь, славу и благословение.",
+            "en": "Christ is worthy because He was slain and by His blood redeemed people for God from every tribe, language, people, and nation. He is worthy to receive power, riches, wisdom, strength, honour, glory, and blessing."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Kufufuka kwa Kristo na Wokovu",
+        "ru": "Воскресение Христа и спасение",
+        "en": "The Resurrection of Christ and Salvation"
+      },
+      "questions": [
+        {
+          "n": 13,
+          "swali": {
+            "sw": "Kufufuka kwa Yesu kuna umuhimu kiasi gani kwa Wakristo? 1 Wakorintho 15:14, 17.",
+            "ru": "Насколько важно воскресение Иисуса для христиан? 1 Коринфянам 15:14, 17.",
+            "en": "How important is the resurrection of Jesus to Christians? 1 Corinthians 15:14, 17."
+          },
+          "refs": [
+            "1CO.15.14",
+            "1CO.15.17"
+          ],
+          "rasmi": {
+            "sw": "Ni hakika Yesu alifufuka (Luka 24:36–43). Uhakika wa kufufuka kwa Yesu ni “kipimo cha ukweli au uongo wa imani ya Kikristo. Kawaweza kuwa ni muujiza mkuu au udanganyifu mkuu uliowahi kurekodiwa na historia. Kufufuka kwa Yesu ni ngome ya imani ya Ukristo. Ukweli kwamba Kristo amefufuka unathibitisha uhalisi wa maisha baada ya kaburi na kutoa kielelezo cha ukweli wa ahadi ya Mungu ya uzima wa milele katika yeye.” Seventh-day Adventists Believe, toleo la pili la mwaka 2005, uk. 130.",
+            "ru": "Иисус действительно воскрес (Луки 24:36–43). Уверенность в воскресении Иисуса — «критерий истинности или ложности христианской веры». Это может быть величайшим чудом или величайшим обманом, когда-либо зафиксированным историей. Воскресение Иисуса — опора христианской веры. Тот факт, что Христос воскрес, подтверждает реальность жизни после могилы и служит свидетельством истинности Божьего обещания вечной жизни в Нём. Seventh-day Adventists Believe, второе издание, 2005, с. 130.",
+            "en": "Jesus certainly rose from the dead (Luke 24:36–43). The certainty of Jesus’ resurrection is a test of the truth or falsehood of the Christian faith. It may be the greatest miracle or the greatest deception ever recorded in history. The resurrection of Jesus is the stronghold of the Christian faith. The fact that Christ has risen confirms the reality of life beyond the grave and provides evidence of the truth of God’s promise of eternal life in Him. Seventh-day Adventists Believe, second edition, 2005, p. 130."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kufufuka kwa Yesu kuna umuhimu kiasi gani kwa Wakristo? 1 Wakorintho 15:14, 17.",
+              "ru": "Насколько важно воскресение Иисуса для христиан? 1 Коринфянам 15:14, 17.",
+              "en": "How important is the resurrection of Jesus to Christians? 1 Corinthians 15:14, 17."
+            },
+            "options": [
+              {
+                "sw": "Ni msingi muhimu wa imani; bila ufufuo imani ingekuwa bure",
+                "ru": "Это основа веры; без воскресения вера была бы тщетной",
+                "en": "It is essential to faith; without the resurrection, faith would be in vain"
+              },
+              {
+                "sw": "Ni jambo lisilo na umuhimu kwa wokovu",
+                "ru": "Это не имеет значения для спасения",
+                "en": "It is unimportant for salvation"
+              },
+              {
+                "sw": "Kunathibitisha tu kuwa Yesu alikuwa mwalimu",
+                "ru": "Это лишь доказывает, что Иисус был учителем",
+                "en": "It only proves that Jesus was a teacher"
+              }
+            ],
+            "answer": 0,
+            "hint": "1CO.15.14,17"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "Marudio",
+        "ru": "Повторение",
+        "en": "Review"
+      },
+      "questions": []
+    }
+  ],
+  "summary": [
+    {
+      "sw": "Maisha ya Yesu, kifo chake na ufufuo wake ni sehemu muhimu za mpango wa wokovu.",
+      "ru": "Жизнь Иисуса, Его смерть и воскресение — важнейшие части Божьего плана спасения.",
+      "en": "Jesus’ life, death, and resurrection are essential parts of God’s plan of salvation."
+    },
+    {
+      "sw": "Maisha makamilifu ya Kristo ni mfano wetu na vazi la haki analotupatia Mungu kwa imani.",
+      "ru": "Совершенная жизнь Христа — наш пример и та одежда праведности, которую Бог даёт нам через веру.",
+      "en": "Christ’s perfect life is our example and the robe of righteousness God gives us through faith."
+    },
+    {
+      "sw": "Yesu alituachia kielelezo cha utii, uvumilivu na kumtegemea Mungu.",
+      "ru": "Иисус оставил нам пример послушания, терпения и доверия Богу.",
+      "en": "Jesus left us an example of obedience, endurance, and dependence on God."
+    },
+    {
+      "sw": "Kwa kifo chake, Kristo alichukua nafasi yetu, akabeba dhambi zetu na kutupatanisha na Mungu.",
+      "ru": "Своей смертью Христос занял наше место, понёс наши грехи и примирил нас с Богом.",
+      "en": "By His death, Christ took our place, bore our sins, and reconciled us to God."
+    },
+    {
+      "sw": "Damu katika Maandiko inawakilisha uhai uliotolewa kwa ajili ya upatanisho na utakaso.",
+      "ru": "В Писании кровь символизирует жизнь, отданную ради примирения и очищения.",
+      "en": "In Scripture, blood represents life given for atonement and cleansing."
+    },
+    {
+      "sw": "Mwanadamu hawezi kujikomboa mwenyewe kutoka katika utumwa wa dhambi; ukombozi unatoka kwa Mungu kupitia Kristo.",
+      "ru": "Человек не может сам освободить себя из рабства греха; искупление приходит от Бога через Христа.",
+      "en": "Human beings cannot free themselves from slavery to sin; redemption comes from God through Christ."
+    },
+    {
+      "sw": "Waliokombolewa wanaitwa kuacha dhambi, kumtumikia Mungu na kuishi maisha matakatifu.",
+      "ru": "Искупленные призваны оставить грех, служить Богу и жить святой жизнью.",
+      "en": "The redeemed are called to leave sin, serve God, and live holy lives."
+    },
+    {
+      "sw": "Kristo anastahili sifa na utukufu kwa sababu alijitoa na kuwakomboa watu kwa damu yake.",
+      "ru": "Христос достоин хвалы и славы, потому что отдал Себя и искупил людей Своей кровью.",
+      "en": "Christ is worthy of praise and glory because He gave Himself and redeemed people by His blood."
+    },
+    {
+      "sw": "Ufufuo wa Yesu ni msingi wa imani ya Kikristo na uthibitisho wa tumaini la uzima wa milele.",
+      "ru": "Воскресение Иисуса — основание христианской веры и подтверждение надежды на вечную жизнь.",
+      "en": "The resurrection of Jesus is foundational to Christian faith and confirms the hope of eternal life."
+    }
+  ]
+}
