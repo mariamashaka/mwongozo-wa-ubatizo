@@ -1,0 +1,416 @@
+{
+  "title": {
+    "sw": "Shetani ni Adui wa Mungu",
+    "ru": "Сатана — враг Бога",
+    "en": "Satan Is God’s Enemy"
+  },
+  "fungu_ref": [
+    "1JN.3.8"
+  ],
+  "fungu": {
+    "sw": "Atendaye dhambi ni wa Ibilisi kwa kuwa Ibilisi hutenda dhambi tangu mwanzo. 1 Yohana 3:8.",
+    "ru": "Кто делает грех, тот от диавола, потому что сначала диавол согрешил. 1 Иоанна 3:8.",
+    "en": "The one who commits sin is of the devil, for the devil has sinned from the beginning. 1 John 3:8."
+  },
+  "kusudi": {
+    "sw": "Kujibu swali kuhusu kwa nini Mungu aliruhusu dhambi kuingia katika uumbaji wake mzuri.",
+    "ru": "Ответить на вопрос, почему Бог допустил, чтобы грех вошёл в Его прекрасное творение.",
+    "en": "To answer why God allowed sin to enter His good creation."
+  },
+  "utangulizi": {
+    "sw": "Mawazoni mwa wengi asili ya dhambi na sababu ya kuwepo kwake duniani imekuwa ni chanzo cha kuchanganyikiwa. Wanaiona kama kazi ya uovu pamoja na madhara yake badala ya uharibifu unaoweza kuwepo chini ya utawala wa Yesu, ambaye ni mkuu katika hekima, katika uwezo, na katika upendo. Hili ndilo fumbo wasiloweza kulifumbua. Lakini kwa Neno la Mungu siri hizo huwekwa wazi.",
+    "ru": "Для многих людей происхождение греха и причина его существования в мире остаются источником недоумения. Они видят зло и его последствия, но не понимают, как оно могло возникнуть под властью Иисуса, превосходящего всех мудростью, силой и любовью. Это тайна, которую им трудно разгадать. Но Слово Божье открывает эту тайну.",
+    "en": "For many people, the origin of sin and the reason for its existence in the world have been a source of perplexity. They see evil and its consequences, yet wonder how it could arise under the rule of Jesus, who is supreme in wisdom, power, and love. This is a mystery they cannot solve. But the Word of God makes these things clear."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Nini Asili ya Maovu Yanayotuzunguka?",
+        "ru": "Каково происхождение окружающего нас зла?",
+        "en": "What Is the Origin of the Evil Around Us?"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Dhambi inaelezwa kuwa ni nini? 1 Yohana 3:4.",
+            "ru": "Что такое грех? 1 Иоанна 3:4.",
+            "en": "How is sin defined? 1 John 3:4."
+          },
+          "refs": [
+            "1JN.3.4"
+          ],
+          "rasmi": {
+            "sw": "Dhambi ni uasi wa sheria ya Mungu. Ni kuvunja kanuni ya upendo ambayo ndiyo msingi wa serikali ya Mungu. Ufafanuzi huu unatuelekeza kuona dhambi si kosa dogo tu, bali ni kupinga mapenzi na utawala wa Mungu.",
+            "ru": "Грех — это беззаконие, нарушение Божьего закона. Он противоречит закону любви, который лежит в основе Божьего правления. Поэтому грех — не просто небольшая ошибка, а противление Божьей воле и власти.",
+            "en": "Sin is lawlessness, a violation of God’s law. It opposes the law of love, which is the foundation of God’s government. Sin is therefore not merely a small mistake, but resistance to God’s will and authority."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Dhambi inaelezwa kuwa ni nini? 1 Yohana 3:4.",
+              "ru": "Что такое грех? 1 Иоанна 3:4.",
+              "en": "How is sin defined? 1 John 3:4."
+            },
+            "options": [
+              {
+                "sw": "Uasi wa sheria ya Mungu",
+                "ru": "Беззаконие, нарушение Божьего закона",
+                "en": "Lawlessness, a violation of God’s law"
+              },
+              {
+                "sw": "Kutokujua mambo yote",
+                "ru": "Незнание всего",
+                "en": "Not knowing everything"
+              },
+              {
+                "sw": "Udhaifu wa mwili pekee",
+                "ru": "Только телесная слабость",
+                "en": "Only physical weakness"
+              }
+            ],
+            "answer": 0,
+            "hint": "1JN.3.4"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Nani ambaye ametajwa mara ya kwanza kuwa amefanya dhambi? 1 Yohana 3:8; Yohana 8:44.",
+            "ru": "Кто первым назван совершившим грех? 1 Иоанна 3:8; Иоанна 8:44.",
+            "en": "Who is identified as the first to have sinned? 1 John 3:8; John 8:44."
+          },
+          "refs": [
+            "1JN.3.8",
+            "JHN.8.44"
+          ],
+          "rasmi": {
+            "sw": "Maandiko yanamtaja Ibilisi kuwa alifanya dhambi tangu mwanzo; Yesu anamwita mwongo na baba wa uongo (Yohana 8:44).",
+            "ru": "Писание говорит, что дьявол согрешил от начала; Иисус называет его лжецом и отцом лжи (Иоанна 8:44).",
+            "en": "Scripture says that the devil has sinned from the beginning; Jesus calls him a liar and the father of lies (John 8:44)."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Nani ambaye ametajwa mara ya kwanza kuwa amefanya dhambi? 1 Yohana 3:8; Yohana 8:44.",
+              "ru": "Кто первым назван совершившим грех? 1 Иоанна 3:8; Иоанна 8:44.",
+              "en": "Who is identified as the first to have sinned? 1 John 3:8; John 8:44."
+            },
+            "options": [
+              {
+                "sw": "Adamu",
+                "ru": "Адам",
+                "en": "Adam"
+              },
+              {
+                "sw": "Ibilisi",
+                "ru": "Дьявол",
+                "en": "The devil"
+              },
+              {
+                "sw": "Malaika wote",
+                "ru": "Все ангелы",
+                "en": "All angels"
+              }
+            ],
+            "answer": 1,
+            "hint": "1JN.3.8; JHN.8.44"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Dhambi Iliingiaje?",
+        "ru": "Как вошёл грех?",
+        "en": "How Did Sin Enter?"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Je, kuna wengine waliofanya dhambi na Shetani? 2 Petro 2:4.",
+            "ru": "Были ли другие, кто согрешил вместе с сатаной? 2 Петра 2:4.",
+            "en": "Were there others who sinned along with Satan? 2 Peter 2:4."
+          },
+          "refs": [
+            "2PE.2.4"
+          ],
+          "rasmi": {
+            "sw": "Ndiyo. 2 Petro 2:4 inataja malaika waliotenda dhambi. Hivyo Shetani hakuwa peke yake katika uasi huo.",
+            "ru": "Да. Во 2 Петра 2:4 говорится об ангелах, согрешивших. Следовательно, сатана был не один в этом восстании.",
+            "en": "Yes. 2 Peter 2:4 speaks of angels who sinned. Satan was therefore not alone in this rebellion."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, kuna wengine waliofanya dhambi na Shetani? 2 Petro 2:4.",
+              "ru": "Были ли другие, кто согрешил вместе с сатаной? 2 Петра 2:4.",
+              "en": "Were there others who sinned along with Satan? 2 Peter 2:4."
+            },
+            "options": [
+              {
+                "sw": "Hapana, alikuwa peke yake",
+                "ru": "Нет, он был один",
+                "en": "No, he was alone"
+              },
+              {
+                "sw": "Ndiyo, malaika wengine pia walifanya dhambi",
+                "ru": "Да, другие ангелы тоже согрешили",
+                "en": "Yes, other angels also sinned"
+              },
+              {
+                "sw": "Ni wanadamu tu waliofanya dhambi",
+                "ru": "Согрешили только люди",
+                "en": "Only human beings sinned"
+              }
+            ],
+            "answer": 1,
+            "hint": "2PE.2.4"
+          }
+        },
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Je, Ibilisi ametambulishwa kwa majina gani? Ufunuo 12:9.",
+            "ru": "Какими именами назван дьявол? Откровение 12:9.",
+            "en": "By what names is the devil identified? Revelation 12:9."
+          },
+          "refs": [
+            "REV.12.9"
+          ],
+          "rasmi": {
+            "sw": "Ufunuo 12:9 unamtaja kama joka kuu, nyoka wa zamani aitwaye Ibilisi na Shetani, mdanganyifu wa ulimwengu wote.",
+            "ru": "Откровение 12:9 называет его великим драконом, древним змеем, называемым диаволом и сатаной, обольщающим всю вселенную.",
+            "en": "Revelation 12:9 identifies him as the great dragon, the ancient serpent called the devil and Satan, who deceives the whole world."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Sifa za Lusifa",
+        "ru": "Характер Люцифера",
+        "en": "The Character of Lucifer"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Ni nani aliyepewa “Kerubi afunikaye”? Ezekieli 28:12–15.",
+            "ru": "Кто был назван «помазанным херувимом осеняющим»? Иезекииль 28:12–15.",
+            "en": "Who was described as the “anointed cherub that covers”? Ezekiel 28:12–15."
+          },
+          "refs": [
+            "EZK.28.12",
+            "EZK.28.13",
+            "EZK.28.14",
+            "EZK.28.15"
+          ],
+          "rasmi": {
+            "sw": "Somo linaeleza kwamba maneno haya yanamhusu Lusifa kabla ya kuanguka kwake. Alikuwa kiumbe wa ajabu, mwenye hekima na uzuri, aliyepewa nafasi ya juu miongoni mwa viumbe wa Mungu. Hakuwa ameumbwa akiwa Shetani; aliumbwa akiwa mwema na alipewa uwezo wa kuchagua.",
+            "ru": "В уроке объясняется, что эти слова относятся к Люциферу до его падения. Он был удивительным существом, исполненным мудрости и красоты, занимавшим высокое положение среди творений Бога. Он не был сотворён сатаной: он был создан добрым и получил свободу выбора.",
+            "en": "The lesson explains that these words refer to Lucifer before his fall. He was an extraordinary being, full of wisdom and beauty, holding a high position among God’s creatures. He was not created as Satan; he was created good and given the ability to choose."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani aliyepewa “Kerubi afunikaye”? Ezekieli 28:12–15.",
+              "ru": "Кто был назван «помазанным херувимом осеняющим»? Иезекииль 28:12–15.",
+              "en": "Who was described as the “anointed cherub that covers”? Ezekiel 28:12–15."
+            },
+            "options": [
+              {
+                "sw": "Adamu",
+                "ru": "Адам",
+                "en": "Adam"
+              },
+              {
+                "sw": "Lusifa kabla ya kuanguka kwake",
+                "ru": "Люцифер до своего падения",
+                "en": "Lucifer before his fall"
+              },
+              {
+                "sw": "Musa",
+                "ru": "Моисей",
+                "en": "Moses"
+              }
+            ],
+            "answer": 1,
+            "hint": "EZK.28.12–15"
+          }
+        },
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Ni roho gani ya tamaa aliyokuwa nayo huyu Lusifa? Isaya 14:12–14; Ezekieli 28:17.",
+            "ru": "Какое желание овладело Люцифером? Исаия 14:12–14; Иезекииль 28:17.",
+            "en": "What desire took hold of Lucifer? Isaiah 14:12–14; Ezekiel 28:17."
+          },
+          "refs": [
+            "ISA.14.12",
+            "ISA.14.13",
+            "ISA.14.14",
+            "EZK.28.17"
+          ],
+          "rasmi": {
+            "sw": "Lusifa alijawa na kiburi na tamaa ya kujiinua. Alitaka kujilinganisha na Aliye Juu, kutwaa heshima na mamlaka ambayo ni ya Mungu. Uzuri na nafasi yake vilimfanya ajivune badala ya kumshukuru Muumbaji.",
+            "ru": "Люцифер исполнился гордости и стремления возвысить себя. Он захотел сравняться со Всевышним и присвоить честь и власть, принадлежащие Богу. Вместо благодарности Творцу его красота и положение породили в нём гордость.",
+            "en": "Lucifer became filled with pride and a desire for self-exaltation. He wanted to make himself equal to the Most High and claim the honour and authority that belong to God. Instead of gratitude to the Creator, his beauty and position led him to pride."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Asili ya Kuanguka kwa Shetani ni Nini?",
+        "ru": "Как произошло падение сатаны?",
+        "en": "How Did Satan Fall?"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Lilitokea nini mbinguni juu ya kuasi kwake Lusifa? Ufunuo 12:7–9; Luka 10:18.",
+            "ru": "Что произошло на небе после восстания Люцифера? Откровение 12:7–9; Луки 10:18.",
+            "en": "What happened in heaven when Lucifer rebelled? Revelation 12:7–9; Luke 10:18."
+          },
+          "refs": [
+            "REV.12.7",
+            "REV.12.8",
+            "REV.12.9",
+            "LUK.10.18"
+          ],
+          "rasmi": {
+            "sw": "Kulikuwa na vita mbinguni. Mikaeli na malaika zake walipigana na joka na malaika zake; joka na malaika zake walishindwa, wala nafasi yao haikuonekana tena mbinguni. Yesu alisema alimwona Shetani akianguka kutoka mbinguni kama umeme.",
+            "ru": "На небе произошла война. Михаил и Его ангелы сражались с драконом и его ангелами; дракон и его ангелы потерпели поражение, и им больше не нашлось места на небе. Иисус сказал, что видел сатану, упавшего с неба, как молнию.",
+            "en": "There was war in heaven. Michael and His angels fought against the dragon and his angels; the dragon and his angels were defeated, and no place was found for them in heaven. Jesus said that He saw Satan fall from heaven like lightning."
+          }
+        },
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Shetani na malaika zake walienda wapi? 2 Petro 2:4; Ufunuo 12:12.",
+            "ru": "Куда отправились сатана и его ангелы? 2 Петра 2:4; Откровение 12:12.",
+            "en": "Where did Satan and his angels go? 2 Peter 2:4; Revelation 12:12."
+          },
+          "refs": [
+            "2PE.2.4",
+            "REV.12.12"
+          ],
+          "rasmi": {
+            "sw": "Walifukuzwa kutoka mbinguni na kutupwa duniani; Ufunuo 12:12 unaeleza kuwa Shetani alishuka akiwa na ghadhabu kubwa, akijua ya kuwa ana wakati mchache.",
+            "ru": "Они были изгнаны с неба и низвержены на землю. Откровение 12:12 говорит, что сатана сошёл в великой ярости, зная, что ему осталось мало времени.",
+            "en": "They were cast out of heaven and came down to the earth. Revelation 12:12 says that Satan came down with great wrath, knowing that he has only a short time."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Matokeo ya Uasi wa Shetani",
+        "ru": "Последствия восстания сатаны",
+        "en": "The Results of Satan’s Rebellion"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Tunaoneshwaje kuhusu kazi au matendo ya Shetani na malaika zake? 1 Petro 5:8.",
+            "ru": "Как нам описывается деятельность сатаны и его ангелов? 1 Петра 5:8.",
+            "en": "How are we warned about the work or activity of Satan and his angels? 1 Peter 5:8."
+          },
+          "refs": [
+            "1PE.5.8"
+          ],
+          "rasmi": {
+            "sw": "Shetani anafananishwa na simba angurumaye, akizunguka-zunguka akitafuta mtu wa kummeza. Hivyo waumini wanaitwa kuwa na kiasi na kukesha, wakijua kuwa adui anajaribu kuwapotosha na kuwadhuru.",
+            "ru": "Сатана сравнивается с рыкающим львом, который ходит и ищет, кого поглотить. Поэтому верующие призваны быть трезвыми и бодрствовать, помня, что враг стремится обмануть и погубить их.",
+            "en": "Satan is compared to a roaring lion, walking about and seeking someone to devour. Believers are therefore called to be sober and watchful, knowing that the enemy seeks to deceive and harm them."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Tunaoneshwaje kuhusu kazi au matendo ya Shetani na malaika zake? 1 Petro 5:8.",
+              "ru": "Как нам описывается деятельность сатаны и его ангелов? 1 Петра 5:8.",
+              "en": "How are we warned about the work or activity of Satan and his angels? 1 Peter 5:8."
+            },
+            "options": [
+              {
+                "sw": "Kama simba angurumaye anayetafuta kummeza mtu",
+                "ru": "Как рыкающий лев, ищущий, кого поглотить",
+                "en": "As a roaring lion seeking someone to devour"
+              },
+              {
+                "sw": "Kama mchungaji anayelinda kondoo",
+                "ru": "Как пастух, охраняющий овец",
+                "en": "As a shepherd guarding sheep"
+              },
+              {
+                "sw": "Kama rafiki anayetoa amani",
+                "ru": "Как друг, приносящий мир",
+                "en": "As a friend who brings peace"
+              }
+            ],
+            "answer": 0,
+            "hint": "1PE.5.8"
+          }
+        },
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Kwa nini Mungu hakumwangamiza Shetani? 2 Petro 3:9.",
+            "ru": "Почему Бог не уничтожил сатану? 2 Петра 3:9.",
+            "en": "Why did God not destroy Satan? 2 Peter 3:9."
+          },
+          "refs": [
+            "2PE.3.9"
+          ],
+          "rasmi": {
+            "sw": "Maelezo ya somo yanaonyesha kwamba Mungu hutenda kwa haki na upendo, si kwa haraka ya kulazimisha utii. Kama Shetani angeangamizwa mara moja, viumbe wasingeweza kuelewa kikamilifu asili ya uasi wake na haki ya Mungu. Mungu amevumilia ili ukweli ujulikane na viumbe wote, na ili hakuna anayepotea bali wote wapate nafasi ya kutubu. Uvumilivu wake hauimaanishi kwamba uovu utaachwa milele; mwisho wake utakuwa hukumu ya haki.",
+            "ru": "Объяснение урока показывает, что Бог действует справедливо и с любовью, а не стремится добиться послушания силой. Если бы сатана был уничтожен сразу, сотворённые существа не смогли бы полностью понять сущность его мятежа и справедливость Бога. Бог проявил долготерпение, чтобы истина стала ясна всем и чтобы никто не погиб, но каждый получил возможность покаяться. Его терпение не означает, что зло будет оставлено навсегда: в конце его ждёт справедливый суд.",
+            "en": "The lesson’s explanation shows that God acts with justice and love rather than forcing obedience. If Satan had been destroyed immediately, created beings would not have fully understood the nature of his rebellion and the justice of God. God has been patient so that the truth may become clear to all and so that no one should perish, but everyone may have an opportunity to repent. His patience does not mean that evil will continue forever; it will ultimately face just judgment."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "Marudio",
+        "ru": "Повторение",
+        "en": "Review"
+      },
+      "questions": []
+    }
+  ],
+  "summary": {
+    "sw": "Muhtasari wa somo hili unapatikana katika sehemu ya marudio ya programu.",
+    "ru": "Краткое содержание урока представлено в отдельном разделе повторения приложения.",
+    "en": "A concise lesson summary is provided in the app’s separate review section."
+  }
+}
