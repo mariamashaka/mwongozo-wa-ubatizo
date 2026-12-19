@@ -173,8 +173,8 @@
             "LUK.4.41"
           ],
           "swali": {
-            "sw": "Kristo aliwapa kizuizi gani? Marko 1:34; Luka 4:41.",
-            "ru": "Какое запрещение Христос им дал? Марка 1:34; Луки 4:41.",
+            "sw": "Kristo aliwawwekea kizuizi gani? Marko 1:34; Luka 4:41.",
+            "ru": "Какое ограничение Христос наложил на них? Марка 1:34; Луки 4:41.",
             "en": "What restriction did Christ place on them? Mark 1:34; Luke 4:41."
           },
           "muhtasari": {
@@ -338,6 +338,11 @@
             "sw": "Mungu aliwaamuru watu wake wasiende kwa wapiga ramli au wachawi, na sheria ilitamka hukumu kali kwa wanaofanya mambo hayo.",
             "ru": "Бог повелел Своему народу не обращаться к вызывающим духов и волшебникам; закон предусматривал строгое наказание для занимающихся этим.",
             "en": "God commanded His people not to turn to mediums or spiritists; the law prescribed severe judgment for those who practiced such things."
+          },
+          "rasmi": {
+            "sw": "“Mungu amekataa kabisa kuongea na watu waliokufa. Kulikuwa na jamii ya watu katika siku za Waebrania waliodai kuongea na wafu. Lakini ‘roho hizi hizi’ zinaelezwa na Biblia kuwa ni ‘roho za mashetani.’ Kazi ya kushirikiana na roho hizi ilitangazwa kuwa ni chukizo kwa Bwana, na kukatazwa kwa adhabu ya kifo.” GC, uk. 556.",
+            "ru": "«Бог совершенно запретил общение с умершими. Во времена евреев существовали люди, утверждавшие, что говорят с умершими. Но, как объясняет Библия, эти “духи” — “духи бесовские”. Сотрудничество с такими духами было объявлено мерзостью перед Господом и запрещено под страхом смертной казни». GC, с. 556.",
+            "en": "“God has strictly forbidden communication with the dead. There was a class of people among the Hebrews who claimed to communicate with the dead. But these ‘spirits’ are explained by the Bible as ‘spirits of demons.’ The work of communicating with these spirits was declared an abomination to the Lord and was forbidden under penalty of death.” GC, p. 556."
           }
         },
         {
@@ -412,6 +417,11 @@
             ],
             "answer": 1,
             "hint": "GAL.5.19–21"
+          },
+          "rasmi": {
+            "sw": "Uchawi unaingizwa katika orodha hii ya dhambi za kimwili ambazo zitamzuia mtu kuingia katika ufalme wa Mungu. Kuamini uwezo wa uchawi, na kuishi kwa kuuogopa, ni kumchukiza Mungu.",
+            "ru": "Колдовство включено в этот перечень плотских грехов, которые не позволят человеку войти в Царство Божье. Верить в силу колдовства и жить в страхе перед ним — значит оскорблять Бога.",
+            "en": "Witchcraft is included in this list of sins of the flesh that will prevent a person from entering the kingdom of God. To believe in the power of witchcraft and live in fear of it is displeasing to God."
           }
         },
         {
@@ -428,6 +438,11 @@
             "sw": "Waoga, wasioamini, wachukizao, wauaji, wazinzi, wachawi, waabudu sanamu na waongo wote.",
             "ru": "Боязливые, неверные, скверные, убийцы, любодеи, чародеи, идолослужители и все лжецы.",
             "en": "The cowardly, unbelieving, abominable, murderers, sexually immoral, sorcerers, idolaters, and all liars."
+          },
+          "rasmi": {
+            "sw": "Wachawi watawekwa katika ziwa la moto pamoja na wale waoga, wasioamini, wachukizao, wauaji, wazinzi, waabudu sanamu na waongo.",
+            "ru": "Колдуны будут ввержены в озеро огненное вместе с боязливыми, неверными, скверными, убийцами, любодеями, идолослужителями и лжецами.",
+            "en": "Sorcerers will be cast into the lake of fire together with the cowardly, unbelieving, abominable, murderers, sexually immoral, idolaters, and liars."
           }
         }
       ]
@@ -518,6 +533,11 @@
             ],
             "answer": 0,
             "hint": "PSA.91.1–16"
+          },
+          "rasmi": {
+            "sw": "Tunapaswa kuikariri sura hii yote ya Zaburi 91:1–16.",
+            "ru": "Нам следует выучить наизусть всю эту главу — Псалом 90:1–16.",
+            "en": "We should memorize this entire chapter, Psalm 91:1–16."
           }
         },
         {
@@ -569,6 +589,11 @@
             "sw": "Shetani hutembea huku na huku kama simba angurumaye akitafuta mtu ammeze. Pia hujigeuza kuwa malaika wa nuru ili kudanganya.",
             "ru": "Сатана ходит, как рыкающий лев, ища, кого поглотить. Он также принимает вид ангела света, чтобы обольщать.",
             "en": "Satan walks about like a roaring lion, seeking whom he may devour. He also transforms himself into an angel of light in order to deceive."
+          },
+          "rasmi": {
+            "sw": "“Shetani atajifanya na Kristo, akiwa na bila ya kuigiza kuvikwa taji. . . . Shetani atajionesha mwenyewe kati ya wanadamu kama mtu mtukufu mwenye mwangaza wa ajabu, katika sehemu mbali mbali za ulimwengu. . . . Kelele zitavuma hewani kwamba, ‘Kristo amekuja! Kristo amekuja!’ . . . Ni wale tu ambao wamekuwa wanafunzi wenye bidii wa Maandiko Matakatifu, na walioupokea upendo wa kweli, ndio watakaolindwa dhidi ya madanganyifu yanayouingiza ulimwengu utumwani. Huyu mdanganyifu atagunduliwa bila hila yake kwa ushuhuda wa Biblia.” GC, uk., 624–625.",
+            "ru": "«Сатана будет выдавать себя за Христа, появляясь среди людей в ослепительном сиянии и величии. . . . В разных частях мира раздастся крик: “Христос пришёл! Христос пришёл!” . . . Только те, кто усердно изучал Священное Писание и принял любовь к истине, будут защищены от обольщения, порабощающего мир. Обманщик будет разоблачён свидетельством Библии». GC, с. 624–625.",
+            "en": "“Satan will personate Christ, appearing among men as a majestic being of dazzling brightness. . . . In different parts of the earth, Satan will manifest himself among men as a majestic being of dazzling brightness. . . . The cry will ring through the air, ‘Christ has come! Christ has come!’ . . . Those only who have been diligent students of the Scriptures and who have received the love of the truth will be shielded from the powerful delusion that takes the world captive. By the Bible testimony these will detect the deceiver.” GC, pp. 624–625."
           }
         }
       ]
