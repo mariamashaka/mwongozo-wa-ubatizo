@@ -1,62 +1,118 @@
 {
- "1": [
-  "Kitabu Kinachomfunua Mungu",
-  "Kujifunza Kitabu cha Mungu",
-  "Kumfahamu Mungu",
-  "Mungu wa Kweli",
-  "Tabia na Uwezo wa Yesu Kristo",
-  "Roho Mtakatifu na Kazi zake",
-  "Uumbaji",
-  "Silka na Anguko la Mwanadamu",
-  "Ahadi kwa Mshindaji",
-  "Shetani ni Adui wa Mungu",
-  "Kazi za Malaika",
-  "Maisha, Mauti na Ufufuo wa Kristo",
-  "Jikumbushe: robo nzima"
- ],
- "2": [
-  "Imani na Neema",
-  "Kutubu, Kuungama na Msamaha",
-  "Kuongoka na Kuzaliwa Upya",
-  "Maisha katika Kristo",
-  "Kuzungumza na Mungu",
-  "Ushindi Dhidi ya Nguvu za Giza",
-  "Kanisa la Mungu",
-  "Masalio na Utume Wake",
-  "Umoja Kanisani",
-  "Ubatizo",
-  "Meza ya Bwana",
-  "Karama za Kiroho na Huduma",
-  "Jikumbushe: robo nzima"
- ],
- "3": [
-  "Karama ya Unabii",
-  "Sheria ya Mungu",
-  "Sheria, Neema na Injili",
-  "Uadilifu na Utiifu",
-  "Siku Takatifu ya Mungu",
-  "Majaribio ya Kubadili Sabato",
-  "Namna ya Kutunza Sabato",
-  "Muhuri wa Mungu na Alama ya Mnyama",
-  "Wajibu wetu kwa Mungu, Serikali na Wanadamu",
-  "Zaka na Sadaka",
-  "Kuwa na Kiasi na Kujitawala",
-  "Uwakili wa Kikristo",
-  "Jikumbushe: robo nzima"
- ],
- "4": [
-  "Uaminifu na Haki",
-  "Usafi wa Maisha",
-  "Mavazi na Tabia ya Mkristo",
-  "Ndoa na Familia",
-  "Kristo Kuhani Wetu Mkuu",
-  "Hukumu",
-  "Ishara za Kurudi kwa Yesu",
-  "Yesu Anapokuja Tena",
-  "Hali ya Wafu",
-  "Ufufuo",
-  "Milenia na Mwisho wa Dhambi",
-  "Nchi Mpya: Thawabu ya Wenye Haki",
-  "Jikumbushe: robo nzima"
- ]
+  "1": [
+    {
+      "sw": "Kitabu Kinachomfunua Mungu",
+      "ru": "Книга, открывающая нам Бога",
+      "en": "The Book That Reveals God"
+    },
+    {
+      "sw": "Kujifunza Kitabu cha Mungu",
+      "ru": "Изучение Божьей книги",
+      "en": "Studying the Book of God"
+    },
+    {
+      "sw": "Kumfahamu Mungu",
+      "ru": "Познать Бога",
+      "en": "Knowing God"
+    },
+    {
+      "sw": "Mungu Baba",
+      "ru": "Бог Отец",
+      "en": "God the Father"
+    },
+    {
+      "sw": "Tabia na Uwezo wa Yesu Kristo",
+      "ru": "Характер и сила Иисуса Христа",
+      "en": "The Character and Power of Jesus Christ"
+    },
+    {
+      "sw": "Roho Mtakatifu na Kazi zake",
+      "ru": "Святой Дух и Его дела",
+      "en": "The Holy Spirit and His Work"
+    },
+    {
+      "sw": "Uumbaji",
+      "ru": "Творение",
+      "en": "Creation"
+    },
+    {
+      "sw": "Silika na Anguko la Mwanadamu",
+      "ru": "Природа человека и грехопадение",
+      "en": "The Nature and Fall of Humanity"
+    },
+    {
+      "sw": "Ahadi kwa Mshindaji",
+      "ru": "Обетования победителю",
+      "en": "Promises to the Overcomer"
+    },
+    {
+      "sw": "Shetani ni Adui wa Mungu",
+      "ru": "Сатана — враг Бога",
+      "en": "Satan Is God’s Enemy"
+    },
+    {
+      "sw": "Kazi ya Malaika",
+      "ru": "Работа ангелов",
+      "en": "The Work of Angels"
+    },
+    {
+      "sw": "Maisha, Kifo na Ufufuo wa Kristo",
+      "ru": "Жизнь, смерть и воскресение Христа",
+      "en": "The Life, Death, and Resurrection of Christ"
+    },
+    {
+      "sw": "Jikumbushe Masomo ya Robo Nzima",
+      "ru": "Повторение уроков всего квартала",
+      "en": "Review of the Entire Quarter"
+    }
+  ],
+  "2": [
+    {
+      "sw": "Imani na Neema",
+      "ru": "Вера и благодать",
+      "en": "Faith and Grace"
+    },
+    "Kutubu, Kuungama na Msamaha",
+    "Kuongoka na Kuzaliwa Upya",
+    "Maisha katika Kristo",
+    "Kuzungumza na Mungu",
+    "Ushindi Dhidi ya Nguvu za Giza",
+    "Kanisa la Mungu",
+    "Masalio na Utume Wake",
+    "Umoja Kanisani",
+    "Ubatizo",
+    "Meza ya Bwana",
+    "Karama za Kiroho na Huduma",
+    "Jikumbushe: robo nzima"
+  ],
+  "3": [
+    "Karama ya Unabii",
+    "Sheria ya Mungu",
+    "Sheria, Neema na Injili",
+    "Uadilifu na Utiifu",
+    "Siku Takatifu ya Mungu",
+    "Majaribio ya Kubadili Sabato",
+    "Namna ya Kutunza Sabato",
+    "Muhuri wa Mungu na Alama ya Mnyama",
+    "Wajibu wetu kwa Mungu, Serikali na Wanadamu",
+    "Zaka na Sadaka",
+    "Kuwa na Kiasi na Kujitawala",
+    "Uwakili wa Kikristo",
+    "Jikumbushe: robo nzima"
+  ],
+  "4": [
+    "Uaminifu na Haki",
+    "Usafi wa Maisha",
+    "Mavazi na Tabia ya Mkristo",
+    "Ndoa na Familia",
+    "Kristo Kuhani Wetu Mkuu",
+    "Hukumu",
+    "Ishara za Kurudi kwa Yesu",
+    "Yesu Anapokuja Tena",
+    "Hali ya Wafu",
+    "Ufufuo",
+    "Milenia na Mwisho wa Dhambi",
+    "Nchi Mpya: Thawabu ya Wenye Haki",
+    "Jikumbushe: robo nzima"
+  ]
 }
