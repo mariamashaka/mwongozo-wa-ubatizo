@@ -87,7 +87,11 @@
       "ru": "Жизнь во Христе",
       "en": "Life in Christ"
     },
-    "Kuzungumza na Mungu",
+    {
+      "sw": "Kuzungumza na Mungu",
+      "ru": "Общение с Богом",
+      "en": "Talking with God"
+    },
     "Ushindi Dhidi ya Nguvu za Giza",
     "Kanisa la Mungu",
     "Masalio na Utume Wake",
