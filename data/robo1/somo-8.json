@@ -100,32 +100,6 @@
             "sw": "Mungu alitumia mavumbi ya ardhi kumfanya mwanadamu, kisha akampulizia puani pumzi ya uhai; ndipo mwanadamu akawa nafsi hai.",
             "ru": "Бог образовал человека из праха земного, затем вдохнул в его ноздри дыхание жизни, и человек стал живым существом.",
             "en": "God formed the human being from the dust of the ground and breathed the breath of life into his nostrils; then the human being became a living being."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Nini vilitumika kumuumba mwanadamu? Mwanzo 2:7.",
-              "ru": "Что было использовано для сотворения человека? Бытие 2:7.",
-              "en": "What was used to create the human being? Genesis 2:7."
-            },
-            "options": [
-              {
-                "sw": "Mavumbi ya ardhi na pumzi ya uhai",
-                "ru": "Прах земной и дыхание жизни",
-                "en": "The dust of the ground and the breath of life"
-              },
-              {
-                "sw": "Maji na moto",
-                "ru": "Вода и огонь",
-                "en": "Water and fire"
-              },
-              {
-                "sw": "Miti na majani",
-                "ru": "Деревья и трава",
-                "en": "Trees and grass"
-              }
-            ],
-            "answer": 0,
-            "hint": "GEN.2.7"
           }
         },
         {
@@ -143,32 +117,6 @@
             "sw": "“Pumzi ya Mungu” ni pumzi ya uhai ambayo Mungu alimpa mwanadamu. Maelezo yanaifananisha na uhai unaotolewa na Mungu na unaomwezesha mwanadamu kuishi; si kiumbe tofauti kinachoishi ndani ya mwili.",
             "ru": "«Дыхание Бога» — это дыхание жизни, которое Бог дал человеку. В пояснении оно рассматривается как дарованная Богом жизнь, благодаря которой человек стал живым; это не отдельное живое существо внутри тела.",
             "en": "The “breath of God” is the breath of life God gave to the human being. The explanation presents it as life given by God, through which the human became alive; it is not a separate living being residing inside the body."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Nini maana ya “Pumzi ya Mungu”, iliyoletea “Nafsi hai” katika Mwanzo 2:7?",
-              "ru": "Что означает «дыхание Бога», благодаря которому человек стал «живой душой» в Бытие 2:7?",
-              "en": "What is meant by the “breath of God” that resulted in a “living soul” in Genesis 2:7?"
-            },
-            "options": [
-              {
-                "sw": "Roho tofauti iliyo hai ndani ya mwili",
-                "ru": "Отдельный дух, живущий внутри тела",
-                "en": "A separate spirit living inside the body"
-              },
-              {
-                "sw": "Pumzi ya uhai inayotoka kwa Mungu",
-                "ru": "Дыхание жизни, исходящее от Бога",
-                "en": "The breath of life given by God"
-              },
-              {
-                "sw": "Nguvu ya mwanadamu kujiumba mwenyewe",
-                "ru": "Способность человека создать самого себя",
-                "en": "A human power to create oneself"
-              }
-            ],
-            "answer": 1,
-            "hint": "GEN.2.7"
           }
         },
         {
@@ -244,32 +192,6 @@
             "sw": "Mungu alimweka mwanadamu katika bustani ya Edeni, upande wa mashariki, ili aishi humo na kuitunza bustani.",
             "ru": "Бог поселил человека в Едемском саду, на востоке, чтобы он жил там и возделывал сад.",
             "en": "God placed the human being in the Garden of Eden, in the east, to live there and care for the garden."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Mwanadamu aliwekwa wapi alipoumbwa? Mwanzo 2:8.",
-              "ru": "Где Бог поселил человека после его сотворения? Бытие 2:8.",
-              "en": "Where was the human being placed after being created? Genesis 2:8."
-            },
-            "options": [
-              {
-                "sw": "Katika bustani ya Edeni",
-                "ru": "В Едемском саду",
-                "en": "In the Garden of Eden"
-              },
-              {
-                "sw": "Katika jangwa",
-                "ru": "В пустыне",
-                "en": "In the wilderness"
-              },
-              {
-                "sw": "Katika mji wa Babeli",
-                "ru": "В городе Вавилоне",
-                "en": "In the city of Babylon"
-              }
-            ],
-            "answer": 0,
-            "hint": "GEN.2.8"
           }
         },
         {
