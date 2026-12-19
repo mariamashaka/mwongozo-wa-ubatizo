@@ -1,0 +1,637 @@
+{
+  "title": {
+    "sw": "Kutubu, Kuungama na Msamaha",
+    "ru": "Покаяние, исповедание и прощение",
+    "en": "Repentance, Confession and Forgiveness"
+  },
+  "fungu_ref": [
+    "1JN.1.9"
+  ],
+  "fungu": {
+    "sw": "“Tukiziungama dhambi zetu, Yeye ni mwaminifu na wa haki hata atuondolee dhambi zetu, na kutusafisha na udhalimu wote.” 1 Yohana 1:9.",
+    "ru": "«Если исповедуем грехи наши, то Он, будучи верен и праведен, простит нам грехи наши и очистит нас от всякой неправды». 1 Иоанна 1:9.",
+    "en": "“If we confess our sins, He is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.” 1 John 1:9."
+  },
+  "kusudi": {
+    "sw": "Kueleza hatua zingine tatu ambazo mwenye dhambi hupitia katika safari yake ya uzoefu.",
+    "ru": "Объяснить ещё три этапа, через которые проходит грешник на пути своего духовного опыта.",
+    "en": "To explain three further steps that a sinner experiences on the journey of spiritual experience."
+  },
+  "utangulizi": {
+    "sw": "",
+    "ru": "",
+    "en": ""
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Kutubu",
+        "ru": "Покаяние",
+        "en": "Repentance"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "ACT.17.30"
+          ],
+          "swali": {
+            "sw": "Kutubu ni jambo ambalo ni lazima katika mpango wa wokovu? Matendo 17:30.",
+            "ru": "Что такое покаяние? Обязательно ли оно в Божьем плане спасения? Деяния 17:30.",
+            "en": "What is repentance? Is it necessary in God’s plan of salvation? Acts 17:30."
+          },
+          "rasmi": {
+            "sw": "“Kutubu ndiyo hatua ya kwanza ambayo ni lazima kuchukuliwa na wote ambao wanataka kumrudia Mungu. Hakuna mtu awezaye kufanya kazi kwa ajili ya mwingine, inatupasa kila mtu tunyenyekeze mioyo yetu mbele za Mungu; na kuacha nia zetu. Tukishafanya yote tuwezavyo, Bwana atatudhihirishia ukombozi wake.” PP, uk., 590.",
+            "ru": "«Покаяние — первый шаг, который должны сделать все желающие вернуться к Богу. Никто не может совершить эту работу за другого; каждому необходимо смирить своё сердце перед Богом и оставить собственные намерения. Когда мы сделаем всё, что в наших силах, Господь откроет нам Своё избавление». PP, с. 590.",
+            "en": "“Repentance is the first step that must be taken by all who wish to return to God. No one can do this work for another; each of us must humble our hearts before God and surrender our own intentions. When we have done all that we can, the Lord will reveal His deliverance.” PP, p. 590."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kutubu ni jambo ambalo ni lazima katika mpango wa wokovu? Matendo 17:30.",
+              "ru": "Что такое покаяние? Обязательно ли оно в Божьем плане спасения? Деяния 17:30.",
+              "en": "What is repentance? Is it necessary in God’s plan of salvation? Acts 17:30."
+            },
+            "options": [
+              {
+                "sw": "Kutubu ni hatua ya kwanza ya kumrudia Mungu.",
+                "ru": "Покаяние — первый шаг возвращения к Богу.",
+                "en": "Repentance is the first step in returning to God."
+              },
+              {
+                "sw": "Kutubu si muhimu ikiwa mtu anaamini tu.",
+                "ru": "Покаяние не нужно, если человек просто верит.",
+                "en": "Repentance is unnecessary if a person simply believes."
+              },
+              {
+                "sw": "Mtu mwingine anaweza kutubu kwa niaba ya mwenye dhambi.",
+                "ru": "Другой человек может покаяться вместо грешника.",
+                "en": "Another person can repent on behalf of the sinner."
+              }
+            ],
+            "answer": 0,
+            "hint": "ACT.17.30"
+          },
+          "muhtasari": {
+            "sw": "Kujuta kwa dhambi kunapaswa kuambatana na kuziacha; toba ni hatua ya kwanza ya kumrudia Mungu.",
+            "ru": "Покаяние — первый шаг, который необходимо сделать всем желающим вернуться к Богу. Каждый должен смирить своё сердце перед Богом и оставить собственные намерения. После того как человек сделает всё возможное, Господь откроет ему Своё избавление.",
+            "en": "Repentance is the first step that must be taken by all who wish to return to God. Each person must humble the heart before God and surrender personal intentions. After doing all that is possible, the Lord will reveal His deliverance."
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "ACT.3.19"
+          ],
+          "swali": {
+            "sw": "Mtu anaweza kufanya nini ili dhambi zake zisafishwe? Matendo 3:19.",
+            "ru": "Что человек может сделать, чтобы его грехи были очищены? Деяния 3:19.",
+            "en": "What can a person do so that their sins may be cleansed? Acts 3:19."
+          },
+          "rasmi": {
+            "sw": "“Mara nyingi tunahuzunika kwa sababu matendo yetu maovu yanatuletea matokeo mabaya kwetu sisi wenyewe; lakini hayo si toba. Huzuni halisi ya dhambi ni matokeo ya kazi ya Roho Mtakatifu. Roho hudhihirisha hali ya moyo ya kukosa shukrani ambako kumemdhihaki na kumhuzunisha Mwokozi, na jambo hili hutuleta chini ya msalaba kwa unyofu wa moyo. Kila dhambi humtonesha Yesu vidonda vyake; na tunapomtazama Yesu, ambaye ni sisi tuliomuumiza, tunaomboleza kwa sababu ya dhambi zilizomletea maumivu. Maombolezo hayo yatatuongoza kuacha dhambi.” DA, uk., 300.",
+            "ru": "«Часто мы скорбим потому, что наши злые поступки приносят плохие последствия нам самим; но это ещё не покаяние. Истинная скорбь о грехе — результат действия Святого Духа. Дух открывает неблагодарное состояние сердца, которым мы оскорбили и огорчили Спасителя; это приводит нас к подножию креста с искренним сердцем. Каждый грех причиняет Иисусу раны; взирая на Него, мы скорбим о грехах, причинивших Ему боль. Эта скорбь приведёт нас к оставлению греха». DA, с. 300.",
+            "en": "“Often we grieve because our evil actions bring bad consequences upon ourselves; but this is not repentance. Genuine sorrow for sin is the result of the work of the Holy Spirit. The Spirit reveals the ungrateful condition of the heart that has dishonored and grieved the Savior, and this brings us to the foot of the cross with sincerity of heart. Every sin wounds Jesus; as we look upon Him, we mourn because of the sins that caused Him pain. This mourning will lead us to forsake sin.” DA, p. 300."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mtu anaweza kufanya nini ili dhambi zake zisafishwe? Matendo 3:19.",
+              "ru": "Что человек может сделать, чтобы его грехи были очищены? Деяния 3:19.",
+              "en": "What can a person do so that their sins may be cleansed? Acts 3:19."
+            },
+            "options": [
+              {
+                "sw": "Kuficha dhambi zake na kuendelea na maisha kama kawaida.",
+                "ru": "Скрывать грехи и продолжать жить как прежде.",
+                "en": "Hide their sins and continue life as usual."
+              },
+              {
+                "sw": "Kutubu na kuongoka ili dhambi zake zifutwe.",
+                "ru": "Покаяться и обратиться, чтобы грехи были изглажены.",
+                "en": "Repent and turn to God so that their sins may be blotted out."
+              },
+              {
+                "sw": "Kufanya matendo mema pekee bila kutubu.",
+                "ru": "Совершать только добрые дела без покаяния.",
+                "en": "Do good works only, without repentance."
+              }
+            ],
+            "answer": 1,
+            "hint": "ACT.3.19"
+          },
+          "muhtasari": {
+            "sw": "Mtu anapaswa kutubu na kuongoka, ili dhambi zake zifutwe.",
+            "ru": "Человек должен покаяться и обратиться, чтобы его грехи были изглажены.",
+            "en": "A person must repent and turn to God so that their sins may be blotted out."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "ROM.2.4"
+          ],
+          "swali": {
+            "sw": "Wenye dhambi wanaongozwaje kwenye kutubu? Warumi 2:4.",
+            "ru": "Как грешники приводятся к покаянию? Римлянам 2:4.",
+            "en": "How are sinners led to repentance? Romans 2:4."
+          },
+          "rasmi": {
+            "sw": "“Hakuna toba iliyo ya dhati ambayo haifanyi matengenezo. Haki ya Kristo si joho la kufunika dhambi ambazo hazijaungamwa na hazijaachwa; ni kanuni ya maisha ambayo inabadilisha tabia na kutawala mwenendo. Utakatifu ni ukamilifu wote kwa Mungu; ni kujisalimisha kabisa kwa moyo na maisha kwa kanuni za mbinguni zikaazo ndani ya moyo.” DA, uk., 555, 556.",
+            "ru": "«Нет искреннего покаяния без исправления. Праведность Христа — не одежда, скрывающая неисповеданные и неоставленные грехи; это принцип жизни, преобразующий характер и управляющий поведением. Святость — это полное посвящение Богу, полная отдача сердца и жизни небесным принципам, пребывающим в сердце». DA, с. 555–556.",
+            "en": "“There is no sincere repentance that does not bring reformation. The righteousness of Christ is not a cloak to cover sins that have not been confessed and forsaken; it is a principle of life that transforms character and governs conduct. Holiness is entire devotion to God, the complete surrender of heart and life to the principles of heaven dwelling within the heart.” DA, pp. 555–556."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Wenye dhambi wanaongozwaje kwenye kutubu? Warumi 2:4.",
+              "ru": "Как грешники приводятся к покаянию? Римлянам 2:4.",
+              "en": "How are sinners led to repentance? Romans 2:4."
+            },
+            "options": [
+              {
+                "sw": "Kwa wema na uvumilivu wa Mungu.",
+                "ru": "Благостью и долготерпением Бога.",
+                "en": "By God’s goodness and forbearance."
+              },
+              {
+                "sw": "Kwa hofu ya watu na hukumu yao.",
+                "ru": "Страхом перед людьми и их осуждением.",
+                "en": "By fear of people and their judgment."
+              },
+              {
+                "sw": "Kwa kujitegemea bila msaada wa Mungu.",
+                "ru": "Самостоятельно, без Божьей помощи.",
+                "en": "By relying on themselves without God’s help."
+              }
+            ],
+            "answer": 0,
+            "hint": "ROM.2.4"
+          },
+          "muhtasari": {
+            "sw": "Wema, uvumilivu na saburi ya Mungu humwongoza mwenye dhambi kwenye toba.",
+            "ru": "Благость, долготерпение и милосердие Бога ведут грешника к покаянию.",
+            "en": "God’s goodness, forbearance, and patience lead the sinner to repentance."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Kuungama Ni nini?",
+        "ru": "Что такое исповедание?",
+        "en": "What Is Confession?"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "PRO.28.13"
+          ],
+          "swali": {
+            "sw": "Jambo gani linafuata ungamo la kweli? Mithali 28:13.",
+            "ru": "Что должно следовать за истинным исповеданием? Притчи 28:13.",
+            "en": "What must follow a true confession? Proverbs 28:13."
+          },
+          "rasmi": {
+            "sw": "“Ungamo haliwezi kukubaliwa na Mungu pasipo toba na matengenezo ya dhati. Ni lazima pawepo na mabadiliko ya kweli katika maisha, na kila kinachomchukiza Mungu lazima kiachwe kabisa. Jambo hili litakuwa ni matokeo ya huzuni halisi ya dhambi.” SC, uk., 39.",
+            "ru": "«Исповедание не может быть принято Богом без покаяния и искреннего исправления. В жизни должны произойти настоящие перемены, и всё, что огорчает Бога, должно быть полностью оставлено. Это будет результатом истинной скорби о грехе». SC, с. 39.",
+            "en": "“Confession cannot be accepted by God without repentance and genuine reformation. There must be real changes in the life, and everything that displeases God must be wholly forsaken. This will be the result of genuine sorrow for sin.” SC, p. 39."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Jambo gani linafuata ungamo la kweli? Mithali 28:13.",
+              "ru": "Что должно следовать за истинным исповеданием? Притчи 28:13.",
+              "en": "What must follow a true confession? Proverbs 28:13."
+            },
+            "options": [
+              {
+                "sw": "Kuendelea na dhambi bila mabadiliko.",
+                "ru": "Продолжение греха без перемен.",
+                "en": "Continuing in sin without change."
+              },
+              {
+                "sw": "Kutoa ahadi tu bila kuacha kosa.",
+                "ru": "Только обещания без оставления проступка.",
+                "en": "Making promises without forsaking the wrong."
+              },
+              {
+                "sw": "Kuacha dhambi na kufanya matengenezo ya dhati.",
+                "ru": "Оставление греха и искреннее исправление.",
+                "en": "Forsaking sin and making genuine reformation."
+              }
+            ],
+            "answer": 2,
+            "hint": "PRO.28.13"
+          },
+          "muhtasari": {
+            "sw": "Ungamo la kweli linapaswa kufuatiwa na kuacha dhambi na matengenezo ya dhati katika maisha.",
+            "ru": "За истинным исповеданием должны следовать оставление греха и искреннее исправление жизни.",
+            "en": "True confession must be followed by forsaking sin and genuine reformation in life."
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "PSA.32.5"
+          ],
+          "swali": {
+            "sw": "Kuungama kungalifanywa kwa nani? Zaburi 32:5.",
+            "ru": "Кому следует исповедовать грехи? Псалом 31:5.",
+            "en": "To whom should confession be made? Psalm 32:5."
+          },
+          "rasmi": {
+            "sw": "“Ungameni dhambi zenu kwa Mungu, ambaye ndiye awezaye kuzisamehe, na makosa mliyokoseana ninyi kwa ninyi ungamianeni ninyi kwa ninyi. Ukimkosea ndugu yako au jirani yako, itakubidi kulikubali kosa lako, na ni wajibu wake kukusamehe bure. Ndipo unapaswa kuomba msamaha kwa Mungu, kwa sababu huyo nduguyo uliyemkosea ni mali ya Mungu, na kwa kumuumiza ulimtendea dhambi Muumbaji na Mkombozi wake.” SC, uk., 37.",
+            "ru": "«Исповедуйте свои грехи Богу, Который один может их простить; а проступки, совершённые друг против друга, исповедуйте друг другу. Если ты обидел брата или соседа, тебе следует признать свою вину, а его обязанность — простить тебя бескорыстно. Затем следует просить прощения у Бога, потому что обиженный тобой брат принадлежит Богу, и, причинив ему боль, ты согрешил против его Создателя и Искупителя». SC, с. 37.",
+            "en": "“Confess your sins to God, who alone can forgive them, and confess to one another the wrongs you have done to each other. If you have wronged your brother or neighbor, you must acknowledge your fault, and it is his duty to forgive you freely. Then you should ask forgiveness from God, because the brother you have wronged belongs to God, and by hurting him you have sinned against his Creator and Redeemer.” SC, p. 37."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kuungama kungalifanywa kwa nani? Zaburi 32:5.",
+              "ru": "Кому следует исповедовать грехи? Псалом 31:5.",
+              "en": "To whom should confession be made? Psalm 32:5."
+            },
+            "options": [
+              {
+                "sw": "Kwa Mungu, na kwa mtu aliyekosewa inapohusika.",
+                "ru": "Богу, а при необходимости и человеку, которого обидели.",
+                "en": "To God, and where appropriate, to the person who was wronged."
+              },
+              {
+                "sw": "Kwa watu wote isipokuwa Mungu.",
+                "ru": "Всем людям, кроме Бога.",
+                "en": "To everyone except God."
+              },
+              {
+                "sw": "Kwa viongozi wa kanisa pekee.",
+                "ru": "Только церковным руководителям.",
+                "en": "Only to church leaders."
+              }
+            ],
+            "answer": 0,
+            "hint": "PSA.32.5"
+          },
+          "muhtasari": {
+            "sw": "Dhambi zinapaswa kuungamwa kwa Mungu, ambaye ndiye awezaye kuzisamehe; mtu aliyemkosea pia anapaswa kuombwa msamaha.",
+            "ru": "Грехи следует исповедовать Богу, Который один может простить; также следует просить прощения у человека, которого мы обидели.",
+            "en": "Sins should be confessed to God, who alone can forgive; forgiveness should also be sought from the person who was wronged."
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "LEV.5.5"
+          ],
+          "swali": {
+            "sw": "Kuungama kungalifanywa kwa njia iliyonyoka kiasi gani? Mambo ya Walawi 5:5.",
+            "ru": "Насколько конкретным должно быть исповедание? Левит 5:5.",
+            "en": "How specific should confession be? Leviticus 5:5."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kuungama kungalifanywa kwa njia iliyonyoka kiasi gani? Mambo ya Walawi 5:5.",
+              "ru": "Насколько конкретным должно быть исповедание? Левит 5:5.",
+              "en": "How specific should confession be? Leviticus 5:5."
+            },
+            "options": [
+              {
+                "sw": "Kwa kuficha sehemu ya kosa.",
+                "ru": "Скрывая часть своей вины.",
+                "en": "By hiding part of the wrongdoing."
+              },
+              {
+                "sw": "Kwa kukiri dhambi aliyotenda kwa uwazi.",
+                "ru": "Открыто признавая совершённый грех.",
+                "en": "By openly acknowledging the sin committed."
+              },
+              {
+                "sw": "Kwa kutaja makosa ya watu wengine.",
+                "ru": "Перечисляя ошибки других людей.",
+                "en": "By listing other people’s faults."
+              }
+            ],
+            "answer": 1,
+            "hint": "LEV.5.5"
+          },
+          "muhtasari": {
+            "sw": "Mwenye hatia anapaswa kukiri dhambi aliyotenda; ungamo linapaswa kuwa la wazi na la kweli.",
+            "ru": "Виновный должен признать совершённый им грех; исповедание должно быть ясным и искренним.",
+            "en": "The guilty person must acknowledge the sin committed; confession should be clear and sincere."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Msamaha Unafanywaje?",
+        "ru": "Как происходит прощение?",
+        "en": "How Does Forgiveness Take Place?"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "refs": [
+            "1JN.1.9"
+          ],
+          "swali": {
+            "sw": "Kuna ahadi gani juu ya dhambi ambazo zimeungamwa? 1 Yohana 1:9.",
+            "ru": "Какое обещание дано относительно исповеданных грехов? 1 Иоанна 1:9.",
+            "en": "What promise is given concerning sins that have been confessed? 1 John 1:9."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kuna ahadi gani juu ya dhambi ambazo zimeungamwa? 1 Yohana 1:9.",
+              "ru": "Какое обещание дано относительно исповеданных грехов? 1 Иоанна 1:9.",
+              "en": "What promise is given concerning sins that have been confessed? 1 John 1:9."
+            },
+            "options": [
+              {
+                "sw": "Mungu husamehe baadhi tu ya dhambi.",
+                "ru": "Бог прощает только некоторые грехи.",
+                "en": "God forgives only some sins."
+              },
+              {
+                "sw": "Mungu husafisha dhambi tu baada ya mtu kujikomboa mwenyewe.",
+                "ru": "Бог очищает от греха лишь после того, как человек сам себя искупит.",
+                "en": "God cleanses sin only after a person redeems themselves."
+              },
+              {
+                "sw": "Mungu husamehe na kutusafisha na udhalimu wote tunapoziungama dhambi zetu.",
+                "ru": "Бог прощает и очищает нас от всякой неправды, когда мы исповедуем грехи.",
+                "en": "God forgives and cleanses us from all unrighteousness when we confess our sins."
+              }
+            ],
+            "answer": 2,
+            "hint": "1JN.1.9"
+          },
+          "muhtasari": {
+            "sw": "Mungu ni mwaminifu na wa haki; akisamehe dhambi zetu, hutusafisha na udhalimu wote.",
+            "ru": "Бог верен и праведен: если мы исповедуем грехи, Он прощает их и очищает нас от всякой неправды.",
+            "en": "God is faithful and just: when we confess our sins, He forgives them and cleanses us from all unrighteousness."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 8,
+          "refs": [
+            "PSA.32.1",
+            "PSA.32.2"
+          ],
+          "swali": {
+            "sw": "Mtu ambaye amesamehewa dhambi zake anakuwa na hali gani? Zaburi 32:1, 2.",
+            "ru": "В каком состоянии находится человек, которому прощены грехи? Псалом 31:1–2.",
+            "en": "What is the condition of a person whose sins have been forgiven? Psalm 32:1–2."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mtu ambaye amesamehewa dhambi zake anakuwa na hali gani? Zaburi 32:1, 2.",
+              "ru": "В каком состоянии находится человек, которому прощены грехи? Псалом 31:1–2.",
+              "en": "What is the condition of a person whose sins have been forgiven? Psalm 32:1–2."
+            },
+            "options": [
+              {
+                "sw": "Heri yake aliyesamehewa dhambi na ambaye Bwana hamhesabii uovu.",
+                "ru": "Блажен тот, кому прощены грехи и кому Господь не вменяет беззакония.",
+                "en": "Blessed is the one whose sins are forgiven and to whom the Lord imputes no iniquity."
+              },
+              {
+                "sw": "Anakuwa hana wajibu wa kutenda haki.",
+                "ru": "Он больше не обязан поступать праведно.",
+                "en": "They are no longer responsible for doing what is right."
+              },
+              {
+                "sw": "Anakuwa hawezi tena kukosea.",
+                "ru": "Он больше не способен ошибаться.",
+                "en": "They are no longer capable of making mistakes."
+              }
+            ],
+            "answer": 0,
+            "hint": "PSA.32.1"
+          },
+          "muhtasari": {
+            "sw": "Mtu ambaye amesamehewa na kufunikwa dhambi zake amebarikiwa; Bwana hamhesabii uovu.",
+            "ru": "Блажен человек, чьи беззакония прощены и грехи покрыты, которому Господь не вменяет греха.",
+            "en": "Blessed is the person whose transgression is forgiven and whose sin is covered, to whom the Lord does not impute iniquity."
+          }
+        },
+        {
+          "n": 9,
+          "refs": [
+            "MRK.11.25",
+            "MAT.6.14",
+            "MAT.6.15"
+          ],
+          "swali": {
+            "sw": "Kusamehewa kwetu na Mungu kunategemea vipi uhusiano kati yetu na wengine? Marko 11:25; Mathayo 6:14, 15.",
+            "ru": "Как наше прощение Богом связано с отношением к другим людям? Марка 11:25; Матфея 6:14–15.",
+            "en": "How is our forgiveness by God related to our relationship with others? Mark 11:25; Matthew 6:14–15."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kusamehewa kwetu na Mungu kunategemea vipi uhusiano kati yetu na wengine? Marko 11:25; Mathayo 6:14, 15.",
+              "ru": "Как наше прощение Богом связано с отношением к другим людям? Марка 11:25; Матфея 6:14–15.",
+              "en": "How is our forgiveness by God related to our relationship with others? Mark 11:25; Matthew 6:14–15."
+            },
+            "options": [
+              {
+                "sw": "Kusamehewa kwetu hakuhusiani na jinsi tunavyowasamehe wengine.",
+                "ru": "Наше прощение не связано с тем, прощаем ли мы других.",
+                "en": "Our forgiveness is unrelated to whether we forgive others."
+              },
+              {
+                "sw": "Tunapaswa kuwasamehe wengine ili Baba yetu atusamehe.",
+                "ru": "Мы должны прощать других, чтобы Отец простил нас.",
+                "en": "We must forgive others so that the Father will forgive us."
+              },
+              {
+                "sw": "Tunapaswa kusubiri wengine waombe msamaha kwanza.",
+                "ru": "Нужно ждать, пока другие первыми попросят прощения.",
+                "en": "We should wait until others ask forgiveness first."
+              }
+            ],
+            "answer": 1,
+            "hint": "MRK.11.25"
+          },
+          "muhtasari": {
+            "sw": "Tunapaswa kuwasamehe wengine; Yesu anafundisha kwamba tusiposamehe, Baba yetu wa mbinguni hatatusamehe makosa yetu.",
+            "ru": "Мы должны прощать других. Иисус учит, что если мы не прощаем, Небесный Отец не простит наших согрешений.",
+            "en": "We are to forgive others. Jesus teaches that if we do not forgive, our heavenly Father will not forgive our trespasses."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 10,
+          "refs": [
+            "JER.31.34"
+          ],
+          "swali": {
+            "sw": "Je, Mungu atakumbuka dhambi zetu? Yeremia 31:34.",
+            "ru": "Вспомнит ли Бог наши грехи? Иеремия 31:34.",
+            "en": "Will God remember our sins? Jeremiah 31:34."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, Mungu atakumbuka dhambi zetu? Yeremia 31:34.",
+              "ru": "Вспомнит ли Бог наши грехи? Иеремия 31:34.",
+              "en": "Will God remember our sins? Jeremiah 31:34."
+            },
+            "options": [
+              {
+                "sw": "Atazihifadhi ili azitukumbushe kila mara.",
+                "ru": "Он будет хранить их, чтобы постоянно напоминать нам.",
+                "en": "He will keep them in order to remind us continually."
+              },
+              {
+                "sw": "Atazikumbuka kwa muda wote.",
+                "ru": "Он будет помнить их всегда.",
+                "en": "He will remember them forever."
+              },
+              {
+                "sw": "Hatazikumbuka tena.",
+                "ru": "Он больше не будет вспоминать их.",
+                "en": "He will remember them no more."
+              }
+            ],
+            "answer": 2,
+            "hint": "JER.31.34"
+          },
+          "muhtasari": {
+            "sw": "Mungu anaahidi kutokusumbuka tena na dhambi zao; hatazikumbuka tena.",
+            "ru": "Бог обещает больше не вспоминать их грехи.",
+            "en": "God promises that He will remember their sins no more."
+          }
+        },
+        {
+          "n": 11,
+          "refs": [
+            "ISA.55.7"
+          ],
+          "swali": {
+            "sw": "Mungu atasamehe dhambi kiasi gani? Isaya 55:7.",
+            "ru": "В какой мере Бог прощает грехи? Исаия 55:7.",
+            "en": "To what extent will God forgive sins? Isaiah 55:7."
+          },
+          "rasmi": {
+            "sw": "“Hatusamehewi kwa sababu tunasamehe, lakini kadiri tunavyosamehe.” COL, uk., 251.",
+            "ru": "«Мы получаем прощение не потому, что прощаем, но по мере того, как прощаем». COL, с. 251.",
+            "en": "“We are not forgiven because we forgive, but as we forgive.” COL, p. 251."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu atasamehe dhambi kiasi gani? Isaya 55:7.",
+              "ru": "В какой мере Бог прощает грехи? Исаия 55:7.",
+              "en": "To what extent will God forgive sins? Isaiah 55:7."
+            },
+            "options": [
+              {
+                "sw": "Mungu husamehe dhambi ndogo tu.",
+                "ru": "Бог прощает только небольшие грехи.",
+                "en": "God forgives only small sins."
+              },
+              {
+                "sw": "Mungu husamehe kwa wingi mtu anayemrudia na kumwacha njia yake mbaya.",
+                "ru": "Бог обильно прощает того, кто возвращается к Нему и оставляет свой злой путь.",
+                "en": "God abundantly pardons the one who returns to Him and forsakes the evil way."
+              },
+              {
+                "sw": "Mungu husamehe tu baada ya mtu kulipa fidia ya kila kosa.",
+                "ru": "Бог прощает только после возмещения каждой ошибки.",
+                "en": "God forgives only after every wrong has been repaid."
+              }
+            ],
+            "answer": 1,
+            "hint": "ISA.55.7"
+          },
+          "muhtasari": {
+            "sw": "Mungu humsamehe sana mtu mwovu anapomrudia; msamaha wake ni mkuu kuliko ufahamu wa mwanadamu na ni urejeshwaji kutoka dhambini.",
+            "ru": "Бог многократно прощает нечестивого, когда тот возвращается к Нему; Его прощение превосходит человеческое понимание и означает восстановление от греха.",
+            "en": "God abundantly pardons the wicked when they return to Him; His forgiveness is beyond human understanding and is a restoration from sin."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ],
+  "review_notes": [
+    {
+      "page": 51,
+      "section": "Kusudi",
+      "issue": "Neno la mwisho limeonekana kama “uzoefu”; picha inaonyesha safari yake ya uzoefu. Teks sasa imetumia “uzoefu”.",
+      "used": "safari yake ya uzoefu"
+    },
+    {
+      "page": 51,
+      "section": "Jumapili, swali 3 na Maelezo",
+      "issue": "Mstari wa mwisho wa nukuu umefifia/umefunikwa katika picha ya kurasa zinazoingiliana; sehemu ya sentensi imerejeshwa kwa kusoma picha zote pamoja.",
+      "used": "Hakuna toba iliyo ya dhati ambayo haifanyi matengenezo..."
+    },
+    {
+      "page": 52,
+      "section": "Jumatatu, swali 6",
+      "issue": "Maneno ya swali hayako wazi kabisa kwenye ukingo; nakala imetumia usomaji unaoonekana zaidi.",
+      "used": "Kuungama kungalifanywa kwa njia iliyonyoka kiasi gani? Mambo ya Walawi 5:5."
+    },
+    {
+      "page": 52,
+      "section": "Jumatano, swali 9 Maelezo",
+      "issue": "Nukuu imekatika/imefifia; maneno yamesawazishwa kwa kutumia sehemu inayoonekana na kauli inayotambulika ya COL.",
+      "used": "“Hatusamehewi kwa sababu tunasamehe, lakini kadiri tunavyosamehe.” COL, uk., 251."
+    },
+    {
+      "page": 53,
+      "section": "Alhamisi, Maelezo",
+      "issue": "Sehemu ya mwanzo ya aya imefifia; nukuu imerejeshwa kwa kuunganisha mistari inayoonekana.",
+      "used": "“Msamaha una maana kubwa kuliko namna watu wengi wanavyofikiri. Wakati Mungu anapoahidi kuwa ‘atasamehe kabisa’, anaongeza kusema kana kwamba maana ya ahadi hiyo inazidi sana ufahamu wetu: ‘…Mawazo yangu si mawazo yenu, wala njia zenu si njia zangu, asema Bwana. Kwa maana kama vile mbingu zilivyo juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko njia zenu, na mawazo yangu kuliko mawazo yenu.’ Isaya 55:7–9. Msamaha wa Mungu si kitendo cha kimahakama ambacho kinatufanya huru kutoka kwa lawama. Wala si msamaha kwa dhambi peke yake, bali ni urejeshwaji kutoka dhambini.” MB, uk., 114."
+    }
+  ]
+}
