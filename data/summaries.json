@@ -644,6 +644,55 @@
           "en": "The Gospel is the power of God for salvation to everyone who believes."
         }
       ]
+    },
+    "2": {
+      "title": {
+        "sw": "Kutubu, Kuungama na Msamaha",
+        "ru": "Покаяние, исповедание и прощение",
+        "en": "Repentance, Confession and Forgiveness"
+      },
+      "points": [
+        {
+          "sw": "Kutubu ni hatua ya kwanza ya kumrudia Mungu; hakuna mtu anayeweza kufanya toba kwa niaba ya mwingine.",
+          "ru": "Покаяние — первый шаг возвращения к Богу; никто не может покаяться вместо другого человека.",
+          "en": "Repentance is the first step in returning to God; no one can repent on behalf of another."
+        },
+        {
+          "sw": "Huzuni ya kweli kwa dhambi hutokana na kazi ya Roho Mtakatifu, si tu matokeo mabaya ya matendo yetu.",
+          "ru": "Истинная скорбь о грехе происходит от действия Святого Духа, а не просто от неприятных последствий наших поступков.",
+          "en": "True sorrow for sin comes from the work of the Holy Spirit, not merely from the bad consequences of our actions."
+        },
+        {
+          "sw": "Toba ya kweli humwongoza mtu kuacha dhambi na kufanya matengenezo yanayobadili tabia na mwenendo.",
+          "ru": "Истинное покаяние побуждает человека оставить грех и исправить жизнь, изменяя характер и поведение.",
+          "en": "True repentance leads a person to forsake sin and make reforms that change character and conduct."
+        },
+        {
+          "sw": "Ungamo la kweli lazima liambatane na toba, mabadiliko ya maisha na kuacha kabisa kile kinachomchukiza Mungu.",
+          "ru": "Истинное исповедание должно сопровождаться покаянием, переменами в жизни и полным оставлением того, что огорчает Бога.",
+          "en": "True confession must be accompanied by repentance, changes in life, and forsaking what displeases God."
+        },
+        {
+          "sw": "Dhambi huungamwa kwa Mungu; makosa dhidi ya watu yanapaswa kukubaliwa kwao na msamaha kuombwa.",
+          "ru": "Грехи исповедуются Богу; в проступках против людей следует признаться перед ними и просить прощения.",
+          "en": "Sins are confessed to God; wrongs against other people should be acknowledged to them and forgiveness sought."
+        },
+        {
+          "sw": "Mungu ameahidi kusamehe na kutusafisha tunapoziungama dhambi zetu.",
+          "ru": "Бог обещает простить нас и очистить, когда мы исповедуем свои грехи.",
+          "en": "God promises to forgive and cleanse us when we confess our sins."
+        },
+        {
+          "sw": "Aliyesamehewa amebarikiwa; lakini msamaha tunaoupokea unapaswa kuonekana katika utayari wetu wa kuwasamehe wengine.",
+          "ru": "Прощённый человек блажен; полученное нами прощение должно проявляться в готовности прощать других.",
+          "en": "The forgiven person is blessed; the forgiveness we receive should be reflected in our willingness to forgive others."
+        },
+        {
+          "sw": "Mungu anaahidi kutokuzikumbuka tena dhambi za watu wake na kuwasamehe kwa wingi wanapomrudia.",
+          "ru": "Бог обещает больше не вспоминать грехи Своего народа и обильно прощать тех, кто возвращается к Нему.",
+          "en": "God promises to remember His people’s sins no more and to abundantly pardon those who return to Him."
+        }
+      ]
     }
   },
   "4": {
