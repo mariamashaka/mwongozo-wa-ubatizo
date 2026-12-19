@@ -406,6 +406,32 @@
             "sw": "Hapana. Mungu hafurahii kifo cha mwenye dhambi; anataka watu wageuke na kuishi. Anawaita wamgeukie na kupata wokovu. Hivyo mtu anapaswa kumrudia Mungu kwa toba na imani.",
             "ru": "Нет. Бог не радуется смерти грешника; Он желает, чтобы люди обратились и жили. Он призывает их обратиться к Нему и получить спасение. Поэтому человеку следует вернуться к Богу с покаянием и верой.",
             "en": "No. God takes no pleasure in the death of the sinner; He desires people to turn and live. He calls them to turn to Him and receive salvation. Therefore, a person should return to God in repentance and faith."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, Mungu anayofuraha kwa kifo cha mwenye dhambi? Inampasa afanye nini? Ezekieli 18:32; Isaya 45:22.",
+              "ru": "Радуется ли Бог смерти грешника? Что человеку следует сделать? Иезекииль 18:32; Исаия 45:22.",
+              "en": "Does God take pleasure in the death of a sinner? What should a person do? Ezekiel 18:32; Isaiah 45:22."
+            },
+            "options": [
+              {
+                "sw": "Hapana; anataka mwenye dhambi ageuke na kuishi",
+                "ru": "Нет; Он хочет, чтобы грешник обратился и жил",
+                "en": "No; He wants the sinner to turn and live"
+              },
+              {
+                "sw": "Ndiyo; anafurahia adhabu ya kila mtu",
+                "ru": "Да; Он радуется наказанию каждого",
+                "en": "Yes; He takes pleasure in everyone’s punishment"
+              },
+              {
+                "sw": "Hajali kama mwanadamu anaishi au anakufa",
+                "ru": "Ему безразлично, живёт человек или умирает",
+                "en": "He does not care whether a person lives or dies"
+              }
+            ],
+            "answer": 0,
+            "hint": "EZK.18.32; ISA.45.22"
           }
         }
       ]
