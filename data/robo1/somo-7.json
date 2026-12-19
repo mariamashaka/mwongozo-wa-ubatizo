@@ -1,0 +1,564 @@
+{
+  "title": {
+    "sw": "Uumbaji",
+    "ru": "Творение",
+    "en": "Creation"
+  },
+  "fungu_ref": [
+    "REV.4.11"
+  ],
+  "fungu": {
+    "sw": "“Umestahili wewe, Bwana wetu na Mungu wetu, kuupokea utukufu na heshima na uwezo; kwa kuwa wewe ndiye uliyeviumba vitu vyote, na kwa sababu ya mapenzi yako vilikuwako, navyo vikaumbwa.” Ufunuo 4:11.",
+    "ru": "«Достоин Ты, Господи и Боже наш, принять славу и честь и силу, ибо Ты сотворил всё, и всё существует и сотворено по Твоей воле». Откровение 4:11.",
+    "en": "“You are worthy, our Lord and God, to receive glory and honor and power, for you created all things, and because of your will they existed and were created.” Revelation 4:11."
+  },
+  "kusudi": {
+    "sw": "Kujifunza ni nani aliiumba ulimwengu huu na aliiumba kwa namna gani.",
+    "ru": "Узнать, Кто сотворил этот мир и каким образом Он его сотворил.",
+    "en": "To learn who created this world and how He created it."
+  },
+  "utangulizi": {
+    "sw": "Ingawa wana sayansi wengine hujaribu kueleza kwamba Mungu hakuumba binadamu na dunia, Biblia hutufundisha kwamba “Hapo mwanzo Mungu aliziumba mbingu na nchi” (Mwanzo 1:1). Biblia inasema kwamba binadamu aliumbwa kwa mfano wa Mungu (Mwanzo 1:27). Katika somo la leo tutajifunza ukweli huo na kuona kuwa dunia na vitu vyote vilivyomo havikutokea kwa njia ya mabadiliko ya taratibu; vitu vilitokea, bali “kwa Neno la Bwana” (Zaburi 33:6).",
+    "ru": "Хотя некоторые учёные пытаются объяснить, что Бог не создавал человека и Землю, Библия учит нас: «В начале сотворил Бог небо и землю» (Бытие 1:1). Библия говорит, что человек был создан по образу Божьему (Бытие 1:27). В этом уроке мы рассмотрим эту истину и увидим, что Земля и всё, что на ней находится, не возникли в результате постепенных изменений: всё появилось «словом Господа» (Псалом 32:6).",
+    "en": "Although some scientists try to explain that God did not create human beings and the earth, the Bible teaches us that “In the beginning God created the heavens and the earth” (Genesis 1:1). The Bible says that human beings were created in the image of God (Genesis 1:27). In this lesson we will study this truth and see that the earth and everything in it did not come about through gradual changes; things came into being by “the word of the LORD” (Psalm 33:6)."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Muumbaji",
+        "ru": "Творец",
+        "en": "The Creator"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Ni nani alihusika kuumba ulimwengu na mwanadamu? Mwanzo 1:1-2, 26; Yohana 1:1-3; Waebrania 1:2.",
+            "ru": "Кто участвовал в сотворении мира и человека? Бытие 1:1–2, 26; Иоанна 1:1–3; Евреям 1:2.",
+            "en": "Who was involved in creating the world and humanity? Genesis 1:1–2, 26; John 1:1–3; Hebrews 1:2."
+          },
+          "refs": [
+            "GEN.1.1",
+            "GEN.1.2",
+            "GEN.1.26",
+            "JHN.1.1",
+            "JHN.1.2",
+            "JHN.1.3",
+            "HEB.1.2"
+          ],
+          "rasmi": {
+            "sw": "Biblia inafundisha kwamba Uungu ulishirikiana kuanzisha historia ya mwanzo wa binadamu na ulimwengu. Mungu Baba, Mwana, Kristo, alikuwa ndiye wakala mkuu wa uumbaji kwa sababu hakuna kiumbe chochote kilichoumbwa pasipo yeye. Mungu Roho Mtakatifu pia alikuwa na sehemu ya kufanya.",
+            "ru": "Библия учит, что Божество совместно положило начало истории человечества и мира. Бог Отец и Сын, Христос, участвовали в творении; Сын был главным действующим лицом творения, потому что ничто из сотворённого не возникло без Него. Бог Святой Дух также участвовал в этом деле.",
+            "en": "The Bible teaches that the Godhead acted together in beginning the history of humanity and the world. God the Father and the Son, Christ, were involved in creation; Christ was the chief agent of creation, for nothing that was made came into being without Him. God the Holy Spirit also had a part in the work."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani alihusika kuumba ulimwengu na mwanadamu? Mwanzo 1:1-2, 26; Yohana 1:1-3; Waebrania 1:2.",
+              "ru": "Кто участвовал в сотворении мира и человека? Бытие 1:1–2, 26; Иоанна 1:1–3; Евреям 1:2.",
+              "en": "Who was involved in creating the world and humanity? Genesis 1:1–2, 26; John 1:1–3; Hebrews 1:2."
+            },
+            "options": [
+              {
+                "sw": "Mungu Baba, Mwana na Roho Mtakatifu",
+                "ru": "Бог Отец, Сын и Святой Дух",
+                "en": "God the Father, the Son, and the Holy Spirit"
+              },
+              {
+                "sw": "Malaika pekee",
+                "ru": "Только ангелы",
+                "en": "Angels alone"
+              },
+              {
+                "sw": "Mungu Baba pekee bila Mwana na Roho",
+                "ru": "Только Бог Отец, без Сына и Духа",
+                "en": "God the Father alone, without the Son and the Spirit"
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.1.1–2,26; JHN.1.1–3; HEB.1.2"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Mungu alitumia njia gani kuumba ulimwengu? Zaburi 33:6, 9; Waebrania 11:3.",
+            "ru": "Каким способом Бог сотворил мир? Псалом 32:6, 9; Евреям 11:3.",
+            "en": "By what means did God create the world? Psalm 33:6, 9; Hebrews 11:3."
+          },
+          "refs": [
+            "PSA.33.6",
+            "PSA.33.9",
+            "HEB.11.3"
+          ],
+          "rasmi": {
+            "sw": "Neno la Mungu halikuwa tu na nguvu ya kuumba ulimwengu, bali lina nguvu pia ya kuutegemeza (Waebrania 1:3). “Hili neno liwezalo kuumba halikutegemea maada, yaani vitu vya kushikika vilivyokuwepo kabla ya uumbaji, kwa sababu ‘kwa imani twafahamu kuwa ulimwengu uliumbwa kwa neno la Mungu, hata vitu vinavyoonekana havikufanywa kwa vitu vilivyo dhahiri’ (Waebrania 11:3).” Seventh-day Adventist Believe: An Exposition of the Fundamental Beliefs of the Seventh-day Adventist Church, Toleo la pili, 2005, uk. 80.",
+            "ru": "Слово Божье не только обладало силой сотворить мир, но и поддерживает его (Евреям 1:3). «Слово, способное творить, не зависело от материи — то есть от осязаемых вещей, существовавших до творения, — потому что “верою познаём, что веки устроены словом Божиим, так что из невидимого произошло видимое” (Евреям 11:3)». Seventh-day Adventist Believe: An Exposition of the Fundamental Beliefs of the Seventh-day Adventist Church, второе издание, 2005, с. 80.",
+            "en": "God’s word not only had the power to create the world, but also has the power to sustain it (Hebrews 1:3). “The creative word did not depend on pre-existing matter, because ‘by faith we understand that the worlds were framed by the word of God, so that the things which are seen were not made of things which are visible’ (Hebrews 11:3).” Seventh-day Adventist Believe: An Exposition of the Fundamental Beliefs of the Seventh-day Adventist Church, second edition, 2005, p. 80."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu alitumia njia gani kuumba ulimwengu? Zaburi 33:6, 9; Waebrania 11:3.",
+              "ru": "Каким способом Бог сотворил мир? Псалом 32:6, 9; Евреям 11:3.",
+              "en": "By what means did God create the world? Psalm 33:6, 9; Hebrews 11:3."
+            },
+            "options": [
+              {
+                "sw": "Kwa kutumia vitu vilivyokuwepo kabla",
+                "ru": "Используя уже существовавшую материю",
+                "en": "By using pre-existing matter"
+              },
+              {
+                "sw": "Kwa Neno lake",
+                "ru": "Своим Словом",
+                "en": "By His word"
+              },
+              {
+                "sw": "Kwa msaada wa wanadamu",
+                "ru": "С помощью людей",
+                "en": "With the help of human beings"
+              }
+            ],
+            "answer": 1,
+            "hint": "PSA.33.6,9; HEB.11.3"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Siku Sita za Uumbaji",
+        "ru": "Шесть дней творения",
+        "en": "The Six Days of Creation"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Muumbaji aliumba dunia na mbingu kwa makusudi gani? Isaya 45:18, Zaburi 19:1-4.",
+            "ru": "С какой целью Творец создал землю и небеса? Исаия 45:18; Псалом 18:2–5.",
+            "en": "For what purpose did the Creator make the earth and the heavens? Isaiah 45:18; Psalm 19:1–4."
+          },
+          "refs": [
+            "ISA.45.18",
+            "PSA.19.1",
+            "PSA.19.2",
+            "PSA.19.3",
+            "PSA.19.4"
+          ],
+          "rasmi": {
+            "sw": "Mungu aliumba dunia ili ikaliwe na watu, na uumbaji wake unatangaza utukufu wake. Mbingu na anga huonyesha kazi ya mikono yake.",
+            "ru": "Бог создал землю, чтобы она была обитаема, а Его творение возвещает Его славу. Небеса и небосвод показывают дело Его рук.",
+            "en": "God created the earth to be inhabited, and His creation declares His glory. The heavens and the sky display the work of His hands."
+          }
+        },
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Mungu alifuata utaratibu gani kuumba ulimwengu? Mwanzo 1:1-31.",
+            "ru": "В каком порядке Бог сотворил мир? Бытие 1:1–31.",
+            "en": "What order did God follow in creating the world? Genesis 1:1–31."
+          },
+          "refs": [
+            "GEN.1.1",
+            "GEN.1.2",
+            "GEN.1.3",
+            "GEN.1.4",
+            "GEN.1.5",
+            "GEN.1.6",
+            "GEN.1.7",
+            "GEN.1.8",
+            "GEN.1.9",
+            "GEN.1.10",
+            "GEN.1.11",
+            "GEN.1.12",
+            "GEN.1.13",
+            "GEN.1.14",
+            "GEN.1.15",
+            "GEN.1.16",
+            "GEN.1.17",
+            "GEN.1.18",
+            "GEN.1.19",
+            "GEN.1.20",
+            "GEN.1.21",
+            "GEN.1.22",
+            "GEN.1.23",
+            "GEN.1.24",
+            "GEN.1.25",
+            "GEN.1.26",
+            "GEN.1.27",
+            "GEN.1.28",
+            "GEN.1.29",
+            "GEN.1.30",
+            "GEN.1.31"
+          ],
+          "rasmi": {
+            "sw": "Siku ya 1: Mungu aliamuru mwanga kuwepo kwa kutenganisha na giza. Hii ikawa asili ya kuwepo mchana na usiku (Mwanzo 1:2–5).\\n\\nSiku ya 2: Mungu aliamuru anga kuwepo kwa kuyatenganisha maji (Mwanzo 1:6–8).\\n\\nSiku ya 3: Mungu aliamuru nchi kavu, bahari, miti, mimea na majani kuwepo (Mwanzo 1:9–13).\\n\\nSiku ya 4: Mianga mitatu (Jua, Mwezi na Nyota) viliamrishwa kuwepo (Mwanzo 1:14–19).\\n\\nSiku ya 5: Ndege, samaki na wanyama wa baharini na ziwani pamoja na viumbe wengine wanaoishi majini waliamrishwa kuwepo (Mwanzo 1:20–23).\\n\\nSiku ya 6: Wanyama wa kufugwa, wanyama wa porini, na vyote vitambaavyo juu ya nchi viliwekwa. Binadamu aliumbwa siku hiyo pia (Mwanzo 1:24–27).\\n\\nMaelezo: Siku sita za uumbaji zilikuwa siku halisi kabisa, kila siku ikiwa na saa 24. Siku hizi hazikuwa mifano ya kuwakilisha maelfu au mamillioni ya miaka. Seventh-day Adventist Believe: An Exposition of Fundamental Beliefs of Seventh-day Adventist Church, Toleo la Pili, 2005, uk. 81–82.",
+            "ru": "День 1: Бог повелел появиться свету, отделив его от тьмы. Так возникли день и ночь (Бытие 1:2–5).\\n\\nДень 2: Бог повелел появиться тверди, отделив воды (Бытие 1:6–8).\\n\\nДень 3: Бог повелел появиться суше, морям, деревьям, растениям и траве (Бытие 1:9–13).\\n\\nДень 4: Были сотворены светила — солнце, луна и звёзды (Бытие 1:14–19).\\n\\nДень 5: Были сотворены птицы, рыбы, морские и озёрные животные, а также другие живые существа, обитающие в воде (Бытие 1:20–23).\\n\\nДень 6: Были сотворены домашние и дикие животные, пресмыкающиеся и человек (Бытие 1:24–27).\\n\\nПояснение: Шесть дней творения были буквальными днями, каждый продолжительностью 24 часа. Они не были символами тысяч или миллионов лет. Seventh-day Adventist Believe: An Exposition of Fundamental Beliefs of Seventh-day Adventist Church, второе издание, 2005, с. 81–82.",
+            "en": "Day 1: God commanded light to appear, separating it from darkness. This established day and night (Genesis 1:2–5).\\n\\nDay 2: God commanded the expanse to appear, separating the waters (Genesis 1:6–8).\\n\\nDay 3: God commanded dry land, seas, trees, plants, and grass to appear (Genesis 1:9–13).\\n\\nDay 4: The lights—the sun, moon, and stars—were appointed (Genesis 1:14–19).\\n\\nDay 5: Birds, fish, sea and lake animals, and other living creatures in the waters were created (Genesis 1:20–23).\\n\\nDay 6: Domestic animals, wild animals, creeping creatures, and human beings were created (Genesis 1:24–27).\\n\\nExplanation: The six days of creation were literal days, each consisting of 24 hours. They were not symbols representing thousands or millions of years. Seventh-day Adventist Believe: An Exposition of Fundamental Beliefs of Seventh-day Adventist Church, second edition, 2005, pp. 81–82."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu alifuata utaratibu gani kuumba ulimwengu? Mwanzo 1:1-31.",
+              "ru": "В каком порядке Бог сотворил мир? Бытие 1:1–31.",
+              "en": "What order did God follow in creating the world? Genesis 1:1–31."
+            },
+            "options": [
+              {
+                "sw": "Aliumba kila kitu kwa wakati mmoja bila mpangilio",
+                "ru": "Он сотворил всё одновременно, без порядка",
+                "en": "He created everything at once, without order"
+              },
+              {
+                "sw": "Aliumba kwa siku sita kwa utaratibu maalumu",
+                "ru": "Он творил шесть дней в определённой последовательности",
+                "en": "He created over six days in a specific order"
+              },
+              {
+                "sw": "Aliumba dunia baada ya wanadamu",
+                "ru": "Он создал землю после людей",
+                "en": "He created the earth after humanity"
+              }
+            ],
+            "answer": 1,
+            "hint": "GEN.1.1–31"
+          }
+        },
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Binadamu wa jinsia ya kiume aliumbwaje? Mwanzo 2:7.",
+            "ru": "Как был сотворён человек мужского пола? Бытие 2:7.",
+            "en": "How was the male human being created? Genesis 2:7."
+          },
+          "refs": [
+            "GEN.2.7"
+          ],
+          "rasmi": {
+            "sw": "Mungu alimfanya mwanadamu kwa mavumbi ya ardhi, akampulizia pumzi ya uhai puani mwake, naye mwanadamu akawa nafsi hai.",
+            "ru": "Бог создал человека из праха земного, вдунул в его ноздри дыхание жизни, и человек стал живым существом.",
+            "en": "God formed the human being from the dust of the ground, breathed the breath of life into his nostrils, and the human became a living being."
+          }
+        },
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Binadamu wa jinsia ya kike aliumbwaje? Mwanzo 2:21-23.",
+            "ru": "Как была сотворена женщина? Бытие 2:21–23.",
+            "en": "How was the female human being created? Genesis 2:21–23."
+          },
+          "refs": [
+            "GEN.2.21",
+            "GEN.2.22",
+            "GEN.2.23"
+          ],
+          "rasmi": {
+            "sw": "Mungu alimletea Adamu usingizi mzito, akachukua ubavu wake mmoja na kuufanya mwanamke, kisha akamleta kwa Adamu.",
+            "ru": "Бог навёл на Адама глубокий сон, взял одно из его рёбер, создал из него женщину и привёл её к Адаму.",
+            "en": "God caused Adam to fall into a deep sleep, took one of his ribs, made a woman from it, and brought her to Adam."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Uumbaji wa Mwanadamu",
+        "ru": "Сотворение человека",
+        "en": "The Creation of Humanity"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Wanadamu wote waliumbwa katika sura ya nani? Mwanzo 1:26-27.",
+            "ru": "По чьему образу были сотворены все люди? Бытие 1:26–27.",
+            "en": "In whose image were all human beings created? Genesis 1:26–27."
+          },
+          "refs": [
+            "GEN.1.26",
+            "GEN.1.27"
+          ],
+          "rasmi": {
+            "sw": "Wanadamu wote waliumbwa kwa mfano na sura ya Mungu.",
+            "ru": "Все люди были сотворены по образу и подобию Бога.",
+            "en": "All human beings were created in the image and likeness of God."
+          }
+        },
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Mungu aliwapa chakula gani bora baada ya kuwaumba? Mwanzo 1:29.",
+            "ru": "Какую пищу Бог дал людям после сотворения? Бытие 1:29.",
+            "en": "What food did God give people after creating them? Genesis 1:29."
+          },
+          "refs": [
+            "GEN.1.29"
+          ],
+          "rasmi": {
+            "sw": "Mungu aliwapa mimea yenye kuzaa mbegu na matunda ya miti kuwa chakula.",
+            "ru": "Бог дал им в пищу растения, приносящие семена, и плоды деревьев.",
+            "en": "God gave them seed-bearing plants and the fruit of trees for food."
+          }
+        },
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Mungu aliwapa Adamu na Hawa majukumu, mamlaka na hadhi gani? Mwanzo 1:26; Mwanzo 1:28, Mwanzo 2:8,15.",
+            "ru": "Какие обязанности, власть и положение Бог дал Адаму и Еве? Бытие 1:26, 28; 2:8, 15.",
+            "en": "What responsibilities, authority, and status did God give Adam and Eve? Genesis 1:26, 28; 2:8, 15."
+          },
+          "refs": [
+            "GEN.1.26",
+            "GEN.1.28",
+            "GEN.2.8",
+            "GEN.2.15"
+          ],
+          "rasmi": {
+            "sw": "Mungu aliwapa mamlaka juu ya viumbe wengine na wajibu wa kuijaza nchi na kuitiisha, kuitunza bustani na kuilima. Walikuwa wasimamizi wa uumbaji wa Mungu.",
+            "ru": "Бог дал им власть над другими живыми существами и поручил наполнить землю и обладать ею, возделывать и хранить сад. Они были управителями Божьего творения.",
+            "en": "God gave them authority over the other creatures and the responsibility to fill and subdue the earth, to tend and keep the garden. They were stewards of God’s creation."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu aliwapa Adamu na Hawa majukumu, mamlaka na hadhi gani? Mwanzo 1:26; Mwanzo 1:28, Mwanzo 2:8,15.",
+              "ru": "Какие обязанности, власть и положение Бог дал Адаму и Еве? Бытие 1:26, 28; 2:8, 15.",
+              "en": "What responsibilities, authority, and status did God give Adam and Eve? Genesis 1:26, 28; 2:8, 15."
+            },
+            "options": [
+              {
+                "sw": "Kuitunza bustani na kusimamia viumbe",
+                "ru": "Заботиться о саде и управлять живыми существами",
+                "en": "To care for the garden and steward the creatures"
+              },
+              {
+                "sw": "Kuharibu mimea na wanyama",
+                "ru": "Уничтожать растения и животных",
+                "en": "To destroy plants and animals"
+              },
+              {
+                "sw": "Kutawala watu wengine tu",
+                "ru": "Властвовать только над другими людьми",
+                "en": "To rule only over other people"
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.1.26,28; GEN.2.8,15"
+          }
+        },
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Unafikiri ni kwa nini Mungu aliwapa wanadamu na wanyama chakula cha mimea na sio cha nyama? Mwanzo 1:29-30.",
+            "ru": "Как ты думаешь, почему Бог дал людям и животным в пищу растения, а не мясо? Бытие 1:29–30.",
+            "en": "Why do you think God gave humans and animals plants for food rather than meat? Genesis 1:29–30."
+          },
+          "refs": [
+            "GEN.1.29",
+            "GEN.1.30"
+          ],
+          "rasmi": {
+            "sw": "Mwanzo 1:29–30 inaonyesha kuwa katika mpango wa awali wa Mungu, mimea ilikuwa chakula cha wanadamu na wanyama. Hili lilikuwa agizo la awali la Muumbaji kabla ya dhambi kuingia duniani.",
+            "ru": "Бытие 1:29–30 показывает, что в первоначальном замысле Бога растения были пищей для людей и животных. Таково было изначальное установление Творца до появления греха в мире.",
+            "en": "Genesis 1:29–30 shows that in God’s original plan, plants were food for human beings and animals. This was the Creator’s original provision before sin entered the world."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Siku ya Sabato na Uumbaji",
+        "ru": "Суббота и творение",
+        "en": "The Sabbath and Creation"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Katika Biblia siku ya saba inaitwa nini? Kutoka 20:8-11.",
+            "ru": "Как в Библии называется седьмой день? Исход 20:8–11.",
+            "en": "What is the seventh day called in the Bible? Exodus 20:8–11."
+          },
+          "refs": [
+            "EXO.20.8",
+            "EXO.20.9",
+            "EXO.20.10",
+            "EXO.20.11"
+          ],
+          "rasmi": {
+            "sw": "Siku ya saba inaitwa Sabato. Mungu aliibariki na kuitakasa kwa sababu alipumzika siku hiyo baada ya kazi ya uumbaji.",
+            "ru": "Седьмой день называется субботой. Бог благословил и освятил его, потому что в этот день почил от дела творения.",
+            "en": "The seventh day is called the Sabbath. God blessed and sanctified it because He rested on that day after His work of creation."
+          }
+        },
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Kuna uhusiano gani kati ya Sabato, siku ya Saba, na Uumbaji? Mwanzo 2:2-3.",
+            "ru": "Какая связь существует между субботой, седьмым днём, и творением? Бытие 2:2–3.",
+            "en": "What is the relationship between the Sabbath, the seventh day, and Creation? Genesis 2:2–3."
+          },
+          "refs": [
+            "GEN.2.2",
+            "GEN.2.3"
+          ],
+          "rasmi": {
+            "sw": "Sabato ni kilele cha kuhitimisha kazi ya uumbaji iliyofanyika kwa siku sita. Kwa hiyo ni siku ya kuadhimisha juma la uumbaji. Mungu aliweka amri ya nne ili kuwaagiza wanadamu wote kupumzika siku hiyo na kuitumia kama siku maalumu kwa ajili ya kumwabudu Mungu na kusherehekea uumbaji. Mungu aliona kuwa Sabato ni ya muhimu kwa mwanadamu, hata katika Bustani ya Edeni. Mwanadamu alihitaji kutenga siku moja kati ya siku saba ambayo angeacha kufanya shughuli zake binafsi ili aitumie siku hiyo zaidi kwa kuadhimisha uumbaji wa Mungu na kutafakari juu ya uwezo, uzuri na wema wake. Alihitaji Sabato kumkumbusha habari za Mungu kwa dhahiri zaidi na kuamsha moyo wa shukurani ndani yake kwa sababu vyote alivyoviona na anavyovifurahia vilitoka katika mkono mkamilifu wa Muumbaji. PP, uk. 48.",
+            "ru": "Суббота завершает дело творения, совершённое за шесть дней. Поэтому это день памяти недели творения. Бог установил четвёртую заповедь, чтобы повелеть всем людям отдыхать в этот день и использовать его как особое время для поклонения Богу и празднования творения. Бог видел, что суббота важна для человека даже в Едемском саду. Человеку нужно было выделить один день из семи, когда он прекращал бы свои обычные дела, чтобы посвятить его прославлению Божьего творения и размышлению о Его силе, красоте и благости. Суббота должна была напоминать ему о Боге и пробуждать благодарность, потому что всё, что он видел и чем наслаждался, исходило из совершенной руки Творца. PP, с. 48.",
+            "en": "The Sabbath is the culmination of the work of creation completed in six days. Therefore, it is a day commemorating the creation week. God established the fourth commandment to instruct all people to rest on that day and use it as a special day to worship God and celebrate creation. God saw that the Sabbath was important for humanity, even in the Garden of Eden. Human beings needed to set apart one day in seven, when they would cease their ordinary activities and devote that day more fully to honoring God’s creation and reflecting on His power, beauty, and goodness. The Sabbath was needed to remind them clearly of God and awaken gratitude in their hearts, because everything they saw and enjoyed came from the perfect hand of the Creator. PP, p. 48."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kuna uhusiano gani kati ya Sabato, siku ya Saba, na Uumbaji? Mwanzo 2:2-3.",
+              "ru": "Какая связь существует между субботой, седьмым днём, и творением? Бытие 2:2–3.",
+              "en": "What is the relationship between the Sabbath, the seventh day, and Creation? Genesis 2:2–3."
+            },
+            "options": [
+              {
+                "sw": "Sabato ni kumbukumbu ya uumbaji uliokamilika kwa siku sita",
+                "ru": "Суббота напоминает о творении, завершённом за шесть дней",
+                "en": "The Sabbath commemorates creation completed in six days"
+              },
+              {
+                "sw": "Sabato ni siku ya kwanza ya uumbaji",
+                "ru": "Суббота — первый день творения",
+                "en": "The Sabbath is the first day of creation"
+              },
+              {
+                "sw": "Sabato haina uhusiano na uumbaji",
+                "ru": "Суббота не связана с творением",
+                "en": "The Sabbath has no connection with creation"
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.2.2–3; EXO.20.8–11"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Maana na Matumizi ya Fundisho la Uumbaji",
+        "ru": "Значение и применение учения о творении",
+        "en": "Meaning and Application of the Doctrine of Creation"
+      },
+      "questions": [
+        {
+          "n": 13,
+          "swali": {
+            "sw": "Katika sehemu hii ya kwanza, tutaangalia maana na matumizi ya fundisho la uumbaji katika muktadha wa mahusiano ya binadamu na Mungu. Je, tunapoamini kwamba Mungu alituumba sisi wanadamu na aliumba dunia na vyote vilivyomo, imani hii inatufanya tuishi maisha ya namna gani kama Wakristo?",
+            "ru": "В этой первой части мы рассмотрим значение и применение учения о творении в контексте отношений человека с Богом. Если мы верим, что Бог сотворил нас, людей, землю и всё, что на ней находится, как эта вера побуждает нас жить как христиан?",
+            "en": "In this first section, we will consider the meaning and application of the doctrine of creation in the context of the relationship between human beings and God. If we believe that God created us human beings, the earth, and everything in it, how should this faith shape the way we live as Christians?"
+          },
+          "refs": [
+            "ISA.16.40",
+            "ISA.42.5",
+            "PSA.95.1",
+            "PSA.95.2",
+            "PSA.95.3",
+            "PSA.95.4",
+            "PSA.95.5",
+            "PSA.95.6",
+            "PSA.96.5",
+            "PSA.96.6",
+            "EXO.20.2",
+            "EXO.20.3",
+            "EXO.20.8",
+            "EXO.20.9",
+            "EXO.20.10",
+            "EXO.20.11",
+            "EZK.20.20",
+            "GEN.2.2",
+            "GEN.2.3",
+            "GEN.2.17",
+            "ROM.7.12",
+            "PSA.139.14",
+            "1CO.10.31",
+            "GEN.1.29",
+            "EXO.20.13",
+            "PSA.139.14",
+            "1TI.2.9",
+            "1TI.2.10",
+            "1PE.3.3",
+            "1PE.3.4",
+            "1PE.3.5"
+          ],
+          "rasmi": {
+            "sw": "Tuishi kwa kumwabudu Mungu kuliko viumbe vyake vingine. Inyakati 16:40; 42:5-9; Zaburi 95:1-6, 96:5-6; Kutoka 20:2-3.\\n\\nTutaikumbuka Sabato, siku ya saba, kama siku ya kuadhimisha uumbaji. Kutoka 20:8-11; Ezekieli 20:20; Mwanzo 2:2-3.\\n\\nTutatii sheria ya Mungu ambayo ilikuwepo kabla ya dhambi kwa kuelewa kwamba sheria hii ni takatifu yenye makusudi ya kutukinga na kifo, kutupa uhuru ulio na mipaka. Mwanzo 2:17; Warumi 7:12.\\n\\nTutakula na kunywa vyakula na vinywaji vinavyotegemeza mwili na kuupa afya bora. Zaburi 139:14; 1 Wakorintho 10:31; Mwanzo 1:29; Kutoka 20:13.\\n\\nTutaridhika na uzuri au urembo asilia badala ya kujiongezea uzuri wa bandia. Zaburi 139:14; 1 Timotheo 2:9-10; 1 Petro 3:3-5; kana kwamba tunakosaoa jinsi Mungu alivyotuumba.",
+            "ru": "Будем поклоняться Богу, а не другим творениям. 1 Паралипоменон 16:40; Исаия 42:5–9; Псалом 94:1–6; 95:5–6.\\n\\nБудем помнить субботу, седьмой день, как день празднования творения. Исход 20:8–11; Иезекииль 20:20; Бытие 2:2–3.\\n\\nБудем повиноваться Божьему закону, существовавшему до греха, понимая, что этот святой закон дан для нашей защиты от смерти и для свободы в установленных Богом пределах. Бытие 2:17; Римлянам 7:12.\\n\\nБудем есть и пить то, что поддерживает тело и укрепляет здоровье. Псалом 138:14; 1 Коринфянам 10:31; Бытие 1:29; Исход 20:13.\\n\\nБудем ценить естественную красоту, а не стремиться искусственно изменять свою внешность, словно нам не нравится то, как Бог нас создал. Псалом 138:14; 1 Тимофею 2:9–10; 1 Петра 3:3–5.",
+            "en": "We should worship God rather than other created things. 1 Chronicles 16:40; Isaiah 42:5–9; Psalms 95:1–6; 96:5–6.\\n\\nWe should remember the Sabbath, the seventh day, as the day commemorating creation. Exodus 20:8–11; Ezekiel 20:20; Genesis 2:2–3.\\n\\nWe should obey God’s law, which existed before sin, understanding that this holy law is intended to protect us from death and to give us freedom within its boundaries. Genesis 2:17; Romans 7:12.\\n\\nWe should eat and drink what sustains the body and promotes good health. Psalm 139:14; 1 Corinthians 10:31; Genesis 1:29; Exodus 20:13.\\n\\nWe should be content with natural beauty rather than artificially adding to our appearance, as though we were dissatisfied with the way God created us. Psalm 139:14; 1 Timothy 2:9–10; 1 Peter 3:3–5."
+          }
+        },
+        {
+          "n": 14,
+          "swali": {
+            "sw": "Hii sehemu ya pili hutupatia maana na matumizi ya fundisho la uumbaji katika muktadha wa uhusiano wetu na dunia, wanadamu wenzetu na sisi wenyewe. Tukiamini kwamba dunia na wanadamu ni sehemu ya uumbaji wa Mungu, tunapaswa kuhusianaje na mazingira na wanadamu wenzetu?",
+            "ru": "Эта вторая часть раскрывает значение и применение учения о творении в контексте наших отношений с землёй, другими людьми и самими собой. Если мы верим, что земля и люди являются частью Божьего творения, как нам следует относиться к окружающей среде и другим людям?",
+            "en": "This second section gives us the meaning and application of the doctrine of creation in the context of our relationship with the earth, other people, and ourselves. If we believe that the earth and human beings are part of God’s creation, how should we relate to the environment and to our fellow human beings?"
+          },
+          "refs": [
+            "GEN.1.26",
+            "GEN.1.27",
+            "PSA.139.14",
+            "MAL.2.10",
+            "EXO.20.12",
+            "EXO.20.13",
+            "EXO.20.15",
+            "EXO.20.17",
+            "GEN.1.31",
+            "GEN.2.8",
+            "GEN.2.15",
+            "GEN.2.18",
+            "GEN.2.24",
+            "MRK.10.6",
+            "MRK.10.9",
+            "HEB.13.4",
+            "1CO.4.1",
+            "1CO.4.2"
+          ],
+          "rasmi": {
+            "sw": "Tujithamini kwa sababu tumeumbwa katika sura ya Mungu. Mwanzo 1:26-27; Zaburi 139:14.\\n\\nTuwathamini, tuwapende na tuwajali wengine kama ndugu na dada zetu katika familia moja. Malaki 2:10; Kutoka 20:12, 13, 15, 17. Fundisho la uumbaji ni dawa ya ubaguzi wa aina zote.\\n\\nTunawajibika kutunza mazingira, maumbile na viumbe ili kuyaweka katika ubora wake wa awali wakati Mungu alipoona kila kitu alichokifanya ni chema sana. Mwanzo 1:31; 2:8, 15.\\n\\nTuthamini na kupenda kilimo na kazi zingine za mikono. Mwanzo 2:8, 15.\\n\\nTuthamini ndoa kwa sababu ni taasisi takatifu iliyoanzishwa kabla ya dhambi katika juma la uumbaji. Mwanzo 2:18, 24; Marko 10:6-9; Waebrania 13:4.\\n\\nKuwa mawakili waaminifu wa raslimali. Mwanzo 1:28; 2:15; 1 Wakorintho 4:1-2.",
+            "ru": "Будем ценить себя, потому что мы созданы по образу Божьему. Бытие 1:26–27; Псалом 138:14.\\n\\nБудем ценить, любить и заботиться о других как о наших братьях и сёстрах в одной семье. Малахия 2:10; Исход 20:12, 13, 15, 17. Учение о творении — средство против всех видов дискриминации.\\n\\nМы ответственны за заботу об окружающей среде, природе и живых существах, чтобы сохранять их в том первоначальном состоянии, когда Бог увидел, что всё созданное Им хорошо весьма. Бытие 1:31; 2:8, 15.\\n\\nБудем ценить и любить земледелие и другие виды ручного труда. Бытие 2:8, 15.\\n\\nБудем ценить брак, потому что это священное установление, созданное до появления греха, во время недели творения. Бытие 2:18, 24; Марка 10:6–9; Евреям 13:4.\\n\\nБудем верными распорядителями ресурсов. Бытие 1:28; 2:15; 1 Коринфянам 4:1–2.",
+            "en": "We should value ourselves because we are created in the image of God. Genesis 1:26–27; Psalm 139:14.\\n\\nWe should value, love, and care for others as our brothers and sisters in one family. Malachi 2:10; Exodus 20:12, 13, 15, 17. The doctrine of creation is an antidote to every form of discrimination.\\n\\nWe are responsible for caring for the environment, nature, and living creatures, preserving them in the good condition in which God originally made them. Genesis 1:31; 2:8, 15.\\n\\nWe should value and appreciate agriculture and other kinds of manual work. Genesis 2:8, 15.\\n\\nWe should value marriage because it is a sacred institution established before sin during the creation week. Genesis 2:18, 24; Mark 10:6–9; Hebrews 13:4.\\n\\nWe should be faithful stewards of resources. Genesis 1:28; 2:15; 1 Corinthians 4:1–2."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
