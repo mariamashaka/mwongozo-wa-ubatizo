@@ -56,9 +56,9 @@
           },
           "quiz": {
             "q": {
-              "sw": "Kulingana na somo, kumjua Mungu kunapatikanaje?",
-              "ru": "Согласно уроку, как человек приходит к познанию Бога?",
-              "en": "According to the lesson, how does a person come to know God?"
+              "sw": "Je inawezekana kwa mwanadamu kumjua Mungu? Tunaupataje ufahamu huu? Yohana 17:3; 1 Yohana 5:20; linganisha na Mathayo 11:27; 1 Wakorintho 1:20, 21.",
+              "ru": "Может ли человек познать Бога? Как мы получаем это знание? Иоанна 17:3; 1 Иоанна 5:20; сравните с Матфея 11:27; 1 Коринфянам 1:20, 21.",
+              "en": "Is it possible for a human being to know God? How do we obtain this knowledge? John 17:3; 1 John 5:20; compare Matthew 11:27; 1 Corinthians 1:20, 21."
             },
             "options": [
               {
@@ -78,7 +78,7 @@
               }
             ],
             "answer": 1,
-            "hint": "JHN.7.17"
+            "hint": "JHN.17.3; 1JHN.5.20; MAT.11.27; 1CO.1.20–21"
           }
         },
         {
@@ -106,9 +106,9 @@
           },
           "quiz": {
             "q": {
-              "sw": "Ni vyanzo gani viwili vikubwa vya ushahidi wa uwepo wa Mungu?",
-              "ru": "Какие два великих источника свидетельствуют о существовании Бога?",
-              "en": "What are the two great sources of evidence for God's existence?"
+              "sw": "Tunajuaje kuwa Mungu yupo? Zaburi 19:1; Warumi 1:20; na Zaburi 14:1; Warumi 1:18–22, 28.",
+              "ru": "Как мы узнаём, что Бог существует? Псалом 18:2; Римлянам 1:20; Псалом 13:1; Римлянам 1:18–22, 28.",
+              "en": "How do we know that God exists? Psalm 19:1; Romans 1:20; and Psalm 14:1; Romans 1:18–22, 28."
             },
             "options": [
               {
@@ -128,7 +128,7 @@
               }
             ],
             "answer": 0,
-            "hint": "PSA.19.1; ROM.1.20"
+            "hint": "PSA.19.1; ROM.1.20; PSA.14.1; ROM.1.18–22,28"
           }
         }
       ]
@@ -160,9 +160,9 @@
           ],
           "quiz": {
             "q": {
-              "sw": "Kulingana na Kumbukumbu la Torati 6:4, Mungu ni wangapi?",
-              "ru": "Согласно Второзаконию 6:4, сколько Богов?",
-              "en": "According to Deuteronomy 6:4, how many Gods are there?"
+              "sw": "Je kuna Mungu wangapi? Kumbukumbu la Torati 6:4; Waefeso 4:4–6.",
+              "ru": "Сколько Богов? Второзаконие 6:4; Ефесянам 4:4–6.",
+              "en": "How many Gods are there? Deuteronomy 6:4; Ephesians 4:4–6."
             },
             "options": [
               {
@@ -207,9 +207,9 @@
           },
           "quiz": {
             "q": {
-              "sw": "Somo linaelezaje umoja wa Baba, Mwana na Roho Mtakatifu?",
-              "ru": "Как урок описывает единство Отца, Сына и Святого Духа?",
-              "en": "How does the lesson describe the unity of the Father, Son, and Holy Spirit?"
+              "sw": "Je Uungu una ‘wingi’, au ‘umoja’? Mwanzo 1:26; 3:22; 11:7; Isaya 48:16; 42:1; Yohana 14:16.",
+              "ru": "Является ли Божество «множественным» или «единым»? Бытие 1:26; 3:22; 11:7; Исаия 48:16; 42:1; Иоанна 14:16.",
+              "en": "Is the Godhead a “plurality” or a “unity”? Genesis 1:26; 3:22; 11:7; Isaiah 48:16; 42:1; John 14:16."
             },
             "options": [
               {
@@ -326,9 +326,9 @@
           },
           "quiz": {
             "q": {
-              "sw": "Ni sifa gani ya Mungu iliyotajwa katika Zaburi 139:1–18?",
-              "ru": "Какое качество Бога упоминается в Псалме 138:1–18?",
-              "en": "Which attribute of God is mentioned in Psalm 139:1–18?"
+              "sw": "Mungu ana sifa gani ambazo viumbe wengine hawana?",
+              "ru": "Какими качествами обладает Бог, которых нет у других существ?",
+              "en": "What qualities does God possess that other beings do not have?"
             },
             "options": [
               {
@@ -348,7 +348,7 @@
               }
             ],
             "answer": 0,
-            "hint": "PSA.139.1–18"
+            "hint": ""
           }
         }
       ]
