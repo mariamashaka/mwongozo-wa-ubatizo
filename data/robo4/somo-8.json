@@ -53,14 +53,14 @@
             },
             "options": [
               {
-                "sw": "Yesu mwenyewe alisema atarudi tena na kuwachukua walio wake.",
-                "ru": "Сам Иисус сказал, что вернётся и возьмёт Своих.",
-                "en": "Jesus Himself said He would return and receive His own."
-              },
-              {
                 "sw": "Kurudi kwake ni wazo la wanadamu tu.",
                 "ru": "Его пришествие — лишь человеческая идея.",
                 "en": "His coming is only a human idea."
+              },
+              {
+                "sw": "Yesu mwenyewe alisema atarudi tena na kuwachukua walio wake.",
+                "ru": "Сам Иисус сказал, что вернётся и возьмёт Своих.",
+                "en": "Jesus Himself said He would return and receive His own."
               },
               {
                 "sw": "Biblia inasema hatarudi tena.",
@@ -68,7 +68,7 @@
                 "en": "The Bible says He will not return again."
               }
             ],
-            "answer": 0,
+            "answer": 1,
             "hint": "JHN.14.3"
           }
         },
@@ -90,11 +90,6 @@
             },
             "options": [
               {
-                "sw": "Kristo atatokea mara ya pili kwa ajili ya wokovu wa wale wanaomngojea.",
-                "ru": "Христос явится во второй раз для спасения ожидающих Его.",
-                "en": "Christ will appear a second time to save those who are waiting for Him."
-              },
-              {
                 "sw": "Atakuja tena ili kuanzisha huduma yake ya kwanza duniani.",
                 "ru": "Он вернётся, чтобы начать Своё первое служение на земле.",
                 "en": "He will return to begin His first ministry on earth."
@@ -103,9 +98,14 @@
                 "sw": "Atakuja kwa siri ili watu wasimwone.",
                 "ru": "Он придёт тайно, чтобы люди Его не увидели.",
                 "en": "He will come secretly so that people will not see Him."
+              },
+              {
+                "sw": "Kristo atatokea mara ya pili kwa ajili ya wokovu wa wale wanaomngojea.",
+                "ru": "Христос явится во второй раз для спасения ожидающих Его.",
+                "en": "Christ will appear a second time to save those who are waiting for Him."
               }
             ],
-            "answer": 0,
+            "answer": 2,
             "hint": "HEB.9.28"
           }
         },
@@ -185,14 +185,14 @@
             },
             "options": [
               {
-                "sw": "Atawakusanya watu wake walioweka agano naye kwa dhabihu.",
-                "ru": "Он соберёт Свой народ, заключивший с Ним завет через жертву.",
-                "en": "He will gather His people who made a covenant with Him by sacrifice."
-              },
-              {
                 "sw": "Atakusanya majeshi ya mataifa tu.",
                 "ru": "Он соберёт только армии народов.",
                 "en": "He will gather only the armies of the nations."
+              },
+              {
+                "sw": "Atawakusanya watu wake walioweka agano naye kwa dhabihu.",
+                "ru": "Он соберёт Свой народ, заключивший с Ним завет через жертву.",
+                "en": "He will gather His people who made a covenant with Him by sacrifice."
               },
               {
                 "sw": "Atakuja bila kusudi la kuwakusanya watu wake.",
@@ -200,7 +200,7 @@
                 "en": "He will come without the purpose of gathering His people."
               }
             ],
-            "answer": 0,
+            "answer": 1,
             "hint": "PSA.50.5"
           }
         },
@@ -223,11 +223,6 @@
             },
             "options": [
               {
-                "sw": "Malaika watawakusanya wateule kutoka pande nne za dunia.",
-                "ru": "Ангелы соберут избранных от четырёх ветров земли.",
-                "en": "The angels will gather the elect from the four winds of the earth."
-              },
-              {
                 "sw": "Wateule watajikusanya wenyewe bila msaada.",
                 "ru": "Избранные соберутся сами, без помощи.",
                 "en": "The elect will gather themselves without help."
@@ -236,9 +231,14 @@
                 "sw": "Ni viongozi wa dunia watakaowakusanya.",
                 "ru": "Их соберут земные правители.",
                 "en": "They will be gathered by earthly rulers."
+              },
+              {
+                "sw": "Malaika watawakusanya wateule kutoka pande nne za dunia.",
+                "ru": "Ангелы соберут избранных от четырёх ветров земли.",
+                "en": "The angels will gather the elect from the four winds of the earth."
               }
             ],
-            "answer": 0,
+            "answer": 2,
             "hint": "MAT.24.31; 1TH.4.16-17"
           }
         }
