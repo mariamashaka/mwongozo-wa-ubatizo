@@ -64,9 +64,9 @@
           ],
           "quiz": {
             "q": {
-              "sw": "Kulingana na 2 Timotheo 3:16, Maandiko yalitolewaje?",
-              "ru": "Согласно 2 Тимофею 3:16, каким образом было дано Писание?",
-              "en": "According to 2 Timothy 3:16, how was Scripture given?"
+              "sw": "Je, maandiko haya yalitolewa na Mungu kwa namna gani? 2 Timotheo 3:16.",
+              "ru": "Каким образом эти Писания были даны Богом? 2 Тимофею 3:16.",
+              "en": "In what way were these Scriptures given by God? 2 Timothy 3:16."
             },
             "options": [
               {
@@ -120,9 +120,9 @@
           },
           "quiz": {
             "q": {
-              "sw": "Nani aliwaongoza waandishi wa Biblia?",
-              "ru": "Кто руководил авторами Библии?",
-              "en": "Who guided the writers of the Bible?"
+              "sw": "Nani aliyeongoza kazi hii ya kuandika ujumbe huu kutoka kwa Mungu? 2 Petro 1:21.",
+              "ru": "Кто руководил этой работой по записи вести от Бога? 2 Петра 1:21.",
+              "en": "Who guided this work of writing this message from God? 2 Peter 1:21."
             },
             "options": [
               {
@@ -203,9 +203,9 @@
           "refs": [],
           "quiz": {
             "q": {
-              "sw": "Kulingana na maelezo ya somo, ni watu wangapi waliandika Biblia?",
-              "ru": "Согласно пояснению урока, сколько человек написали Библию?",
-              "en": "According to the lesson explanation, how many people wrote the Bible?"
+              "sw": "Ni watu wangapi waliokuwa na sehemu katika kuandika kitabu hiki.",
+              "ru": "Сколько людей принимали участие в написании этой книги?",
+              "en": "How many people had a part in writing this book?"
             },
             "options": [
               {
@@ -270,9 +270,9 @@
           },
           "quiz": {
             "q": {
-              "sw": "Kulingana na Waebrania 4:12, Neno la Mungu linaelezwaje?",
-              "ru": "Как в Евреям 4:12 описывается Слово Божье?",
-              "en": "How is the Word of God described in Hebrews 4:12?"
+              "sw": "Ni kwa namna gani neno la Mungu hubadilisha au kugeuza mioyo yetu? Waebrania 4:12.",
+              "ru": "Каким образом Слово Божье изменяет или преобразует наши сердца? Евреям 4:12.",
+              "en": "In what way does the Word of God change or transform our hearts? Hebrews 4:12."
             },
             "options": [
               {
@@ -334,9 +334,9 @@
           ],
           "quiz": {
             "q": {
-              "sw": "Neno la Mungu litadumu kwa muda gani?",
-              "ru": "Как долго пребудет Слово Божье?",
-              "en": "How long will the Word of God endure?"
+              "sw": "Neno la Mungu litadumu kwa muda gani? Isaya 40:8.",
+              "ru": "Как долго пребудет Слово Божье? Исаия 40:8.",
+              "en": "How long will the Word of God endure? Isaiah 40:8."
             },
             "options": [
               {
