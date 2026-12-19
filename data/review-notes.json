@@ -82,6 +82,57 @@
         "issue": "Right page edge slightly clips the final part of some Bible references.",
         "used": "References transcribed as Romans 10:17, 9–10; James 2:17; Romans 1:16."
       }
+    ],
+    "3": [
+      {
+        "id": "robo2-somo3-p54-fungu",
+        "page": 54,
+        "location": "Somo la 3, Fungu la Kukariri",
+        "issue": "The photograph curves/crops the right edge and the ellipsis in the verse is printed as a continuation marker.",
+        "used": "Transcribed the visible excerpt as Matthew 18:3; exact omitted words and punctuation should be checked against a printed copy."
+      },
+      {
+        "id": "robo2-somo3-p54-kusudi",
+        "page": 54,
+        "location": "Kusudi",
+        "issue": "The right edge is partly obscured by page curvature.",
+        "used": "Reconstructed the readable purpose statement as a spiritual change, turning from sin toward righteousness and the new birth."
+      },
+      {
+        "id": "robo2-somo3-p54-utangulizi",
+        "page": 54,
+        "location": "Utangulizi",
+        "issue": "Several words at the curved right edge are blurred or clipped.",
+        "used": "Completed the paragraph contextually; verify exact wording against the printed book."
+      },
+      {
+        "id": "robo2-somo3-p54-q5-maelezo",
+        "page": 54,
+        "location": "Jumatatu, swali la 5, Maelezo",
+        "issue": "The quotation has a few unclear letters/word endings; the phrase after 'kujiamini kwako katika...' is indistinct.",
+        "used": "Used 'uaminifu wako' in the reconstructed Swahili text and translated its intended sense; verify exact phrase and punctuation."
+      },
+      {
+        "id": "robo2-somo3-p54-q6-q7",
+        "page": 54,
+        "location": "Jumanne, maswali 6–7 na Maelezo",
+        "issue": "The page edge obscures portions of the long quotation; several words are blurred.",
+        "used": "Reconstructed the quotation from visible text and context; verify exact wording and punctuation."
+      },
+      {
+        "id": "robo2-somo3-p55-q9-maelezo",
+        "page": 55,
+        "location": "Jumatano, swali la 9, Maelezo",
+        "issue": "The phrase describing 'legal religion' is partly unclear in the scan.",
+        "used": "Rendered as 'dini ya kufuata masharti tu' and retained the English gloss shown in parentheses."
+      },
+      {
+        "id": "robo2-somo3-p55-q10-maelezo",
+        "page": 55,
+        "location": "Alhamisi, swali la 10, Maelezo",
+        "issue": "The author's name/abbreviation and a few words are not fully sharp.",
+        "used": "Transcribed the visible attribution as L. E. Elliot, DD; verify the spelling and exact wording."
+      }
     ]
   }
 }
