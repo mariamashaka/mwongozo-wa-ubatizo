@@ -1,0 +1,590 @@
+{
+  "title": {
+    "ru": "Победа над силами тьмы",
+    "en": "Victory Over the Powers of Darkness"
+  },
+  "fungu_ref": [
+    "1PE.5.8"
+  ],
+  "fungu": {
+    "sw": "“Mwe na kiasi na kukesha; kwa kuwa msh*taki wenu Ibilisi, kama simba angurumaye, huzungukazunguka, akitafuta mtu ammeze.” 1 Petro 5:8.",
+    "ru": "«Будьте трезвы и бодрствуйте, потому что противник ваш диавол ходит, как рыкающий лев, ища, кого поглотить». 1 Петра 5:8.",
+    "en": "“Be sober, be vigilant; because your adversary the devil walks about like a roaring lion, seeking whom he may devour.” 1 Peter 5:8."
+  },
+  "kusudi": {
+    "sw": "Kufahamu jinsi pepo wabaya na uchawi unavyopingwa na Mungu na kweli yake katika ulimwengu mzima na jinsi tusivyo na sababu ya kuwaogopa.",
+    "ru": "Понять, как злые духи и колдовство противостоят Богу и Его истине во всём мире, и почему нам не следует их бояться.",
+    "en": "To understand how evil spirits and witchcraft oppose God and His truth throughout the world, and why we have no reason to fear them."
+  },
+  "utangulizi": {
+    "sw": "Shetani, alichukua malaika wengi pamoja naye, alipofukuzwa toka mbinguni. Nao hawa wamemsaidia katika kumwasi Mungu.",
+    "ru": "Сатана увлёк за собой многих ангелов, когда был изгнан с небес. Они помогают ему в восстании против Бога.",
+    "en": "Satan took many angels with him when he was cast out of heaven. They have assisted him in his rebellion against God."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Asili ya Pepo Wabaya ni Nini?",
+        "ru": "Каково происхождение злых духов?",
+        "en": "What Is the Origin of Evil Spirits?"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "REV.12.9"
+          ],
+          "swali": {
+            "sw": "Ni akina nani waliotupwa kutoka mbinguni pamoja na Shetani? Ufunuo 12:9.",
+            "ru": "Кто был низвержен с неба вместе с сатаной? Откровение 12:9.",
+            "en": "Who was cast out of heaven together with Satan? Revelation 12:9."
+          },
+          "muhtasari": {
+            "sw": "Malaika waliomfuata Shetani katika uasi wake walitupwa pamoja naye kutoka mbinguni.",
+            "ru": "Ангелы, последовавшие за сатаной в его восстании, были низвержены вместе с ним.",
+            "en": "The angels who followed Satan in his rebellion were cast out of heaven with him."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni akina nani waliotupwa kutoka mbinguni pamoja na Shetani? Ufunuo 12:9.",
+              "ru": "Кто был низвержен с неба вместе с сатаной? Откровение 12:9.",
+              "en": "Who was cast out of heaven together with Satan? Revelation 12:9."
+            },
+            "options": [
+              {
+                "sw": "Malaika waliomfuata Shetani.",
+                "ru": "Ангелы, последовавшие за сатаной.",
+                "en": "The angels who followed Satan."
+              },
+              {
+                "sw": "Malaika waliobaki waaminifu.",
+                "ru": "Ангелы, оставшиеся верными.",
+                "en": "The angels who remained faithful."
+              },
+              {
+                "sw": "Wanadamu wa kwanza.",
+                "ru": "Первые люди.",
+                "en": "The first humans."
+              }
+            ],
+            "answer": 0,
+            "hint": "REV.12.9"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "2PE.2.4",
+            "JUD.1.6"
+          ],
+          "swali": {
+            "sw": "Pepo hawa wabaya wanaishi wapi? 2 Petro 2:4; Yuda 1:6.",
+            "ru": "Где находятся эти злые духи? 2 Петра 2:4; Иуды 1:6.",
+            "en": "Where are these evil spirits? 2 Peter 2:4; Jude 1:6."
+          },
+          "muhtasari": {
+            "sw": "Biblia inasema kwamba malaika waliotenda dhambi walitupwa kuzimu na kuwekwa katika vifungo vya giza wakingojea hukumu.",
+            "ru": "Библия говорит, что согрешившие ангелы были низвержены в ад и заключены в узы мрака до суда.",
+            "en": "The Bible says that the angels who sinned were cast down to hell and kept in chains of darkness until judgment."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "REV.16.13",
+            "REV.16.14"
+          ],
+          "swali": {
+            "sw": "Je, wana uwezo wa kufanya miujiza? Ufunuo 16:13, 14.",
+            "ru": "Способны ли они творить чудеса? Откровение 16:13, 14.",
+            "en": "Are they able to perform miracles? Revelation 16:13, 14."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Roho wachafu wanaweza kufanya ishara na kwenda kwa wafalme wa dunia ili kuwakusanya kwa vita ya siku ile kuu ya Mungu Mwenyezi.",
+            "ru": "Да. Нечистые духи способны творить знамения и выходить к царям земли, чтобы собрать их на великую битву Бога Всемогущего.",
+            "en": "Yes. Unclean spirits can perform signs and go out to the kings of the earth to gather them for the great battle of God Almighty."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, wana uwezo wa kufanya miujiza? Ufunuo 16:13, 14.",
+              "ru": "Способны ли они творить чудеса? Откровение 16:13, 14.",
+              "en": "Are they able to perform miracles? Revelation 16:13, 14."
+            },
+            "options": [
+              {
+                "sw": "Hapana, hawawezi kufanya ishara.",
+                "ru": "Нет, они не могут творить знамения.",
+                "en": "No, they cannot perform signs."
+              },
+              {
+                "sw": "Ndiyo, wanaweza kufanya ishara za udanganyifu.",
+                "ru": "Да, они могут совершать обольстительные знамения.",
+                "en": "Yes, they can perform deceptive signs."
+              },
+              {
+                "sw": "Wanaweza tu kuponya wagonjwa.",
+                "ru": "Они могут только исцелять больных.",
+                "en": "They can only heal the sick."
+              }
+            ],
+            "answer": 1,
+            "hint": "REV.16.13–14"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Kristo Alitawala Pepo Wabaya",
+        "ru": "Христос властвовал над злыми духами",
+        "en": "Christ Ruled Over Evil Spirits"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "MAT.8.29"
+          ],
+          "swali": {
+            "sw": "Je, pepo wabaya walimfahamu Kristo alipokuja ulimwenguni? Mathayo 8:29.",
+            "ru": "Узнали ли злые духи Христа, когда Он пришёл в мир? Матфея 8:29.",
+            "en": "Did the evil spirits recognize Christ when He came into the world? Matthew 8:29."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Walimtambua Yesu kuwa Mwana wa Mungu na walijua kwamba angekuja kuwahukumu.",
+            "ru": "Да. Они узнали в Иисусе Сына Божьего и знали, что Он пришёл судить их.",
+            "en": "Yes. They recognized Jesus as the Son of God and knew that He had come to judge them."
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "MRK.1.34",
+            "LUK.4.41"
+          ],
+          "swali": {
+            "sw": "Kristo aliwapa kizuizi gani? Marko 1:34; Luka 4:41.",
+            "ru": "Какое запрещение Христос им дал? Марка 1:34; Луки 4:41.",
+            "en": "What restriction did Christ place on them? Mark 1:34; Luke 4:41."
+          },
+          "muhtasari": {
+            "sw": "Yesu hakuwaruhusu pepo wabaya kusema, kwa sababu walijua kwamba Yeye ndiye Kristo.",
+            "ru": "Иисус не позволял злым духам говорить, потому что они знали, что Он — Христос.",
+            "en": "Jesus did not allow the evil spirits to speak, because they knew that He was the Christ."
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "MAT.8.16",
+            "LUK.4.33",
+            "LUK.4.34",
+            "LUK.4.35",
+            "LUK.4.36"
+          ],
+          "swali": {
+            "sw": "Yesu aliwasaidiaje watu waliopagawa na pepo wabaya? Mathayo 8:16; Luka 4:33–36.",
+            "ru": "Как Иисус помогал людям, одержимым злыми духами? Матфея 8:16; Луки 4:33–36.",
+            "en": "How did Jesus help people who were possessed by evil spirits? Matthew 8:16; Luke 4:33–36."
+          },
+          "muhtasari": {
+            "sw": "Aliwatoa pepo wabaya kwa neno lake na kuwaponya waliokuwa wagonjwa.",
+            "ru": "Он изгонял злых духов Своим словом и исцелял больных.",
+            "en": "He cast out evil spirits with His word and healed those who were sick."
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "EPH.6.11",
+            "EPH.6.12",
+            "EPH.6.13"
+          ],
+          "swali": {
+            "sw": "Mkristo anawezaje kushinda katika kupigana na pepo wabaya? Waefeso 6:11–13.",
+            "ru": "Как христианин может победить в борьбе со злыми духами? Ефесянам 6:11–13.",
+            "en": "How can a Christian overcome in the struggle against evil spirits? Ephesians 6:11–13."
+          },
+          "muhtasari": {
+            "sw": "Kwa kuvaa silaha zote za Mungu, ili aweze kusimama imara dhidi ya hila za Shetani.",
+            "ru": "Облекшись во всеоружие Божье, чтобы устоять против козней сатаны.",
+            "en": "By putting on the whole armor of God, so that he may stand against the schemes of the devil."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mkristo anawezaje kushinda katika kupigana na pepo wabaya? Waefeso 6:11–13.",
+              "ru": "Как христианин может победить в борьбе со злыми духами? Ефесянам 6:11–13.",
+              "en": "How can a Christian overcome in the struggle against evil spirits? Ephesians 6:11–13."
+            },
+            "options": [
+              {
+                "sw": "Kwa kuvaa silaha zote za Mungu.",
+                "ru": "Облекшись во всеоружие Божье.",
+                "en": "By putting on the whole armor of God."
+              },
+              {
+                "sw": "Kwa kutafuta msaada kwa wachawi.",
+                "ru": "Обращаясь за помощью к колдунам.",
+                "en": "By seeking help from sorcerers."
+              },
+              {
+                "sw": "Kwa kutegemea nguvu zake mwenyewe pekee.",
+                "ru": "Полагаясь только на собственные силы.",
+                "en": "By relying only on one’s own strength."
+              }
+            ],
+            "answer": 0,
+            "hint": "EPH.6.11–13"
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "LUK.10.19",
+            "LUK.10.20"
+          ],
+          "swali": {
+            "sw": "Kristo ametoa ahadi gani kwa ushindi? Luka 10:19, 20.",
+            "ru": "Какое обетование о победе дал Христос? Луки 10:19, 20.",
+            "en": "What promise of victory has Christ given? Luke 10:19, 20."
+          },
+          "muhtasari": {
+            "sw": "Yesu amewapa wafuasi wake mamlaka juu ya nguvu za adui; hata hivyo, furaha yao kuu iwe kwamba majina yao yameandikwa mbinguni.",
+            "ru": "Иисус дал Своим последователям власть над силой врага; однако их главная радость должна быть в том, что их имена записаны на небесах.",
+            "en": "Jesus has given His followers authority over the power of the enemy; nevertheless, their greatest joy should be that their names are written in heaven."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Maonyo Juu ya Pepo Wabaya na Wachawi",
+        "ru": "Предостережения относительно злых духов и колдунов",
+        "en": "Warnings Concerning Evil Spirits and Sorcerers"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "refs": [
+            "LEV.19.31",
+            "LEV.20.6"
+          ],
+          "swali": {
+            "sw": "Watoto wa Mungu wanapaswa kuwaangaliaje wale wafanyao kazi na pepo wabaya? Mambo ya Walawi 19:31; 20:6.",
+            "ru": "Как детям Божьим следует относиться к тем, кто обращается к вызывающим духов? Левит 19:31; 20:6.",
+            "en": "How should God’s children regard those who deal with spiritists? Leviticus 19:31; 20:6."
+          },
+          "muhtasari": {
+            "sw": "Hawapaswi kuwaendea wala kuwatafuta; wanapaswa kujiepusha na uchawi na watu wanaowasiliana na pepo.",
+            "ru": "Им не следует обращаться к ним или искать их; они должны держаться вдали от колдовства и тех, кто общается с духами.",
+            "en": "They should not turn to them or seek them; they should keep away from witchcraft and those who consult spirits."
+          }
+        },
+        {
+          "n": 10,
+          "refs": [
+            "DEU.18.10",
+            "DEU.18.11",
+            "DEU.18.12",
+            "DEU.18.13"
+          ],
+          "swali": {
+            "sw": "Je, wachawi na wenye kupiga bao wanahusika katika katazo hili? Kumbukumbu la Torati 18:10–13.",
+            "ru": "Включает ли этот запрет колдунов и предсказателей? Второзаконие 18:10–13.",
+            "en": "Are witches and fortune-tellers included in this prohibition? Deuteronomy 18:10–13."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Kifungu hiki kinakataa uganga, uchawi, uaguzi, kupiga bao na kutafuta habari kwa wafu.",
+            "ru": "Да. Этот отрывок запрещает гадание, колдовство, ворожбу, предсказания и обращение к умершим.",
+            "en": "Yes. This passage forbids divination, witchcraft, sorcery, fortune-telling, and seeking information from the dead."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "refs": [
+            "LEV.19.31",
+            "LEV.20.27"
+          ],
+          "swali": {
+            "sw": "Mungu amewaamuru nini wale waushikao uchawi? Mambo ya Walawi 19:31; 20:27.",
+            "ru": "Что Бог повелел относительно тех, кто занимается волшебством? Левит 19:31; 20:27.",
+            "en": "What did God command concerning those who practice witchcraft? Leviticus 19:31; 20:27."
+          },
+          "muhtasari": {
+            "sw": "Mungu aliwaamuru watu wake wasiende kwa wapiga ramli au wachawi, na sheria ilitamka hukumu kali kwa wanaofanya mambo hayo.",
+            "ru": "Бог повелел Своему народу не обращаться к вызывающим духов и волшебникам; закон предусматривал строгое наказание для занимающихся этим.",
+            "en": "God commanded His people not to turn to mediums or spiritists; the law prescribed severe judgment for those who practiced such things."
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "1SA.28.3",
+            "1SA.28.7",
+            "1SA.28.8",
+            "1SA.28.9",
+            "1SA.28.10",
+            "1SA.28.11",
+            "1SA.28.12",
+            "1SA.28.13",
+            "1SA.28.14",
+            "1SA.28.15",
+            "1SA.28.16",
+            "1SA.28.17",
+            "1SA.28.18",
+            "1SA.28.19",
+            "1SA.28.20"
+          ],
+          "swali": {
+            "sw": "Mfalme Sauli aliivunja amri hii? 1 Samweli 28:3, 7–20.",
+            "ru": "Нарушил ли царь Саул эту заповедь? 1 Царств 28:3, 7–20.",
+            "en": "Did King Saul break this commandment? 1 Samuel 28:3, 7–20."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Sauli alimtafuta mwanamke mwenye pepo wa utambuzi ili amwite Samweli, kinyume cha amri ya Mungu.",
+            "ru": "Да. Саул обратился к женщине, вызывавшей духов, чтобы она вызвала Самуила, нарушив Божью заповедь.",
+            "en": "Yes. Saul sought out a woman who consulted spirits to summon Samuel, contrary to God’s command."
+          }
+        },
+        {
+          "n": 13,
+          "refs": [
+            "GAL.5.19",
+            "GAL.5.20",
+            "GAL.5.21"
+          ],
+          "swali": {
+            "sw": "Je, uchawi utamzuia mtu kuingia katika ufalme wa Mungu? Wagalatia 5:19–21.",
+            "ru": "Помешает ли колдовство человеку войти в Царство Божье? Галатам 5:19–21.",
+            "en": "Will witchcraft prevent a person from entering the kingdom of God? Galatians 5:19–21."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Uchawi umetajwa miongoni mwa matendo ya mwili ambayo huwazuia wanaoyafanya kurithi ufalme wa Mungu.",
+            "ru": "Да. Волшебство перечислено среди дел плоти, из-за которых совершающие их не наследуют Царства Божьего.",
+            "en": "Yes. Witchcraft is listed among the works of the flesh that keep those who practice them from inheriting the kingdom of God."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, uchawi utamzuia mtu kuingia katika ufalme wa Mungu? Wagalatia 5:19–21.",
+              "ru": "Помешает ли колдовство человеку войти в Царство Божье? Галатам 5:19–21.",
+              "en": "Will witchcraft prevent a person from entering the kingdom of God? Galatians 5:19–21."
+            },
+            "options": [
+              {
+                "sw": "Hapana, uchawi hauna uhusiano na maisha ya kiroho.",
+                "ru": "Нет, колдовство не связано с духовной жизнью.",
+                "en": "No, witchcraft has no connection with spiritual life."
+              },
+              {
+                "sw": "Ndiyo, uchawi ni mojawapo ya matendo ya mwili.",
+                "ru": "Да, колдовство — одно из дел плоти.",
+                "en": "Yes, witchcraft is one of the works of the flesh."
+              },
+              {
+                "sw": "Ni wale tu wanaoamini uchawi ndio wanaozuiwa.",
+                "ru": "Только те, кто верит в колдовство, не наследуют Царства.",
+                "en": "Only those who believe in witchcraft are excluded."
+              }
+            ],
+            "answer": 1,
+            "hint": "GAL.5.19–21"
+          }
+        },
+        {
+          "n": 14,
+          "refs": [
+            "REV.21.8"
+          ],
+          "swali": {
+            "sw": "Ni akina nani watajwao kuwa wamewekwa akiba kwa ziwa la moto? Ufunuo 21:8.",
+            "ru": "Кто, согласно тексту, предназначен для озера огненного? Откровение 21:8.",
+            "en": "Who is said to have their part in the lake of fire? Revelation 21:8."
+          },
+          "muhtasari": {
+            "sw": "Waoga, wasioamini, wachukizao, wauaji, wazinzi, wachawi, waabudu sanamu na waongo wote.",
+            "ru": "Боязливые, неверные, скверные, убийцы, любодеи, чародеи, идолослужители и все лжецы.",
+            "en": "The cowardly, unbelieving, abominable, murderers, sexually immoral, sorcerers, idolaters, and all liars."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Mungu Anatoa Ulinzi wa Kuzuia Uchawi",
+        "ru": "Бог даёт защиту от колдовства",
+        "en": "God Provides Protection Against Witchcraft"
+      },
+      "questions": [
+        {
+          "n": 15,
+          "refs": [
+            "ISA.8.19",
+            "ISA.8.20",
+            "NUM.23.23",
+            "2TI.1.7"
+          ],
+          "swali": {
+            "sw": "Watu wa Mungu wanapaswa kumwomba nani daima? Isaya 8:19, 20. Je, tunapaswa kuogopa kulogwa? Hesabu 23:23; 2 Timotheo 1:7.",
+            "ru": "К кому народ Божий должен обращаться за советом? Исаии 8:19, 20. Следует ли нам бояться колдовства? Числа 23:23; 2 Тимофею 1:7.",
+            "en": "Whom should God’s people seek continually? Isaiah 8:19, 20. Should we fear being cursed by witchcraft? Numbers 23:23; 2 Timothy 1:7."
+          },
+          "muhtasari": {
+            "sw": "Watu wa Mungu wanapaswa kumwomba Mungu na kulifuata Neno lake, si kutafuta msaada kwa wachawi. Hawapaswi kuishi kwa hofu, kwa maana Mungu ametupa roho ya nguvu, upendo na moyo wa kiasi.",
+            "ru": "Народ Божий должен обращаться к Богу и следовать Его Слову, а не искать помощи у колдунов. Нам не следует жить в страхе, потому что Бог дал нам дух силы, любви и целомудрия.",
+            "en": "God’s people should seek God and follow His Word, not look for help from sorcerers. They should not live in fear, for God has given us a spirit of power, love, and a sound mind."
+          }
+        },
+        {
+          "n": 16,
+          "refs": [
+            "PSA.91.1",
+            "PSA.91.2",
+            "PSA.91.3",
+            "PSA.91.4",
+            "PSA.91.5",
+            "PSA.91.6",
+            "PSA.91.7",
+            "PSA.91.8",
+            "PSA.91.9",
+            "PSA.91.10",
+            "PSA.91.11",
+            "PSA.91.12",
+            "PSA.91.13",
+            "PSA.91.14",
+            "PSA.91.15",
+            "PSA.91.16"
+          ],
+          "swali": {
+            "sw": "Kunatolewa ahadi gani ya ulinzi? Zaburi 91:1–16.",
+            "ru": "Какое обетование о защите дано нам? Псалом 90:1–16.",
+            "en": "What promise of protection is given? Psalm 91:1–16."
+          },
+          "muhtasari": {
+            "sw": "Mtu anayekaa mahali pa siri pake Aliye Juu atakaa chini ya uvuli wa Mwenyezi. Mungu ameahidi kuwa kimbilio, ngome na mlinzi wa wanaomtumaini.",
+            "ru": "Пребывающий под кровом Всевышнего покоится под сенью Всемогущего. Бог обещает быть убежищем, крепостью и защитником тех, кто уповает на Него.",
+            "en": "The one who dwells in the secret place of the Most High shall abide under the shadow of the Almighty. God promises to be the refuge, fortress, and protector of those who trust in Him."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kunatolewa ahadi gani ya ulinzi? Zaburi 91:1–16.",
+              "ru": "Какое обетование о защите дано нам? Псалом 90:1–16.",
+              "en": "What promise of protection is given? Psalm 91:1–16."
+            },
+            "options": [
+              {
+                "sw": "Mungu ni kimbilio na ngome ya wanaomtumaini.",
+                "ru": "Бог — убежище и крепость уповающих на Него.",
+                "en": "God is the refuge and fortress of those who trust in Him."
+              },
+              {
+                "sw": "Mtu hatakuwa na matatizo kamwe.",
+                "ru": "Человек никогда не столкнётся с трудностями.",
+                "en": "A person will never face difficulties."
+              },
+              {
+                "sw": "Ulinzi hupatikana kwa kwenda kwa wapiga ramli.",
+                "ru": "Защита обретается через обращение к предсказателям.",
+                "en": "Protection is obtained by consulting fortune-tellers."
+              }
+            ],
+            "answer": 0,
+            "hint": "PSA.91.1–16"
+          }
+        },
+        {
+          "n": 17,
+          "refs": [
+            "2TI.1.7",
+            "1JN.4.18"
+          ],
+          "swali": {
+            "sw": "Je, woga wa mtu una sehemu katika maisha ya Mkristo? 2 Timotheo 1:7; 1 Yohana 4:18.",
+            "ru": "Есть ли место страху в жизни христианина? 2 Тимофею 1:7; 1 Иоанна 4:18.",
+            "en": "Does fear have a place in the Christian life? 2 Timothy 1:7; 1 John 4:18."
+          },
+          "muhtasari": {
+            "sw": "Hapana. Mungu hatupi roho ya woga, bali ya nguvu, upendo na moyo wa kiasi; upendo mkamilifu huitupa hofu nje.",
+            "ru": "Нет. Бог дал нам не дух страха, но силы, любви и целомудрия; совершенная любовь изгоняет страх.",
+            "en": "No. God has not given us a spirit of fear, but of power, love, and a sound mind; perfect love casts out fear."
+          }
+        },
+        {
+          "n": 18,
+          "refs": [
+            "1TI.4.1",
+            "REV.12.12"
+          ],
+          "swali": {
+            "sw": "Je, roho hizi zitafanya kazi katika siku za mwisho? 1 Timotheo 4:1; Ufunuo 12:12.",
+            "ru": "Будут ли эти духи действовать в последние дни? 1 Тимофею 4:1; Откровение 12:12.",
+            "en": "Will these spirits be at work in the last days? 1 Timothy 4:1; Revelation 12:12."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Biblia inaonya kwamba katika nyakati za mwisho wengine watajitenga na imani, wakisikiliza roho zidanganyazo na mafundisho ya mashetani.",
+            "ru": "Да. Библия предупреждает, что в последние времена некоторые отступят от веры, внимая духам обольстителям и учениям бесовским.",
+            "en": "Yes. The Bible warns that in the latter times some will depart from the faith, giving heed to deceiving spirits and doctrines of demons."
+          }
+        },
+        {
+          "n": 19,
+          "refs": [
+            "1PE.5.8",
+            "2CO.11.14"
+          ],
+          "swali": {
+            "sw": "Shughuli za Shetani zinaelezwaje? 1 Petro 5:8; 2 Wakorintho 11:14.",
+            "ru": "Как описывается деятельность сатаны? 1 Петра 5:8; 2 Коринфянам 11:14.",
+            "en": "How is Satan’s activity described? 1 Peter 5:8; 2 Corinthians 11:14."
+          },
+          "muhtasari": {
+            "sw": "Shetani hutembea huku na huku kama simba angurumaye akitafuta mtu ammeze. Pia hujigeuza kuwa malaika wa nuru ili kudanganya.",
+            "ru": "Сатана ходит, как рыкающий лев, ища, кого поглотить. Он также принимает вид ангела света, чтобы обольщать.",
+            "en": "Satan walks about like a roaring lion, seeking whom he may devour. He also transforms himself into an angel of light in order to deceive."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
