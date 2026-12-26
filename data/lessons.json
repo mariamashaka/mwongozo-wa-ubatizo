@@ -97,8 +97,16 @@
       "ru": "Победа над силами тьмы",
       "en": "Victory Over the Powers of Darkness"
     },
-    "Kanisa la Mungu",
-    "Masalio na Utume Wake",
+    {
+      "sw": "Kanisa la Mungu",
+      "ru": "Церковь Божья",
+      "en": "The Church of God"
+    },
+    {
+      "sw": "Masalio na Utume Wake",
+      "ru": "Остаток и его миссия",
+      "en": "The Remnant and Its Mission"
+    },
     "Umoja Kanisani",
     "Ubatizo",
     "Meza ya Bwana",
