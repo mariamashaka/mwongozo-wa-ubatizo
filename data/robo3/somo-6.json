@@ -1,0 +1,441 @@
+{
+  "title": {
+    "sw": "Majaribio ya Kubadili Sabato",
+    "ru": "Попытки изменить субботу",
+    "en": "Attempts to Change the Sabbath"
+  },
+  "fungu_ref": [
+    "MAT.15.9"
+  ],
+  "fungu": {
+    "sw": "“Nao waniabudu bure, wakifundisha mafundisho yaliyo maagizo ya wanadamu.” Mathayo 15:9.",
+    "ru": "«Но тщетно чтут Меня, уча учениям, заповедям человеческим». Матфея 15:9.",
+    "en": "“In vain they worship Me, teaching as doctrines the commandments of men.” Matthew 15:9."
+  },
+  "kusudi": {
+    "sw": "Kuonesha jinsi mwanadamu alivyojaribu kubadili siku ya saba na kuifanya kuwa siku ya kwanza ya juma.",
+    "ru": "Показать, как человек пытался изменить седьмой день и сделать его первым днём недели.",
+    "en": "To show how human beings attempted to change the seventh day and make it the first day of the week."
+  },
+  "utangulizi": {
+    "sw": "Mungu alipumzika, akaibariki na kuitakasa siku ya saba kama siku ya ukumbusho wa uumbaji wake. Katika amri ya nne aliwakumbusha wanadamu kuitunza. Kristo alitunza amri ya Baba yake. Lakini mwanadamu akafikiri kuzibadili. Jambo hili lilifanywaje? Nani aliyefanya mabadiliko haya?",
+    "ru": "Бог почил в седьмой день, благословил и освятил его как памятный день творения. В четвёртой заповеди Он напомнил людям о необходимости соблюдать его. Христос соблюдал заповеди Своего Отца. Но человек решил изменить их. Как это произошло? Кто произвёл эти изменения?",
+    "en": "God rested on the seventh day, blessed it, and sanctified it as a memorial of His creation. In the fourth commandment He reminded humanity to keep it. Christ kept the commandments of His Father. But human beings thought they could change them. How did this happen? Who made these changes?"
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Wakristo wa Zamani Walitunza Sabato",
+        "ru": "Ранние христиане соблюдали субботу",
+        "en": "Early Christians Kept the Sabbath"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "LUK.23.54",
+            "LUK.23.55",
+            "LUK.23.56"
+          ],
+          "swali": {
+            "sw": "Je, wakati wa kifo cha Kristo siku ya saba ilitunzwa na wanafunzi wake? Luka 23:54–56.",
+            "ru": "Соблюдали ли ученики Христа седьмой день во время Его смерти? Луки 23:54–56.",
+            "en": "Did Christ’s disciples keep the seventh day at the time of His death? Luke 23:54–56."
+          },
+          "muhtasari": {
+            "sw": "Baada ya Yesu kufa, wanawake waliokuwa pamoja naye walipumzika siku ya Sabato kama ilivyoamriwa, kisha wakaandaa manukato baada ya Sabato.",
+            "ru": "После смерти Иисуса женщины, бывшие с Ним, покоились в субботу, как заповедано, а благовония приготовили после субботы.",
+            "en": "After Jesus died, the women who had been with Him rested on the Sabbath, as commanded, and prepared spices after the Sabbath."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, wanawake waliokuwa pamoja na Yesu walifanya nini siku ya Sabato baada ya kifo chake? Luka 23:54–56.",
+              "ru": "Что сделали женщины, бывшие с Иисусом, в субботу после Его смерти? Луки 23:54–56.",
+              "en": "What did the women who had been with Jesus do on the Sabbath after His death? Luke 23:54–56."
+            },
+            "options": [
+              {
+                "sw": "Walipumzika kama ilivyoamriwa.",
+                "ru": "Они покоились, как было заповедано.",
+                "en": "They rested, as commanded."
+              },
+              {
+                "sw": "Walienda safari ndefu.",
+                "ru": "Они отправились в дальнее путешествие.",
+                "en": "They went on a long journey."
+              },
+              {
+                "sw": "Walianza kazi yao ya kawaida.",
+                "ru": "Они приступили к обычной работе.",
+                "en": "They began their usual work."
+              }
+            ],
+            "answer": 0,
+            "hint": "LUK.23.54–56"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "ACT.13.14",
+            "ACT.13.42",
+            "ACT.16.13"
+          ],
+          "swali": {
+            "sw": "Je, Mtume Paulo alitunza Sabato? Matendo 13:14, 42; 16:13.",
+            "ru": "Соблюдал ли апостол Павел субботу? Деяния 13:14, 42; 16:13.",
+            "en": "Did the apostle Paul keep the Sabbath? Acts 13:14, 42; 16:13."
+          },
+          "muhtasari": {
+            "sw": "Paulo alihudhuria ibada na kuhubiri siku ya Sabato, na alienda mahali pa kusali siku hiyo.",
+            "ru": "Павел участвовал в богослужении и проповедовал в субботу, а также приходил в место молитвы в этот день.",
+            "en": "Paul attended worship and preached on the Sabbath, and he went to a place of prayer on that day."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "ACT.17.2",
+            "ACT.17.11",
+            "LUK.4.16"
+          ],
+          "swali": {
+            "sw": "Je, Paulo na Yesu walikuwa na mazoea ya kwenda katika ibada za dini katika siku ya Sabato? Matendo 17:2, 11; Luka 4:16.",
+            "ru": "Было ли у Павла и Иисуса обыкновение посещать богослужения в субботу? Деяния 17:2, 11; Луки 4:16.",
+            "en": "Was it the custom of Paul and Jesus to attend religious services on the Sabbath? Acts 17:2, 11; Luke 4:16."
+          },
+          "muhtasari": {
+            "sw": "Yesu alikuwa na desturi ya kwenda sinagogini siku ya Sabato, na Paulo alikuwa na desturi ya kuzungumza na watu kuhusu Maandiko siku hiyo.",
+            "ru": "Иисус имел обыкновение приходить в синагогу в субботу, а Павел в этот день беседовал с людьми о Писаниях.",
+            "en": "Jesus customarily went to the synagogue on the Sabbath, and Paul customarily reasoned with people from the Scriptures on that day."
+          },
+          "rasmi": {
+            "sw": "Misemo “kama ilivyokuwa desturi yake” hudhihirisha wazi kuwa Paulo na Kristo hawakuabudu katika siku nyingine isipokuwa siku ya Sabato.",
+            "ru": "Выражение «как было у него в обыкновении» ясно показывает, что Павел и Христос совершали поклонение не в какой-либо другой день, а в субботу.",
+            "en": "The expression “as his custom was” clearly shows that Paul and Christ worshiped on the Sabbath rather than on another day."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "ACT.18.4",
+            "ACT.18.11"
+          ],
+          "swali": {
+            "sw": "Jambo gani linaonesha kuwa hii ilikuwa desturi ya Paulo? Matendo 18:4, 11.",
+            "ru": "Что показывает, что это было обыкновением Павла? Деяния 18:4, 11.",
+            "en": "What shows that this was Paul’s custom? Acts 18:4, 11."
+          },
+          "muhtasari": {
+            "sw": "Paulo alijadiliana katika sinagogi kila Sabato, na aliendelea kufanya hivyo kwa muda wa mwaka mmoja na miezi sita huko Korintho.",
+            "ru": "Павел рассуждал в синагоге каждую субботу и продолжал так поступать в Коринфе в течение года и шести месяцев.",
+            "en": "Paul reasoned in the synagogue every Sabbath and continued doing so in Corinth for a year and six months."
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "REV.1.10"
+          ],
+          "swali": {
+            "sw": "Je, mtume Yohana pia alikuwa mtunzaji wa Sabato? Ufunuo 1:10.",
+            "ru": "Соблюдал ли апостол Иоанн субботу? Откровение 1:10.",
+            "en": "Did the apostle John also keep the Sabbath? Revelation 1:10."
+          },
+          "muhtasari": {
+            "sw": "Katika Ufunuo 1:10 Yohana anataja “siku ya Bwana.” Somo linahusisha usemi huo na Sabato, siku ambayo Maandiko huiita siku takatifu ya Bwana. [REVIEW: utambulisho wa “siku ya Bwana” katika mstari huu ni hitimisho la kitabu, si maelezo yaliyo wazi ndani ya mstari wenyewe.]",
+            "ru": "В Откровении 1:10 Иоанн упоминает «день Господень». Урок связывает это выражение с субботой — святым днём Господа, о котором говорят Писания. [REVIEW: отождествление «дня Господня» с субботой является выводом учебника, а не прямым пояснением самого стиха.]",
+            "en": "In Revelation 1:10, John mentions “the Lord’s day.” The lesson connects this expression with the Sabbath, the holy day of the Lord described in Scripture. [REVIEW: identifying “the Lord’s day” as the Sabbath is the lesson’s interpretation, not an explicit explanation within the verse itself.]"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "refs": [
+            "2TH.2.3",
+            "2TH.2.4",
+            "2TH.2.7",
+            "ACT.20.29",
+            "ACT.20.30"
+          ],
+          "swali": {
+            "sw": "Je, Mtume Paulo alizungumzia juu ya kuzuka kwa hali ya uasi? 2 Wathesalonike 2:3, 4, 7; Matendo 20:29, 30.",
+            "ru": "Говорил ли апостол Павел о возникновении отступления? 2 Фессалоникийцам 2:3, 4, 7; Деяния 20:29, 30.",
+            "en": "Did the apostle Paul speak about the rise of apostasy? 2 Thessalonians 2:3, 4, 7; Acts 20:29, 30."
+          },
+          "muhtasari": {
+            "sw": "Paulo alionya kuhusu uasi utakaokuja, nguvu ya uasi huo na watu watakaoinuka na kupotosha kweli.",
+            "ru": "Павел предупреждал о грядущем отступлении, его силе и людях, которые восстанут и будут искажать истину.",
+            "en": "Paul warned about a coming apostasy, its power, and people who would arise and distort the truth."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Paulo alionya kuhusu nini katika 2 Wathesalonike 2:3, 4, 7?",
+              "ru": "О чём предупреждал Павел во 2 Фессалоникийцам 2:3, 4, 7?",
+              "en": "What did Paul warn about in 2 Thessalonians 2:3, 4, 7?"
+            },
+            "options": [
+              {
+                "sw": "Kuzuka kwa uasi.",
+                "ru": "О возникновении отступления.",
+                "en": "The rise of apostasy."
+              },
+              {
+                "sw": "Kumalizika kwa uumbaji.",
+                "ru": "О завершении творения.",
+                "en": "The completion of creation."
+              },
+              {
+                "sw": "Kuchaguliwa kwa mfalme mpya wa Israeli.",
+                "ru": "Об избрании нового царя Израиля.",
+                "en": "The appointment of a new king of Israel."
+              }
+            ],
+            "answer": 0,
+            "hint": "2TH.2.3–7"
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "DAN.7.25"
+          ],
+          "swali": {
+            "sw": "Kuna mtu mwingine pia aliyesemwa juu ya uasi huu? Danieli 7:25.",
+            "ru": "Говорится ли ещё о ком-либо в связи с этим отступлением? Даниила 7:25.",
+            "en": "Is anyone else mentioned in connection with this apostasy? Daniel 7:25."
+          },
+          "muhtasari": {
+            "sw": "Danieli 7:25 inazungumzia mamlaka inayosemwa kuwa itasema maneno dhidi ya Aliye Juu, kuwatesa watakatifu na kujaribu kubadili majira na sheria.",
+            "ru": "В Даниила 7:25 говорится о власти, которая будет произносить слова против Всевышнего, преследовать святых и пытаться изменить времена и закон.",
+            "en": "Daniel 7:25 speaks of a power that will speak against the Most High, persecute the saints, and attempt to change times and law."
+          }
+        },
+        {
+          "n": 8,
+          "refs": [],
+          "swali": {
+            "sw": "Kwa vipi siku ya kwanza ya juma ilianza kutunzwa badala ya Sabato ya siku ya saba? [REVIEW: hakuna rejeo la Biblia linaloonekana baada ya swali kwenye picha.]",
+            "ru": "Как первый день недели начали соблюдать вместо субботы, седьмого дня? [REVIEW: на фотографии после вопроса не видно библейской ссылки.]",
+            "en": "How did the first day of the week begin to be observed instead of the seventh-day Sabbath? [REVIEW: no Bible reference is visible after the question in the photograph.]"
+          },
+          "muhtasari": {
+            "sw": "Maelezo ya somo yanasema kuwa desturi ya Jumapili ilienea hatua kwa hatua; kwanza ilifuatwa na baadhi ya watu na baadaye ikahusishwa na mamlaka ya kanisa na sheria za serikali.",
+            "ru": "Согласно пояснению урока, обычай воскресного дня распространялся постепенно: сначала его придерживались некоторые люди, а позднее он был связан с церковной властью и государственными законами.",
+            "en": "According to the lesson’s explanation, Sunday observance spread gradually: it was first followed by some people and later became associated with church authority and civil laws."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "refs": [],
+          "swali": {
+            "sw": "Nani alifanya Jumapili kuwa siku ya mapumziko kisheria?",
+            "ru": "Кто законодательно установил воскресенье как день отдыха?",
+            "en": "Who legally established Sunday as a day of rest?"
+          },
+          "muhtasari": {
+            "sw": "Maelezo ya kitabu yanamtaja Mfalme Konstantino, ambaye mwaka 321 alitoa amri ya kiraia kuhusu kusimamisha kazi za kawaida za mijini siku ya Jumapili. [REVIEW: rejeo la kihistoria halikuandikwa pamoja na swali kwenye picha; chanzo kilichonukuliwa ni Encyclopaedia Britannica.]",
+            "ru": "В пояснении учебника назван император Константин, который в 321 году издал гражданский указ о прекращении обычных городских работ по воскресеньям. [REVIEW: историческая ссылка не указана рядом с вопросом на фотографии; в тексте приводится Encyclopaedia Britannica.]",
+            "en": "The textbook’s explanation names Emperor Constantine, who in 321 issued a civil decree concerning the suspension of ordinary urban work on Sundays. [REVIEW: no historical reference is printed beside the question in the photograph; the explanation cites Encyclopaedia Britannica.]"
+          },
+          "rasmi": {
+            "sw": "Mfalme Konstantino (aliyekufa 337), mwongofu wa Ukristo, kwa mara ya kwanza alihalalisha kisheria Jumapili katika mwaka 321, alipotoa tangazo kwamba kazi zote zisimamishwe Jumapili, isipokuwa wakulima wangeweza kufanya kazi inapolazimu. “Sunday,” Encyclopaedia Britannica, Encyclopaedia Britannica 2008 Ultimate Reference Suite. Chicago: Encyclopaedia Britannica, 2008.",
+            "ru": "Император Константин (ум. 337), обращённый в христианство, впервые придал воскресенью законодательный статус в 321 году, издав указ о прекращении всех работ по воскресеньям, за исключением сельскохозяйственных работ, если в них возникала необходимость. “Sunday,” Encyclopaedia Britannica, Encyclopaedia Britannica 2008 Ultimate Reference Suite. Chicago: Encyclopaedia Britannica, 2008.",
+            "en": "Emperor Constantine (d. 337), a convert to Christianity, first gave Sunday legal recognition in 321, when he decreed that all work should cease on Sunday, except for agricultural work when necessary. “Sunday,” Encyclopaedia Britannica, Encyclopaedia Britannica 2008 Ultimate Reference Suite. Chicago: Encyclopaedia Britannica, 2008."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani aliyetajwa katika somo kuwa alitoa amri ya kiraia kuhusu mapumziko ya Jumapili mwaka 321?",
+              "ru": "Кто, согласно уроку, издал в 321 году гражданский указ о воскресном отдыхе?",
+              "en": "Who, according to the lesson, issued a civil decree concerning Sunday rest in 321?"
+            },
+            "options": [
+              {
+                "sw": "Mfalme Konstantino.",
+                "ru": "Император Константин.",
+                "en": "Emperor Constantine."
+              },
+              {
+                "sw": "Mtume Paulo.",
+                "ru": "Апостол Павел.",
+                "en": "The apostle Paul."
+              },
+              {
+                "sw": "Musa.",
+                "ru": "Моисей.",
+                "en": "Moses."
+              }
+            ],
+            "answer": 0,
+            "hint": "HISTORIA: 321"
+          }
+        },
+        {
+          "n": 10,
+          "refs": [],
+          "swali": {
+            "sw": "Nani anayo madai ya kubadili siku ya mapumziko? [REVIEW: swali linaonekana wazi; marejeo hayakuonekana.]",
+            "ru": "Кто претендует на право изменить день покоя? [REVIEW: вопрос читается; ссылки на источники не видны.]",
+            "en": "Who claims the authority to change the day of rest? [REVIEW: the question is legible; no references are visible.]"
+          },
+          "muhtasari": {
+            "sw": "Maelezo yanatoa nukuu kutoka kwa waandishi wa Kikatoliki kuhusu madai ya Kanisa Katoliki juu ya mamlaka ya kubadili siku ya ibada. [REVIEW: sehemu ya utambulisho wa msemaji kabla ya nukuu ya Cardinal Gibbons imefichwa na ukingo.]",
+            "ru": "В пояснении приводятся цитаты католических авторов о притязаниях Католической церкви на право изменять день богослужения. [REVIEW: часть указания на автора перед цитатой кардинала Гиббонса скрыта изгибом страницы.]",
+            "en": "The explanation quotes Catholic writers concerning the Catholic Church’s claim to authority to change the day of worship. [REVIEW: part of the attribution before the Cardinal Gibbons quotation is obscured by the page curve.]"
+          },
+          "rasmi": {
+            "sw": "Baada ya Jumapili kufanywa na serikali kuwa siku ya mapumziko kisheria, kanisa Katoliki likafuata kufundisha kuwa hiyo ndiyo siku ya ibada. Askofu wa kanisa anashuhudia akisema: “Unaweza kusoma Biblia Mwanzo mpaka Ufunuo, na hutapata hata mstari unaotakasa Jumapili. Maandiko yanashuhudia utunzaji wa Jumamosi, siku ambayo hatukuitakasa.” Cardinal Gibbons, The Faith of Our Fathers, edition 1892, uk. 111. Mahali pengine tunasoma: “Jumapili ni amri ya Kikatoliki, na kuabudiwa kwake kunalindwa na amri za Kikatoliki. Toka mwanzo wa Maandiko mpaka mwisho hakuna neno lolote linalokubali mabadiliko ya Sabato na kuifanya siku ya kwanza ya juma.” Catholic Press (Sydney, Australia), Aug. 25, 1900. [REVIEW: maneno machache ya utambulisho wa msemaji na sehemu za mistari karibu na ukingo wa kulia zimefichwa; nukuu ya pili imenakiliwa kwa kadiri inavyoonekana.]",
+            "ru": "После того как государство законодательно установило воскресенье как день отдыха, Католическая церковь последовала этому примеру, уча, что это день богослужения. Епископ церкви свидетельствует: «Вы можете прочитать Библию от Бытия до Откровения и не найдёте ни одного стиха, освящающего воскресенье. Писание свидетельствует о соблюдении субботы — дня, который мы не освятили». Кардинал Гиббонс, The Faith of Our Fathers, издание 1892 года, с. 111. В другом месте читаем: «Воскресенье — установление Католической церкви, и его соблюдение защищается католическими предписаниями. От начала Писания до конца нет ни одного слова, которое разрешало бы изменение субботы и превращение первого дня недели в день покоя». Catholic Press (Сидней, Австралия), 25 августа 1900 года. [REVIEW: несколько слов об авторе первой цитаты и окончания строк у правого края скрыты; вторая цитата передана настолько близко, насколько позволяет изображение.]",
+            "en": "After Sunday was made a legally recognized day of rest by the state, the Catholic Church followed by teaching that it was the day of worship. A church bishop is quoted as saying: “You may read the Bible from Genesis to Revelation, and you will not find a single line that sanctifies Sunday. The Scriptures uphold the observance of Saturday, the day we have not sanctified.” Cardinal Gibbons, The Faith of Our Fathers, 1892 edition, p. 111. Elsewhere we read: “Sunday is a Catholic institution, and its observance is defended by Catholic precepts. From the beginning of Scripture to the end there is not a single word that permits the change of the Sabbath and the making of the first day of the week [the day of rest].” Catholic Press (Sydney, Australia), Aug. 25, 1900. [REVIEW: some words identifying the first speaker and line endings near the right edge are obscured; the second quotation is transcribed as closely as the image allows.]"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Waprotestanti na Majaribio ya Mabadiliko ya Sabato",
+        "ru": "Протестанты и попытки изменить субботу",
+        "en": "Protestants and the Attempts to Change the Sabbath"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "refs": [],
+          "swali": {
+            "sw": "Je, mabadiliko haya yamekubaliwa na Waprotestanti?",
+            "ru": "Приняли ли протестанты эти изменения?",
+            "en": "Have Protestants accepted these changes?"
+          },
+          "muhtasari": {
+            "sw": "Maelezo yananukuu waandishi na viongozi wa Kiprotestanti wakikiri kwamba Jumapili haina msingi wa amri ya Agano Jipya, na kwamba utunzaji wa Jumapili ulitokana na mapokeo ya kanisa. [REVIEW: nukuu zinaendelea kwenye ukingo wa kulia; majina na maneno machache yamefifia.]",
+            "ru": "В пояснении цитируются протестантские авторы и церковные деятели, признающие, что воскресенье не основано на заповеди Нового Завета и что его соблюдение связано с церковным преданием. [REVIEW: цитаты подходят к правому краю; некоторые имена и слова размыты.]",
+            "en": "The explanation quotes Protestant writers and church leaders acknowledging that Sunday is not based on a New Testament command and that its observance arose from church tradition. [REVIEW: the quotations run into the curved right edge; some names and words are blurred.]"
+          },
+          "rasmi": {
+            "sw": "“Imefahamika wazi kuwa tutashika Sabato hata ingawa kuna shida kiasi gani. Sabato ni moja ya sheria takatifu. Hatuwezi kuzitumia amri hizi katika kuishika Jumapili. Hakuna katika Agano Jipya mahali ambapo pamesemwa kuwa tunakuwa na makosa kwa kuivunja Jumapili.” D. B. M. Dale (Congregationalist), in the Ten Commandments, Hodder and Stoughton, uk. 106, 107. “Hakuna neno, hakuna kielelezo, katika Agano Jipya kinachozuia kufanya kazi katika siku ya Jumapili. Mapumziko ya Jumapili hayana sheria takatifu.” Canon Eyton (Church of England), The Ten Commandments, Trübner and Co. “Siku sasa imebadilika kutoka katika siku ya saba na kuwa siku ya kwanza ya juma. Lakini hatukupatani na maandiko yanayoruhusu mabadiliko hayo, basi tunaweza kusema kuwa yalifanywa na nguvu za Kanisa.” Explanation of Catechism (Protestant Episcopal). [REVIEW: baadhi ya maneno na alama za uakifishaji zimefifia kwenye ukingo wa picha.]",
+            "ru": "«Стало ясно, что мы должны соблюдать субботу, несмотря на любые трудности. Суббота — одна из священных заповедей. Мы не можем применять эти заповеди для соблюдения воскресенья. В Новом Завете нигде не сказано, что мы согрешаем, нарушая воскресенье». Д. Б. М. Дейл (конгрегационалист), The Ten Commandments, Hodder and Stoughton, с. 106–107. «В Новом Завете нет ни слова, ни примера, запрещающего работать в воскресенье. Воскресный покой не имеет священного закона». Канон Эйтон (Церковь Англии), The Ten Commandments, Trübner and Co. «День теперь изменён с седьмого дня на первый день недели. Но мы не находим в Писании основания для такого изменения; следовательно, можно сказать, что оно было совершено властью Церкви». Explanation of Catechism (Протестантская епископальная церковь). [REVIEW: некоторые слова и знаки препинания размыты у края изображения.]",
+            "en": "“It is plainly understood that we should keep the Sabbath, whatever the difficulty may be. The Sabbath is one of the sacred commandments. We cannot apply these commandments to the observance of Sunday. Nowhere in the New Testament is it said that we are guilty of breaking Sunday.” D. B. M. Dale (Congregationalist), The Ten Commandments, Hodder and Stoughton, pp. 106–107. “There is no word, no example, in the New Testament that forbids working on Sunday. Sunday rest has no sacred law.” Canon Eyton (Church of England), The Ten Commandments, Trübner and Co. “The day has now been changed from the seventh day to the first day of the week. But we find no scriptural authority for such a change; therefore, we may say that it was made by the authority of the Church.” Explanation of Catechism (Protestant Episcopal). [REVIEW: some words and punctuation are blurred at the edge of the image.]"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni msingi gani unaotolewa katika nukuu za viongozi wa Kiprotestanti kuhusu utunzaji wa Jumapili?",
+              "ru": "Какое основание приводится в цитатах протестантских деятелей относительно соблюдения воскресенья?",
+              "en": "What basis do the quoted Protestant writers give for Sunday observance?"
+            },
+            "options": [
+              {
+                "sw": "Amri iliyo wazi katika Agano Jipya.",
+                "ru": "Прямая заповедь Нового Завета.",
+                "en": "An explicit command in the New Testament."
+              },
+              {
+                "sw": "Mapokeo na mamlaka ya kanisa, si amri iliyo wazi ya Agano Jipya.",
+                "ru": "Церковное предание и власть церкви, а не прямая заповедь Нового Завета.",
+                "en": "Church tradition and church authority, rather than an explicit New Testament command."
+              },
+              {
+                "sw": "Amri ya Musa kuhusu Pasaka.",
+                "ru": "Заповедь Моисея о Пасхе.",
+                "en": "The Mosaic command concerning Passover."
+              }
+            ],
+            "answer": 1,
+            "hint": "MAT.15.8–9"
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "MAT.15.8",
+            "MAT.15.9"
+          ],
+          "swali": {
+            "sw": "Kuna hasara gani ya kufundisha au kufuata maagizo ya wanadamu? Mathayo 15:8, 9.",
+            "ru": "Какой вред приносит обучение человеческим заповедям или следование им? Матфея 15:8, 9.",
+            "en": "What is the harm in teaching or following human commandments? Matthew 15:8, 9."
+          },
+          "muhtasari": {
+            "sw": "Kufuata maagizo ya wanadamu badala ya amri ya Mungu kunaweza kufanya ibada iwe bure na kuondoa moyo wa mtu mbali na Mungu.",
+            "ru": "Следование человеческим заповедям вместо Божьих может сделать поклонение тщетным и отдалить сердце человека от Бога.",
+            "en": "Following human commandments instead of God’s commandments can make worship vain and turn a person’s heart away from God."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na Mathayo 15:8, 9, ibada inayotegemea maagizo ya wanadamu badala ya mafundisho ya Mungu huwa na hali gani?",
+              "ru": "Согласно Матфея 15:8, 9, какова участь поклонения, основанного на человеческих заповедях вместо Божьего учения?",
+              "en": "According to Matthew 15:8, 9, what is the result of worship based on human commandments rather than God’s teaching?"
+            },
+            "options": [
+              {
+                "sw": "Inakuwa ibada ya bure.",
+                "ru": "Такое поклонение становится тщетным.",
+                "en": "Such worship becomes vain."
+              },
+              {
+                "sw": "Inakuwa bora zaidi kuliko Neno la Mungu.",
+                "ru": "Оно становится выше Слова Божьего.",
+                "en": "It becomes better than the Word of God."
+              },
+              {
+                "sw": "Haihusiani na moyo wa mtu.",
+                "ru": "Оно не связано с сердцем человека.",
+                "en": "It has no connection with a person’s heart."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.15.8–9"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": []
+    }
+  ]
+}
