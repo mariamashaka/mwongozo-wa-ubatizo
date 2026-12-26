@@ -97,32 +97,6 @@
             "sw": "Roho Mtakatifu ndani ya mwili wa Kristo ni nguvu iunganishayo na uwepo wake huunganisha kila sehemu ya mwili wa Kristo.",
             "ru": "Святой Дух в теле Христа — объединяющая сила, и Его присутствие соединяет каждую часть тела Христа.",
             "en": "The Holy Spirit within the body of Christ is the unifying power, and His presence unites every part of Christ’s body."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Ni nani anayewaunganisha waumini katika mwili mmoja?",
-              "ru": "Кто объединяет верующих в одно тело?",
-              "en": "Who unites believers into one body?"
-            },
-            "options": [
-              {
-                "sw": "Roho Mtakatifu.",
-                "ru": "Roho Mtakatifu.",
-                "en": "The Holy Spirit."
-              },
-              {
-                "sw": "Utaifa.",
-                "ru": "Национальность.",
-                "en": "Nationality."
-              },
-              {
-                "sw": "Utajiri.",
-                "ru": "Богатство.",
-                "en": "Wealth."
-              }
-            ],
-            "answer": 0,
-            "hint": "1CO.12.13"
           }
         },
         {
@@ -198,32 +172,6 @@
             "sw": "Ndiyo. Roho mmoja hugawa karama kwa kila mtu apendavyo, kama vile mwili ulivyo mmoja lakini una viungo vingi vyenye kazi tofauti.",
             "ru": "Да. Один и тот же Дух распределяет дары каждому, как Ему угодно, подобно тому как тело одно, но имеет много членов с разными функциями.",
             "en": "Yes. The one Spirit distributes gifts to each person as He wills, just as the body is one but has many members with different functions."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Umoja wa kanisa unamaanisha nini kuhusu washiriki?",
-              "ru": "Что единство Церкви означает для её членов?",
-              "en": "What does church unity mean for its members?"
-            },
-            "options": [
-              {
-                "sw": "Wote wawe na kazi na karama zinazofanana.",
-                "ru": "Все должны иметь одинаковые служения и дары.",
-                "en": "Everyone must have identical ministries and gifts."
-              },
-              {
-                "sw": "Washiriki wanaweza kuwa na karama na kazi tofauti, lakini ni mwili mmoja.",
-                "ru": "У членов могут быть разные дары и служения, но они составляют одно тело.",
-                "en": "Members may have different gifts and tasks, yet they are one body."
-              },
-              {
-                "sw": "Tofauti zote lazima ziondolewe.",
-                "ru": "Все различия должны быть устранены.",
-                "en": "All differences must be eliminated."
-              }
-            ],
-            "answer": 1,
-            "hint": "1CO.12.11-12"
           }
         },
         {
@@ -307,32 +255,6 @@
             "sw": "Amri mpya ya Yesu ni kupendana kama alivyotupenda. Upendo huo ndio alama ambayo watu watatambua kuwa sisi ni wanafunzi wake.",
             "ru": "Новая заповедь Иисуса — любить друг друга, как Он возлюбил нас. Эта любовь станет признаком, по которому люди узнают Его учеников.",
             "en": "Jesus’ new commandment is that we love one another as He loved us. This love is the sign by which people will recognize His disciples."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Ni kanuni gani kuu inayojenga umoja wa kanisa?",
-              "ru": "Какой главный принцип созидает единство Церкви?",
-              "en": "What central principle builds church unity?"
-            },
-            "options": [
-              {
-                "sw": "Upendo wa Kristo unaoonekana katika kupendana.",
-                "ru": "Любовь Христа, проявляющаяся во взаимной любви.",
-                "en": "Christ’s love expressed in loving one another."
-              },
-              {
-                "sw": "Kufanana kwa kila mshiriki.",
-                "ru": "Одинаковость всех членов.",
-                "en": "All members being alike."
-              },
-              {
-                "sw": "Mamlaka ya mwanadamu.",
-                "ru": "Человеческая власть.",
-                "en": "Human authority."
-              }
-            ],
-            "answer": 0,
-            "hint": "JHN.13.34-35"
           }
         },
         {
@@ -438,32 +360,6 @@
             "sw": "Ukweli kwamba wanadamu wote wameumbwa kwa mfano wa Mungu, kwamba wote wana haki ya kufaidii matunda ya kafara ya Yesu pale msalabani, kwa sababu Yesu alifia wote, na kwamba wanadamu wote wanasimama mbele za Mungu kama wadham[REVIEW: neno linaonekana kama “wadham...”], unaondoa kila aina ya ubaguzi. Kwa msingi huu wa uumbaji na wokovu, wanadamu wote ni sawa, na kila aina ya ubaguzi umetoka kwa yule mwovu, uwe ni kati ya matajiri na masikini, wanaume kwa wanawake, kabila moja kwa kabila jingine.\n\nUbaguzi ni sumu kubwa ya umoja na usingeruhusiwa kuwa na sehemu kati ya wafuasi wa Kristo.\n\n“[Hakuna] tofauti inayotambulishwa na Mungu ambayo imejengwa juu ya misingi ya utaifa, rangi, au daraja la mtu katika jamii. Yeye ni muumbaji wa wanadamu wote. Wanadamu wote ni watu wa familia moja kwa sababu ya uumbaji, na wote ni wamoja kwa sababu ya ukombozi. Kristo alikuja kuvunjilia mbali kila ukuta unaotenganisha, kufungua na kuacha wazi kila chumba cha hekalu, ili kwamba kila roho iwe na uhuru wa kumfikia Mungu.” COL, uk. 386.",
             "ru": "Тот факт, что все люди созданы по образу Божьему, что все имеют право воспользоваться плодами жертвы Иисуса на кресте, потому что Иисус умер за всех, и что все люди предстают перед Богом как [НЕРАЗБОРЧИВО: слово после «как»], устраняет всякий вид дискриминации. На основании творения и спасения все люди равны, а всякая дискриминация исходит от лукавого — будь то между богатыми и бедными, мужчинами и женщинами, одним племенем и другим.\n\nДискриминация — великий яд для единства, и ей не должно быть места среди последователей Христа.\n\n«[Богом не признаётся] различие, основанное на национальности, расе или общественном положении человека. Он — Творец всех людей. Все люди принадлежат к одной семье благодаря творению, и все едины благодаря искуплению. Христос пришёл разрушить всякую разделяющую стену, открыть каждое отделение храма, чтобы каждая душа имела свободу приблизиться к Богу». COL, стр. 386.",
             "en": "The fact that all human beings are created in God’s image, that all have the right to benefit from the fruits of Jesus’ sacrifice on the cross because Jesus died for all, and that all people stand before God as [REVIEW: word after “as” is unclear], removes every form of discrimination. On the basis of creation and salvation, all people are equal, and every form of discrimination comes from the evil one—whether between rich and poor, men and women, or one tribe and another.\n\nDiscrimination is a great poison to unity and should have no place among Christ’s followers.\n\n“[No] distinction is recognized by God that is based on nationality, race, or a person’s rank in society. He is the Creator of all humanity. All human beings belong to one family by creation, and all are one by redemption. Christ came to break down every separating wall, to open every compartment of the temple, so that every soul might have freedom to approach God.” COL, p. 386."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Ni mambo gani yasiyopaswa kuwa sababu ya ubaguzi kanisani?",
-              "ru": "Что не должно становиться причиной дискриминации в Церкви?",
-              "en": "What should never be a cause of discrimination in the church?"
-            },
-            "options": [
-              {
-                "sw": "Rangi, kabila, jinsia na hali ya kijamii.",
-                "ru": "Цвет кожи, племя, пол и общественное положение.",
-                "en": "Race, tribe, sex, and social status."
-              },
-              {
-                "sw": "Imani katika Kristo.",
-                "ru": "Вера во Христа.",
-                "en": "Faith in Christ."
-              },
-              {
-                "sw": "Kumfuata Yesu.",
-                "ru": "Следование за Иисусом.",
-                "en": "Following Jesus."
-              }
-            ],
-            "answer": 0,
-            "hint": "GAL.3.26-28"
           }
         },
         {
@@ -482,32 +378,6 @@
             "sw": "Karama za huduma zimetolewa kwa kusudi la kuwakamilisha watakatifu kwa kazi ya huduma na kuujenga mwili wa Kristo, mpaka wote tufikie umoja wa imani na kumjua Mwana wa Mungu.",
             "ru": "Дары служения даны для приготовления святых к делу служения и созидания тела Христова, пока все не придём к единству веры и познанию Сына Божьего.",
             "en": "The gifts of ministry are given to equip the saints for service and build up the body of Christ until all attain unity of faith and knowledge of the Son of God."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Karama za huduma zinatolewa kwa kusudi gani?",
-              "ru": "Для чего даются дары служения?",
-              "en": "For what purpose are ministry gifts given?"
-            },
-            "options": [
-              {
-                "sw": "Kuwakamilisha watakatifu na kuujenga mwili wa Kristo.",
-                "ru": "Совершать святых и созидать тело Христа.",
-                "en": "To equip the saints and build up the body of Christ."
-              },
-              {
-                "sw": "Kuwafanya washiriki washindane.",
-                "ru": "Заставить членов Церкви соперничать.",
-                "en": "To make church members compete."
-              },
-              {
-                "sw": "Kuondoa huduma zote tofauti.",
-                "ru": "Устранить все различные служения.",
-                "en": "To eliminate all different ministries."
-              }
-            ],
-            "answer": 0,
-            "hint": "EPH.4.11-13"
           }
         },
         {
@@ -527,32 +397,6 @@
             "sw": "Paulo aliwasihi waumini waseme mamoja, wasiwe na faraka, bali wafanywe wakamilifu katika nia moja na shauri moja. Kristo hagawanyiki; hakuna budi kujitambulisha kwa viongozi wa kibinadamu.",
             "ru": "Павел призвал верующих говорить одно, не иметь разделений, но быть соединёнными в одном духе и мысли. Христос не разделился; нельзя делить себя по именам человеческих руководителей.",
             "en": "Paul urged believers to speak the same thing, have no divisions, and be united in the same mind and judgment. Christ is not divided; believers must not identify themselves by human leaders."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Paulo aliwaomba waumini wa Korintho wafanye nini?",
-              "ru": "К чему Павел призвал верующих в Коринфе?",
-              "en": "What did Paul urge the believers in Corinth to do?"
-            },
-            "options": [
-              {
-                "sw": "Wawe na nia moja na wasiwe na faraka.",
-                "ru": "Быть единомысленными и не иметь разделений.",
-                "en": "Be united in mind and have no divisions."
-              },
-              {
-                "sw": "Wafuate viongozi tofauti.",
-                "ru": "Следовать разным руководителям.",
-                "en": "Follow different leaders."
-              },
-              {
-                "sw": "Waache kukutana.",
-                "ru": "Перестать собираться вместе.",
-                "en": "Stop meeting together."
-              }
-            ],
-            "answer": 0,
-            "hint": "1CO.1.10-13"
           }
         },
         {
