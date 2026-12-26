@@ -432,5 +432,19 @@
       },
       "questions": []
     }
+  ],
+  "review_notes": [
+    {
+      "page": 78,
+      "section": "Alhamisi, swali la 6, Maelezo",
+      "issue": "Katika nukuu ya DA, uk. 389, neno baada ya “Mwokozi” halisomeki kwa uhakika kwenye picha; pia neno linaloonekana kama “nadaharia” linaweza kuwa kosa la uchapishaji au usomaji.",
+      "used": "“kumpokea Yesu kama Mwokozi wetu” na “Maarifa ya nadaharia hayatatufaidia.”"
+    },
+    {
+      "page": 78,
+      "section": "Alhamisi, swali la 6, Maelezo",
+      "issue": "Uandishi wa nukuu ya Kiswahili una sehemu zinazohitaji kulinganishwa na nakala ya karatasi; tafsiri imetolewa kwa maana inayosomeka.",
+      "used": "Nukuu imetafsiriwa kama kupokea Yesu kama Mwokozi binafsi na kuishi kwa kumtegemea."
+    }
   ]
 }
