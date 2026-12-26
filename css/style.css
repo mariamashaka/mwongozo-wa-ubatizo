@@ -36,3 +36,4 @@ summary{cursor:pointer;padding:12px 0;font-weight:700}
 .scripture summary{color:var(--green);padding:8px 0}.scripture iframe{display:block;border-radius:4px;margin:8px 0}
 .summary-text ol{margin:0;padding-left:24px}.summary-point{padding:0 0 10px}
 .path{margin-top:28px}
+.orig{font-weight:700;color:var(--green)}
