@@ -99,32 +99,6 @@
             "sw": "Muhuri wa kiserikali ni lazima uwe na mambo haya matatu.\na. Jina la Mtoa sheria\nb. Cheo chake, jina la kazi au mamlaka, na\nc. Eneo la utawala",
             "ru": "Государственная печать должна содержать три элемента:\na. Имя законодателя;\nb. Его должность или полномочия;\nc. Территорию его власти.",
             "en": "An official seal must contain these three elements:\na. The name of the lawgiver;\nb. The lawgiver’s title, office, or authority; and\nc. The territory of the jurisdiction."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Ni mambo gani matatu yanayopatikana kwenye muhuri wa kiserikali?",
-              "ru": "Какие три элемента содержит государственная печать?",
-              "en": "What three elements are found on an official seal?"
-            },
-            "options": [
-              {
-                "sw": "Jina la mtoa sheria, cheo/mamlaka yake, na eneo la utawala.",
-                "ru": "Имя законодателя, его должность/полномочия и территория власти.",
-                "en": "The lawgiver’s name, title/authority, and territory."
-              },
-              {
-                "sw": "Jina la shahidi, tarehe na sahihi.",
-                "ru": "Имя свидетеля, дата и подпись.",
-                "en": "A witness’s name, date, and signature."
-              },
-              {
-                "sw": "Jina la mji, idadi ya watu na mwaka.",
-                "ru": "Название города, население и год.",
-                "en": "The city name, population, and year."
-              }
-            ],
-            "answer": 0,
-            "hint": "MUHURI: vipengele 3"
           }
         },
         {
@@ -399,32 +373,6 @@
             "sw": "Ufunuo 12:17 unaonesha mgongano kati ya wale wanaoshika amri za Mungu na wale wanaompinga Mungu; makundi hayo yanatofautishwa kwa utii wao.",
             "ru": "Откровение 12:17 показывает противостояние между соблюдающими заповеди Божьи и теми, кто противится Богу; эти группы различаются своим послушанием.",
             "en": "Revelation 12:17 shows a conflict between those who keep God’s commandments and those who oppose God; the groups are distinguished by their obedience."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Ufunuo 12:17 inawatambulisha watu wa Mungu kwa sifa gani?",
-              "ru": "Каким признаком Откровение 12:17 характеризует народ Божий?",
-              "en": "By what characteristic does Revelation 12:17 identify God’s people?"
-            },
-            "options": [
-              {
-                "sw": "Wanashika amri za Mungu na kuwa na ushuhuda wa Yesu.",
-                "ru": "Они соблюдают заповеди Божьи и имеют свидетельство Иисуса.",
-                "en": "They keep the commandments of God and have the testimony of Jesus."
-              },
-              {
-                "sw": "Wanapokea mamlaka ya mnyama.",
-                "ru": "Они принимают власть зверя.",
-                "en": "They accept the beast’s authority."
-              },
-              {
-                "sw": "Wanaacha amri za Mungu.",
-                "ru": "Они оставляют заповеди Божьи.",
-                "en": "They abandon God’s commandments."
-              }
-            ],
-            "answer": 0,
-            "hint": "REV.12.17"
           }
         }
       ]
