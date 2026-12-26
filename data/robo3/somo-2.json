@@ -1,0 +1,476 @@
+{
+  "title": {
+    "sw": "Sheria ya Mungu",
+    "ru": "Закон Божий",
+    "en": "The Law of God"
+  },
+  "fungu_ref": [
+    "PSA.19.7"
+  ],
+  "fungu": {
+    "sw": "“Sheria ya Bwana ni kamilifu, Huiburudisha nafsi.” Zaburi 19:7.",
+    "ru": "«Закон Господа совершен, укрепляет душу». Псалом 19:8 (в синодальной нумерации).",
+    "en": "“The law of the LORD is perfect, converting the soul.” Psalm 19:7."
+  },
+  "kusudi": {
+    "sw": "Kuelewa mahitaji ya amri za Mungu na udumifu wake.",
+    "ru": "Понять требования Божьих заповедей и их непреходящий характер.",
+    "en": "To understand the requirements of God’s commandments and their permanence."
+  },
+  "utangulizi": {
+    "sw": "Hukumu inawezekana ikiwa kuna sheria. Kwa sababu sheria za Bwana ndiyo njia ambayo imewekwa katika hukumu na katika kujaribu maisha na matendo yetu, ni lazima tujifunze hizo sheria.",
+    "ru": "Суд возможен только там, где есть закон. Поскольку закон Господа является мерилом, установленным для суда и проверки нашей жизни и поступков, нам необходимо изучать этот закон.",
+    "en": "Judgment is possible where there is a law. Since the law of the Lord is the standard established in judgment and for examining our lives and actions, we must study that law."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Amri za Mungu",
+        "ru": "Заповеди Божьи",
+        "en": "God’s Commandments"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "ECC.12.13"
+          ],
+          "swali": {
+            "sw": "Imesemwa kuwa kazi ya mwanadamu ni nini? Mhubiri 12:13.",
+            "ru": "В чём состоит обязанность человека? Екклесиаст 12:13.",
+            "en": "What is the duty of humanity? Ecclesiastes 12:13."
+          },
+          "muhtasari": {
+            "sw": "Kumcha Mungu na kushika amri zake; hii ndiyo impasayo kila mtu.",
+            "ru": "Бояться Бога и соблюдать Его заповеди — в этом состоит всё для человека.",
+            "en": "To fear God and keep His commandments; this is the whole duty of humanity."
+          },
+          "rasmi": {
+            "sw": "“Asili kuu ya Sheria za Mungu ni katika hekalu la mbinguni, mahali penye nakala ya asili isiyo na makosa ya kile kilichoandikwa juu ya mbao za mawe, na kunakiliwa na Musa katika vitabu vyake vitano.” GC, uk. 434.",
+            "ru": "«Первоначальный Закон Божий находится в небесном святилище, где хранится подлинник, безошибочно записанный на каменных скрижалях и воспроизведённый Моисеем в его пяти книгах». GC, с. 434.",
+            "en": "“The original Law of God is in the heavenly sanctuary, where the flawless original of what was written on the tables of stone is kept, and was copied by Moses in his five books.” GC, p. 434."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Imesemwa kuwa kazi ya mwanadamu ni nini? Mhubiri 12:13.",
+              "ru": "В чём состоит обязанность человека? Екклесиаст 12:13.",
+              "en": "What is the duty of humanity? Ecclesiastes 12:13."
+            },
+            "options": [
+              {
+                "sw": "Kumcha Mungu na kushika amri zake.",
+                "ru": "Бояться Бога и соблюдать Его заповеди.",
+                "en": "To fear God and keep His commandments."
+              },
+              {
+                "sw": "Kutafuta hekima ya kibinadamu pekee.",
+                "ru": "Искать только человеческую мудрость.",
+                "en": "To seek human wisdom alone."
+              },
+              {
+                "sw": "Kufuata desturi za watu.",
+                "ru": "Следовать человеческим обычаям.",
+                "en": "To follow human traditions."
+              }
+            ],
+            "answer": 0,
+            "hint": "ECC.12.13"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "DEU.4.12",
+            "DEU.4.13"
+          ],
+          "swali": {
+            "sw": "Mungu alimpa mwanadamu sheria? Kumbukumbu la Torati 4:12,13.",
+            "ru": "Дал ли Бог человеку закон? Второзаконие 4:12, 13.",
+            "en": "Did God give humanity the law? Deuteronomy 4:12, 13."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Mungu aliwajulisha watu agano lake na kuwaamuru kushika amri zake kumi.",
+            "ru": "Да. Бог открыл людям Свой завет и повелел соблюдать Свои десять заповедей.",
+            "en": "Yes. God made His covenant known to the people and commanded them to keep His Ten Commandments."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "PSA.19.7",
+            "PSA.19.8",
+            "ROM.7.12"
+          ],
+          "swali": {
+            "sw": "Ushuhuda gani umetolewa kuhusu sheria za Mungu? Zaburi 19:7,8; Warumi 7:12.",
+            "ru": "Какое свидетельство дано о Божьем законе? Псалом 19:8–9; Римлянам 7:12.",
+            "en": "What testimony is given concerning God’s law? Psalm 19:7, 8; Romans 7:12."
+          },
+          "muhtasari": {
+            "sw": "Sheria ya Bwana ni kamilifu, ushuhuda wake ni wa kweli, na sheria yenyewe ni takatifu, ya haki na njema.",
+            "ru": "Закон Господа совершен, свидетельство Его верно, а сам закон свят, праведен и благ.",
+            "en": "The law of the LORD is perfect, His testimony is sure, and the law itself is holy, righteous, and good."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Kristo na Amri za Mungu",
+        "ru": "Христос и заповеди Божьи",
+        "en": "Christ and God’s Commandments"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "PSA.40.7",
+            "PSA.40.8",
+            "MAT.5.17"
+          ],
+          "swali": {
+            "sw": "Yesu alikuwa na nia gani kuhusu sheria za Mungu? Zaburi 40:7,8; Mathayo 5:17.",
+            "ru": "Как Иисус относился к Закону Божьему? Псалом 39:8–9; Матфея 5:17.",
+            "en": "What attitude did Jesus have toward God’s law? Psalm 40:7, 8; Matthew 5:17."
+          },
+          "muhtasari": {
+            "sw": "Alifurahia kufanya mapenzi ya Mungu; sheria ilikuwa moyoni mwake. Hakuja kuitangua sheria, bali kuitimiza.",
+            "ru": "Он желал исполнять волю Божью; закон был у Него в сердце. Он пришёл не нарушить закон, но исполнить его.",
+            "en": "He delighted to do God’s will; the law was in His heart. He came not to abolish the law, but to fulfil it."
+          },
+          "rasmi": {
+            "sw": "“Katika kanuni za amri yake takatifu, Mungu ametoa sheria kamili ya maisha; na ametamka kwamba amri hii, ambayo yodi moja wala nukta moja haijabadilika, itaendelea kudumisha madai yake kwa wanadamu hadi mwisho wa wakati. Kristo alikuja kuinua amri na kuipatia heshima. Alionesha kuwa imejengwa juu ya msingi mpana wa upendo kwa Mungu na upendo kwa mwanadamu, na kwamba utiii kwa sheria zake hujumisha wajibu wote wa mwanadamu. Katika maisha yake yeye mwenyewe alionesha mfano wa utii wa amri ya Mungu.” AA, uk. 505.",
+            "ru": "«В заповедях Своего святого Закона Бог дал совершенное правило жизни и провозгласил, что этот закон, в котором не изменится ни одна йота или черта, будет сохранять свои требования к людям до конца времени. Христос пришёл возвеличить закон и прославить его. Он показал, что закон основан на широкой основе любви к Богу и любви к человеку и что послушание его заповедям включает в себя весь долг человека. Своей жизнью Он Сам явил пример послушания заповедям Божьим». AA, с. 505.",
+            "en": "“In the precepts of His holy law, God has given a perfect rule of life, and He has declared that this law, not one jot or tittle of which has changed, will continue to hold its claims upon humanity to the end of time. Christ came to exalt the law and make it honourable. He showed that it is built upon the broad foundation of love to God and love to humanity, and that obedience to its precepts comprises the whole duty of humanity. In His own life He set an example of obedience to the commandments of God.” AA, p. 505."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Yesu alikuwa na nia gani kuhusu sheria za Mungu? Zaburi 40:7,8; Mathayo 5:17.",
+              "ru": "Как Иисус относился к Закону Божьему? Псалом 39:8–9; Матфея 5:17.",
+              "en": "What attitude did Jesus have toward God’s law? Psalm 40:7, 8; Matthew 5:17."
+            },
+            "options": [
+              {
+                "sw": "Alikuja kuitangua sheria.",
+                "ru": "Он пришёл отменить закон.",
+                "en": "He came to abolish the law."
+              },
+              {
+                "sw": "Alifurahia kufanya mapenzi ya Mungu na alikuja kuitimiza sheria.",
+                "ru": "Он желал исполнять волю Божью и пришёл исполнить закон.",
+                "en": "He delighted to do God’s will and came to fulfil the law."
+              },
+              {
+                "sw": "Alifundisha kwamba sheria haikuwa na maana tena.",
+                "ru": "Он учил, что закон больше не имеет значения.",
+                "en": "He taught that the law no longer mattered."
+              }
+            ],
+            "answer": 1,
+            "hint": "PSA.40.7; PSA.40.8; MAT.5.17"
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "MAT.19.17"
+          ],
+          "swali": {
+            "sw": "Je, Yesu aliwatia watu wengine nguvu ili washike amri za Mungu? Mathayo 19:17.",
+            "ru": "Побуждал ли Иисус других людей соблюдать заповеди Божьи? Матфея 19:17.",
+            "en": "Did Jesus urge others to keep God’s commandments? Matthew 19:17."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Yesu alisema kwamba mtu akitaka kuingia katika uzima, ashike amri.",
+            "ru": "Да. Иисус сказал, что желающий войти в жизнь должен соблюдать заповеди.",
+            "en": "Yes. Jesus said that if someone wished to enter into life, they should keep the commandments."
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "ROM.3.20",
+            "1JN.3.4"
+          ],
+          "swali": {
+            "sw": "Sheria hudhihirisha nini? Warumi 3:20; 1 Yohana 3:4.",
+            "ru": "Что обнаруживает закон? Римлянам 3:20; 1 Иоанна 3:4.",
+            "en": "What does the law reveal? Romans 3:20; 1 John 3:4."
+          },
+          "muhtasari": {
+            "sw": "Sheria hutufahamisha dhambi; dhambi ni uasi wa sheria.",
+            "ru": "Закон даёт познание греха; грех есть беззаконие.",
+            "en": "The law gives us knowledge of sin; sin is lawlessness."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Sheria Ambayo Inatakiwa Kutunzwa",
+        "ru": "Закон, который необходимо соблюдать",
+        "en": "The Law That Must Be Kept"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "refs": [
+            "JAS.2.10"
+          ],
+          "swali": {
+            "sw": "Fungu gani la sheria linapaswa kutunzwa? Yakobo 2:10.",
+            "ru": "Какую часть закона необходимо соблюдать? Иакова 2:10.",
+            "en": "What portion of the law must be kept? James 2:10."
+          },
+          "muhtasari": {
+            "sw": "Sheria yote inapaswa kutunzwa; kuvunja amri moja ni kuwa na hatia ya kuivunja sheria.",
+            "ru": "Необходимо соблюдать весь закон; нарушение одной заповеди делает человека виновным в нарушении закона.",
+            "en": "The whole law must be kept; breaking one commandment makes a person guilty of breaking the law."
+          },
+          "rasmi": {
+            "sw": "“Shetani sasa anadai kuwa sheria za Mungu alizoweka mwenyewe ni za uongo, na kwamba sehemu zake zimeondolewa. Huu utakuwa uongo mkubwa ambao Shetani ataleta katika ulimwengu. Hataki kuzishambulia sheria zote; kwa sababu anajua wazi kwamba kama atawafanya watu kuidharau angalau sheria moja, kusudi lake litakuwa limetimizwa. ‘Maana mtu awaye yote atakayeishika sheria yote, ila akajikwaa katika neno moja, amekosa juu ya yote.’ Yakobo 2:10. Kwa kukubali kuvunja sheria moja, wanadamu wanakuwa wamewekwa chini ya nguvu za Shetani. Kwa kuweka sheria za wanadamu badala ya sheria za Mungu, kwa njia hiyo Shetani atatafuta kutawala dunia.” DA, uk. 763.",
+            "ru": "«Теперь сатана утверждает, что установленные Самим Богом законы ложны и что некоторые их части отменены. Это будет великим обманом, который сатана принесёт в мир. Он не стремится нападать на весь закон, потому что ясно понимает: если ему удастся заставить людей пренебречь хотя бы одной заповедью, его цель будет достигнута. “Кто соблюдает весь закон и согрешит в одном чём-нибудь, тот становится виновным во всём”. Иакова 2:10. Соглашаясь нарушить одну заповедь, люди оказываются под властью сатаны. Подменяя Божьи законы человеческими, сатана таким образом будет стремиться господствовать над миром». DA, с. 763.",
+            "en": "“Satan now claims that the laws of God Himself are false and that some parts of them have been abolished. This will be a great deception that he will bring upon the world. He does not seek to attack the whole law, for he knows well that if he can lead people to disregard even one commandment, his purpose will be accomplished. ‘For whoever shall keep the whole law, and yet stumble in one point, he is guilty of all.’ James 2:10. By consenting to break one commandment, humanity is placed under the power of Satan. By putting human laws in the place of God’s laws, Satan will seek in this way to rule the world.” DA, p. 763."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Fungu gani la sheria linapaswa kutunzwa? Yakobo 2:10.",
+              "ru": "Какую часть закона необходимо соблюдать? Иакова 2:10.",
+              "en": "What portion of the law must be kept? James 2:10."
+            },
+            "options": [
+              {
+                "sw": "Amri zile tu ambazo mtu anaona ni rahisi.",
+                "ru": "Только те заповеди, которые человеку легко соблюдать.",
+                "en": "Only the commandments a person finds easy."
+              },
+              {
+                "sw": "Sheria yote.",
+                "ru": "Весь закон.",
+                "en": "The whole law."
+              },
+              {
+                "sw": "Sheria za wanadamu badala ya sheria za Mungu.",
+                "ru": "Человеческие законы вместо Божьего закона.",
+                "en": "Human laws instead of God’s law."
+              }
+            ],
+            "answer": 1,
+            "hint": "JAS.2.10"
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "MAT.15.3",
+            "MAT.15.4",
+            "MAT.15.5",
+            "MAT.15.6",
+            "MAT.15.7",
+            "MAT.15.8",
+            "MAT.15.9"
+          ],
+          "swali": {
+            "sw": "Watu wanajaribuje kuepuka madai ya amri za Mungu? Mathayo 15:3-9.",
+            "ru": "Как люди пытаются уклониться от требований Божьих заповедей? Матфея 15:3–9.",
+            "en": "How do people try to evade the requirements of God’s commandments? Matthew 15:3–9."
+          },
+          "muhtasari": {
+            "sw": "Kwa kuweka mapokeo ya wanadamu juu ya amri ya Mungu na kutumia mapokeo hayo kama sababu ya kutotii Neno lake.",
+            "ru": "Ставя человеческие предания выше Божьих заповедей и используя их как оправдание непослушания Его Слову.",
+            "en": "By placing human traditions above God’s commandments and using them as an excuse to disobey His Word."
+          },
+          "rasmi": {
+            "sw": "“Vita dhidi ya amri za Mungu ambavyo vilianza mbinguni vitaendelea mpaka mwisho wa wakati. Kila mtu atajaribiwa. Kutii au kutotii ndiyo uamuzi utakaopaswa kufanywa ulimwenguni. Wote wataitwa kuja kuchagua kati ya amri za Mungu na za wanadamu. Hapa mstari utachorwa wa kugawa makundi haya mawili. Kutakuwapo mafungu mawili. ... tabia itakuwa imekuzwa kabisa, na wote wataonesha upande ambao wamesimama, iwapo ni upande wa utii au wa uasi.” DA, uk. 763.",
+            "ru": "«Борьба против заповедей Божьих, начавшаяся на небе, будет продолжаться до конца времени. Каждый человек будет испытан. Вопрос послушания или непослушания станет решающим для мира. Всем предстоит выбрать между заповедями Божьими и человеческими. Здесь будет проведена черта, разделяющая эти две группы. Будут две группы людей… Характер окончательно сформируется, и каждый покажет, на чьей он стороне — на стороне послушания или неповиновения». DA, с. 763.",
+            "en": "“The warfare against the commandments of God, which began in heaven, will continue until the end of time. Everyone will be tested. Obedience or disobedience will be the decision to be made in the world. All will be called to choose between the commandments of God and those of men. Here the line will be drawn that divides these two groups. There will be two groups… Character will have been fully developed, and all will show which side they have chosen, whether the side of obedience or disobedience.” DA, p. 763."
+          }
+        },
+        {
+          "n": 9,
+          "refs": [
+            "PSA.111.7",
+            "PSA.111.8"
+          ],
+          "swali": {
+            "sw": "Amri za Mungu zitaendelea kwa muda gani? Zaburi 111:7,8.",
+            "ru": "Как долго будут существовать заповеди Божьи? Псалом 111:7–8.",
+            "en": "How long will God’s commandments endure? Psalm 111:7, 8."
+          },
+          "muhtasari": {
+            "sw": "Zitadumu milele na milele; zimewekwa imara na za kweli.",
+            "ru": "Они пребудут во веки веков; они утверждены и истинны.",
+            "en": "They endure forever and ever; they are established and true."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Amri za Mungu zitaendelea kwa muda gani? Zaburi 111:7,8.",
+              "ru": "Как долго будут существовать заповеди Божьи? Псалом 111:7–8.",
+              "en": "How long will God’s commandments endure? Psalm 111:7, 8."
+            },
+            "options": [
+              {
+                "sw": "Mpaka mwisho wa kizazi kimoja.",
+                "ru": "До конца одного поколения.",
+                "en": "Until the end of one generation."
+              },
+              {
+                "sw": "Mpaka sheria za wanadamu zibadilike.",
+                "ru": "Пока не изменятся человеческие законы.",
+                "en": "Until human laws change."
+              },
+              {
+                "sw": "Milele na milele.",
+                "ru": "Во веки веков.",
+                "en": "Forever and ever."
+              }
+            ],
+            "answer": 2,
+            "hint": "PSA.111.7; PSA.111.8"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Maana ya Amri za Mungu",
+        "ru": "Значение Божьих заповедей",
+        "en": "The Meaning of God’s Commandments"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "refs": [
+            "MAT.5.21",
+            "MAT.5.22"
+          ],
+          "swali": {
+            "sw": "Kristo alionyeshaje maana halisi ya sheria? Mathayo 5:21-22.",
+            "ru": "Как Христос показал истинное значение закона? Матфея 5:21–22.",
+            "en": "How did Christ show the true meaning of the law? Matthew 5:21–22."
+          },
+          "muhtasari": {
+            "sw": "Alionyesha kwamba sheria inahusu si matendo ya nje tu, bali pia mawazo, nia na hali ya moyo; hasira dhidi ya ndugu pia inahukumiwa.",
+            "ru": "Он показал, что закон касается не только внешних поступков, но также мыслей, намерений и состояния сердца; гнев на брата также подлежит суду.",
+            "en": "He showed that the law concerns not only outward actions but also thoughts, motives, and the condition of the heart; anger against a brother is also subject to judgment."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kristo alionyeshaje maana halisi ya sheria? Mathayo 5:21-22.",
+              "ru": "Как Христос показал истинное значение закона? Матфея 5:21–22.",
+              "en": "How did Christ show the true meaning of the law? Matthew 5:21–22."
+            },
+            "options": [
+              {
+                "sw": "Sheria inahusu matendo ya nje pekee.",
+                "ru": "Закон касается только внешних поступков.",
+                "en": "The law concerns outward actions only."
+              },
+              {
+                "sw": "Sheria inahusu pia mawazo na nia za moyo.",
+                "ru": "Закон касается также мыслей и намерений сердца.",
+                "en": "The law also concerns the thoughts and intentions of the heart."
+              },
+              {
+                "sw": "Amri hazihitaji tena kutiiwa.",
+                "ru": "Заповеди больше не нужно соблюдать.",
+                "en": "The commandments no longer need to be obeyed."
+              }
+            ],
+            "answer": 1,
+            "hint": "MAT.5.21; MAT.5.22"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Namna ya Kutunza Amri za Mungu",
+        "ru": "Как соблюдать заповеди Божьи",
+        "en": "How to Keep God’s Commandments"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "refs": [
+            "ROM.7.14",
+            "ROM.7.15",
+            "ROM.7.16",
+            "ROM.7.17",
+            "ROM.7.18"
+          ],
+          "swali": {
+            "sw": "Mtu anaweza kushika sheria kwa nguvu zake mwenyewe? Warumi 7:14-18.",
+            "ru": "Может ли человек соблюдать закон собственными силами? Римлянам 7:14–18.",
+            "en": "Can a person keep the law by their own strength? Romans 7:14–18."
+          },
+          "muhtasari": {
+            "sw": "Hapana. Mwanadamu wa mwili hana uwezo wa kutimiza mema anayotamani kwa nguvu zake mwenyewe; anahitaji msaada wa Mungu.",
+            "ru": "Нет. Плотской человек не способен собственными силами совершать добро, которого желает; ему нужна помощь Бога.",
+            "en": "No. A person in the flesh cannot do the good they desire by their own strength; they need God’s help."
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "ROM.7.3",
+            "ROM.7.4"
+          ],
+          "swali": {
+            "sw": "Sharti gani ambalo limewekwa ya kumsaidia mtu katika uongozi wake? Warumi 7:3,4.",
+            "ru": "Какое условие установлено, чтобы помочь человеку в его духовной жизни? Римлянам 7:3–4.",
+            "en": "What condition is set out to help a person in their spiritual walk? Romans 7:3, 4."
+          },
+          "muhtasari": {
+            "sw": "Paulo anatumia mfano wa ndoa: kifo humfungua mtu kutoka kifungo cha sheria ya ndoa; vivyo hivyo, kwa mwili wa Kristo waamini wamekufa kwa sheria ili wawe wa Kristo aliyefufuka na kumzalia Mungu matunda.",
+            "ru": "Павел использует пример брака: смерть освобождает человека от брачного закона; так и верующие через тело Христа умерли для закона, чтобы принадлежать Воскресшему Христу и приносить плод Богу.",
+            "en": "Paul uses the example of marriage: death releases a person from the bond of the marriage law; likewise, through Christ’s body believers have died to the law so that they may belong to the risen Christ and bear fruit to God."
+          },
+          "rasmi": {
+            "sw": "“Mungu anadai ukamilifu kwa watoto wake. Amri yake ni nakala ya tabia yake mwenyewe, na ni kipimo cha tabia zote. Kiwango hiki cha milele huwekwa kwa wote ili pasiwe na kosa kuhusu aina ya watu ambao Mungu anawataka wawe sehemu ya ufalme wake. Maisha ya Kristo hapa duniani yalikuwa udhihirisho mkamilifu wa amri ya Mungu, na pale wale wanaodai kuwa watoto wa Mungu watakapokuwa na tabia kama ya Yesu, watakuwa watii wa amri za Mungu. Kisha Bwana anaweza kuwahimili na kuwalinda wawe sehemu ya wale watakaoingia familia ya mbinguni.” COL, uk. 315.",
+            "ru": "«Бог требует совершенства от Своих детей. Его закон является отражением Его собственного характера и мерилом всякого характера. Это вечное мерило дано всем, чтобы не оставалось сомнений в том, каких людей Бог желает видеть частью Своего Царства. Жизнь Христа на земле была совершенным выражением Божьего закона; когда те, кто называет себя детьми Божьими, приобретут характер Христа, они будут послушны заповедям Божьим. Тогда Господь сможет поддержать их и сохранить среди тех, кто войдёт в небесную семью». COL, с. 315.",
+            "en": "“God requires perfection of His children. His law is a transcript of His own character, and it is the standard of all character. This infinite standard is presented to all that there may be no mistake as to the kind of people whom God will have to compose His kingdom. The life of Christ on earth was a perfect expression of the law of God, and when those who claim to be children of God become Christlike in character, they will be obedient to the commandments of God. Then the Lord can trust them to be of the number who shall compose the family of heaven.” COL, p. 315."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
