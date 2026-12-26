@@ -272,6 +272,71 @@
         "issue": "The scan is soft but the main quotation and attribution GC, pp. 624–625 are legible.",
         "used": "Only the visible Swahili quotation was summarized; compare the complete quotation and its wording against the printed copy."
       }
+    ],
+    "7": [
+      {
+        "id": "robo2-somo7-p64-memory-verse",
+        "page": 64,
+        "location": "Somo la 7, Fungu la Kukariri",
+        "issue": "The right page edge curves inward and obscures the final part of the Swahili sentence after “kanisa aka...”.",
+        "used": "Reconstructed as “Kama Kristo naye alivyolipenda kanisa akajitoa kwa ajili yake.” (Ephesians 5:25); verify the exact printed wording."
+      },
+      {
+        "id": "robo2-somo7-p64-kusudi",
+        "page": 64,
+        "location": "Somo la 7, Kusudi",
+        "issue": "The right edge clips part of the phrase after “ushuhuda wa...”.",
+        "used": "Rendered as “ushuhuda wa kweli wa wakati wa mwisho”; compare the complete purpose statement with the printed page."
+      },
+      {
+        "id": "robo2-somo7-p64-utangulizi",
+        "page": 64,
+        "location": "Somo la 7, Utangulizi",
+        "issue": "The right edge partly obscures the final words of the quotation.",
+        "used": "Transcribed the visible wording as “ambao anaushikilia katika ulimwengu huu ulioasi”; verify the exact verb and citation."
+      },
+      {
+        "id": "robo2-somo7-p64-q1-maelezo",
+        "page": 64,
+        "location": "Jumapili, swali la 1, Maelezo",
+        "issue": "A word at the right edge after “Mungu. Una...” is hidden by the curved page.",
+        "used": "Reconstructed the sentence as “Msingi huo umekwisha kuwekwa tayari na Mungu, katika Kristo Yesu”; verify exact wording."
+      },
+      {
+        "id": "robo2-somo7-p64-q2-maelezo",
+        "page": 64,
+        "location": "Jumapili, swali la 2, Maelezo",
+        "issue": "Several line endings in the long explanation are hidden by the curved right edge; the Greek word explanation and some phrases are not fully legible.",
+        "used": "Transcribed the readable argument that “Mwamba huu” refers to Christ, not Peter, and completed obscured clauses contextually; verify all wording and punctuation."
+      },
+      {
+        "id": "robo2-somo7-p64-q3-maelezo",
+        "page": 64,
+        "location": "Jumatatu, swali la 3, Maelezo",
+        "issue": "The phrase after “mwamba wa uh...” is clipped by the right edge.",
+        "used": "Reconstructed it as “mwamba wa uhai”; verify the exact phrase and quotation against DA, p. 413."
+      },
+      {
+        "id": "robo2-somo7-p64-q4-maelezo",
+        "page": 64,
+        "location": "Jumatatu, swali la 4, Maelezo",
+        "issue": "Some words at the right edge of the explanation are partly clipped.",
+        "used": "Completed the visible sentence about the teachings of the apostles and prophets and not human traditions; verify exact wording."
+      },
+      {
+        "id": "robo2-somo7-p65-q6-maelezo",
+        "page": 65,
+        "location": "Jumanne, swali la 6, Maelezo",
+        "issue": "The rightmost part of the first quotation and several words in the following paragraph are soft or cut.",
+        "used": "Reconstructed the term as “mfereji” (channel) and transcribed the visible quotation; verify the exact text and source references AA p. 600 and GW p. 200."
+      },
+      {
+        "id": "robo2-somo7-p65-q11-maelezo",
+        "page": 65,
+        "location": "Alhamisi, swali la 11, Maelezo",
+        "issue": "The explanation is readable overall, but punctuation and the precise wording around the quotation are slightly softened.",
+        "used": "Retained the visible sentence linking “wokovu wangu u karibu kuja” with Christ’s coming and the blessing for Sabbath keepers; verify exact punctuation."
+      }
     ]
   }
 }
