@@ -1,5 +1,5 @@
 start(()=>{bar();
-pic(app,"nembo","emblem");
+const nav=app.querySelector(".bar");const mark=pic(nav,"nembo","emblem brand-mark");nav.insertBefore(mark,nav.querySelector(".grow"));
 const hero=el("header",app,null,"hero");pic(hero,"mlima","scene");
 el("h1",app,L3("Mwongozo wa Ubatizo","Путеводитель по крещению","Baptism Guide"));el("p",app,t().motto,"motto");
 for(const r in LIST){const ids=LIST[r].map((_,i)=>r+"-"+(i+1)),n=ids.filter(id=>M[id+":done"]||M[id+":read"]).length;
