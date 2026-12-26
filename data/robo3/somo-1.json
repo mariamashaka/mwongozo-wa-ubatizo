@@ -1,0 +1,399 @@
+{
+  "title": {
+    "sw": "Karama ya Unabii",
+    "ru": "Дар пророчества",
+    "en": "The Gift of Prophecy"
+  },
+  "fungu_ref": [
+    "2CH.20.20"
+  ],
+  "fungu": {
+    "sw": "“Mwaminini Bwana, Mungu wenu, mtakavyothibitika; waaminini manabii wake, mtakavyofanikiwa.” 2 Mambo ya Nyakati 20:20.",
+    "ru": "«Верьте Господу, Богу вашему, и будьте тверды; верьте пророкам Его, и будет успех вам». 2 Паралипоменон 20:20.",
+    "en": "“Believe in the LORD your God, so shall ye be established; believe his prophets, so shall ye prosper.” 2 Chronicles 20:20."
+  },
+  "kusudi": {
+    "sw": "Kuifahamu kazi ya roho ya unabii kanisani, wakati uliopita na wakati wa sasa.",
+    "ru": "Понять работу духа пророчества в церкви — в прошлом и в настоящем.",
+    "en": "To understand the work of the spirit of prophecy in the church, in the past and in the present."
+  },
+  "utangulizi": {
+    "sw": "Mojawapo ya karama kubwa za Roho Mtakatifu kanisani ni karama ya unabii, wakati mwingine inaitwa “Roho ya unabii”. Ni mojawapo ya njia za Mungu za kuwasiliana na wanadamu, mpaka Yesu ajapo mara ya pili.",
+    "ru": "Один из величайших даров Святого Духа в церкви — дар пророчества, иногда называемый «духом пророчества». Это один из способов, посредством которых Бог общается с людьми до второго пришествия Иисуса.",
+    "en": "One of the greatest gifts of the Holy Spirit in the church is the gift of prophecy, sometimes called the “spirit of prophecy.” It is one of the ways God communicates with humanity until Jesus comes the second time."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Kusudi la Unabii",
+        "ru": "Цель пророчества",
+        "en": "The Purpose of Prophecy"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "AMO.3.7",
+            "HOS.12.13"
+          ],
+          "swali": {
+            "sw": "Mungu anatoa karama ya unabii kwa kusudi gani? Amosi 3:7; Hosea 12:13.",
+            "ru": "С какой целью Бог даёт дар пророчества? Амос 3:7; Осия 12:13.",
+            "en": "For what purpose does God give the gift of prophecy? Amos 3:7; Hosea 12:13."
+          },
+          "muhtasari": {
+            "sw": "Mungu hutumia manabii kuwafunulia watu mipango yake na kuwaongoza. Unabii ni njia ya Mungu ya kujifunua na kuwasiliana na wanadamu.",
+            "ru": "Бог использует пророков, чтобы открывать людям Свои намерения и направлять их. Пророчество — один из способов, посредством которых Бог открывает Себя и общается с людьми.",
+            "en": "God uses prophets to reveal His plans to people and guide them. Prophecy is one of the ways God reveals Himself and communicates with humanity."
+          },
+          "rasmi": {
+            "sw": "Sababu kubwa tatu ni: ufunuo, uongozi na mafundisho. “Kristo aliwasisitizia wanafunzi wake umuhimu wa kujifunza unabii. . . Baada ya kufufuka kwake aliwafafanulia habari za ‘manabii wote. . . mambo yaliyomhusu yeye mwenyewe’ (Luka 24:27). Mwokozi alikuwa amesema kupitia manabii wote. . . Mungu ametupa mambo haya, na mibari yake itaandamana na kujifunza maandiko ya unabii kwa unyenyekevu na kwa maombi”. DA, uk., 234.",
+            "ru": "Три главные цели: откровение, руководство и наставление. «Христос подчёркивал Своим ученикам важность изучения пророчеств. После Своего воскресения Он объяснил им сказанное “всеми пророками” о том, “что относилось к Нему” (Луки 24:27). Спаситель говорил через всех пророков… Бог дал нам эти сведения, и Его благословение будет сопровождать изучение пророческих Писаний со смирением и молитвой». DA, с. 234.",
+            "en": "The three main purposes are revelation, guidance, and instruction. “Christ had urged upon His disciples the importance of prophetic study. . . After His resurrection He explained to them the things concerning Himself in all the prophets (Luke 24:27). The Saviour had spoken through all the prophets. . . God has given us these things, and His blessing will accompany the study of the prophetic Scriptures with humility and prayer.” DA, p. 234."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu anatoa karama ya unabii kwa kusudi gani? Amosi 3:7; Hosea 12:13.",
+              "ru": "С какой целью Бог даёт дар пророчества? Амос 3:7; Осия 12:13.",
+              "en": "For what purpose does God give the gift of prophecy? Amos 3:7; Hosea 12:13."
+            },
+            "options": [
+              {
+                "sw": "Kwa ufunuo, uongozi na mafundisho.",
+                "ru": "Для откровения, руководства и наставления.",
+                "en": "For revelation, guidance, and instruction."
+              },
+              {
+                "sw": "Ili kuchukua nafasi ya Maandiko Matakatifu.",
+                "ru": "Чтобы заменить Священное Писание.",
+                "en": "To replace the Holy Scriptures."
+              },
+              {
+                "sw": "Ili kuwapa manabii mamlaka juu ya Mungu.",
+                "ru": "Чтобы дать пророкам власть над Богом.",
+                "en": "To give prophets authority over God."
+              }
+            ],
+            "answer": 0,
+            "hint": "AMO.3.7; HOS.12.13"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "NUM.12.6"
+          ],
+          "swali": {
+            "sw": "Nabii alioneshaje kwamba alichaguliwa na Mungu achukue ujumbe wake? Hesabu 12:6.",
+            "ru": "Как пророк показывал, что Бог избрал его передать Свою весть? Числа 12:6.",
+            "en": "How did a prophet show that God had chosen him to receive His message? Numbers 12:6."
+          },
+          "muhtasari": {
+            "sw": "Mungu alijifunua kwa nabii katika maono na kusema naye katika ndoto.",
+            "ru": "Бог открывал Себя пророку в видениях и говорил с ним во сне.",
+            "en": "God revealed Himself to the prophet in visions and spoke to him in a dream."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "DEU.29.29"
+          ],
+          "swali": {
+            "sw": "Mafunuo ambayo Mungu aliyatoa kwa njia ya manabii, ni ya nani? Kumbukumbu la Torati 29:29.",
+            "ru": "Кому принадлежат откровения, которые Бог дал через пророков? Второзаконие 29:29.",
+            "en": "To whom do the revelations that God gave through the prophets belong? Deuteronomy 29:29."
+          },
+          "muhtasari": {
+            "sw": "Mambo yaliyofunuliwa ni yetu na ya watoto wetu milele, ili tuyatimize; mambo yaliyofichwa ni ya Bwana Mungu wetu.",
+            "ru": "Открытое принадлежит нам и нашим детям навеки, чтобы мы исполняли это; сокрытое принадлежит Господу, нашему Богу.",
+            "en": "The revealed things belong to us and our children forever, so that we may do them; the secret things belong to the LORD our God."
+          },
+          "rasmi": {
+            "sw": "“Wazo kwamba sehemu fulani za Biblia haziwezi kufahamika limesababisha kupuuzwa kwa baadhi ya kweli zake za maana sana. Tunapaswa kukazia na kurudia mara kwa mara ukweli kwamba, siri za Biblia si siri zinazotokana na jitihada za Mungu kuuficha ukweli, la hasha, bali ziko hivyo kwa sababu udhaifu wetu wenyewe wa kutokuwamakini kwetu wenyewe unatufanya tusiwe na uwezo wa kuelewa na kuutumia ukweli. Kushindwa kwetu kuelewa si jambo linalosababishwa na Mungu, bali ni jambo linalosababishwa na uwezo wetu mdogo. Vile vipengele vya maandiko matakatifu ambavyo huwa vinapitwa mara kwa mara kama vipengele ambavyo haiwezekani kabisa kuvielewa, Mungu anatutaka tuvielewe kwa kadri ya uwezo wa kupokea wa akili zetu.” Ed, uk., 171.",
+            "ru": "«Представление о том, что некоторые части Библии невозможно понять, привело к пренебрежению некоторыми из её важнейших истин. Нам следует постоянно подчёркивать и повторять, что тайны Библии — это не тайны, возникшие из-за желания Бога скрыть истину. Нет, они остаются тайнами из-за нашей собственной слабости и невнимательности, которые не позволяют нам понять и применить истину. Наша неспособность понять не вызвана Богом, но обусловлена ограниченностью наших возможностей. Те места Священного Писания, которые часто считают совершенно непостижимыми, Бог желает, чтобы мы понимали в меру способности нашего разума воспринимать их». Ed, с. 171.",
+            "en": "“The idea that certain portions of the Bible cannot be understood has led to the neglect of some of its most important truths. We need to emphasize and repeat often that the mysteries of the Bible are not mysteries because God has tried to hide the truth; no, they are so because our own weakness and lack of attention make us unable to understand and use the truth. Our failure to understand is not caused by God, but by our limited ability. Those portions of the Holy Scriptures that are often passed over as impossible to understand, God wants us to understand as far as our minds are able to receive them.” Ed, p. 171."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "2PE.1.21"
+          ],
+          "swali": {
+            "sw": "Ni nguvu gani iliyodhihirishwa katika kazi ya manabii? 2 Petro 1:21.",
+            "ru": "Какая сила проявлялась в служении пророков? 2 Петра 1:21.",
+            "en": "What power was manifested in the work of the prophets? 2 Peter 1:21."
+          },
+          "muhtasari": {
+            "sw": "Unabii haukuletwa kwa mapenzi ya mwanadamu; watu walinena wakiongozwa na Roho Mtakatifu.",
+            "ru": "Пророчество никогда не было произнесено по воле человека; святые Божьи люди говорили, будучи движимы Святым Духом.",
+            "en": "Prophecy did not come by the will of man; holy men of God spoke as they were moved by the Holy Spirit."
+          },
+          "rasmi": {
+            "sw": "“Hata hivyo, ukweli kwamba Mungu ameyafunua mapenzi yake kwa wanadamu kwa njia ya neno lake, haujaondoa haja ya uwepo unaoendelea wa uongozi wa Roho Mtakatifu. Kinyume chake, Roho aliahidiwa na Mwokozi wetu, kulifungua neno kwa watumishi wake, kuliangazia na kuyaingiza mafundisho ya hili neno katika maisha ya kila siku. Na kwa kuwa aliyeivuvia Biblia ni Roho wa Mungu, ni jambo lisilowezekana kabisa kwa mafundisho ya Roho kupingana hata kidogo na yale ya neno.” GC, uk., vii.",
+            "ru": "«Однако тот факт, что Бог открыл Свою волю людям через Своё Слово, не устраняет необходимости в постоянном руководстве Святого Духа. Напротив, наш Спаситель обещал Духа, чтобы открывать Слово Своим служителям, просвещать его и воплощать его учения в повседневной жизни. И поскольку Библия была вдохновлена Духом Божьим, совершенно невозможно, чтобы учения Духа хоть в малейшей степени противоречили Слову». GC, с. vii.",
+            "en": "“Yet the fact that God has revealed His will to humanity through His word has not removed the need for the continued presence and guidance of the Holy Spirit. On the contrary, the Spirit was promised by our Saviour to open the word to His servants, to enlighten it, and to bring its teachings into their daily lives. And since the Bible was inspired by the Spirit of God, it is utterly impossible for the teachings of the Spirit to conflict in the least with those of the word.” GC, p. vii."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nguvu gani iliyodhihirishwa katika kazi ya manabii? 2 Petro 1:21.",
+              "ru": "Какая сила проявлялась в служении пророков? 2 Петра 1:21.",
+              "en": "What power was manifested in the work of the prophets? 2 Peter 1:21."
+            },
+            "options": [
+              {
+                "sw": "Nguvu ya mapenzi ya mwanadamu pekee.",
+                "ru": "Только сила человеческой воли.",
+                "en": "The power of human will alone."
+              },
+              {
+                "sw": "Uongozi wa Roho Mtakatifu.",
+                "ru": "Руководство Святого Духа.",
+                "en": "The guidance of the Holy Spirit."
+              },
+              {
+                "sw": "Nguvu ya watawala wa wakati huo.",
+                "ru": "Сила правителей того времени.",
+                "en": "The power of the rulers of that time."
+              }
+            ],
+            "answer": 1,
+            "hint": "2PE.1.21"
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "1PE.1.10",
+            "1PE.1.11",
+            "DAN.9.2"
+          ],
+          "swali": {
+            "sw": "Je, ni rahisi kuufahamu ujumbe wote wa unabii? 1 Petro 1:10, 11; Daniel 9:2.",
+            "ru": "Легко ли понять всё содержание пророческой вести? 1 Петра 1:10, 11; Даниила 9:2.",
+            "en": "Is it easy to understand the entire message of prophecy? 1 Peter 1:10, 11; Daniel 9:2."
+          },
+          "muhtasari": {
+            "sw": "Si rahisi kila mara. Manabii walichunguza kwa bidii ili kuelewa maana ya ujumbe waliopokea; hata Danieli alichunguza maandiko ya manabii.",
+            "ru": "Это не всегда легко. Пророки прилежно исследовали, чтобы понять смысл полученной вести; даже Даниил изучал пророческие Писания.",
+            "en": "It is not always easy. The prophets searched diligently to understand the meaning of the message they received; even Daniel studied the prophetic Scriptures."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Kustahili Kuwa Nabii",
+        "ru": "Кто может быть пророком",
+        "en": "Who May Be a Prophet"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "refs": [
+            "AMO.7.14",
+            "AMO.7.15",
+            "2PE.1.21"
+          ],
+          "swali": {
+            "sw": "Watu wanachaguliwa na nani kuwa manabii? Amosi 7:14, 15; 2 Petro 1:21.",
+            "ru": "Кем люди избираются быть пророками? Амос 7:14, 15; 2 Петра 1:21.",
+            "en": "Who chooses people to be prophets? Amos 7:14, 15; 2 Peter 1:21."
+          },
+          "muhtasari": {
+            "sw": "Mungu ndiye anayewaita na kuwachagua manabii; ujumbe wao unatolewa chini ya uongozi wa Roho Mtakatifu.",
+            "ru": "Именно Бог призывает и избирает пророков; их весть передаётся под водительством Святого Духа.",
+            "en": "God is the One who calls and chooses prophets; their message is given under the guidance of the Holy Spirit."
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "MAT.24.11",
+            "MAT.24.24"
+          ],
+          "swali": {
+            "sw": "Yesu alilionya kanisa juu ya watu gani? Mathayo 24:11, 24.",
+            "ru": "О каких людях Иисус предупредил церковь? Матфея 24:11, 24.",
+            "en": "What kind of people did Jesus warn the church about? Matthew 24:11, 24."
+          },
+          "muhtasari": {
+            "sw": "Yesu alionya kuhusu manabii wa uongo na makristo wa uongo watakaoinuka na kuwadanganya wengi, hata kwa ishara na maajabu makubwa.",
+            "ru": "Иисус предупреждал о лжепророках и лжехристах, которые появятся и обольстят многих, даже совершая великие знамения и чудеса.",
+            "en": "Jesus warned about false prophets and false christs who would arise and deceive many, even through great signs and wonders."
+          },
+          "rasmi": {
+            "sw": "“Kazi ya Roho Mtakatifu imelaumiwa sana na makosa ya kundi lile, ambalo linadai kuwa limeongoka, linadai kuwa halina haja na uongozi wa neno la Mungu. Wanatawaliwa na mivuto ambayo wanaitazama kama sauti ya Mungu katika roho. Lakini roho inayowatawala si Roho wa Mungu. Tabia hii ya kufuata mivuto, kupuuza maandiko, inawafanya tu kuongoza kwenye kuchanganyikiwa, kudanganyika na kuharibikiwa. Tabia hii inafanya kazi ya kutekeleza mipango ya mwovu. Kwa kuwa huduma ya Roho Mtakatifu ni ya muhimu sana kwa kanisa la Kristo, ni mojawapo ya njia za Shetani, kwa kupitia makosa ya mashupavu (extremists) na wazushi (fanatics), kutupa lawama kwa kazi ya Roho, kuwafanya watu wa Mungu wapuuze chanzo hiki cha nguvu ambacho Mungu mwenyewe amekitoa.” GC, vii–viii.",
+            "ru": "«Работа Святого Духа подвергалась серьёзным обвинениям из-за заблуждений группы людей, которые утверждают, что обращены, но заявляют, будто не нуждаются в руководстве Слова Божьего. Ими управляют побуждения, которые они считают голосом Бога в душе. Но дух, управляющий ими, — не Дух Божий. Такая привычка следовать побуждениям и пренебрегать Писанием ведёт к смятению, заблуждению и гибели. Это служит осуществлению планов лукавого. Поскольку служение Святого Духа чрезвычайно важно для церкви Христа, одним из способов сатаны является использование ошибок экстремистов и фанатиков, чтобы возложить вину на работу Духа и заставить народ Божий пренебречь этим источником силы, который дал Сам Бог». GC, с. vii–viii.",
+            "en": "“The work of the Holy Spirit has been greatly blamed because of the errors of a group who claim to be converted but say they have no need of the guidance of the word of God. They are controlled by impulses which they regard as the voice of God in the soul. But the spirit that controls them is not the Spirit of God. This habit of following impulses and neglecting the Scriptures leads only to confusion, deception, and ruin. It serves the plans of the evil one. Since the ministry of the Holy Spirit is so important to the church of Christ, one of Satan’s methods, through the errors of extremists and fanatics, is to bring blame upon the work of the Spirit and cause God’s people to neglect this source of power which God Himself has given.” GC, pp. vii–viii."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Yesu alilionya kanisa juu ya watu gani? Mathayo 24:11, 24.",
+              "ru": "О каких людях Иисус предупредил церковь? Матфея 24:11, 24.",
+              "en": "What kind of people did Jesus warn the church about? Matthew 24:11, 24."
+            },
+            "options": [
+              {
+                "sw": "Manabii wa uongo na makristo wa uongo.",
+                "ru": "Лжепророках и лжехристах.",
+                "en": "False prophets and false christs."
+              },
+              {
+                "sw": "Watu wote wanaosoma Maandiko.",
+                "ru": "О всех, кто читает Писание.",
+                "en": "All people who read the Scriptures."
+              },
+              {
+                "sw": "Watu wanaohudumu kwa unyenyekevu.",
+                "ru": "О людях, служащих со смирением.",
+                "en": "People who serve humbly."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.24.11; MAT.24.24"
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "EXO.15.20",
+            "EXO.15.21",
+            "JDG.4.4",
+            "JDG.4.5",
+            "2KI.22.14",
+            "LUK.1.41",
+            "LUK.1.42",
+            "LUK.1.43",
+            "LUK.2.36",
+            "LUK.2.37",
+            "LUK.2.38",
+            "ACT.21.8",
+            "ACT.21.9"
+          ],
+          "swali": {
+            "sw": "Unawezaje kuhakikisha kwamba si wanaume tu waliopewa karama ya unabii?",
+            "ru": "Как можно убедиться, что дар пророчества был дан не только мужчинам?",
+            "en": "How can you make sure that the gift of prophecy was given not only to men?"
+          },
+          "muhtasari": {
+            "sw": "Maandiko yanataja wanawake waliokuwa manabii au waliotabiri: Miriamu, Debora, Hulda, Elisabeti, Ana na binti wanne wa Filipo.",
+            "ru": "Писание упоминает женщин, которые были пророчицами или пророчествовали: Мариамь, Девору, Олдаму, Елисавету, Анну и четырёх дочерей Филиппа.",
+            "en": "Scripture mentions women who were prophetesses or prophesied: Miriam, Deborah, Huldah, Elizabeth, Anna, and Philip’s four daughters."
+          },
+          "rasmi": {
+            "sw": "Kutoka 15:20, 21 — Miriamu, nabii mke.\\nWaamuzi 4:4, 5 — Debora nabii mke.\\n2 Wafalme 22:14 — Hulda nabii mke.\\nLuka 1:41–43 — Elisabeti, akajazwa Roho Mtakatifu.\\nLuka 2:36–38 — Ana nabii mke.\\nMatendo 21:8, 9 — Binti wanne wa Filipo waliotabiri.",
+            "ru": "Исход 15:20, 21 — Мариамь, пророчица.\\nСудей 4:4, 5 — Девора, пророчица.\\n4 Царств 22:14 — Олдама, пророчица.\\nЛуки 1:41–43 — Елисавета, исполнившаяся Святого Духа.\\nЛуки 2:36–38 — Анна, пророчица.\\nДеяния 21:8, 9 — четыре дочери Филиппа, пророчествовавшие.",
+            "en": "Exodus 15:20, 21 — Miriam, a prophetess.\\nJudges 4:4, 5 — Deborah, a prophetess.\\n2 Kings 22:14 — Huldah, a prophetess.\\nLuke 1:41–43 — Elizabeth, filled with the Holy Spirit.\\nLuke 2:36–38 — Anna, a prophetess.\\nActs 21:8, 9 — Philip’s four daughters who prophesied."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Baadhi ya Baraka za Karama ya Unabii",
+        "ru": "Некоторые благословения дара пророчества",
+        "en": "Some Blessings of the Gift of Prophecy"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "refs": [
+            "PRO.29.18"
+          ],
+          "swali": {
+            "sw": "Kanisa linapatwa na nini, lisipokuwa na Roho ya unabii? Mithali 29:18.",
+            "ru": "Что происходит с церковью, если у неё нет духа пророчества? Притчи 29:18.",
+            "en": "What happens to the church if it does not have the spirit of prophecy? Proverbs 29:18."
+          },
+          "muhtasari": {
+            "sw": "Pasipo maono, watu huacha kujizuia na kukosa mwelekeo; kanisa linahitaji uongozi wa Mungu.",
+            "ru": "Без откровения свыше народ становится необузданным и теряет направление; церковь нуждается в Божьем руководстве.",
+            "en": "Without prophetic vision, people cast off restraint and lose direction; the church needs God’s guidance."
+          }
+        },
+        {
+          "n": 10,
+          "refs": [
+            "2CH.20.20",
+            "MAT.10.41"
+          ],
+          "swali": {
+            "sw": "Ni baraka gani zinazokufuata unapokubali ujumbe wa nabii? 2 Mambo ya Nyakati 20:20; Mathayo 10:41.",
+            "ru": "Какие благословения следуют за тобой, когда ты принимаешь весть пророка? 2 Паралипоменон 20:20; Матфея 10:41.",
+            "en": "What blessings follow you when you accept a prophet’s message? 2 Chronicles 20:20; Matthew 10:41."
+          },
+          "muhtasari": {
+            "sw": "Tunapomwamini Bwana na kuwaamini manabii wake tunathibitika na kufanikiwa; anayempokea nabii kwa kuwa ni nabii atapata thawabu ya nabii.",
+            "ru": "Когда мы верим Господу и Его пророкам, мы утверждаемся и преуспеваем; принимающий пророка как пророка получит награду пророка.",
+            "en": "When we believe the Lord and His prophets, we are established and prosper; whoever receives a prophet as a prophet will receive a prophet’s reward."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni baraka gani zinazokufuata unapokubali ujumbe wa nabii? 2 Mambo ya Nyakati 20:20; Mathayo 10:41.",
+              "ru": "Какие благословения следуют за тобой, когда ты принимаешь весть пророка? 2 Паралипоменон 20:20; Матфея 10:41.",
+              "en": "What blessings follow you when you accept a prophet’s message? 2 Chronicles 20:20; Matthew 10:41."
+            },
+            "options": [
+              {
+                "sw": "Unapata thawabu ya nabii na kuimarishwa kwa kumwamini Bwana.",
+                "ru": "Получаешь награду пророка и утверждаешься верой в Господа.",
+                "en": "You receive a prophet’s reward and are established by believing the Lord."
+              },
+              {
+                "sw": "Hauhitaji tena kujifunza Maandiko.",
+                "ru": "Тебе больше не нужно изучать Писание.",
+                "en": "You no longer need to study the Scriptures."
+              },
+              {
+                "sw": "Unakuwa nabii bila kuchaguliwa na Mungu.",
+                "ru": "Ты становишься пророком без избрания Богом.",
+                "en": "You become a prophet without being chosen by God."
+              }
+            ],
+            "answer": 0,
+            "hint": "2CH.20.20; MAT.10.41"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
