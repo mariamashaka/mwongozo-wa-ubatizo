@@ -1,16 +1,17 @@
 :root{--cream:#f6edd9;--paper:#fffaf0;--ink:#22201c;--green:#1f4d36;--terra:#a4471f;--sun:#e8a33d;--water:#17607a}
 body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.5 system-ui,sans-serif}
-main{max-width:640px;margin:auto;padding:14px 14px 40px}
+main{max-width:640px;margin:auto;padding:10px 14px 40px}
 h1{font-size:30px;line-height:1.15;color:var(--green);margin:14px 0 4px}h2{color:var(--green);font-size:24px}h3{color:var(--terra);margin-bottom:6px}
 img{image-rendering:pixelated}
-.motto{color:var(--terra);font-weight:700;margin:4px 0 14px}
-.bar{display:flex;gap:6px;align-items:center}.grow{flex:1}
+.motto{color:var(--terra);font-weight:700;margin:4px 0 10px}
+.bar{display:flex;gap:6px;align-items:center;margin-bottom:6px}.grow{flex:1}
+.brand-mark{width:64px;height:64px;object-fit:contain;display:block;flex:none;margin-right:4px}
 button,.btn,a.ref{font:inherit;font-weight:700;border:3px solid var(--ink);border-radius:6px;background:var(--paper);color:var(--ink);padding:9px 14px;margin:3px 0;text-decoration:none;display:inline-block;cursor:pointer}
 .lang{padding:6px 10px}.lang.on{background:var(--green);color:#fff}
 .wide{display:block;width:100%;box-sizing:border-box;text-align:left;margin:8px 0}
-.scene{display:block;width:100%;border:3px solid var(--ink);border-radius:8px;box-sizing:border-box;margin-top:10px}
-.emblem{display:block;width:256px;max-width:80%;margin:4px auto 16px}
-.block{display:block;box-sizing:border-box;border:3px solid var(--ink);border-radius:8px;box-shadow:5px 5px 0 var(--ink);background:var(--paper);color:var(--ink);text-decoration:none;padding:14px 16px;margin:14px 0}
+.scene{display:block;width:100%;border:3px solid var(--ink);border-radius:8px;box-sizing:border-box;margin-top:0}
+.emblem{display:block;width:256px;max-width:80%;margin:4px auto 12px}
+.block{display:block;box-sizing:border-box;border:3px solid var(--ink);border-radius:8px;box-shadow:5px 5px 0 var(--ink);background:var(--paper);color:var(--ink);text-decoration:none;padding:14px 16px;margin:10px 0}
 .block:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
 .robo{display:grid;grid-template-columns:1fr auto;gap:6px;color:#fff;font-size:22px}
 .r1{background:var(--green)}.r2{background:var(--terra)}.r3{background:var(--water)}.r4{background:var(--ink)}
