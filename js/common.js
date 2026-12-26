@@ -21,7 +21,7 @@ function lessonState(id){if(M[id+":done"])return "done";return M[id+":read"]?"re
 function frontText(obj){return obj?.[M.lang]||obj?.sw||""}
 function renderSummaryPoints(parent,points){const box=el("div",parent,"","summary-text card");const list=el("ol",box);points.forEach(p=>el("li",list,tr(p),"summary-point"))}
 function link(parent,href,text,cls){const a=el("a",parent,text,cls);a.href=ROOT+href;return a}
-function pic(parent,name,cls){const i=el("img",parent,null,cls||"");i.src=ROOT+"img/"+name+".png";i.alt="";return i}
+function pic(parent,name,cls){const i=el("img",parent,null,cls||"");i.src=ROOT+"img/"+name+".png?v=25";i.alt="";return i}
 function bar(back){const n=el("nav",app,null,"bar");if(back)link(n,back,t().back,"btn");el("span",n,"","grow");for(const l of ["sw","ru","en"])btn(n,l.toUpperCase(),()=>{M.lang=l;store();draw()},M.lang===l?"lang on":"lang")}
 function start(page){draw=()=>{const y=scrollY;app.textContent="";page();scrollTo(0,y)};
  const get=f=>fetch(ROOT+"data/"+f+".json").then(r=>r.json());
