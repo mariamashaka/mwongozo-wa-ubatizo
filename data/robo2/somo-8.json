@@ -1,0 +1,463 @@
+{
+  "title": {
+    "sw": "Masalio na Utume Wake",
+    "ru": "Остаток и его миссия",
+    "en": "The Remnant and Its Mission"
+  },
+  "fungu_ref": [
+    "MRK.16.15"
+  ],
+  "fungu": {
+    "sw": "“Enendeni ulimwenguni mwote, mkaihubiri Injili kwa kila kiumbe.” Marko 16:15.",
+    "ru": "«Идите по всему миру и проповедуйте Евангелие всей твари». Марка 16:15.",
+    "en": "“Go ye into all the world, and preach the gospel to every creature.” Mark 16:15."
+  },
+  "kusudi": {
+    "sw": "Kuonesha kwamba kanisa la masalio lina kazi ya kufanya kwa ulimwengu mzima ambayo inaweza tu kumalizika [HAISOMEKI: maneno kabla ya “kila mshiriki anafanya wajibu wake”] kila mshiriki anafanya wajibu wake.",
+    "ru": "Показать, что у Церкви остатка есть работа для всего мира, которая может быть завершена только [НЕРАЗБОРЧИВО: слова перед «когда каждый член выполняет свою обязанность»], когда каждый член выполняет свою обязанность.",
+    "en": "To show that the remnant church has a work to do for the whole world, which can only be completed [ILLEGIBLE: words before “when every member does their duty”] when every member does their duty."
+  },
+  "utangulizi": {
+    "sw": "Katika zama hizi tunazoishi wapo wengi wanaodai kumwamini Kristo. Lakini katikati ya uasi mkuu unaoendelea katika siku hizi za mwisho, masalio wameitwa kutunza amri za Mungu na kuwa na imani ya Yesu. Masalio hawa wanatangaza saa ya hukumu, wanahubiri wokovu katika Kristo, na wanapiga mbiu ya kuja kwa Yesu mara ya pili. Tangazo hili limewakilishwa na mfano wa malaika watatu, na kila muumini anaitwa kuwa sehemu ya kazi hii.",
+    "ru": "В наше время многие утверждают, что верят во Христа. Но среди великого отступления, продолжающегося в эти последние дни, остаток призван соблюдать заповеди Божьи и иметь веру Иисуса. Остаток возвещает час суда, проповедует спасение во Христе и провозглашает Второе пришествие Иисуса. Это провозглашение представлено образом трёх ангелов, и каждый верующий призван стать частью этой работы.",
+    "en": "In these times in which we live, many claim to believe in Christ. But amid the great apostasy continuing in these last days, the remnant have been called to keep the commandments of God and have the faith of Jesus. The remnant proclaim the hour of judgment, preach salvation in Christ, and announce the second coming of Jesus. This proclamation is represented by the picture of the three angels, and every believer is called to be part of this work."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Masalio na Agizo la Injili",
+        "ru": "Остаток и евангельское поручение",
+        "en": "The Remnant and the Gospel Commission"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "REV.12.17",
+            "REV.19.10",
+            "REV.14.12",
+            "ROM.1.16"
+          ],
+          "swali": {
+            "sw": "Masalio ni nani? Ufunuo 12:17; 19:10; 14:12. Injili ni nini? Warumi 1:16.",
+            "ru": "Кто такие остаток? Откровение 12:17; 19:10; 14:12. Что такое Евангелие? Римлянам 1:16.",
+            "en": "Who are the remnant? Revelation 12:17; 19:10; 14:12. What is the Gospel? Romans 1:16."
+          },
+          "muhtasari": {
+            "sw": "Masalio wanatambulishwa kwa kushika amri za Mungu na kuwa na ushuhuda wa Yesu; Injili ni uweza wa Mungu uletao wokovu kwa kila aaminiye.",
+            "ru": "Остаток узнаётся по соблюдению заповедей Божьих и свидетельству Иисуса; Евангелие — сила Божья ко спасению каждого верующего.",
+            "en": "The remnant are identified by keeping God’s commandments and having the testimony of Jesus; the Gospel is God’s power for salvation to everyone who believes."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Masalio wanatambulishwa kwa sifa zipi?",
+              "ru": "По каким признакам узнаётся остаток?",
+              "en": "By what characteristics are the remnant identified?"
+            },
+            "options": [
+              {
+                "sw": "Kwa kushika amri za Mungu na kuwa na ushuhuda wa Yesu.",
+                "ru": "По соблюдению заповедей Божьих и свидетельству Иисуса.",
+                "en": "By keeping God’s commandments and having the testimony of Jesus."
+              },
+              {
+                "sw": "Kwa kuwa na mali nyingi.",
+                "ru": "По обладанию большим богатством.",
+                "en": "By possessing great wealth."
+              },
+              {
+                "sw": "Kwa kuwa taifa moja tu.",
+                "ru": "По принадлежности только к одному народу.",
+                "en": "By belonging to only one nation."
+              }
+            ],
+            "answer": 0,
+            "hint": "REV.12.17"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "REV.14.6",
+            "REV.14.7",
+            "REV.14.8",
+            "REV.14.9",
+            "REV.14.10",
+            "REV.14.11",
+            "REV.14.12",
+            "MRK.16.15"
+          ],
+          "swali": {
+            "sw": "Ni ujumbe gani ambao wamepewa kuhubiri? Ufunuo 14:6–12; Ni wangapi wapashwao kuisikia Injili? Marko 16:15.",
+            "ru": "Какую весть им поручено проповедовать? Откровение 14:6–12. Сколько людей должны услышать Евангелие? Марка 16:15.",
+            "en": "What message have they been commissioned to preach? Revelation 14:6–12. How many people should hear the Gospel? Mark 16:15."
+          },
+          "muhtasari": {
+            "sw": "Wamepewa ujumbe wa malaika watatu wa Ufunuo 14, na Injili inapaswa kuhubiriwa kwa kila kiumbe.",
+            "ru": "Им поручено возвещать весть трёх ангелов из Откровения 14; Евангелие должно быть проповедано всей твари.",
+            "en": "They have been given the three angels’ message of Revelation 14, and the Gospel is to be preached to every creature."
+          },
+          "rasmi": {
+            "sw": "“Agizo la Injili ni mkataba mkubwa wa kimishonari wa ufalme wa Kristo. Mitume walipaswa kufanya kazi kwa bidii kwa ajili ya watu, wakitoa mwito wote wa rehema. Hawapaswi kungojea watu wawaifikie; bali walipaswa kuwaendea watu wakiwa na ujumbe wao.” AA, uk. 28.",
+            "ru": "«Евангельское поручение — это великий миссионерский устав Царства Христа. Апостолы должны были усердно трудиться ради людей, предлагая им все призывы милости. Они не должны были ждать, пока люди придут к ним; напротив, они должны были идти к людям со своей вестью». AA, стр. 28.",
+            "en": "“The Gospel commission is the great missionary charter of the kingdom of Christ. The apostles were to work diligently for the people, offering every appeal of mercy. They were not to wait for people to come to them; rather, they were to go to the people with their message.” AA, p. 28."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Agizo la Injili linawataka mitume kufanya nini?",
+              "ru": "Что Евангельское поручение требовало от апостолов?",
+              "en": "What did the Gospel commission require the apostles to do?"
+            },
+            "options": [
+              {
+                "sw": "Kuwangojea watu waje kwao.",
+                "ru": "Ждать, пока люди придут к ним.",
+                "en": "Wait for people to come to them."
+              },
+              {
+                "sw": "Kuwaendea watu wakiwa na ujumbe.",
+                "ru": "Идти к людям со своей вестью.",
+                "en": "Go to the people with their message."
+              },
+              {
+                "sw": "Kuhubiri kwa viongozi pekee.",
+                "ru": "Проповедовать только руководителям.",
+                "en": "Preach only to leaders."
+              }
+            ],
+            "answer": 1,
+            "hint": "MRK.16.15"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "refs": [
+            "ROM.10.14",
+            "ROM.10.15"
+          ],
+          "swali": {
+            "sw": "Injili inatangazwa kwa njia gani? Warumi 10:14, 15.",
+            "ru": "Каким образом возвещается Евангелие? Римлянам 10:14, 15.",
+            "en": "How is the Gospel proclaimed? Romans 10:14, 15."
+          },
+          "muhtasari": {
+            "sw": "Injili inatangazwa kwa kuhubiriwa; watu husikia ujumbe, huamini na kumwita Bwana.",
+            "ru": "Евангелие возвещается через проповедь: люди слышат весть, веруют и призывают Господа.",
+            "en": "The Gospel is proclaimed through preaching: people hear the message, believe, and call upon the Lord."
+          }
+        },
+        {
+          "n": 4,
+          "refs": [
+            "MAT.24.14"
+          ],
+          "swali": {
+            "sw": "Ni jambo gani kubwa ambalo kanisa linategemewa kulitimiza ili litimize amri ya Kristo? Mathayo 24:14.",
+            "ru": "Какое великое дело ожидается от Церкви, чтобы исполнить повеление Христа? Матфея 24:14.",
+            "en": "What great task is the church expected to accomplish in order to fulfil Christ’s command? Matthew 24:14."
+          },
+          "muhtasari": {
+            "sw": "Injili ya ufalme inapaswa kuhubiriwa katika ulimwengu wote kuwa ushuhuda kwa mataifa yote, ndipo mwisho utakapokuja.",
+            "ru": "Евангелие Царства должно быть проповедано по всему миру во свидетельство всем народам, и тогда придёт конец.",
+            "en": "The Gospel of the kingdom must be preached throughout the whole world as a witness to all nations, and then the end will come."
+          },
+          "rasmi": {
+            "sw": "“Washiriki wa kanisa la Mungu wanapofanya kazi yao waliyopewa katika maeneo yenye mahitaji, nyumbani, [HAISOMEKI: neno/maeneo], kwa kutimiza agizo la Injili, ulimwengu wote [HAISOMEKI: maneno], naye Bwana Yesu atarudi katika ulimwengu huu pamoja na nguvu na utukufu mwingi.” AA, uk. 111.",
+            "ru": "«Когда члены Церкви Божьей выполняют порученную им работу в нуждающихся областях, дома и [НЕРАЗБОРЧИВО: слово/место], исполняя евангельское поручение, весь мир [НЕРАЗБОРЧИВО: слова], и Господь Иисус вернётся в этот мир с великой силой и славой». AA, стр. 111.",
+            "en": "“As the members of God’s church do the work entrusted to them in needy fields, at home, [ILLEGIBLE: word/place], in fulfilling the Gospel commission, the whole world [ILLEGIBLE: words], and the Lord Jesus will return to this world with great power and glory.” AA, p. 111."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Ushuhuda wa Mtu Utaleta Matokeo Gani?",
+        "ru": "Какие результаты принесёт свидетельство человека?",
+        "en": "What Results Will a Person’s Testimony Bring?"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "refs": [
+            "JHN.3.15",
+            "JHN.4.7",
+            "JHN.4.15",
+            "JHN.4.28",
+            "JHN.4.39",
+            "LUK.19.1",
+            "LUK.19.10"
+          ],
+          "swali": {
+            "sw": "Yesu [HAISOMEKI: aliw... kielelezo] katika kuongoa roho? Yohana 3:15; Yohana 4:7–15, 28–39; Luka 19:1–10.",
+            "ru": "Какой пример [НЕРАЗБОРЧИВО: глагол] в приобретении душ показал Иисус? Иоанна 3:15; 4:7–15, 28–39; Луки 19:1–10.",
+            "en": "What example [ILLEGIBLE: verb] in winning souls did Jesus give? John 3:15; 4:7–15, 28–39; Luke 19:1–10."
+          },
+          "muhtasari": {
+            "sw": "Yesu alikutana na watu binafsi, alizungumza nao kuhusu uzima, aliwafikia kwa upendo na kuwaongoza kwake.",
+            "ru": "Иисус встречался с людьми лично, говорил с ними о жизни, обращался к ним с любовью и приводил их к Себе.",
+            "en": "Jesus met people personally, spoke with them about life, reached them with love, and led them to Himself."
+          },
+          "rasmi": {
+            "sw": "“Mwanamke [katika kisima cha Yakobo] alikuwa amejawa na furaha alipoyasikiliza maneno ya Kristo. Ufunuo wa ajabu ulikuwa karibu sana kushinda. Aliacha mtungi wake, akarudi mjini, kuwapelekea wengine ujumbe. Yesu alijua ni kwa nini alikuwa amekwenda. Aliacha mtungi wake wa maji na kusema maneno yake dhahiri bila kukosea na yalikuwa na nguvu. Alitaka nafsi yake [HAISOMEKI: mwenyewe?] kupata maji ya uzima; naye alisahau kazi yake kisimani, alikisahau kiu cha Mwokozi, ambacho alikuwa amekusudia kukisaidia. Alijiharakisha safarini mwake, huku akiwa amejawa na furaha nyingi, ili apate kuwaangazia wengine nuru aliyokuwa ameipata.” DA, uk. 191.",
+            "ru": "«Женщина [у колодца Иакова] была охвачена радостью, слушая слова Христа. Это удивительное откровение было почти ошеломляющим. Она оставила свой кувшин, вернулась в город, чтобы передать другим весть. Иисус знал, зачем она пришла. Она оставила свой сосуд с водой и ясно, безошибочно и убедительно произнесла Его слова. Она хотела, чтобы её душа [НЕРАЗБОРЧИВО: сама?] получила воду жизни; она забыла о своей работе у колодца и забыла о жажде Спасителя, которой намеревалась помочь. Она поспешила в путь, исполненная великой радости, чтобы осветить другим светом, который сама обрела». DA, стр. 191.",
+            "en": "“The woman [at Jacob’s well] was filled with joy as she listened to the words of Christ. The wonderful revelation was almost overwhelming. She left her waterpot, returned to the city, and carried the message to others. Jesus knew why she had come. She left her waterpot and spoke His words clearly, without error, and with power. She wanted her own soul [ILLEGIBLE: ‘herself’?] to obtain the water of life; she forgot her work at the well and forgot the thirst of the Saviour, which she had intended to help satisfy. She hurried on her journey, filled with great joy, so that she might bring to others the light she had received.” DA, p. 191."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mwanamke Msamaria alifanya nini baada ya kusikia maneno ya Yesu?",
+              "ru": "Что сделала самарянка, услышав слова Иисуса?",
+              "en": "What did the Samaritan woman do after hearing Jesus’ words?"
+            },
+            "options": [
+              {
+                "sw": "Alirudi mjini kuwaambia wengine.",
+                "ru": "Она вернулась в город, чтобы рассказать другим.",
+                "en": "She returned to the city to tell others."
+              },
+              {
+                "sw": "Alikaa kisimani siku nzima.",
+                "ru": "Она осталась у колодца на весь день.",
+                "en": "She stayed at the well all day."
+              },
+              {
+                "sw": "Alificha habari hiyo.",
+                "ru": "Она скрыла эту весть.",
+                "en": "She hid the news."
+              }
+            ],
+            "answer": 0,
+            "hint": "JHN.4.28-39"
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "JHN.1.41",
+            "JHN.1.45"
+          ],
+          "swali": {
+            "sw": "Je, wanafunzi wa Kristo walionesha mfano wa moyo wake katika kuongoa roho? Yohana 1:41, 45.",
+            "ru": "Показали ли ученики Христа пример Его духа в приобретении душ? Иоанна 1:41, 45.",
+            "en": "Did Christ’s disciples demonstrate His spirit in winning souls? John 1:41, 45."
+          },
+          "muhtasari": {
+            "sw": "Andrea alimleta ndugu yake Simoni kwa Yesu, na Filipo akamtafuta Nathanaeli na kumleta kwa Kristo.",
+            "ru": "Андрей привёл своего брата Симона к Иисусу, а Филипп нашёл Нафанаила и привёл его ко Христу.",
+            "en": "Andrew brought his brother Simon to Jesus, and Philip sought Nathanael and brought him to Christ."
+          },
+          "rasmi": {
+            "sw": "“Kuitwa kwa Yohana na Andrea na Simoni, Filipo na Nathanaeli, kulianzisha msingi wa kanisa la Kikristo. Yohana aliwaleta wanafunzi wake wawili kwa Kristo. Kisha mmoja wa hawa, Andrea, akamwona ndugu yake, na kumwita kwa Mwokozi. Baadaye Filipo akaitwa, naye akaenda kumtafuta Nathanaeli. Vielelezo hivi vinapaswa kutufundisha maana ya juhudi ya mtu, ya kuwaita ndugu zetu, rafiki zetu na jirani zetu. Kuna wale ambao hawajafanya bidii kamwe ya kuleta hata mtu mmoja kwa Mwokozi. Wanamwachia mhubiri kazi yote. Anaweza kufaa vyema kwa kuita kwake, lakini hawezi kukifanya kile ambacho Mungu ameachia washiriki wa kanisa.” DA, uk. 141.",
+            "ru": "«Призвание Иоанна, Андрея, Симона, Филиппа и Нафанаила положило основание христианской Церкви. Иоанн привёл двух своих учеников ко Христу. Затем один из них, Андрей, нашёл своего брата и позвал его к Спасителю. Позже был призван Филипп, и он пошёл искать Нафанаила. Эти примеры должны научить нас значению личных усилий: призывать наших братьев, друзей и соседей. Есть люди, которые никогда не старались привести к Спасителю хотя бы одного человека. Они оставляют всю работу проповеднику. Он может хорошо справляться со своим призванием, но не может сделать то, что Бог поручил членам Церкви». DA, стр. 141.",
+            "en": "“The calling of John, Andrew, Simon, Philip, and Nathanael laid the foundation of the Christian church. John brought two of his disciples to Christ. Then one of them, Andrew, found his brother and called him to the Saviour. Later Philip was called, and he went to find Nathanael. These examples should teach us the meaning of personal effort in calling our brothers, friends, and neighbours. There are those who have never made an effort to bring even one person to the Saviour. They leave all the work to the minister. He may be well suited to his calling, but he cannot do what God has entrusted to the members of the church.” DA, p. 141."
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "MRK.5.19"
+          ],
+          "swali": {
+            "sw": "Yesu alimwambia mmoja wa waongofu wake kufanya nini? Marko 5:19.",
+            "ru": "Что Иисус велел одному из обращённых Им людей сделать? Марка 5:19.",
+            "en": "What did Jesus tell one of His converts to do? Mark 5:19."
+          },
+          "muhtasari": {
+            "sw": "Yesu alimwambia aende nyumbani kwao na kuwaeleza mambo makuu ambayo Bwana amemtendea na jinsi alivyomrehemu.",
+            "ru": "Иисус велел ему пойти домой и рассказать, что великое совершил для него Господь и как Он помиловал его.",
+            "en": "Jesus told him to go home and tell what great things the Lord had done for him and how He had shown him mercy."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "questions": [
+        {
+          "n": 8,
+          "refs": [
+            "ACT.8.4",
+            "ACT.17.6",
+            "COL.1.23"
+          ],
+          "swali": {
+            "sw": "Kanisa la zamani lilitimizaje amri ya Yesu ya kuhubiri Injili? Matendo 8:4; 17:6; Wakolosai 1:23.",
+            "ru": "Как древняя Церковь исполняла повеление Иисуса проповедовать Евангелие? Деяния 8:4; 17:6; Колоссянам 1:23.",
+            "en": "How did the early church fulfil Jesus’ command to preach the Gospel? Acts 8:4; 17:6; Colossians 1:23."
+          },
+          "muhtasari": {
+            "sw": "Waumini walieneza Neno walipokwenda kila mahali; ujumbe wa Injili ulitangazwa ulimwenguni kote.",
+            "ru": "Верующие распространяли Слово повсюду, куда приходили; весть Евангелия возвещалась по всему миру.",
+            "en": "Believers spread the Word wherever they went; the Gospel message was proclaimed throughout the world."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Waumini wa kanisa la zamani walifanya nini walipotawanyika?",
+              "ru": "Что делали верующие ранней Церкви, рассеиваясь?",
+              "en": "What did believers of the early church do as they were scattered?"
+            },
+            "options": [
+              {
+                "sw": "Waliacha kuhubiri.",
+                "ru": "Они перестали проповедовать.",
+                "en": "They stopped preaching."
+              },
+              {
+                "sw": "Walieneza Neno kila walikokwenda.",
+                "ru": "Они распространяли Слово повсюду, куда приходили.",
+                "en": "They spread the Word wherever they went."
+              },
+              {
+                "sw": "Walibaki Yerusalemu pekee.",
+                "ru": "Они остались только в Иерусалиме.",
+                "en": "They stayed only in Jerusalem."
+              }
+            ],
+            "answer": 1,
+            "hint": "ACT.8.4"
+          }
+        },
+        {
+          "n": 9,
+          "refs": [
+            "2CO.5.14"
+          ],
+          "swali": {
+            "sw": "Maelezo ya ushuhuda wa furaha wa Wakristo wa zamani yalikuwa nini? 2 Wakorintho 5:14, sehemu ya kwanza.",
+            "ru": "В чём заключалось свидетельство радости первых христиан? 2 Коринфянам 5:14, первая часть.",
+            "en": "What was the testimony of the joy of the early Christians? 2 Corinthians 5:14, first part."
+          },
+          "muhtasari": {
+            "sw": "Upendo wa Kristo uliwasukuma na kuwahimiza Wakristo; walihubiri kwa sababu walijua kwamba Kristo alikufa kwa ajili ya wote.",
+            "ru": "Любовь Христа побуждала и влекла христиан; они проповедовали, зная, что Христос умер за всех.",
+            "en": "The love of Christ compelled and moved Christians; they preached because they knew that Christ died for all."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "refs": [
+            "PRO.11.30",
+            "DAN.12.3"
+          ],
+          "swali": {
+            "sw": "Wenye kuongoa roho wanapewa sifa gani? Mithali 11:30; Danieli 12:3.",
+            "ru": "Какими качествами наделяются те, кто приобретает души? Притчи 11:30; Даниила 12:3.",
+            "en": "What qualities are given to those who win souls? Proverbs 11:30; Daniel 12:3."
+          },
+          "muhtasari": {
+            "sw": "Mwenye hekima huwavuta watu kwa uzima; wale wanaowaongoza wengi kwenye haki watang’aa kama nyota milele.",
+            "ru": "Мудрый привлекает людей к жизни; те, кто многих приводит к праведности, будут сиять, как звёзды, вовеки.",
+            "en": "The wise win people to life; those who lead many to righteousness will shine like stars forever."
+          },
+          "rasmi": {
+            "sw": "“Wewe hupaswi kungojea mambo makubwa au nguvu za ajabu kabla ya kwenda kumfanyia kazi Mungu. Hupaswi kuwaza vile ulimwengu utakavyofikiri juu yako. Maisha yako ya kila siku ni ushuhuda wa usafi na ukweli wa imani yako. Wengine watasadiki kwamba unataka kuwafaidisha, juhudi zako hazitapotea kabisa.” SC, uk. 63.",
+            "ru": "«Тебе не следует ждать великих дел или необыкновенной силы, прежде чем отправиться трудиться для Бога. Не следует думать о том, что подумает о тебе мир. Твоя повседневная жизнь — свидетельство чистоты и истинности твоей веры. Другие убедятся, что ты желаешь приносить им пользу; твои усилия не пропадут напрасно». SC, стр. 63.",
+            "en": "“You should not wait for great things or extraordinary power before going to work for God. You should not think about what the world will think of you. Your daily life is a testimony of the purity and truthfulness of your faith. Others will believe that you desire to benefit them; your efforts will not be entirely in vain.” SC, p. 63."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Danieli 12:3 inasema wanaowaongoza wengi kwenye haki watakuwa kama nini?",
+              "ru": "С чем Даниила 12:3 сравнивает тех, кто многих приводит к праведности?",
+              "en": "What does Daniel 12:3 compare those who lead many to righteousness to?"
+            },
+            "options": [
+              {
+                "sw": "Kama nyota milele.",
+                "ru": "Со звёздами навеки.",
+                "en": "Like stars forever."
+              },
+              {
+                "sw": "Kama majani ya shambani.",
+                "ru": "С полевой травой.",
+                "en": "Like the grass of the field."
+              },
+              {
+                "sw": "Kama mawe ya baharini.",
+                "ru": "С морскими камнями.",
+                "en": "Like stones in the sea."
+              }
+            ],
+            "answer": 0,
+            "hint": "DAN.12.3"
+          }
+        },
+        {
+          "n": 11,
+          "refs": [
+            "ACT.1.8",
+            "REV.14.6",
+            "ECC.11.1"
+          ],
+          "swali": {
+            "sw": "Ushuhuda wetu unapaswa kuenea jinsi gani? Matendo 1:8; Ufunuo 14:6; Mhubiri 11:1.",
+            "ru": "Насколько широко должно распространяться наше свидетельство? Деяния 1:8; Откровение 14:6; Екклесиаст 11:1.",
+            "en": "How widely should our testimony spread? Acts 1:8; Revelation 14:6; Ecclesiastes 11:1."
+          },
+          "muhtasari": {
+            "sw": "Ushuhuda wa waumini unapaswa kufika hata miisho ya dunia; Injili ya milele inapaswa kutangazwa kwa kila taifa, kabila, lugha na jamaa.",
+            "ru": "Свидетельство верующих должно достигать краёв земли; вечное Евангелие должно быть возвещено всякому народу, племени, языку и колену.",
+            "en": "The believers’ witness should reach the ends of the earth; the everlasting Gospel must be proclaimed to every nation, tribe, language, and people."
+          },
+          "rasmi": {
+            "sw": "“Zipo habari za namna mto wa Naili, katika nchi ya Misri, ulivyotumika nyakati za mafuriko kwa kazi ya kupanda mbegu. Mbegu hii ilipandwa katika maji na ingedhaniwa kuwa ilipotea, lakini kinyume chake, ilipatikana mavuno ya ajabu.\\n\\nHaitoshi kutoa wakati wetu, au nguvu zetu, au pesa zetu. Wengi watatoa kitu chochote kuliko kujitoa wao wenyewe. Haya hayatoshi kuhesabiwa badala ya kujitoa kwao. Mfikirie Yesu aliyetoa, si mali yake tu, bali nafsi yake kwa ajili yetu. Yesu anataka tuwe naye, kama yeye alivyokuwa nasi. Tujitoe kikamilifu; mwili, nafsi, na roho; hii ni ibada ya mtu iliyo na maana.” [MAELEZO: chanzo cha nukuu hakionekani kwenye picha.]",
+            "ru": "«Есть сведения о том, как река Нил в Египте во время разливов использовалась для посева семян. Семена высевались в воду, и можно было подумать, что они пропали; но, напротив, получался удивительный урожай.\\n\\nНедостаточно отдавать наше время, силы или деньги. Многие готовы отдать что угодно, только не самих себя. Этого недостаточно, чтобы считать это заменой личной отдачи. Подумайте об Иисусе, Который отдал не только Своё имущество, но и Самого Себя ради нас. Иисус хочет, чтобы мы были с Ним, как Он был с нами. Отдадим себя полностью — тело, душу и дух; это осмысленное поклонение человека». [ПРИМЕЧАНИЕ: источник цитаты на фотографии не виден.]",
+            "en": "“There are accounts of how the Nile River in Egypt was used during floods for sowing seeds. These seeds were sown in the water and might have been thought lost; but, on the contrary, a remarkable harvest was obtained.\\n\\nIt is not enough to give our time, our strength, or our money. Many will give anything rather than give themselves. This is not enough to be counted as a substitute for giving themselves. Think of Jesus, who gave not merely His possessions, but Himself for us. Jesus wants us to be with Him, just as He was with us. Let us give ourselves completely — body, soul, and spirit; this is meaningful worship by a person.” [NOTE: the quotation’s source is not visible in the photograph.]"
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "PSA.126.6",
+            "MAT.28.20"
+          ],
+          "swali": {
+            "sw": "Mwenye kuongoa roho anaahidiwa ufanisi gani? Zaburi 126:6; Mathayo 28:20, sehemu ya mwisho.",
+            "ru": "Какой успех обещан тому, кто приобретает души? Псалом 126:6; Матфея 28:20, последняя часть.",
+            "en": "What success is promised to the soul-winner? Psalm 126:6; Matthew 28:20, last part."
+          },
+          "muhtasari": {
+            "sw": "Wapandao kwa machozi watavuna kwa shangwe; Kristo ameahidi kuwa pamoja nasi siku zote, hata ukamilifu wa dahari.",
+            "ru": "Сеющие со слезами будут пожинать с радостью; Христос обещал быть с нами во все дни до скончания века.",
+            "en": "Those who sow with tears will reap with joy; Christ has promised to be with us always, even to the end of the age."
+          },
+          "rasmi": {
+            "sw": "“Watenda kazi wa Kristo hawapaswi kamwe kufikiri, na hata kusema kuhusu kutofaulu kazini mwao. Bwana Yesu ndiye uwezo wetu katika mambo yote; Roho wake anapaswa kuwa nguvu yetu; na tunapojieweka mikononi mwake, ili tuwe mifereji ya nuru, vitendea kazi vyetu vya kutendea mema havitamalizika kamwe. Tunaweza kuupata utimilifu wake, na kupata neema isiyo na kikomo.” GW, uk. 19.",
+            "ru": "«Труженики Христа никогда не должны думать и даже говорить о неудаче в своём труде. Господь Иисус — наша сила во всём; Его Дух должен быть нашей силой. Когда мы отдаём себя в Его руки, чтобы стать проводниками света, наши средства для совершения добра никогда не иссякнут. Мы можем обрести полноту Его силы и получить благодать без границ». GW, стр. 19.",
+            "en": "“Christ’s workers should never think, or even speak, of failure in their work. The Lord Jesus is our strength in all things; His Spirit must be our strength. When we place ourselves in His hands to become channels of light, our means of doing good will never be exhausted. We can obtain the fullness of His power and receive grace without limit.” GW, p. 19."
+          }
+        }
+      ]
+    }
+  ]
+}
