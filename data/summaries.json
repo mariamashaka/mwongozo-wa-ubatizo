@@ -1224,6 +1224,62 @@
       ]
     }
   },
+  "3": {
+    "1": {
+      "title": {
+        "sw": "Karama ya Unabii",
+        "ru": "Дар пророчества",
+        "en": "The Gift of Prophecy"
+      },
+      "points": [
+        {
+          "sw": "Karama ya unabii ni mojawapo ya karama kubwa za Roho Mtakatifu na njia ambayo Mungu huwasiliana na wanadamu.",
+          "ru": "Дар пророчества — один из величайших даров Святого Духа и один из способов, посредством которых Бог общается с людьми.",
+          "en": "The gift of prophecy is one of the greatest gifts of the Holy Spirit and one of the ways God communicates with humanity."
+        },
+        {
+          "sw": "Unabii hutolewa kwa kusudi la ufunuo, uongozi na mafundisho.",
+          "ru": "Пророчество даётся для откровения, руководства и наставления.",
+          "en": "Prophecy is given for revelation, guidance, and instruction."
+        },
+        {
+          "sw": "Mungu hujifunua kwa manabii katika maono na ndoto; mambo yaliyofunuliwa ni kwa ajili yetu na watoto wetu.",
+          "ru": "Бог открывает Себя пророкам в видениях и снах; открытое предназначено нам и нашим детям.",
+          "en": "God reveals Himself to prophets in visions and dreams; what has been revealed belongs to us and our children."
+        },
+        {
+          "sw": "Manabii walinena wakiongozwa na Roho Mtakatifu, si kwa mapenzi yao wenyewe.",
+          "ru": "Пророки говорили, будучи движимы Святым Духом, а не по собственной воле.",
+          "en": "The prophets spoke as they were moved by the Holy Spirit, not by their own will."
+        },
+        {
+          "sw": "Ujumbe wote wa unabii haukuwa rahisi kueleweka mara moja; hata manabii waliuchunguza kwa bidii.",
+          "ru": "Не всё пророческое послание было легко понять сразу; даже пророки прилежно исследовали его.",
+          "en": "The entire prophetic message was not always easy to understand at once; even the prophets searched it diligently."
+        },
+        {
+          "sw": "Mungu ndiye anayewachagua manabii na kuwaongoza kwa Roho wake.",
+          "ru": "Бог Сам избирает пророков и руководит ими Своим Духом.",
+          "en": "God Himself chooses prophets and guides them by His Spirit."
+        },
+        {
+          "sw": "Yesu alionya kuhusu manabii wa uongo na makristo wa uongo; mafundisho na mivuto lazima vipimwe kwa Neno la Mungu.",
+          "ru": "Иисус предупреждал о лжепророках и лжехристах; учения и побуждения необходимо проверять Словом Божьим.",
+          "en": "Jesus warned about false prophets and false christs; teachings and impulses must be tested by the Word of God."
+        },
+        {
+          "sw": "Maandiko yanathibitisha kuwa wanawake pia walipokea karama ya unabii au walitabiri.",
+          "ru": "Писание подтверждает, что женщины также получали дар пророчества или пророчествовали.",
+          "en": "Scripture confirms that women also received the gift of prophecy or prophesied."
+        },
+        {
+          "sw": "Roho ya unabii huleta mwelekeo na uongozi kwa kanisa; kukubali ujumbe wa nabii huambatana na baraka zilizoahidiwa.",
+          "ru": "Дух пророчества приносит церкви направление и руководство; принятие вести пророка связано с обещанными благословениями.",
+          "en": "The spirit of prophecy brings direction and guidance to the church; accepting a prophet’s message is accompanied by promised blessings."
+        }
+      ]
+    }
+  },
   "4": {
     "6": {
       "title": {
