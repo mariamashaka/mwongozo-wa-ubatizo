@@ -1,0 +1,555 @@
+{
+  "title": {
+    "sw": "Wajibu Wetu kwa Mungu, Serikali na Wanadamu",
+    "ru": "Наш долг перед Богом, государством и людьми",
+    "en": "Our Duty to God, the Government, and Humanity"
+  },
+  "fungu_ref": [
+    "DEU.14.7"
+  ],
+  "fungu": {
+    "sw": "Kwa sababu hakuna mtu miongoni mwetu aishiye kwa nafsi yake, wala hakuna afaye kwa nafsi yake. Warumi 14:7.",
+    "ru": "Ибо никто из нас не живёт для себя, и никто не умирает для себя. Римлянам 14:7.",
+    "en": "For none of us lives to himself, and no one dies to himself. Romans 14:7."
+  },
+  "kusudi": {
+    "sw": "Kuonesha kuwa mtu aliyejazwa na upendo wa Mungu haishi kwa kujinufaisha mwenyewe, bali humpendeza Mungu, wanadamu wenzake, na hata serikali.",
+    "ru": "Показать, что человек, исполненный Божьей любви, живёт не ради собственной выгоды, но стремится угождать Богу, ближним и даже государству.",
+    "en": "To show that a person filled with God’s love does not live for personal gain, but seeks to please God, fellow human beings, and even the government."
+  },
+  "utangulizi": {
+    "sw": "Mungu ametujalia baraka nyingi. Tunapaswa kumtambua kuwa ndiye chanzo cha baraka zote na kumrudishia sehemu yake. Pia tuna wajibu kwa wanadamu wenzetu na kwa serikali. Tunawezaje kutimiza wajibu huu huku tukibaki waaminifu kwa Mungu?",
+    "ru": "Бог даровал нам множество благословений. Мы должны признавать Его источником всех благ и возвращать Ему принадлежащую Ему часть. У нас также есть обязанности перед ближними и государством. Как исполнять эти обязанности, оставаясь верными Богу?",
+    "en": "God has granted us many blessings. We should recognize Him as the source of every blessing and return to Him the portion that belongs to Him. We also have duties toward our fellow human beings and the government. How can we fulfil these duties while remaining faithful to God?"
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Wajibu Wetu kwa Mungu",
+        "ru": "Наш долг перед Богом",
+        "en": "Our Duty to God"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "MAT.5.45",
+            "PSA.104.14",
+            "ACT.17.25",
+            "ACT.17.28",
+            "DEU.8.18"
+          ],
+          "swali": {
+            "sw": "Ni baraka gani za pekee ambazo tumezipokea kutoka kwa Mungu? Mathayo 5:45; Zaburi 104:14; Matendo 17:25, 28; Kumbukumbu la Torati 8:18.",
+            "ru": "Какие особые благословения мы получили от Бога? Матфея 5:45; Псалом 103:14; Деяния 17:25, 28; Второзаконие 8:18.",
+            "en": "What special blessings have we received from God? Matthew 5:45; Psalm 104:14; Acts 17:25, 28; Deuteronomy 8:18."
+          },
+          "muhtasari": {
+            "sw": "Mungu huwapa watu baraka za maisha: jua na mvua, chakula, pumzi, uzima na uwezo wa kupata mali. Yeye ndiye anayewapa watu wote uzima na vitu vyote.",
+            "ru": "Бог даёт людям жизненные благословения: солнце и дождь, пищу, дыхание, жизнь и способность приобретать имущество. Он даёт всем жизнь и всё необходимое.",
+            "en": "God gives people the blessings of life: sunshine and rain, food, breath, life, and the ability to gain wealth. He gives life and all things to everyone."
+          },
+          "rasmi": {
+            "sw": "“Mungu huzungumza na watu wake kwa njia ya kuwapa baraka; na pale ambapo watu hawaoneshi shukrani kwa baraka hizo, huzungumza nao kwa njia ya kuziondoa baraka, ili waongozwe kuziona dhambi zao, na kumrudia Yeye kwa mioyo yao yote.” PP, uk. 470.",
+            "ru": "«Бог обращается к Своему народу, даруя ему благословения; когда же люди не проявляют благодарности за эти благословения, Он обращается к ним, отнимая благословения, чтобы они увидели свои грехи и всем сердцем возвратились к Нему». PP, с. 470.",
+            "en": "“God speaks to His people by giving them blessings; and when people show no gratitude for those blessings, He speaks to them by removing the blessings, so that they may be led to see their sins and return to Him with all their hearts.” PP, p. 470."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni baraka gani za pekee ambazo tumezipokea kutoka kwa Mungu? Mathayo 5:45; Zaburi 104:14; Matendo 17:25, 28; Kumbukumbu la Torati 8:18.",
+              "ru": "Какие особые благословения мы получили от Бога? Матфея 5:45; Псалом 103:14; Деяния 17:25, 28; Второзаконие 8:18.",
+              "en": "What special blessings have we received from God? Matthew 5:45; Psalm 104:14; Acts 17:25, 28; Deuteronomy 8:18."
+            },
+            "options": [
+              {
+                "sw": "Jua na mvua, chakula, pumzi, uzima na uwezo wa kupata mali.",
+                "ru": "Солнце и дождь, пища, дыхание, жизнь и способность приобретать имущество.",
+                "en": "Sunshine and rain, food, breath, life, and the ability to gain wealth."
+              },
+              {
+                "sw": "Utajiri wa kifedha pekee.",
+                "ru": "Только финансовое богатство.",
+                "en": "Financial wealth alone."
+              },
+              {
+                "sw": "Baraka zinazotolewa kwa watu wa kanisa pekee.",
+                "ru": "Благословения, данные только членам церкви.",
+                "en": "Blessings given only to church members."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.5.45; PSA.104.14; ACT.17.25,28; DEU.8.18"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "GEN.28.20",
+            "GEN.28.21",
+            "GEN.28.22",
+            "LEV.27.30",
+            "LEV.27.32"
+          ],
+          "swali": {
+            "sw": "Watu wanamkiri Mungu kuwa ni chanzo cha baraka zote? Mwanzo 28:20–22; Mambo ya Walawi 27:30, 32.",
+            "ru": "Как люди признают Бога источником всех благословений? Бытие 28:20–22; Левит 27:30, 32.",
+            "en": "How do people acknowledge God as the source of all blessings? Genesis 28:20–22; Leviticus 27:30, 32."
+          },
+          "muhtasari": {
+            "sw": "Yakobo alifanya agano na Mungu na kuahidi kumrudishia sehemu ya kumi ya yote atakayopokea. Sehemu ya kumi ni ya Bwana na imetengwa kwa ajili yake.",
+            "ru": "Иаков заключил завет с Богом и обещал возвращать Ему десятую часть всего полученного. Десятина принадлежит Господу и посвящена Ему.",
+            "en": "Jacob made a vow to God and promised to return a tenth of all he received. The tithe belongs to the Lord and is set apart for Him."
+          },
+          "rasmi": {
+            "sw": "“Yakobo hakuwa anafanya mkataba na Mungu. Mungu alimwahidi tayari kumfanikisha, na kiapo hiki kilikuwa na ubujiko la moyo uliojaa na shukrani kwa uhakika wa upendo na rehema za Mungu. Yakobo alitambua kuwa Mungu anayo madai juu yake ambayo lazima ayakubali, na ya kwamba udhihirisho maalum wa fadhila ya Mungu aliyopewa unadai kurudishwa. Ndivyo ilivyo kwa kila baraka tunayopokea leo, inadai mwitikio wa shukrani kwa Mwasi wa rehema zote. Mkristo anapaswa kutafakari mara kwa mara maisha yake yaliyopita, na ajikumbushe kwa roho ya shukrani misaada ya thamani ambayo Bwana amemfanyia, kumsaidia kwenye majaribu, kumfungulia njia pale ambapo alikuwa amezungukwa na giza pande zote, kumburudisha pale alipokuwa amekaribia kukata tamaa. Lazima atambue haya yote kuwa ni ushahidi wa ulinzi wa malaika wa mbinguni. Katika mtazamo wa baraka hizi zisizohesabika mwanadamu anampasa kujiuliza mara kwa mara, kwa moyo mkunjufu na wa shukrani, ‘Nimrudishie BWANA nini Kwa ukarimu wake wote alionitendea?’ Zaburi 116:12.” PP, uk. 187.",
+            "ru": "«Иаков не заключал с Богом сделку. Бог уже обещал благословить его, а эта клятва была излиянием сердца, исполненного благодарности за уверенность в Божьей любви и милости. Иаков признал, что Бог имеет на него права, которые он должен принять, и что особое проявление Божьей благосклонности требует ответного посвящения. Так происходит с каждым благословением, которое мы получаем сегодня: оно требует благодарного отклика Дарителю всякой милости. Христианин должен часто размышлять о своей прошлой жизни и с благодарностью вспоминать драгоценную помощь, которую Господь оказал ему в испытаниях, открывал путь, когда он был окружён тьмой, и поддерживал, когда тот был близок к отчаянию. Всё это следует признать свидетельством защиты небесных ангелов. Видя эти бесчисленные благословения, человек должен снова и снова с благодарным сердцем спрашивать: „Что воздам Господу за все благодеяния Его ко мне?“ Псалом 115:3». PP, с. 187.",
+            "en": "“Jacob was not making a bargain with God. God had already promised to prosper him, and this vow was an outpouring of a heart filled with gratitude for the assurance of God’s love and mercy. Jacob recognized that God had claims upon him which he must acknowledge, and that the special manifestation of God’s favor called for a return. So it is with every blessing we receive today: it calls for a grateful response to the Giver of all mercy. Christians should often reflect on their past lives and gratefully remember the precious help the Lord has given them in trials, the way He opened when they were surrounded by darkness, and the comfort He gave when they were near despair. They should recognize all this as evidence of the protection of heavenly angels. In view of these countless blessings, people should often ask with grateful hearts, ‘What shall I render unto the LORD for all His benefits toward me?’ Psalm 116:12.” PP, p. 187."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "MAL.3.8",
+            "MAL.3.9"
+          ],
+          "swali": {
+            "sw": "Kama mtu hatai kwa Mungu sehemu ya kumi ya mapato yake, je, humfanyia Mungu uovu gani? Malaki 3:8, 9.",
+            "ru": "Если человек не отдаёт Богу десятую часть своего дохода, в чём он поступает неправильно перед Богом? Малахии 3:8, 9.",
+            "en": "If a person does not give God a tenth of their income, what wrong do they do against God? Malachi 3:8, 9."
+          },
+          "muhtasari": {
+            "sw": "Kunyima zaka ni kumwibia Mungu, kwa sababu zaka ni mali yake. Malaki 3:8–9 inaita jambo hili kumwibia Mungu.",
+            "ru": "Удерживать десятину — значит обкрадывать Бога, потому что десятина принадлежит Ему. В Малахии 3:8–9 это названо обкрадыванием Бога.",
+            "en": "Withholding the tithe is robbing God, because the tithe belongs to Him. Malachi 3:8–9 calls this robbing God."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Wajibu Wetu kwa Mwanadamu",
+        "ru": "Наш долг перед ближними",
+        "en": "Our Duty to Our Fellow Human Beings"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "MAT.22.39",
+            "ROM.13.9",
+            "ROM.13.10"
+          ],
+          "swali": {
+            "sw": "Ni amri gani ya pili kwa ukuu? Mathayo 22:39; Warumi 13:9, 10.",
+            "ru": "Какая заповедь является второй по значению? Матфея 22:39; Римлянам 13:9, 10.",
+            "en": "What is the second great commandment? Matthew 22:39; Romans 13:9, 10."
+          },
+          "muhtasari": {
+            "sw": "Amri ya pili kwa ukuu ni kumpenda jirani kama nafsi yako. Upendo haumfanyii jirani mabaya; kwa hiyo upendo ndio utimilifu wa sheria.",
+            "ru": "Вторая великая заповедь — любить ближнего, как самого себя. Любовь не делает ближнему зла, поэтому любовь есть исполнение закона.",
+            "en": "The second great commandment is to love your neighbor as yourself. Love does no harm to a neighbor; therefore love is the fulfilment of the law."
+          },
+          "rasmi": {
+            "sw": "“Pale Mungu anapopewa nafasi inayomstahili katika kiti cha enzi cha moyo, ndipo majirani pia watakapopewa nafasi zinazowastahili. Tutampenda kama tunavyojipenda sisi wenyewe. Na ni pale tu tunapompenda Mungu kwa moyo wote, ndipo tunawezekana kuwapenda majirani zetu kwa upendeleo.” DA, uk. 607.",
+            "ru": "«Когда Богу отводится подобающее Ему место на престоле сердца, тогда и ближние получают подобающее им место. Мы будем любить их так же, как любим самих себя. И только любя Бога всем сердцем, мы можем по-настоящему любить ближних». DA, с. 607.",
+            "en": "“When God is given His rightful place on the throne of the heart, our neighbors are also given their rightful place. We shall love them as we love ourselves. It is only as we love God with the whole heart that we can truly love our neighbors.” DA, p. 607."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni amri gani ya pili kwa ukuu? Mathayo 22:39; Warumi 13:9, 10.",
+              "ru": "Какая заповедь является второй по значению? Матфея 22:39; Римлянам 13:9, 10.",
+              "en": "What is the second great commandment? Matthew 22:39; Romans 13:9, 10."
+            },
+            "options": [
+              {
+                "sw": "Mpende jirani yako kama nafsi yako.",
+                "ru": "Возлюби ближнего твоего, как самого себя.",
+                "en": "Love your neighbor as yourself."
+              },
+              {
+                "sw": "Usifanye kazi siku sita.",
+                "ru": "Не работай шесть дней.",
+                "en": "Do not work for six days."
+              },
+              {
+                "sw": "Usikusanye mali duniani.",
+                "ru": "Не собирай сокровища на земле.",
+                "en": "Do not store up treasures on earth."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.22.39; ROM.13.9–10"
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "MAT.10.8",
+            "ACT.20.35",
+            "2CO.9.6",
+            "2CO.9.7",
+            "2CO.9.8"
+          ],
+          "swali": {
+            "sw": "Je, mtu inampasa kujali wengine kiasi gani katika maisha yake ya kila siku? Mathayo 10:8 (sehemu ya mwisho wa mstari); Matendo 20:35; 2 Wakorintho 9:6–8.",
+            "ru": "Насколько человек должен заботиться о других в повседневной жизни? Матфея 10:8 (последняя часть стиха); Деяния 20:35; 2 Коринфянам 9:6–8.",
+            "en": "How much should a person care for others in daily life? Matthew 10:8 (last part of the verse); Acts 20:35; 2 Corinthians 9:6–8."
+          },
+          "muhtasari": {
+            "sw": "Yesu alifundisha kutoa bure kama tulivyopokea bure. Ni heri kutoa kuliko kupokea; anayepanda kwa ukarimu atavuna kwa ukarimu.",
+            "ru": "Иисус учил: даром получили — даром отдавайте. Блаженнее давать, нежели принимать; сеющий щедро пожнёт щедро.",
+            "en": "Jesus taught that we should freely give as we have freely received. It is more blessed to give than to receive; whoever sows generously will also reap generously."
+          },
+          "rasmi": {
+            "sw": "“Dawa ya pekee ya huzuni na dhambi za watu ni Kristo. Injili ya neema pekee inaweza kutibu maovu yanayoletwa kwenye jamii. Dhuluma ya matajiri kwa maskini, chuki ya maskini kwa matajiri, vyote vina mzizi mmoja wa ubinafsi, na huu unaweza tu kuondolewa kwa kupitia kujinyenyekeza kwa Kristo. Ni Yeye pekee, awezaye kutoa moyo mpya wa upendo, uchukue nafasi ya moyo mbinafsi wa dhambi.” COL, uk. 254.",
+            "ru": "«Единственное средство от скорби и греха людей — Христос. Только Евангелие благодати может исцелить зло, проникающее в общество. Угнетение бедных богатыми и ненависть бедных к богатым имеют один корень — эгоизм, который можно устранить только через смирение перед Христом. Только Он может дать новое сердце любви вместо грешного эгоистичного сердца». COL, с. 254.",
+            "en": "“The only remedy for the sorrows and sins of men is Christ. The gospel of grace alone can cure the evils that curse society. The injustice of the rich toward the poor, the hatred of the poor toward the rich, both have their root in selfishness, and this can be eradicated only through submission to Christ. He alone can give a new heart of love in place of the selfish heart of sin.” COL, p. 254."
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "MAT.28.18",
+            "MAT.28.19",
+            "MAT.28.20"
+          ],
+          "swali": {
+            "sw": "Ni wajibu gani ambao Yesu aliweka kwa wanafunzi? Mathayo 28:18–20.",
+            "ru": "Какую обязанность Иисус возложил на учеников? Матфея 28:18–20.",
+            "en": "What duty did Jesus give His disciples? Matthew 28:18–20."
+          },
+          "muhtasari": {
+            "sw": "Yesu aliwaagiza wanafunzi kwenda kwa mataifa yote, kufanya watu kuwa wanafunzi, kuwabatiza na kuwafundisha kuyashika yote aliyowaamuru.",
+            "ru": "Иисус повелел ученикам идти ко всем народам, делать людей учениками, крестить их и учить соблюдать всё, что Он заповедал.",
+            "en": "Jesus commanded His disciples to go to all nations, make disciples, baptize them, and teach them to observe everything He commanded."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Wajibu Wetu kwa Serikali",
+        "ru": "Наш долг перед государством",
+        "en": "Our Duty to the Government"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "refs": [
+            "DAN.4.17",
+            "ROM.13.1"
+          ],
+          "swali": {
+            "sw": "Ni nani atawalaye katika falme za wanadamu? Danieli 4:17 (sehemu ya mwisho). Watawala wanaendesha serikali mamlaka ya nani? Warumi 13:1.",
+            "ru": "Кто правит царствами человеческими? Даниила 4:17 (последняя часть). Чьей властью правители управляют государством? Римлянам 13:1.",
+            "en": "Who rules in the kingdoms of men? Daniel 4:17 (last part). By whose authority do rulers govern? Romans 13:1."
+          },
+          "muhtasari": {
+            "sw": "Aliye juu ndiye anayemiliki mamlaka juu ya falme za wanadamu. Hakuna mamlaka isipokuwa itokayo kwa Mungu; mamlaka zilizopo zimewekwa na Mungu.",
+            "ru": "Всевышний владычествует над царствами людей. Нет власти не от Бога; существующие власти установлены Богом.",
+            "en": "The Most High rules over the kingdoms of men. There is no authority except from God, and the authorities that exist are appointed by God."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani atawalaye katika falme za wanadamu? Danieli 4:17 (sehemu ya mwisho). Watawala wanaendesha serikali mamlaka ya nani? Warumi 13:1.",
+              "ru": "Кто правит царствами человеческими? Даниила 4:17 (последняя часть). Чьей властью правители управляют государством? Римлянам 13:1.",
+              "en": "Who rules in the kingdoms of men? Daniel 4:17 (last part). By whose authority do rulers govern? Romans 13:1."
+            },
+            "options": [
+              {
+                "sw": "Mungu ndiye mwenye mamlaka ya juu; mamlaka zilizopo zimewekwa na Mungu.",
+                "ru": "Бог обладает высшей властью; существующие власти установлены Богом.",
+                "en": "God has supreme authority; the existing authorities are appointed by God."
+              },
+              {
+                "sw": "Watawala hujipa mamlaka wenyewe bila Mungu.",
+                "ru": "Правители сами наделяют себя властью независимо от Бога.",
+                "en": "Rulers give themselves authority independently of God."
+              },
+              {
+                "sw": "Hakuna mamlaka inayotawala falme za wanadamu.",
+                "ru": "Никакая власть не управляет царствами людей.",
+                "en": "No authority governs the kingdoms of men."
+              }
+            ],
+            "answer": 0,
+            "hint": "DAN.4.17; ROM.13.1"
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "ROM.13.3",
+            "ROM.13.4",
+            "ROM.13.1",
+            "ROM.13.2"
+          ],
+          "swali": {
+            "sw": "Kusudi la serikali ni nini? Warumi 13:3, 4. Kristo anapasaje kuhusiana na serikali? Warumi 13:1, 2.",
+            "ru": "Каково назначение государства? Римлянам 13:3, 4. Как христианину следует относиться к государственной власти? Римлянам 13:1, 2.",
+            "en": "What is the purpose of government? Romans 13:3, 4. How should a Christian relate to the government? Romans 13:1, 2."
+          },
+          "muhtasari": {
+            "sw": "Serikali imekusudiwa kuwaogopesha watenda mabaya na kuwasifu watenda mema. Wakristo wanapaswa kujitiisha kwa mamlaka zilizowekwa, kwa sababu kuzipinga ni kupinga agizo la Mungu.",
+            "ru": "Государство предназначено сдерживать делающих зло и одобрять делающих добро. Христиане должны подчиняться установленной власти, поскольку сопротивление ей означает сопротивление Божьему установлению.",
+            "en": "Government is intended to restrain those who do evil and commend those who do good. Christians should submit to established authorities, because resisting them means resisting God’s ordinance."
+          }
+        },
+        {
+          "n": 9,
+          "refs": [
+            "1TI.2.1",
+            "1TI.2.2",
+            "1TI.2.3"
+          ],
+          "swali": {
+            "sw": "Wakristo inawapasa kuwaombea akina nani? 1 Timotheo 2:1–3.",
+            "ru": "За кого христиане должны молиться? 1 Тимофею 2:1–3.",
+            "en": "For whom should Christians pray? 1 Timothy 2:1–3."
+          },
+          "muhtasari": {
+            "sw": "Wakristo wanapaswa kutoa dua, sala, maombezi na shukrani kwa ajili ya watu wote, wakiwemo wafalme na wote wenye mamlaka.",
+            "ru": "Христиане должны возносить прошения, молитвы, ходатайства и благодарения за всех людей, включая царей и всех начальствующих.",
+            "en": "Christians should offer petitions, prayers, intercessions, and thanksgiving for all people, including kings and everyone in authority."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Kielelezo cha Kristo",
+        "ru": "Пример Христа",
+        "en": "Christ’s Example"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "refs": [
+            "LUK.20.25"
+          ],
+          "swali": {
+            "sw": "Kristo alielezaje utii wa Wakristo kwa mamlaka ya serikali na kwa Mungu? Luka 20:25.",
+            "ru": "Как Христос объяснил отношение христиан к государственной власти и к Богу? Луки 20:25.",
+            "en": "How did Christ explain Christians’ duty toward government authority and toward God? Luke 20:25."
+          },
+          "muhtasari": {
+            "sw": "Yesu alisema tutoe kwa Kaisari yaliyo ya Kaisari, na kwa Mungu yaliyo ya Mungu. Hivyo, wajibu wa kiraia hauondoi wajibu wetu kwa Mungu.",
+            "ru": "Иисус сказал отдавать кесарю кесарево, а Божие — Богу. Таким образом, гражданские обязанности не отменяют нашего долга перед Богом.",
+            "en": "Jesus said to render to Caesar the things that are Caesar’s, and to God the things that are God’s. Thus, civic duties do not cancel our duty to God."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kristo alielezaje utii wa Wakristo kwa mamlaka ya serikali na kwa Mungu? Luka 20:25.",
+              "ru": "Как Христос объяснил отношение христиан к государственной власти и к Богу? Луки 20:25.",
+              "en": "How did Christ explain Christians’ duty toward government authority and toward God? Luke 20:25."
+            },
+            "options": [
+              {
+                "sw": "Kumpa Kaisari yaliyo ya Kaisari, na Mungu yaliyo ya Mungu.",
+                "ru": "Отдавать кесарю кесарево, а Божие — Богу.",
+                "en": "Render to Caesar the things that are Caesar’s, and to God the things that are God’s."
+              },
+              {
+                "sw": "Kukataa kulipa kodi zote.",
+                "ru": "Отказываться платить любые налоги.",
+                "en": "Refuse to pay all taxes."
+              },
+              {
+                "sw": "Kuitii serikali hata inapomwamuru mtu kumwasi Mungu.",
+                "ru": "Obey the government even when it commands someone to disobey God.",
+                "en": "Obey the government even when it commands a person to disobey God."
+              }
+            ],
+            "answer": 0,
+            "hint": "LUK.20.25"
+          }
+        },
+        {
+          "n": 11,
+          "refs": [
+            "MAT.17.24",
+            "MAT.17.27"
+          ],
+          "swali": {
+            "sw": "Je, Kristo alilipa kodi? Mathayo 17:24, 27.",
+            "ru": "Платил ли Христос налог? Матфея 17:24, 27.",
+            "en": "Did Christ pay the tax? Matthew 17:24, 27."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Yesu alimwagiza Petro kwenda baharini, kutupa ndoana na kuchukua sarafu iliyopatikana kinywani mwa samaki ili kulipa kodi yao.",
+            "ru": "Да. Иисус велел Петру пойти к морю, закинуть удочку и взять монету, найденную во рту рыбы, чтобы уплатить их налог.",
+            "en": "Yes. Jesus told Peter to go to the sea, cast a hook, and take the coin found in the fish’s mouth to pay their tax."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Kielelezo cha Watumishi wa Kristo",
+        "ru": "Пример служителей Христа",
+        "en": "The Example of Christ’s Servants"
+      },
+      "questions": [
+        {
+          "n": 12,
+          "refs": [
+            "DAN.3.1",
+            "DAN.3.4",
+            "DAN.3.5",
+            "DAN.3.6"
+          ],
+          "swali": {
+            "sw": "Wakati mwingine serikali za kidunia zinawezaje kushindana na sheria ya Mungu? Danieli 3:1, 4–6.",
+            "ru": "Как иногда земные государства могут вступать в противоречие с Божьим законом? Даниила 3:1, 4–6.",
+            "en": "How can earthly governments sometimes come into conflict with God’s law? Daniel 3:1, 4–6."
+          },
+          "muhtasari": {
+            "sw": "Amri ya mfalme ya kuabudu sanamu ya dhahabu iliwataka watu kufanya jambo lililopingana na utii kwa Mungu. Serikali inaweza kudai ibada au utii unaovunja sheria ya Mungu.",
+            "ru": "Повеление царя поклониться золотому истукану требовало от людей поступить вопреки послушанию Богу. Государство может требовать поклонения или повиновения, нарушающего Божий закон.",
+            "en": "The king’s command to worship the golden image required people to act contrary to obedience to God. A government may demand worship or obedience that violates God’s law."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Wakati mwingine serikali za kidunia zinawezaje kushindana na sheria ya Mungu? Danieli 3:1, 4–6.",
+              "ru": "Как иногда земные государства могут вступать в противоречие с Божьим законом? Даниила 3:1, 4–6.",
+              "en": "How can earthly governments sometimes come into conflict with God’s law? Daniel 3:1, 4–6."
+            },
+            "options": [
+              {
+                "sw": "Kwa kutoa amri inayowataka watu kuabudu sanamu kinyume na amri ya Mungu.",
+                "ru": "Издавая приказ поклоняться идолу вопреки Божьей заповеди.",
+                "en": "By issuing a command to worship an image contrary to God’s commandment."
+              },
+              {
+                "sw": "Kwa kuwataka watu kufanya kazi kwa haki.",
+                "ru": "Требуя от людей честно трудиться.",
+                "en": "By requiring people to work honestly."
+              },
+              {
+                "sw": "Kwa kuhimiza watu kuwaombea wengine.",
+                "ru": "Побуждая людей молиться за других.",
+                "en": "By encouraging people to pray for others."
+              }
+            ],
+            "answer": 0,
+            "hint": "DAN.3.1,4–6"
+          }
+        },
+        {
+          "n": 13,
+          "refs": [
+            "DAN.3.16",
+            "DAN.3.17",
+            "DAN.3.18",
+            "DAN.3.24",
+            "DAN.3.25",
+            "DAN.3.28"
+          ],
+          "swali": {
+            "sw": "Watumishi wa Mungu walifanya nini kwa sababu ya amri ya mfalme? Danieli 3:16–18. Mungu aliwateaje? Danieli 3:24, 25, 28.",
+            "ru": "Что сделали служители Бога в ответ на приказ царя? Даниила 3:16–18. Как Бог отнёсся к ним? Даниила 3:24, 25, 28.",
+            "en": "What did God’s servants do in response to the king’s command? Daniel 3:16–18. How did God deal with them? Daniel 3:24, 25, 28."
+          },
+          "muhtasari": {
+            "sw": "Shadraka, Meshaki na Abednego walikataa kuabudu sanamu na walimtegemea Mungu. Mungu aliwalinda ndani ya tanuru ya moto; mfalme aliona watu wanne wakitembea bila kuumia na akamtukuza Mungu wao.",
+            "ru": "Седрах, Мисах и Авденаго отказались поклониться истукану и положились на Бога. Бог сохранил их в огненной печи; царь увидел четырёх человек, ходивших невредимыми, и прославил их Бога.",
+            "en": "Shadrach, Meshach, and Abednego refused to worship the image and trusted God. God protected them in the fiery furnace; the king saw four men walking unharmed and praised their God."
+          },
+          "rasmi": {
+            "sw": "“Mafundisho yanayotupasa kujifunza kutoka kwenye uzoefu wa vijana wa Kiebrania katika uwanda wa Dura ni ya maana. Katika siku zetu hizi, watumishi wengi wa Mungu, pasipo hatia ya uovu wowote, watadhihalilishwa na kutendewa vibaya na wale ambao wanaongozwa na Shetani, waliojaa hasira na wivu na ushupavu wa dini. Hasira ya mwanadamu itakuwa ... na mwishoni amri ya ulimwengu mzima itawashinikiza ...” PK, uk. 512. [REVIEW: mwisho wa nukuu umefifia/kukatika kwenye picha.]",
+            "ru": "«Уроки, которые нам следует извлечь из опыта еврейских юношей на равнине Дура, имеют большое значение. В наши дни многие служители Бога, не совершившие никакого зла, будут подвергаться унижению и жестокому обращению со стороны людей, ведомых сатаной, исполненных гнева, зависти и религиозного фанатизма. Гнев человеческий будет ... и в конце концов всемирный указ окажет на них давление ...» PK, с. 512. [REVIEW: окончание цитаты на фотографии размыто и обрезано.]",
+            "en": "“The lessons we should learn from the experience of the Hebrew young men on the plain of Dura are important. In our days many servants of God, without having done any wrong, will be humiliated and mistreated by those led by Satan, filled with anger, envy, and religious fanaticism. Human anger will ... and finally a worldwide decree will pressure them ...” PK, p. 512. [REVIEW: the end of the quotation is blurred/cut off in the photograph.]"
+          }
+        },
+        {
+          "n": 14,
+          "refs": [
+            "ACT.5.29"
+          ],
+          "swali": {
+            "sw": "Petro anatuambia kufanya nini tunapopingwa na amri za serikali zinazoshindana na sheria ya Mungu? Matendo 5:29.",
+            "ru": "Что, согласно словам Петра, нам следует делать, когда государственные повеления противоречат Божьему закону? Деяния 5:29.",
+            "en": "What does Peter tell us to do when government commands conflict with God’s law? Acts 5:29."
+          },
+          "muhtasari": {
+            "sw": "Petro alisema kwamba imetupasa kumtii Mungu kuliko wanadamu. Utii kwa mamlaka ya serikali una mipaka pale amri zake zinapopingana na amri ya Mungu.",
+            "ru": "Пётр сказал, что должно повиноваться больше Богу, нежели человекам. Послушание государственной власти имеет предел там, где её повеления противоречат Божьим заповедям.",
+            "en": "Peter said that we ought to obey God rather than men. Obedience to government authority has limits when its commands conflict with God’s commandments."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": []
+    }
+  ],
+  "review_notes": [
+    {
+      "question": 1,
+      "note": "Page 107: the right edge of the scan is slightly curved. Transcription of the quoted passage is based on the visible text; verify exact punctuation and any clipped words."
+    },
+    {
+      "question": 2,
+      "note": "Pages 107–108: the long quotation continues across the page break and several words near the right edge are blurred/cut. The quotation was reconstructed contextually; verify the exact Swahili wording and bibliographic details (PP, p. 187)."
+    },
+    {
+      "question": 3,
+      "note": "Page 108: question wording is readable but the verb 'hatai' is unusual/possibly a scan or print issue. Verify whether the original reads 'hatoi'."
+    },
+    {
+      "question": 5,
+      "note": "Page 108: final reference appears as 2 Wakorintho 9:6–8; verify the last verse digit on a sharper copy."
+    },
+    {
+      "question": 7,
+      "note": "Page 108: first reference is Danieli 4:17 (sehemu ya mwisho); confirm the exact punctuation and the second part of the compound question."
+    },
+    {
+      "question": 8,
+      "note": "Page 108: the phrase following 'Kristo' in the second part of the question is blurred. It has been interpreted as asking how a Christian should relate to government; verify exact Swahili wording."
+    },
+    {
+      "question": 10,
+      "note": "Page 109: the question wording is slightly soft but transcribed as visible; verify exact phrasing."
+    },
+    {
+      "question": 13,
+      "note": "Pages 109–110: the quotation is cut/blurred at the page break and near the top of page 110. The ending has been represented with ellipses rather than invented; compare with a clearer scan. The question asks 'Mungu aliwateaje?' which may be a print/scan ambiguity; verify."
+    }
+  ]
+}
