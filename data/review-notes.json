@@ -792,6 +792,64 @@
         "issue": "Hakuna maelezo ya ziada yanayoonekana baada ya swali na rejeo.",
         "used": "Muhtasari umeandaliwa kutokana na Isaya 66:22–23 pekee; hauwasilishwi kama nukuu ya kitabu."
       }
+    ],
+    "9": [
+      {
+        "id": "robo3-somo9-p107-q1",
+        "page": 107,
+        "location": "Somo la 9, swali la 1",
+        "issue": "Page 107: the right edge of the scan is slightly curved. Transcription of the quoted passage is based on the visible text; verify exact punctuation and any clipped words.",
+        "used": "Matini imerejeshwa kwa kadiri picha inavyoruhusu; mahali pasipo wazi pamewekewa maelezo ya REVIEW kwenye kumbukumbu za ndani."
+      },
+      {
+        "id": "robo3-somo9-p107-q2",
+        "page": "107–108",
+        "location": "Somo la 9, swali la 2",
+        "issue": "Pages 107–108: the long quotation continues across the page break and several words near the right edge are blurred/cut. The quotation was reconstructed contextually; verify the exact Swahili wording and bibliographic details (PP, p. 187).",
+        "used": "Matini imerejeshwa kwa kadiri picha inavyoruhusu; mahali pasipo wazi pamewekewa maelezo ya REVIEW kwenye kumbukumbu za ndani."
+      },
+      {
+        "id": "robo3-somo9-p108-q3",
+        "page": 108,
+        "location": "Somo la 9, swali la 3",
+        "issue": "Page 108: question wording is readable but the verb 'hatai' is unusual/possibly a scan or print issue. Verify whether the original reads 'hatoi'.",
+        "used": "Matini imerejeshwa kwa kadiri picha inavyoruhusu; mahali pasipo wazi pamewekewa maelezo ya REVIEW kwenye kumbukumbu za ndani."
+      },
+      {
+        "id": "robo3-somo9-p108-q5",
+        "page": 108,
+        "location": "Somo la 9, swali la 5",
+        "issue": "Page 108: final reference appears as 2 Wakorintho 9:6–8; verify the last verse digit on a sharper copy.",
+        "used": "Matini imerejeshwa kwa kadiri picha inavyoruhusu; mahali pasipo wazi pamewekewa maelezo ya REVIEW kwenye kumbukumbu za ndani."
+      },
+      {
+        "id": "robo3-somo9-p108-q7",
+        "page": 108,
+        "location": "Somo la 9, swali la 7",
+        "issue": "Page 108: first reference is Danieli 4:17 (sehemu ya mwisho); confirm the exact punctuation and the second part of the compound question.",
+        "used": "Matini imerejeshwa kwa kadiri picha inavyoruhusu; mahali pasipo wazi pamewekewa maelezo ya REVIEW kwenye kumbukumbu za ndani."
+      },
+      {
+        "id": "robo3-somo9-p108-q8",
+        "page": 108,
+        "location": "Somo la 9, swali la 8",
+        "issue": "Page 108: the phrase following 'Kristo' in the second part of the question is blurred. It has been interpreted as asking how a Christian should relate to government; verify exact Swahili wording.",
+        "used": "Matini imerejeshwa kwa kadiri picha inavyoruhusu; mahali pasipo wazi pamewekewa maelezo ya REVIEW kwenye kumbukumbu za ndani."
+      },
+      {
+        "id": "robo3-somo9-p109-q10",
+        "page": 108,
+        "location": "Somo la 9, swali la 10",
+        "issue": "Page 109: the question wording is slightly soft but transcribed as visible; verify exact phrasing.",
+        "used": "Matini imerejeshwa kwa kadiri picha inavyoruhusu; mahali pasipo wazi pamewekewa maelezo ya REVIEW kwenye kumbukumbu za ndani."
+      },
+      {
+        "id": "robo3-somo9-p109-q13",
+        "page": "109–110",
+        "location": "Somo la 9, swali la 13",
+        "issue": "Pages 109–110: the quotation is cut/blurred at the page break and near the top of page 110. The ending has been represented with ellipses rather than invented; compare with a clearer scan. The question asks 'Mungu aliwateaje?' which may be a print/scan ambiguity; verify.",
+        "used": "Matini imerejeshwa kwa kadiri picha inavyoruhusu; mahali pasipo wazi pamewekewa maelezo ya REVIEW kwenye kumbukumbu za ndani."
+      }
     ]
   }
 }
