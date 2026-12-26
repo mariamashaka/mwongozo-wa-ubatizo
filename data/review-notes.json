@@ -470,6 +470,80 @@
         "issue": "Mwisho wa swali la 9 na sehemu ya swali la 10 ziko karibu na ukingo uliopinda; nukta na nafasi katika marejeo haziko wazi.",
         "used_text": "Marejeo yamenakiliwa kama Mithali 29:18; 2 Mambo ya Nyakati 20:20; Mathayo 10:41."
       }
+    ],
+    "2": [
+      {
+        "page": 85,
+        "location": "Fungu la kukariri; Kusudi; Utangulizi",
+        "issue": "Baadhi ya maneno ya kusudi na mwisho wa mstari wa fungu la kukariri ni laini/si wazi kabisa. Neno la mwisho la kusudi linaweza kusomeka kama “udum...”.",
+        "used_text": "Kusudi limeandikwa “Kuelewa mahitaji ya amri za Mungu na udumifu wake”; thibitisha neno la mwisho na maandishi halisi ya utangulizi."
+      },
+      {
+        "page": 85,
+        "location": "Jumapili, swali la 2",
+        "issue": "Alama ya kuuliza au muundo wa sentensi hauko wazi kabisa kwenye picha.",
+        "used_text": "Swali limeandikwa “Mungu alimpa mwanadamu sheria? Kumbukumbu la Torati 4:12,13.” Hakiki uandishi halisi."
+      },
+      {
+        "page": 85,
+        "location": "Jumapili, swali la 1, Maelezo",
+        "issue": "Nukuu ya GC uk. 434 inasomeka kwa kiasi; baadhi ya maneno ya mstari wa mwisho yamefifia.",
+        "used_text": "Nukuu imetafsiriwa kutoka sehemu inayoonekana; linganisha maneno halisi na ukurasa wa kitabu."
+      },
+      {
+        "page": 85,
+        "location": "Jumatatu, swali la 4, Maelezo; inaendelea ukurasa 86",
+        "issue": "Mwisho wa nukuu ya AA uk. 505 umeendelea ukurasa wa 86 na baadhi ya maneno yako karibu na ukingo uliopinda.",
+        "used_text": "Mwisho umeunganishwa kama “Katika maisha yake yeye mwenyewe alionesha mfano wa utii wa amri ya Mungu”; thibitisha sentensi kamili."
+      },
+      {
+        "page": 86,
+        "location": "Jumatatu, swali la 5",
+        "issue": "Baadhi ya herufi mwishoni mwa swali zimefifia; muundo wa kitenzi “aliwatia” unahitaji kulinganishwa na nakala safi.",
+        "used_text": "Swali limeandikwa “Je, Yesu aliwatia watu wengine nguvu ili washike amri za Mungu? Mathayo 19:17.”"
+      },
+      {
+        "page": 86,
+        "location": "Jumanne, swali la 7, Maelezo",
+        "issue": "Ukingo wa kulia unaficha sehemu za mistari kadhaa za nukuu ya DA uk. 763; sentensi kadhaa zimekamilishwa kwa muktadha.",
+        "used_text": "Nukuu imeandikwa kwa kufuata sehemu zinazoonekana; linganisha maneno yote, hasa sentensi kuhusu kuvunja amri moja, na nakala ya karatasi."
+      },
+      {
+        "page": 86,
+        "location": "Jumanne, swali la 8, Maelezo",
+        "issue": "Mistari ya kulia imefichwa na ukingo wa ukurasa; maneno ya mwisho ya aya na sehemu ya sentensi kuhusu uchaguzi wa pande mbili hazisomeki vizuri.",
+        "used_text": "Nukuu imekamilishwa kwa muktadha na alama ya ellipsis imehifadhiwa katika sehemu isiyo na uhakika; hakiki aya nzima ya DA uk. 763."
+      },
+      {
+        "page": 86,
+        "location": "Jumanne, swali la 9",
+        "issue": "Rejea ya Zaburi imefifia kidogo kwenye ukingo wa kulia.",
+        "used_text": "Imenakiliwa kama Zaburi 111:7,8."
+      },
+      {
+        "page": 86,
+        "location": "Jumatano, swali la 10",
+        "issue": "Rejea ya mwisho baada ya Mathayo 5:21 imekatwa/haionekani vizuri.",
+        "used_text": "Imenakiliwa kama Mathayo 5:21–22; thibitisha mstari wa mwisho."
+      },
+      {
+        "page": 87,
+        "location": "Jumatano, swali la 10, Maelezo",
+        "issue": "Picha ya aya nzima imeblur sana. Maneno mengi ya nukuu na rejea yake hayawezi kusomwa kwa uhakika.",
+        "used_text": "Maelezo rasmi hayajanakiliwa kama nukuu iliyothibitishwa; jibu la swali limetolewa kutokana na Mathayo 5:21–22. Pata picha safi ili kurejesha Maelezo halisi."
+      },
+      {
+        "page": 87,
+        "location": "Alhamisi, swali la 12",
+        "issue": "Maneno ya swali kabla ya “wake” hayaonekani wazi; huenda ni “uongozi wake” lakini hili halijathibitishwa.",
+        "used_text": "Swali limeandikwa kwa muda kama “Sharti gani ambalo limewekwa ya kumsaidia mtu katika uongozi wake? Warumi 7:3,4.” Hakiki maneno halisi."
+      },
+      {
+        "page": 87,
+        "location": "Alhamisi, swali la 12, Maelezo",
+        "issue": "Nukuu ya COL uk. 315 inasomeka kwa sehemu kubwa, lakini herufi za baadhi ya maneno ni laini.",
+        "used_text": "Nukuu imeandikwa kwa kufuata maandishi yanayoonekana; thibitisha tahajia na alama za uakifishaji."
+      }
     ]
   }
 }
