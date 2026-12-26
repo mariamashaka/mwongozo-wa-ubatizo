@@ -632,6 +632,64 @@
         "issue": "Marejeo ya mwanzo na baadhi ya namba za mistari yamefifia karibu na mkunjo wa ukurasa.",
         "used_text": "Marejeo yameandikwa kwa kusoma picha kadiri inavyowezekana; hakiki Zaburi 51:6 na Malaki 2:6 dhidi ya nakala iliyo wazi."
       }
+    ],
+    "5": [
+      {
+        "id": "robo3-somo5-p95-memory-verse",
+        "page": 95,
+        "location": "Fungu la Kukariri",
+        "issue": "The page image is slightly soft around punctuation and line breaks in Mark 2:27–28.",
+        "used": "Transcribed the visible wording as shown; compare punctuation and exact verse wording with a flat scan or printed copy."
+      },
+      {
+        "id": "robo3-somo5-p95-purpose-intro",
+        "page": 95,
+        "location": "Kusudi na Utangulizi",
+        "issue": "The right side of several lines is mildly blurred and the image perspective is uneven.",
+        "used": "Transcribed the visible wording and translated it; verify exact word endings against the printed page."
+      },
+      {
+        "id": "robo3-somo5-p95-q2-quotation",
+        "page": 95,
+        "location": "Jumapili, swali la 2, Maelezo",
+        "issue": "The long quotation from PP p. 47 is mostly legible, but a few word endings and punctuation marks are softened.",
+        "used": "The quotation was transcribed from the visible page and translated; verify exact wording and punctuation against the book."
+      },
+      {
+        "id": "robo3-somo5-p96-q4-explanation",
+        "page": 96,
+        "location": "Jumapili, swali la 4, Maelezo",
+        "issue": "The right page edge is curved and partly obscures line endings in the explanation.",
+        "used": "The readable explanation was reconstructed in complete sentences; verify the exact wording, especially the final phrase about Adam and the Sabbath."
+      },
+      {
+        "id": "robo3-somo5-p96-q5-explanation",
+        "page": 96,
+        "location": "Jumapili, swali la 5, Maelezo",
+        "issue": "The right edge obscures some line endings in the paragraph about the fourth commandment.",
+        "used": "The paragraph was transcribed from the visible text; compare the complete wording with the printed copy."
+      },
+      {
+        "id": "robo3-somo5-p96-q6-quotation",
+        "page": 96,
+        "location": "Jumanne, swali la 6, Maelezo",
+        "issue": "The quotation from GC pp. 437–438 runs close to the curved right edge; multiple line endings are hidden or blurred.",
+        "used": "The quotation was rendered in complete sentences using the legible text and context; it must be checked against the printed book before treating it as a verified verbatim quotation."
+      },
+      {
+        "id": "robo3-somo5-p96-97-q7-explanation",
+        "page": 96,
+        "location": "Jumanne, swali la 7, Maelezo (inaendelea ukurasa wa 97)",
+        "issue": "The question’s final words/reference and the explanation’s line endings are partly hidden by the curved page edge; the paragraph continues at the top of page 97.",
+        "used": "The question was transcribed as a question about what the people knew before the command at Sinai; the explanation was joined across the page break. Verify the exact question wording and the full explanation against the printed copy."
+      },
+      {
+        "id": "robo3-somo5-p97-q10-quotation",
+        "page": 97,
+        "location": "Jumatano, swali la 10, Maelezo",
+        "issue": "The right side of several lines in the DA p. 287 quotation is softened and clipped by the page curve.",
+        "used": "The quotation was transcribed from the visible wording and translated; verify exact wording and punctuation against the printed copy."
+      }
     ]
   }
 }
