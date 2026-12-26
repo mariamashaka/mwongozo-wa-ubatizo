@@ -1,0 +1,462 @@
+{
+  "title": {
+    "sw": "Sheria, Neema na Injili",
+    "ru": "Закон, благодать и Евангелие",
+    "en": "The Law, Grace and the Gospel"
+  },
+  "fungu_ref": [
+    "ROM.1.16"
+  ],
+  "fungu": {
+    "sw": "“Kwa maana siionei haya injili; kwa sababu ni uweza wa Mungu uletao wokovu, kwa kila aaminiye, kwa Myahudi kwanza, na kwa Myunani pia.” Warumi 1:16.",
+    "ru": "«Ибо я не стыжусь благовествования Христова, потому что оно есть сила Божия ко спасению всякому верующему, во-первых, Иудею, потом и Еллину». Римлянам 1:16.",
+    "en": "“For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.” Romans 1:16."
+  },
+  "kusudi": {
+    "sw": "Kuonesha kuwa injili ya Kristo haikuchukua mahali pa amri ya Mungu ya milele bali iliwapa wanadamu nguvu za kuishika.",
+    "ru": "Показать, что Евангелие Христа не заменило вечные заповеди Божьи, но дало людям силу соблюдать их.",
+    "en": "To show that the gospel of Christ did not take the place of God’s eternal commandments, but gave humanity power to keep them."
+  },
+  "utangulizi": {
+    "sw": "Amri kumi za Mungu ndiyo kimo cha haki. Kristo hakuja kutangua torati bali kuitimiza. Hata baada ya kifo chake, sheria iliendelea kuwa na sehemu katika maisha ya Mkristo.",
+    "ru": "Десять заповедей Божьих — мерило праведности. Христос пришёл не нарушить закон, но исполнить его. Даже после Его смерти закон продолжал занимать своё место в жизни христианина.",
+    "en": "The Ten Commandments of God are the standard of righteousness. Christ came not to abolish the law, but to fulfil it. Even after His death, the law continued to have a place in the Christian life."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Sheria za Ibada",
+        "ru": "Обрядовые законы",
+        "en": "Ceremonial Laws"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "ROM.10.5"
+          ],
+          "swali": {
+            "sw": "Je kulikuwa na amri zingine zilizotolewa kando ya zile kumi? Warumi 10:5.",
+            "ru": "Были ли даны другие заповеди помимо Десяти? Римлянам 10:5.",
+            "en": "Were there other commandments given besides the Ten? Romans 10:5."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Kulikuwa na sheria za ibada zilizohusiana na huduma ya patakatifu, dhabihu na sadaka; zilielekeza kwa Kristo na kazi yake ya ukombozi.",
+            "ru": "Да. Существовали обрядовые постановления, связанные со служением святилища, жертвами и приношениями; они указывали на Христа и Его искупительную миссию.",
+            "en": "Yes. There were ceremonial regulations connected with sanctuary service, sacrifices, and offerings; they pointed to Christ and His work of redemption."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je kulikuwa na amri zingine zilizotolewa kando ya zile kumi? Warumi 10:5.",
+              "ru": "Были ли даны другие заповеди помимо Десяти? Римлянам 10:5.",
+              "en": "Were there other commandments given besides the Ten? Romans 10:5."
+            },
+            "options": [
+              {
+                "sw": "Ndiyo, sheria za ibada na dhabihu zilikuwepo pamoja na amri kumi.",
+                "ru": "Да, обрядовые законы и постановления о жертвах существовали наряду с Десятью заповедями.",
+                "en": "Yes, ceremonial and sacrificial laws existed alongside the Ten Commandments."
+              },
+              {
+                "sw": "Hapana, hakukuwa na maagizo mengine yoyote.",
+                "ru": "Нет, никаких других постановлений не существовало.",
+                "en": "No, there were no other commandments at all."
+              },
+              {
+                "sw": "Ndiyo, lakini zilichukua nafasi ya amri kumi.",
+                "ru": "Да, но они заменили Десять заповедей.",
+                "en": "Yes, but they replaced the Ten Commandments."
+              }
+            ],
+            "answer": 0,
+            "hint": "PP, p. 365; 6BC, pp. 1094–1095; ROM.10.5"
+          },
+          "rasmi": {
+            "sw": "“Mifumo ya ibada ilitengenezwa na alama zilizokuwa zikielekeza kwa Kristo, kwa kafara na ukuhani wake. Amri hii ya ibada, pamoja na kafara na ibada zake, zilipaswa kufanywa na Waebrania siku zao zote hadi pale viwakilishi vilipokutana na yule aliyewakilisha wakati wa kifo cha Kristo, Mwana-kondoo wa Mungu aichukuaye dhambi ya ulimwengu.” PP, uk. 365.\n\n“Sheria za ibada zilikuwepo kutimiza kusudi kubwa la kuwa mpango wa Kristo wa ukombozi wa mwanadamu. Mfumo wa uwakilishi wa kutoa kafara na sadaka uliwekwa ili kwamba kwa kupitia huduma hizi mdhambi aweze kuona sadaka kuu, Yesu Kristo.” 6BC, uk. 1094–1095.",
+            "ru": "«Обрядовая система была создана из символов, указывавших на Христа, Его жертву и священство. Эти обряды, вместе с жертвоприношениями и служением, должны были совершаться евреями до тех пор, пока прообразы не встретились с Тем, Кого они представляли, — со смертью Христа, Агнца Божьего, берущего на Себя грех мира». PP, с. 365.\n\n«Обрядовые законы существовали для осуществления великого замысла — плана искупления человека через Христа. Система символических жертв и приношений была установлена, чтобы посредством этого служения грешник мог увидеть великую Жертву — Иисуса Христа». 6BC, с. 1094–1095.",
+            "en": "“The system of worship was made up of symbols pointing to Christ, His sacrifice, and His priesthood. These ordinances, together with their sacrifices and services, were to be performed by the Hebrews until the symbols met the One they represented at the death of Christ, the Lamb of God who takes away the sin of the world.” PP, p. 365.\n\n“The ceremonial laws existed to fulfil the great purpose of Christ’s plan for humanity’s redemption. The symbolic system of sacrifices and offerings was established so that through these services the sinner might see the great Sacrifice, Jesus Christ.” 6BC, pp. 1094–1095."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "questions": [
+        {
+          "n": 2,
+          "refs": [
+            "ISA.53.7",
+            "JHN.1.29"
+          ],
+          "swali": {
+            "sw": "Kafara zilimshuhudia nani? Isaya 53:7; Yohana 1:29.",
+            "ru": "На Кого указывали жертвоприношения? Исаии 53:7; Иоанна 1:29.",
+            "en": "To whom did the sacrifices testify? Isaiah 53:7; John 1:29."
+          },
+          "muhtasari": {
+            "sw": "Kafara zilimshuhudia Yesu Kristo, Mwana-Kondoo wa Mungu, ambaye alichukua dhambi ya ulimwengu.",
+            "ru": "Жертвоприношения указывали на Иисуса Христа, Агнца Божьего, Который взял на Себя грех мира.",
+            "en": "The sacrifices pointed to Jesus Christ, the Lamb of God, who takes away the sin of the world."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kafara zilimshuhudia nani? Isaya 53:7; Yohana 1:29.",
+              "ru": "На Кого указывали жертвоприношения? Исаии 53:7; Иоанна 1:29.",
+              "en": "To whom did the sacrifices testify? Isaiah 53:7; John 1:29."
+            },
+            "options": [
+              {
+                "sw": "Kwa Musa na ukuhani wa Walawi pekee.",
+                "ru": "На Моисея и только на левитское священство.",
+                "en": "To Moses and the Levitical priesthood alone."
+              },
+              {
+                "sw": "Kwa Yesu Kristo, Mwana-Kondoo wa Mungu.",
+                "ru": "На Иисуса Христа, Агнца Божьего.",
+                "en": "To Jesus Christ, the Lamb of God."
+              },
+              {
+                "sw": "Kwa wafalme wa Israeli.",
+                "ru": "На царей Израиля.",
+                "en": "To the kings of Israel."
+              }
+            ],
+            "answer": 1,
+            "hint": "ISA.53.7; JHN.1.29"
+          },
+          "rasmi": {
+            "sw": "“Mifano na vivuli, sadaka na kafara havikuwa na nguvu baada ya kifo cha Kristo msalabani; lakini amri za Mungu hazikusulubishwa pamoja na Kristo.” 6BC, uk. 1116.",
+            "ru": "«Прообразы и тени, приношения и жертвы утратили силу после смерти Христа на кресте; но заповеди Божьи не были распяты вместе со Христом». 6BC, с. 1116.",
+            "en": "“Types and shadows, offerings and sacrifices, had no force after the death of Christ on the cross; but the commandments of God were not crucified with Christ.” 6BC, p. 1116."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "COL.2.14",
+            "EPH.2.15",
+            "EPH.2.16"
+          ],
+          "swali": {
+            "sw": "Kafara na sheria za huduma zilimalizwaje? Wakolosai 2:14; Waefeso 2:15, 16.",
+            "ru": "Что произошло с жертвоприношениями и постановлениями о служении? Колоссянам 2:14; Ефесянам 2:15, 16.",
+            "en": "What happened to the sacrifices and the regulations of service? Colossians 2:14; Ephesians 2:15, 16."
+          },
+          "muhtasari": {
+            "sw": "Kwa kifo cha Kristo, maagizo ya ibada yaliyokuwa kivuli cha kazi yake yalitimilizwa na kuondolewa; Kristo aliyaondoa yaliyokuwa kizuizi kati ya Mungu na wanadamu.",
+            "ru": "Смертью Христа обрядовые постановления, являвшиеся прообразом Его служения, исполнились и были упразднены; Христос устранил преграду между Богом и людьми.",
+            "en": "Through Christ’s death, the ceremonial regulations that foreshadowed His work were fulfilled and removed; Christ abolished the barrier between God and humanity."
+          }
+        },
+        {
+          "n": 4,
+          "refs": [
+            "MAT.27.51"
+          ],
+          "swali": {
+            "sw": "Kristo alipokufa msalabani, kitu gani kilitokea? Mathayo 27:51.",
+            "ru": "Что произошло, когда Христос умер на кресте? Матфея 27:51.",
+            "en": "What happened when Christ died on the cross? Matthew 27:51."
+          },
+          "muhtasari": {
+            "sw": "Pazia la hekalu lilipasuka vipande viwili kutoka juu hata chini, kuonyesha kwamba huduma ya mfano ya patakatifu ilikuwa imefikia mwisho wake katika Kristo.",
+            "ru": "Завеса в храме разодралась надвое сверху донизу, показывая, что прообразное служение святилища достигло своего исполнения во Христе.",
+            "en": "The temple veil was torn in two from top to bottom, showing that the symbolic sanctuary service had reached its fulfilment in Christ."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "refs": [
+            "PSA.19.7",
+            "PSA.19.8",
+            "PSA.111.7",
+            "PSA.111.8",
+            "MAT.5.17",
+            "MAT.5.18"
+          ],
+          "swali": {
+            "sw": "Je, kifo cha Kristo kilibadili sheria kumi za Mungu? Zaburi 19:7, 8; 111:7, 8; Mathayo 5:17, 18.",
+            "ru": "Изменило ли смерть Христа Десять заповедей Божьих? Псалом 19:8–9; 111:7–8; Матфея 5:17, 18.",
+            "en": "Did Christ’s death change God’s Ten Commandments? Psalm 19:7, 8; 111:7, 8; Matthew 5:17, 18."
+          },
+          "muhtasari": {
+            "sw": "Hapana. Sheria ya Mungu haikubadilishwa wala kuondolewa; Kristo hakuja kuitangua bali kuitimiza, na sheria yake inadumu milele.",
+            "ru": "Нет. Закон Божий не был изменён или упразднён; Христос пришёл не нарушить его, но исполнить, и Его закон пребывает вовек.",
+            "en": "No. God’s law was neither changed nor abolished; Christ came not to abolish it but to fulfil it, and His law endures forever."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, kifo cha Kristo kilibadili sheria kumi za Mungu? Zaburi 19:7, 8; 111:7, 8; Mathayo 5:17, 18.",
+              "ru": "Изменило ли смерть Христа Десять заповедей Божьих? Псалом 19:8–9; 111:7–8; Матфея 5:17, 18.",
+              "en": "Did Christ’s death change God’s Ten Commandments? Psalm 19:7, 8; 111:7, 8; Matthew 5:17, 18."
+            },
+            "options": [
+              {
+                "sw": "Ndiyo, amri kumi ziliondolewa msalabani.",
+                "ru": "Да, Десять заповедей были упразднены на кресте.",
+                "en": "Yes, the Ten Commandments were abolished at the cross."
+              },
+              {
+                "sw": "Ndiyo, Kristo alibadilisha baadhi ya amri.",
+                "ru": "Да, Христос изменил некоторые заповеди.",
+                "en": "Yes, Christ changed some of the commandments."
+              },
+              {
+                "sw": "Hapana, sheria ya Mungu inaendelea kudumu.",
+                "ru": "Нет, закон Божий продолжает пребывать.",
+                "en": "No, God’s law continues to endure."
+              }
+            ],
+            "answer": 2,
+            "hint": "PSA.19.7; PSA.19.8; PSA.111.7; PSA.111.8; MAT.5.17; MAT.5.18"
+          },
+          "rasmi": {
+            "sw": "“Wakati viwakilishi vilipokutana na yule aliyewakilisha katika kifo cha Kristo, mfumo wa kutoa kafara ulikoma. Sheria za ibada zilikom(a). Lakini kwa kusulubiwa kwa Yesu sheria za amri kumi zilithibitishwa. Injili haikutangua amri wala kuondoa hata nukta yake ndogo. Sheria bado zinadai utakatifu katika kila kipengele. Ni mwangwi wa sauti ya Mungu mwenyewe, unaotoa mwaliko kwa kila roho, ukisema, Panda daraja la juu zaidi. Uwe mtakatifu, na uwe mtakatifu zaidi.” EV, uk. 598.",
+            "ru": "«Когда прообразы встретились с Тем, Кого они представляли, в смерти Христа, система жертвоприношений прекратилась. Обрядовые постановления утратили силу. Но смертью Иисуса Десять заповедей были утверждены. Евангелие не отменило заповеди и не устранило ни одной их черты. Закон по-прежнему требует святости во всех отношениях. Это голос Самого Бога, призывающий каждую душу подняться выше: “Будьте святы и становитесь ещё святее”». EV, с. 598.",
+            "en": "“When the symbols met the One they represented in the death of Christ, the sacrificial system ceased. The ceremonial laws came to an end. But by the crucifixion of Jesus, the law of the Ten Commandments was confirmed. The gospel did not abolish the commandments or remove even the smallest part. The law still requires holiness in every respect. It is the very voice of God, calling every soul to rise higher: Be holy, and become still holier.” EV, p. 598."
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "GAL.3.24"
+          ],
+          "swali": {
+            "sw": "Sheria zimefanananishwa na nini? Wagalatia 3:24.",
+            "ru": "С чем сравнивается закон? Галатам 3:24.",
+            "en": "What is the law compared to? Galatians 3:24."
+          },
+          "muhtasari": {
+            "sw": "Sheria imefananishwa na kiongozi au mwalimu anayetuongoza kwa Kristo, ili tuhesabiwe haki kwa imani.",
+            "ru": "Закон сравнивается с детоводителем, который приводит нас ко Христу, чтобы мы оправдались верой.",
+            "en": "The law is compared to a tutor or guardian who leads us to Christ so that we may be justified by faith."
+          },
+          "rasmi": {
+            "sw": "Sheria zinatudhihirishia dhambi, na hutufanya tuone haja yetu ya Kristo, na haja ya kumkimbilia kwa usalama na amani. Wakati huo huo tunapaswa kuwa na hali ya kuungama na kuwa na imani kwa Yesu Kristo. (Kwa maelezo zaidi angalia 6BC, uk. 1109–1110).",
+            "ru": "Закон обличает нас во грехе и помогает увидеть нашу нужду во Христе, необходимость прибегнуть к Нему ради безопасности и мира. В то же время мы должны исповедовать грех и иметь веру в Иисуса Христа. (Подробнее см. 6BC, с. 1109–1110).",
+            "en": "The law reveals our sin and makes us see our need of Christ and our need to seek refuge in Him for safety and peace. At the same time, we must confess and have faith in Jesus Christ. (For further explanation see 6BC, pp. 1109–1110)."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Kazi ya Injili",
+        "ru": "Действие Евангелия",
+        "en": "The Work of the Gospel"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "refs": [
+            "ROM.1.16"
+          ],
+          "swali": {
+            "sw": "Injili ni nini? Warumi 1:16.",
+            "ru": "Что такое Евангелие? Римлянам 1:16.",
+            "en": "What is the gospel? Romans 1:16."
+          },
+          "muhtasari": {
+            "sw": "Injili ni uweza wa Mungu uletao wokovu kwa kila aaminiye, kwanza kwa Myahudi na pia kwa Myunani.",
+            "ru": "Евангелие — это сила Божья ко спасению всякого верующего, во-первых, Иудея, а также Еллина.",
+            "en": "The gospel is the power of God for salvation to everyone who believes, first to the Jew and also to the Greek."
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "ROM.3.31"
+          ],
+          "swali": {
+            "sw": "Imani katika injili hufanya nini katika sheria ya Mungu? Warumi 3:31.",
+            "ru": "Что делает вера в Евангелие по отношению к закону Божьему? Римлянам 3:31.",
+            "en": "What does faith in the gospel do to God’s law? Romans 3:31."
+          },
+          "muhtasari": {
+            "sw": "Imani haibatilishi sheria; kinyume chake, inaisimamisha na kuthibitisha umuhimu wake.",
+            "ru": "Вера не упраздняет закон; напротив, она утверждает и подтверждает его значение.",
+            "en": "Faith does not make the law void; on the contrary, it establishes and upholds it."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Imani katika injili hufanya nini katika sheria ya Mungu? Warumi 3:31.",
+              "ru": "Что делает вера в Евангелие по отношению к закону Божьему? Римлянам 3:31.",
+              "en": "What does faith in the gospel do to God’s law? Romans 3:31."
+            },
+            "options": [
+              {
+                "sw": "Inaisimamisha sheria.",
+                "ru": "Утверждает закон.",
+                "en": "It establishes the law."
+              },
+              {
+                "sw": "Inaibatilisha sheria.",
+                "ru": "Упраздняет закон.",
+                "en": "It makes the law void."
+              },
+              {
+                "sw": "Inaifanya sheria isiwe na maana.",
+                "ru": "Лишает закон значения.",
+                "en": "It makes the law meaningless."
+              }
+            ],
+            "answer": 0,
+            "hint": "ROM.3.31"
+          }
+        },
+        {
+          "n": 9,
+          "refs": [
+            "ROM.6.14"
+          ],
+          "swali": {
+            "sw": "Mkristo anaepukaje hatia ya kuvunja sheria za Mungu? Warumi 6:14.",
+            "ru": "Как христианин избегает вины за нарушение закона Божьего? Римлянам 6:14.",
+            "en": "How does a Christian escape the guilt of breaking God’s law? Romans 6:14."
+          },
+          "muhtasari": {
+            "sw": "Mkristo anaishi chini ya neema ya Mungu, si chini ya utawala wa dhambi; neema humtafuta na kumsaidia mtu asiyestahili.",
+            "ru": "Христианин живёт под благодатью Божьей, а не под властью греха; благодать обращена к человеку, который её не заслуживает.",
+            "en": "A Christian lives under God’s grace, not under the dominion of sin; grace reaches out to those who do not deserve it."
+          },
+          "rasmi": {
+            "sw": "“Neema ni sifa ya Mungu inayotenda kazi kwa wanadamu wasio stahili. Hatukuitafuta, lakini ilitumwa kututafuta. Mungu hufurahi kuiweka neema yake juu yetu, si kwa sababu tunastahili, bali kwa sababu hatustahili kabisa. Dai letu la pekee kwa rehema zake ni hitaji letu kuu.” MH, uk. 161.",
+            "ru": "«Благодать — это свойство Бога, действующее по отношению к недостойным людям. Мы не искали её, но она была послана искать нас. Бог с радостью изливает на нас Свою благодать не потому, что мы достойны, а именно потому, что совершенно недостойны. Единственное, на что мы можем ссылаться, прося Его милости, — наша великая нужда». MH, с. 161.",
+            "en": "“Grace is an attribute of God exercised toward undeserving human beings. We did not seek it, but it was sent to seek us. God delights to place His grace upon us, not because we are worthy, but because we are altogether unworthy. Our only claim upon His mercy is our great need.” MH, p. 161."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Kuwa Chini ya Neema",
+        "ru": "Под благодатью",
+        "en": "Under Grace"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "refs": [
+            "ROM.6.15"
+          ],
+          "swali": {
+            "sw": "Je, hali hii ya kuwa chini ya neema inamruhusu mtu kufanya dhambi? Warumi 6:15.",
+            "ru": "Позволяет ли пребывание под благодатью человеку грешить? Римлянам 6:15.",
+            "en": "Does being under grace allow a person to sin? Romans 6:15."
+          },
+          "muhtasari": {
+            "sw": "La hasha. Kuwa chini ya neema si ruhusa ya kutenda dhambi; mwamini hapaswi kuendelea kuishi katika dhambi.",
+            "ru": "Ни в коем случае. Нахождение под благодатью не даёт разрешения грешить; верующий не должен продолжать жить во грехе.",
+            "en": "Certainly not. Being under grace is not permission to sin; a believer must not continue living in sin."
+          },
+          "rasmi": {
+            "sw": "Mara tu tunapofanya dhambi tunakuwa chini ya sheria; tunapokubali kosa letu na kujikana, ndipo tunarudi chini ya neema.",
+            "ru": "Как только мы совершаем грех, мы оказываемся под законом; когда признаём свою вину и отрекаемся от греха, тогда возвращаемся под благодать.",
+            "en": "As soon as we commit sin, we come under the law; when we acknowledge our wrong and deny ourselves, we return under grace."
+          }
+        },
+        {
+          "n": 11,
+          "refs": [
+            "HEB.8.10"
+          ],
+          "swali": {
+            "sw": "Kwa wale ambao “wako chini ya neema,” Mungu ameandika sheria yake wapi? Waebrania 8:10.",
+            "ru": "Где Бог написал Свой закон для тех, кто «под благодатью»? Евреям 8:10.",
+            "en": "Where has God written His law for those who are “under grace”? Hebrews 8:10."
+          },
+          "muhtasari": {
+            "sw": "Mungu ameandika sheria yake katika mioyo yao na kuiweka katika nia zao.",
+            "ru": "Бог написал Свой закон в их сердцах и вложил его в их мысли.",
+            "en": "God has written His law in their hearts and placed it in their minds."
+          },
+          "rasmi": {
+            "sw": "“Mungu anataka kuandika sheria yake mioyoni mwa watu wake. Amri zake ni nakala ya tabia yake mwenyewe, na ni kipimo cha tabia zote. Kiwango hiki cha milele huwekwa kwa wote ili pasiwe na kosa kuhusu aina ya watu ambao Mungu anawataka wawe sehemu ya ufalme wake.” COL, uk. 315.",
+            "ru": "«Бог желает написать Свой закон в сердцах Своего народа. Его заповеди являются отражением Его характера и мерилом всякого характера. Этот вечный образец установлен для всех, чтобы не было сомнений относительно того, какими людьми Бог желает видеть граждан Своего Царства». COL, с. 315.",
+            "en": "“God desires to write His law in the hearts of His people. His commandments are a transcript of His own character and the standard of all character. This eternal standard is set before all so that there may be no mistake as to the kind of people God wants as members of His kingdom.” COL, p. 315."
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "PHP.3.8",
+            "PHP.3.9",
+            "GAL.2.20"
+          ],
+          "swali": {
+            "sw": "Je, maisha ya Mtume Paulo yaliathiriwaje na injili? Wafilipi 3:8, 9; Wagalatia 2:20.",
+            "ru": "Как Евангелие изменило жизнь апостола Павла? Филиппийцам 3:8, 9; Галатам 2:20.",
+            "en": "How did the gospel affect the life of the apostle Paul? Philippians 3:8, 9; Galatians 2:20."
+          },
+          "muhtasari": {
+            "sw": "Paulo alihesabu mambo yote kuwa hasara kwa ajili ya kumjua Kristo; Kristo aliishi ndani yake, naye aliishi kwa imani katika Mwana wa Mungu.",
+            "ru": "Павел почитал всё за ущерб ради познания Христа; Христос жил в нём, а сам он жил верой в Сына Божьего.",
+            "en": "Paul counted everything as loss in order to know Christ; Christ lived in him, and he lived by faith in the Son of God."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, maisha ya Mtume Paulo yaliathiriwaje na injili? Wafilipi 3:8, 9; Wagalatia 2:20.",
+              "ru": "Как Евангелие изменило жизнь апостола Павла? Филиппийцам 3:8, 9; Галатам 2:20.",
+              "en": "How did the gospel affect the life of the apostle Paul? Philippians 3:8, 9; Galatians 2:20."
+            },
+            "options": [
+              {
+                "sw": "Aliendelea kutegemea matendo yake mwenyewe pekee.",
+                "ru": "Он продолжал полагаться только на собственные дела.",
+                "en": "He continued to rely only on his own works."
+              },
+              {
+                "sw": "Alimhesabu Kristo kuwa wa thamani kuliko yote na akaishi kwa imani katika Kristo.",
+                "ru": "Он признал Христа дороже всего и жил верой во Христа.",
+                "en": "He counted Christ as more valuable than everything and lived by faith in Christ."
+              },
+              {
+                "sw": "Aliacha kumfuata Kristo na kurudia maisha yake ya zamani.",
+                "ru": "Он оставил следование за Христом и вернулся к прежней жизни.",
+                "en": "He stopped following Christ and returned to his former life."
+              }
+            ],
+            "answer": 1,
+            "hint": "PHP.3.8; PHP.3.9; GAL.2.20"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
