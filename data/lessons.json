@@ -115,7 +115,11 @@
       "ru": "Духовные дары",
       "en": "Spiritual Gifts"
     },
-    "Jikumbushe: robo nzima"
+    {
+      "sw": "Jikumbushe Masomo ya Robo Nzima",
+      "ru": "Повторение уроков всего квартала",
+      "en": "Review of the Entire Quarter"
+    }
   ],
   "3": [
     "Karama ya Unabii",
