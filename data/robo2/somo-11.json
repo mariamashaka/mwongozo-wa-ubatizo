@@ -1,0 +1,436 @@
+{
+  "title": {
+    "sw": "Meza ya Bwana",
+    "ru": "Вечеря Господня",
+    "en": "The Lord’s Supper"
+  },
+  "fungu_ref": [
+    "LUK.22.19"
+  ],
+  "fungu": {
+    "sw": "“Akaitwaa mkate, akashukuru, akaumega, akawapa, akisema, ‘Huu ndio mwili wangu unaotolewa kwa ajili yenu; fanyeni hivi kwa ukumbusho wangu.’” Luka 22:19.",
+    "ru": "«И, взяв хлеб и благодарив, преломил и подал им, говоря: сие есть тело Мое, которое за вас предается; сие творите в Мое воспоминание». Луки 22:19.",
+    "en": "“And he took bread, and gave thanks, and brake it, and gave unto them, saying, This is my body which is given for you: this do in remembrance of me.” Luke 22:19."
+  },
+  "kusudi": {
+    "sw": "Kufahamu maana ya Meza ya Bwana na Huduma ya Kuoshana miguu na matumizi yake katika maisha ya Kikristo.",
+    "ru": "Понять значение Вечери Господней и служения омовения ног, а также их применение в христианской жизни.",
+    "en": "To understand the meaning of the Lord’s Supper and the foot-washing service, and their application in Christian life."
+  },
+  "utangulizi": {
+    "sw": "Meza ya Bwana imejulikana kwa majina mengine kama Ushirika Mtakatifu au Chakula cha Bwana au Pasaka ya Bwana. Ushirika huu Mtakatifu hujumuisha huduma mbili kuu: huduma ya kuoshana miguu na Chakula cha Bwana. Yesu alianza huduma hizi mbili ili tukumbuke kifo chake kwa ajili yetu. Hivyo katika kujifunza juu ya msingi wa imani ya kanisa letu, tutakazia kujua umuhimu wa kuoshana miguu kabla ya kushiriki Chakula cha Bwana na maana ya kushiriki Chakula cha Bwana.",
+    "ru": "Вечеря Господня известна и под другими названиями: Святое причастие, Господня трапеза или Пасха Господня. Это священное служение включает две основные части: омовение ног и Вечерю Господню. Иисус установил эти два служения, чтобы мы помнили о Его смерти за нас. Поэтому, изучая основы веры нашей церкви, мы сосредоточимся на значении омовения ног перед участием в Вечере Господней и на смысле участия в самой Вечере.",
+    "en": "The Lord’s Supper is also known by other names, such as Holy Communion, the Lord’s Table, or the Lord’s Passover. This sacred service includes two main ordinances: the service of foot washing and the Lord’s Supper. Jesus instituted these two services so that we would remember His death for us. Therefore, as we study the foundations of our church’s faith, we will focus on the importance of foot washing before partaking of the Lord’s Supper and on the meaning of participating in the Lord’s Supper."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Pasaka ya Bwana",
+        "ru": "Пасха Господня",
+        "en": "The Lord’s Passover"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "EXO.12.11",
+            "EXO.12.15",
+            "EXO.12.19",
+            "EXO.12.20"
+          ],
+          "swali": {
+            "sw": "Katika kuadhimisha sikukuu ya pasaka Waisraeli waliagizwa kufanya nini? Kutoka 12:11, 15, 19, 20.",
+            "ru": "Что израильтянам было велено делать при праздновании Пасхи? Исход 12:11, 15, 19, 20.",
+            "en": "What were the Israelites instructed to do when celebrating the Passover? Exodus 12:11, 15, 19, 20."
+          },
+          "muhtasari": {
+            "sw": "Waisraeli walipaswa kula pasaka wakiwa wamejifunga viuno, wamevaa viatu na kushika fimbo, na kula kwa haraka. Walipaswa kula mkate usiotiwa chachu kwa siku saba na kuondoa chachu katika nyumba zao.",
+            "ru": "Израильтяне должны были есть пасхальную трапезу с препоясанными чреслами, обутыми ногами и посохом в руке, поспешно. Семь дней они должны были есть пресный хлеб и удалить закваску из своих домов.",
+            "en": "The Israelites were to eat the Passover with their belts fastened, sandals on their feet, and staffs in their hands, eating in haste. For seven days they were to eat unleavened bread and remove leaven from their homes."
+          },
+          "rasmi": {
+            "sw": "Chachu iliyoondeolewa katika kaya za Waisraeli iliwakilisha dhambi. Leo kitendo hiki humaanisha kuondoa dhambi mioyoni mwetu tunapojitayarisha kushiriki pasaka ya leo.",
+            "ru": "Закваска, удалённая из домов израильтян, символизировала грех. Сегодня это действие означает удаление греха из наших сердец, когда мы готовимся участвовать в Пасхе.",
+            "en": "The leaven removed from the Israelites’ homes represented sin. Today this act means removing sin from our hearts as we prepare to participate in the Passover."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Katika kuadhimisha sikukuu ya pasaka Waisraeli waliagizwa kufanya nini? Kutoka 12:11, 15, 19, 20.",
+              "ru": "Что израильтянам было велено делать при праздновании Пасхи? Исход 12:11, 15, 19, 20.",
+              "en": "What were the Israelites instructed to do when celebrating the Passover? Exodus 12:11, 15, 19, 20."
+            },
+            "options": [
+              {
+                "sw": "Kula kwa haraka wakiwa tayari kwa safari, na kuondoa chachu katika nyumba zao.",
+                "ru": "Есть поспешно, будучи готовыми к пути, и удалить закваску из своих домов.",
+                "en": "Eat in haste, ready to depart, and remove leaven from their homes."
+              },
+              {
+                "sw": "Kufunga siku saba bila kula chochote.",
+                "ru": "Поститься семь дней, ничего не употребляя в пищу.",
+                "en": "Fast for seven days without eating anything."
+              },
+              {
+                "sw": "Kukusanyika hekaluni na kutoa sadaka ya fedha pekee.",
+                "ru": "Собираться в храме и приносить только денежную жертву.",
+                "en": "Gather at the temple and offer only a monetary sacrifice."
+              }
+            ],
+            "answer": 0,
+            "hint": "EXO.12.11; EXO.12.15-20"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "EXO.12.12",
+            "EXO.12.13",
+            "EXO.12.14"
+          ],
+          "swali": {
+            "sw": "Waisraeli waliokolewaje wasipatwe na mapigo ya Mungu yaliyowapiga Wamisri? Kutoka 12:12-14.",
+            "ru": "Как израильтяне были спасены от Божьих казней, поразивших египтян? Исход 12:12–14.",
+            "en": "How were the Israelites spared from the plagues of God that struck the Egyptians? Exodus 12:12–14."
+          },
+          "muhtasari": {
+            "sw": "Waliweka damu ya mwana-kondoo kwenye miimo na vichwa vya milango ya nyumba zao. Mungu alipoiona damu hiyo alipita juu ya nyumba zao na hawakupatwa na pigo.",
+            "ru": "Они нанесли кровь агнца на дверные косяки и перекладину своих домов. Увидев эту кровь, Бог прошёл мимо их домов, и поражение не коснулось их.",
+            "en": "They put the lamb’s blood on the doorposts and lintel of their houses. When God saw the blood, He passed over their homes, and the plague did not strike them."
+          },
+          "rasmi": {
+            "sw": "“Pasaka ilikuwa ukumbusho na mfano, sio tu katika kuashiria jinsi Mungu alivyowaokoa Waisraeli kutoka Misri siku za nyuma, bali kuashiria ukombozi mkuu zaidi ambao Kristo angekuja kuukamilisha kwa kuwaweka huru watu kutoka katika utumwa wa dhambi siku za mbele” PP, uk., 277.",
+            "ru": "«Пасха была воспоминанием и прообразом: она указывала не только на то, как Бог избавил израильтян из Египта в прошлом, но и на гораздо большее избавление, которое Христос должен был совершить в будущем, освободив людей от рабства греха». PP, с. 277.",
+            "en": "“The Passover was a memorial and a type, pointing not only to how God had delivered the Israelites from Egypt in the past, but also to the greater deliverance Christ would accomplish in the future by setting people free from the bondage of sin.” PP, p. 277."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Waisraeli waliokolewaje wasipatwe na mapigo ya Mungu yaliyowapiga Wamisri? Kutoka 12:12-14.",
+              "ru": "Как израильтяне были спасены от Божьих казней, поразивших египтян? Исход 12:12–14.",
+              "en": "How were the Israelites spared from the plagues of God that struck the Egyptians? Exodus 12:12–14."
+            },
+            "options": [
+              {
+                "sw": "Walijificha jangwani mpaka mapigo yalipoisha.",
+                "ru": "Они спрятались в пустыне, пока казни не закончились.",
+                "en": "They hid in the wilderness until the plagues ended."
+              },
+              {
+                "sw": "Damu ya mwana-kondoo iliwekwa kwenye milango ya nyumba zao.",
+                "ru": "Кровь агнца была нанесена на двери их домов.",
+                "en": "The blood of the lamb was put on the doors of their houses."
+              },
+              {
+                "sw": "Waliwapa Wamisri sadaka ya fedha.",
+                "ru": "Они принесли египтянам денежную жертву.",
+                "en": "They gave the Egyptians a monetary offering."
+              }
+            ],
+            "answer": 1,
+            "hint": "EXO.12.12-14"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Huduma ya Kuoshana Miguu",
+        "ru": "Служение омовения ног",
+        "en": "The Foot-Washing Service"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "refs": [
+            "1CO.11.27",
+            "1CO.11.28",
+            "1CO.11.29"
+          ],
+          "swali": {
+            "sw": "Mtume Paulo aliwashauri waumini wa Kanisa la Korintho kufanya nini kabla ya kushiriki Chakula cha Bwana? 1 Wakorintho 11:27-29.",
+            "ru": "Что апостол Павел советовал верующим Коринфской церкви делать перед участием в Вечере Господней? 1 Коринфянам 11:27–29.",
+            "en": "What did the apostle Paul advise the believers of the Corinthian church to do before partaking of the Lord’s Supper? 1 Corinthians 11:27–29."
+          },
+          "muhtasari": {
+            "sw": "Paulo aliwashauri wajichunguze wenyewe kabla ya kula mkate na kunywa kikombe, ili wasishiriki pasipo kuutambua mwili wa Bwana.",
+            "ru": "Павел советовал каждому испытать себя перед тем, как есть хлеб и пить чашу, чтобы не участвовать недостойно, не рассуждая о Теле Господнем.",
+            "en": "Paul advised each person to examine themselves before eating the bread and drinking the cup, so that they would not partake unworthily without discerning the Lord’s body."
+          },
+          "rasmi": {
+            "sw": "Ili tujitayarishe kushiriki pamoja na Yesu katika Meza ya Bwana, tunapaswa kuondoa chachu ya aina zote za dhambi kati yetu na Mungu au kati yetu na binadamu wenzetu. Kama Musa alivyowaagiza Waisraeli kuondoa chachu katika nyumba zao walipokaribia kusherehekea pasaka ya Bwana, huduma ya kuoshana miguu ni kielelezo cha kutekeleza azma hiyo leo.",
+            "ru": "Чтобы приготовиться участвовать вместе с Иисусом в Вечере Господней, мы должны удалить закваску всех видов греха из наших отношений с Богом и с ближними. Как Моисей повелел израильтянам удалить закваску из домов перед празднованием Пасхи Господней, так служение омовения ног сегодня является наглядным выражением этой цели.",
+            "en": "To prepare to partake with Jesus in the Lord’s Supper, we should remove the leaven of every kind of sin from our relationship with God and with our fellow human beings. Just as Moses instructed the Israelites to remove leaven from their homes as they prepared to celebrate the Lord’s Passover, the foot-washing service is an illustration of carrying out that purpose today."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Maana ya Kuoshana Miguu",
+        "ru": "Значение омовения ног",
+        "en": "The Meaning of Foot Washing"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "JHN.13.3",
+            "JHN.13.4",
+            "JHN.13.5",
+            "JHN.13.6",
+            "JHN.13.7",
+            "JHN.13.8",
+            "JHN.13.9",
+            "JHN.13.10"
+          ],
+          "swali": {
+            "sw": "Huduma ya kuoshana miguu kabla ya kula chakula cha Bwana inatufundisha nini? Yohana 13:3-10.",
+            "ru": "Чему учит нас служение омовения ног перед участием в Вечере Господней? Иоанна 13:3–10.",
+            "en": "What does the foot-washing service before partaking of the Lord’s Supper teach us? John 13:3–10."
+          },
+          "muhtasari": {
+            "sw": "Huduma hii inatufundisha unyenyekevu na utumishi wa Yesu, utakaso wa dhambi kupitia damu yake, uhusiano wa karibu naye, kutumikiana kwa upendo na unyenyekevu, na kusameheana kabla ya kushiriki Meza ya Bwana.",
+            "ru": "Это служение учит нас смирению и служению Иисуса, очищению от греха Его кровью, близким отношениям с Ним, взаимному служению в любви и смирении, а также прощению друг друга перед участием в Вечере Господней.",
+            "en": "This service teaches us about Jesus’ humility and ministry, cleansing from sin through His blood, a close relationship with Him, serving one another in love and humility, and forgiving one another before partaking of the Lord’s Supper."
+          },
+          "rasmi": {
+            "sw": "Huduma hii hufundisha kanuni zifuatazo katika utumishi wa Yesu na maisha ya Mkristo:\n\n1. Katika Utumishi wa Yesu\n• Ni huduma ya kutukumbusha unyenyekevu wa Yesu na kujishusha. Wafilipi 2:7; Yohana 1:14.\n• Kristo alikuja kutumika, sio kutumikiwa akionesha kwamba alikuwa tayari kufanya kazi ya hali ya chini, hata ya mtumwa, ili kumwokoa binadamu. Mathayo 20:28.\n• Kristo alionesha kielelezo cha kuwahudumia wengine kwa upendo na kukubali utumishi wa wengine bila kujali hadhi zao za maisha. Wagalatia 5:13.\n\n2. Katika Maisha ya Mkristo\n• Huduma hii huwakilisha kazi ya Yesu ya kusafisha mavumbi ya dhambi kutoka katika mioyo ya Wakristo, Yohana 13:10.\n• Maji yenyewe hayaondoi dhambi, bali damu ya Yesu.\n• Ni huduma inayooonyesha kwamba Mkristo ana uhusiano wa karibu sana na Yesu. Yohana 13:8.\n• Huduma hutukumbusha kutumikiana kwa unyenyekevu, huruma na upendo bila kujali tabaka zetu katika kanisa au jamii. Yohana 13:14; Wagalatia 5:13, 14-15.\n• Ni huduma ya kututayarisha kuungamiana na kusameheana kabla ya kushiriki Meza ya Bwana. Yohana 13:1-14; Yakobo 5:16; Waefeso 5:31-32.\n• Huduma hutufundisha kuona wenzetu kuwa ni bora kuliko sisi wenyewe na sio tu kujali maslahi yetu, bali ya wenzetu pia. Wafilipi 2:4-5.",
+            "ru": "Это служение преподаёт следующие принципы, относящиеся к служению Иисуса и жизни христианина:\n\n1. В служении Иисуса\n• Это служение напоминает нам о смирении Иисуса и Его самоуничижении. Филиппийцам 2:7; Иоанна 1:14.\n• Христос пришёл служить, а не для того, чтобы Ему служили. Он показал, что был готов выполнять низкую работу, даже работу раба, чтобы спасти человека. Матфея 20:28.\n• Христос оставил пример служения другим с любовью и принятия служения других независимо от их социального положения. Галатам 5:13.\n\n2. В жизни христианина\n• Это служение символизирует работу Иисуса по очищению сердец христиан от праха греха. Иоанна 13:10.\n• Сама вода не удаляет грех; это делает кровь Иисуса.\n• Это служение показывает, что христианин находится в близких отношениях с Иисусом. Иоанна 13:8.\n• Оно напоминает нам служить друг другу со смирением, состраданием и любовью, независимо от нашего положения в церкви или обществе. Иоанна 13:14; Галатам 5:13, 14–15.\n• Оно готовит нас к взаимному исповеданию и прощению перед участием в Вечере Господней. Иоанна 13:1–14; Иакова 5:16; Ефесянам 5:31–32.\n• Оно учит считать других выше себя и заботиться не только о собственных интересах, но и об интересах других. Филиппийцам 2:4–5.",
+            "en": "This service teaches the following principles concerning the ministry of Jesus and the life of a Christian:\n\n1. In the Ministry of Jesus\n• It is a service that reminds us of Jesus’ humility and self-abasement. Philippians 2:7; John 1:14.\n• Christ came to serve, not to be served, showing that He was willing to do lowly work, even the work of a servant, in order to save humanity. Matthew 20:28.\n• Christ set an example of serving others in love and accepting the service of others regardless of their social status. Galatians 5:13.\n\n2. In the Life of a Christian\n• This service represents Jesus’ work of cleansing the hearts of Christians from the dust of sin. John 13:10.\n• The water itself does not remove sin; the blood of Jesus does.\n• It is a service that shows that a Christian has a very close relationship with Jesus. John 13:8.\n• It reminds us to serve one another with humility, compassion, and love, regardless of our position in the church or society. John 13:14; Galatians 5:13, 14–15.\n• It prepares us to confess to and forgive one another before participating in the Lord’s Supper. John 13:1–14; James 5:16; Ephesians 5:31–32.\n• It teaches us to regard others as better than ourselves and to look not only to our own interests, but also to the interests of others. Philippians 2:4–5."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Huduma ya kuoshana miguu kabla ya kula chakula cha Bwana inatufundisha nini? Yohana 13:3-10.",
+              "ru": "Чему учит нас служение омовения ног перед участием в Вечере Господней? Иоанна 13:3–10.",
+              "en": "What does the foot-washing service before partaking of the Lord’s Supper teach us? John 13:3–10."
+            },
+            "options": [
+              {
+                "sw": "Kutumikiana kwa unyenyekevu na upendo kama Yesu alivyofanya.",
+                "ru": "Служить друг другу со смирением и любовью, как это делал Иисус.",
+                "en": "To serve one another with humility and love, as Jesus did."
+              },
+              {
+                "sw": "Kwamba maji yenyewe yanaondoa dhambi.",
+                "ru": "Что сама вода удаляет грех.",
+                "en": "That water itself removes sin."
+              },
+              {
+                "sw": "Kwamba watu wenye hadhi ya juu pekee wanapaswa kuoshwa miguu.",
+                "ru": "Что ноги следует омывать только людям высокого положения.",
+                "en": "That only people of high status should have their feet washed."
+              }
+            ],
+            "answer": 0,
+            "hint": "JHN.13.3-10"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Kusherehekea Meza ya Bwana",
+        "ru": "Празднование Вечери Господней",
+        "en": "Celebrating the Lord’s Supper"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "refs": [
+            "LUK.22.14",
+            "LUK.22.15",
+            "LUK.22.16",
+            "LUK.22.17",
+            "LUK.22.18",
+            "LUK.22.19",
+            "1CO.11.24",
+            "1CO.11.26",
+            "MAT.26.29",
+            "REV.19.9",
+            "1CO.10.16",
+            "1CO.10.17"
+          ],
+          "swali": {
+            "sw": "Huduma ya meza ya Bwana ina maana na umuhimu gani kwetu sisi Wakristo? Luka 22:14-19.",
+            "ru": "Какое значение и важность имеет служение Вечери Господней для нас, христиан? Луки 22:14–19.",
+            "en": "What meaning and importance does the service of the Lord’s Supper have for us as Christians? Luke 22:14–19."
+          },
+          "muhtasari": {
+            "sw": "Meza ya Bwana hukumbusha ukombozi wetu kutoka dhambini, hutuelekeza kwenye kifo na kurudi kwa Yesu, hututia hamasa ya kushiriki pamoja naye katika Ufalme ujao, na huonyesha umoja wa waumini katika Kristo.",
+            "ru": "Вечеря Господня напоминает об избавлении от греха, указывает на смерть и возвращение Иисуса, побуждает нас ожидать участия с Ним в грядущем Царстве и свидетельствует о единстве верующих во Христе.",
+            "en": "The Lord’s Supper reminds us of deliverance from sin, points to Jesus’ death and return, encourages us to look forward to sharing with Him in the coming Kingdom, and shows the unity of believers in Christ."
+          },
+          "rasmi": {
+            "sw": "Huduma ya meza ya Bwana ina maana na umuhimu ufuatao:\n☐ Ni sikukuu ya kuadhimisha ukombozi wetu kutoka dhambini. 1 Wakorintho 11:24.\n☐ Hutufanya tuishi kwa matumaini na imani katika kifo cha Yesu na kurudi kwa mara ya pili. 1 Wakorintho 11:26.\n☐ Hututia hamasa ya kushiriki meza ya Bwana pamoja na Yesu katika Ufalme wa Mungu ujao. Mathayo 26:29; Ufunuo 19:9.\n☐ Hutufundisha waumini kuwa na umoja na madaraka ya pamoja kanisani na kuwa na ushirika na Yesu. 1 Wakorintho 10:16, 17.\n\nMkate wa meza ya Bwana humegwa katika vipande vingi ambavyo huliwa na waumini. Kama vile vipande vya mkate vinavyotokana na mkate mmoja, ndivyo waumini wote wanaoshiriki meza ya Bwana wanavyounganishwa katika Kristo ambaye mwili wake ulivunjwa. Kwa kushiriki pamoja meza ya Bwana, Wakristo huonesha hadharani kwamba wameunganishwa na ni watu wa familia moja ambayo mkuu wake ni Kristo.",
+            "ru": "Служение Вечери Господней имеет следующее значение и значение для нас:\n☐ Это праздник, посвящённый нашему избавлению от греха. 1 Коринфянам 11:24.\n☐ Оно побуждает нас жить надеждой и верой в смерть Иисуса и Его Второе пришествие. 1 Коринфянам 11:26.\n☐ Оно побуждает нас участвовать в трапезе Господней вместе с Иисусом в грядущем Царстве Божьем. Матфея 26:29; Откровение 19:9.\n☐ Оно учит верующих единству и общей ответственности в церкви, а также общению с Иисусом. 1 Коринфянам 10:16, 17.\n\nХлеб Вечери Господней разламывается на многие части, которые едят верующие. Как части хлеба происходят от одного хлеба, так и все верующие, участвующие в Вечере Господней, соединены во Христе, Чьё тело было преломлено. Участвуя вместе в Вечере Господней, христиане публично показывают, что они едины и являются одной семьёй, глава которой — Христос.",
+            "en": "The Lord’s Supper has the following meaning and significance for us:\n☐ It is a feast commemorating our deliverance from sin. 1 Corinthians 11:24.\n☐ It leads us to live in hope and faith in the death of Jesus and His Second Coming. 1 Corinthians 11:26.\n☐ It encourages us to share the Lord’s table with Jesus in the coming Kingdom of God. Matthew 26:29; Revelation 19:9.\n☐ It teaches believers to have unity and shared responsibilities in the church and to have fellowship with Jesus. 1 Corinthians 10:16, 17.\n\nThe bread of the Lord’s Supper is broken into many pieces that are eaten by believers. Just as the pieces of bread come from one loaf, all believers who partake of the Lord’s Supper are united in Christ, whose body was broken. By sharing the Lord’s Supper together, Christians publicly show that they are united and are one family whose head is Christ."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Huduma ya meza ya Bwana ina maana na umuhimu gani kwetu sisi Wakristo? Luka 22:14-19.",
+              "ru": "Какое значение и важность имеет служение Вечери Господней для нас, христиан? Луки 22:14–19.",
+              "en": "What meaning and importance does the service of the Lord’s Supper have for us as Christians? Luke 22:14–19."
+            },
+            "options": [
+              {
+                "sw": "Ni ibada inayohusu watu wachache tu na haina uhusiano na umoja wa kanisa.",
+                "ru": "Это служение касается лишь немногих и не связано с единством церкви.",
+                "en": "It is a service for only a few people and is unrelated to church unity."
+              },
+              {
+                "sw": "Hukumbusha kifo cha Yesu, huonyesha umoja wa waumini na kuelekeza kwenye tumaini la kurudi kwake.",
+                "ru": "Оно напоминает о смерти Иисуса, показывает единство верующих и указывает на надежду Его возвращения.",
+                "en": "It reminds us of Jesus’ death, shows the unity of believers, and points to the hope of His return."
+              },
+              {
+                "sw": "Ni ukumbusho wa kutoka Misri pekee bila maana kwa Wakristo.",
+                "ru": "Это лишь воспоминание об исходе из Египта, не имеющее значения для христиан.",
+                "en": "It is only a memorial of the Exodus from Egypt and has no meaning for Christians."
+              }
+            ],
+            "answer": 1,
+            "hint": "LUK.22.14-19; 1CO.10.16-17; 1CO.11.24-26"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Maana ya Kula Mkate na Kunywa Divai",
+        "ru": "Значение вкушения хлеба и вина",
+        "en": "The Meaning of Eating the Bread and Drinking the Wine"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "refs": [
+            "MRK.14.22",
+            "MRK.14.23",
+            "MRK.14.24",
+            "MRK.14.25",
+            "JHN.6.53",
+            "JHN.6.54",
+            "1PE.1.19",
+            "1CO.5.7",
+            "1CO.5.8"
+          ],
+          "swali": {
+            "sw": "Mkate na divai kama chakula na kinywaji vinavyotumika katika meza ya Bwana vina maana gani na vinawakilisha nini? Marko 14:22-25; Yohana 6:53-54.",
+            "ru": "Хлеб и вино, используемые в Вечере Господней как пища и питьё, что означают и что символизируют? Марка 14:22–25; Иоанна 6:53–54.",
+            "en": "What is the meaning of the bread and wine used as food and drink at the Lord’s Supper, and what do they represent? Mark 14:22–25; John 6:53–54."
+          },
+          "muhtasari": {
+            "sw": "Mkate usiotiwa chachu huwakilisha mwili wa Yesu usio na dhambi, uliotolewa kwa ajili yetu; divai isiyochachuka huwakilisha damu yake. Kula na kunywa kwa imani kunamaanisha kumpokea Kristo kama Mwokozi binafsi na kuishi kwa kutegemea upendo wake.",
+            "ru": "Пресный хлеб символизирует безгрешное тело Иисуса, отданное за нас; неперебродивший виноградный сок символизирует Его кровь. Вкушать и пить с верой означает принять Христа как личного Спасителя и жить, полагаясь на Его любовь.",
+            "en": "Unleavened bread represents the sinless body of Jesus, given for us; unfermented grape juice represents His blood. Eating and drinking in faith means receiving Christ as our personal Saviour and living in dependence on His love."
+          },
+          "rasmi": {
+            "sw": "Mkate usiotiwa chachu (hamira) huwakilisha mwili wa Yesu kama sadaka yake isiyo na dosari. Divai isiyochachuka huwakilisha damu ya Yesu isiyo na dosari pia.\n\nKwa vile chachu ni mfano wa dhambi, mkate wenye chachu na divai iliyochachuka haviwezi kutumika katika meza ya Bwana kwa sababu haviwezi kumwakilisha Yesu Mwana Kondoo, asiye na dhambi. (Soma zaidi 1 Petro 1:19; 1 Wakorintho 5:7-8)\n\n“Kula mwili na kunywa damu ya Kristo ni kumpokea Yesu kama Mwokozi wetu, tukiamini kwamba anatusamehe dhambi zetu, na kwamba tumekamilika katika Yeye. Tunashiriki tabia ya Yesu kwa njia ya kunywa, kutazama na kufikiria upendo wake. Kama vile chakula ni kwa ajili ya mwili, Kristo ni kwa ajili ya roho. Chakula hakitusaidii tusipokila na kuwa sehemu ya miili yetu. Kadhalika, Kristo hana thamani kama hatumfahamu kama Mwokozi binafsi. Maarifa ya nadaharia hayatatufaidia. Lazima tumle Yesu, tumpokee moyoni ili awe hai wetu.” DA, uk., 389.",
+            "ru": "Пресный хлеб символизирует тело Иисуса, принесённое в безупречную жертву. Неперебродившее вино также символизирует безупречную кровь Иисуса.\n\nПоскольку закваска является символом греха, хлеб с закваской и перебродившее вино не могут использоваться в Вечере Господней, потому что они не могут представлять Иисуса — безгрешного Агнца. (Подробнее см. 1 Петра 1:19; 1 Коринфянам 5:7–8.)\n\n«Есть плоть и пить кровь Христа — значит принять Иисуса как нашего Спасителя, веря, что Он прощает наши грехи и что мы совершенны в Нём. Мы усваиваем характер Иисуса, вкушая, созерцая и размышляя о Его любви. Как пища предназначена для тела, так Христос — для души. Пища не приносит нам пользы, если мы не едим её и она не становится частью нашего тела. Так и Христос не имеет для нас значения, если мы не знаем Его как личного Спасителя. Теоретические знания не принесут нам пользы. Мы должны принять Иисуса, впустить Его в сердце, чтобы Он стал нашей жизнью». DA, с. 389.",
+            "en": "Unleavened bread represents the body of Jesus as His flawless sacrifice. Unfermented wine also represents the flawless blood of Jesus.\n\nSince leaven is a symbol of sin, leavened bread and fermented wine cannot be used at the Lord’s Supper, because they cannot represent Jesus, the sinless Lamb. (Read more: 1 Peter 1:19; 1 Corinthians 5:7–8.)\n\n“To eat the flesh and drink the blood of Christ is to receive Jesus as our Saviour, believing that He forgives our sins and that we are complete in Him. We partake of the character of Jesus by feeding upon Him, beholding Him, and contemplating His love. As food is for the body, Christ is for the soul. Food does us no good unless we eat it and it becomes part of our bodies. Likewise, Christ is of no value to us unless we know Him as our personal Saviour. Theoretical knowledge will not benefit us. We must receive Jesus into our hearts so that He may be our life.” DA, p. 389."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mkate na divai kama chakula na kinywaji vinavyotumika katika meza ya Bwana vina maana gani na vinawakilisha nini? Marko 14:22-25; Yohana 6:53-54.",
+              "ru": "Хлеб и вино, используемые в Вечере Господней как пища и питьё, что означают и что символизируют? Марка 14:22–25; Иоанна 6:53–54.",
+              "en": "What is the meaning of the bread and wine used as food and drink at the Lord’s Supper, and what do they represent? Mark 14:22–25; John 6:53–54."
+            },
+            "options": [
+              {
+                "sw": "Mkate huwakilisha mwili wa Yesu na divai huwakilisha damu yake.",
+                "ru": "Хлеб символизирует тело Иисуса, а вино — Его кровь.",
+                "en": "The bread represents Jesus’ body, and the wine represents His blood."
+              },
+              {
+                "sw": "Mkate na divai huwakilisha chakula cha kawaida tu.",
+                "ru": "Хлеб и вино символизируют только обычную пищу.",
+                "en": "The bread and wine represent only ordinary food."
+              },
+              {
+                "sw": "Mkate huwakilisha kanisa na divai huwakilisha mitume.",
+                "ru": "Хлеб символизирует церковь, а вино — апостолов.",
+                "en": "The bread represents the church, and the wine represents the apostles."
+              }
+            ],
+            "answer": 0,
+            "hint": "MRK.14.22-25; JHN.6.53-54"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Wanaoweza Kushiriki Meza ya Bwana",
+        "ru": "Те, кто может участвовать в Вечере Господней",
+        "en": "Those Who May Partake of the Lord’s Supper"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "refs": [
+            "1CO.11.27",
+            "1CO.11.28",
+            "1CO.11.29"
+          ],
+          "swali": {
+            "sw": "Ni nani anastahili kushiriki meza ya Bwana? 1 Wakorintho 11:27-29.",
+            "ru": "Кто достоин участвовать в Вечере Господней? 1 Коринфянам 11:27–29.",
+            "en": "Who is worthy to partake of the Lord’s Supper? 1 Corinthians 11:27–29."
+          },
+          "muhtasari": {
+            "sw": "Kila mtu anapaswa kujichunguza mwenyewe na kutambua maana ya mwili wa Kristo. Kielelezo cha Kristo kinakataa kuacha kushiriki meza ya Bwana kwa sababu ya hukumu ya kibinadamu; Mungu ndiye ajuaye mioyo.",
+            "ru": "Каждый должен испытать себя и осознать значение тела Христа. Пример Христа не позволяет отказываться от участия в Вечере Господней на основании человеческого осуждения; только Бог знает сердца.",
+            "en": "Everyone should examine themselves and discern the meaning of Christ’s body. Christ’s example does not support refusing participation in the Lord’s Supper on the basis of human judgment; God alone knows the heart."
+          },
+          "rasmi": {
+            "sw": "“Kielelezo cha Kristo hukataza kuacha kushiriki meza ya Bwana. Ni kweli kwamba dhambi ya wazi humtenga mwenye hatia kama Roho Mtakatifu anavyofundisha dhahiri katika 1 Wakorintho 5:11. Lakini zaidi ya hili hakuna watu wa kuhukumu. Mungu hakuwaachia wanadamu kusema ni nani watakao hudhuria katika nyakati hizi. Kwa sababu ni nani awezaye kusoma moyo? Ni nani awezaye kupambanua kati ya magugu na ngano?” DA.656",
+            "ru": "«Пример Христа запрещает отказываться от участия в Вечере Господней. Верно, что открытый грех отделяет виновного, как ясно учит Святой Дух в 1 Коринфянам 5:11. Но сверх этого люди не вправе судить. Бог не поручал людям решать, кому следует присутствовать на этом служении. Ибо кто может читать сердце? Кто может отличить плевелы от пшеницы?» DA, с. 656.",
+            "en": "“The example of Christ forbids excluding oneself from the Lord’s Supper. It is true that open sin separates the guilty person, as the Holy Spirit clearly teaches in 1 Corinthians 5:11. But beyond this, no human beings are to judge. God has not left it to people to decide who may attend these occasions. For who can read the heart? Who can distinguish the tares from the wheat?” DA, p. 656."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
