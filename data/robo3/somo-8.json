@@ -1,0 +1,549 @@
+{
+  "title": {
+    "sw": "Muhuri wa Mungu na Alama ya Mnyama",
+    "ru": "Печать Божья и начертание зверя",
+    "en": "The Seal of God and the Mark of the Beast"
+  },
+  "fungu_ref": [
+    "REV.14.12"
+  ],
+  "fungu": {
+    "sw": "Hapa ndipo penye subira ya watakatifu, hao wazishikao amri za Mungu, na imani ya Yesu. Ufunuo 14:12.",
+    "ru": "Здесь терпение святых, соблюдающих заповеди Божии и веру в Иисуса. Откровение 14:12.",
+    "en": "Here is the patience of the saints; here are those who keep the commandments of God and the faith of Jesus. Revelation 14:12."
+  },
+  "kusudi": {
+    "sw": "Kuelewa dini ya kweli na ya uongo kama kila moja inavyotambulishwa kwa muhuri na alama.",
+    "ru": "Понять истинную и ложную религию и то, как каждая из них обозначается печатью или начертанием.",
+    "en": "To understand true and false religion and how each is identified by a seal or a mark."
+  },
+  "utangulizi": {
+    "sw": "Mabadiliko ya Sabato toka siku ya saba kwenda siku ya kwanza yana shida gani? Mabadiliko hayo hayawezi kufanyika pasipo kugusa mamlaka ya Mtoa sheria. Kwa vipi sheria ya Mungu inatambulisha cheo cha Mtoa sheria na kwa jinsi gani basi majaribio ya kuibadili sheria yanajaribu kufifisha mamlaka yake?",
+    "ru": "В чём проблема изменения субботы с седьмого дня на первый? Такое изменение невозможно без затрагивания власти Законодателя. Как Божий закон раскрывает положение Законодателя и каким образом попытки изменить закон стремятся умалить Его власть?",
+    "en": "What is the problem with changing the Sabbath from the seventh day to the first day? Such a change cannot take place without affecting the authority of the Lawgiver. How does God’s law identify the Lawgiver, and how do attempts to change the law seek to diminish His authority?"
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Muhuri wa Mungu",
+        "ru": "Печать Божья",
+        "en": "The Seal of God"
+      },
+      "questions": [
+        {
+          "n": 13,
+          "refs": [
+            "DAN.6.8"
+          ],
+          "swali": {
+            "sw": "Kusudi la alama au muhuri ni nini? Danieli 6:8.",
+            "ru": "Каково назначение знака или печати? Даниила 6:8.",
+            "en": "What is the purpose of a sign or seal? Daniel 6:8."
+          },
+          "muhtasari": {
+            "sw": "Muhuri ni kitu kinachomtambulisha mtawala afanyaye sheria zinazotumika. Kila mara pete za wafalme zilitumika kama mihuri. 1 Wafalme 21:8; Esta 3:12.",
+            "ru": "Печать — это то, что удостоверяет правителя, издающего действующие законы. Перстни царей использовались как печати. 3 Царств 21:8; Есфирь 3:12.",
+            "en": "A seal identifies the ruler who makes the laws in force. Kings’ rings were used as seals. 1 Kings 21:8; Esther 3:12."
+          },
+          "rasmi": {
+            "sw": "Muhuri ni kitu kinachomtambulisha mtawala afanyaye sheria zinazotumika. Kila mara pete za wafalme zilitumika kama mihuri. 1 Wafalme 21:8; Esta 3:12.",
+            "ru": "Печать — это то, что удостоверяет правителя, издающего действующие законы. Перстни царей использовались как печати. 3 Царств 21:8; Есфирь 3:12.",
+            "en": "A seal identifies the ruler who makes the laws in force. Kings’ rings were used as seals. 1 Kings 21:8; Esther 3:12."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Muhuri hutumika kwa kusudi gani?",
+              "ru": "Для чего служит печать?",
+              "en": "What is a seal used for?"
+            },
+            "options": [
+              {
+                "sw": "Kumtambulisha mtawala na mamlaka yake.",
+                "ru": "Чтобы обозначить правителя и его власть.",
+                "en": "To identify a ruler and his authority."
+              },
+              {
+                "sw": "Kupamba hati tu.",
+                "ru": "Только для украшения документа.",
+                "en": "Only to decorate a document."
+              },
+              {
+                "sw": "Kufuta sheria.",
+                "ru": "Чтобы отменить закон.",
+                "en": "To cancel a law."
+              }
+            ],
+            "answer": 0,
+            "hint": "DAN.6.8"
+          }
+        },
+        {
+          "n": 14,
+          "refs": [],
+          "swali": {
+            "sw": "Ni mambo yapi matatu ambayo ni lazima yawepo juu ya muhuri?",
+            "ru": "Какие три элемента обязательно должны присутствовать на печати?",
+            "en": "What three things must appear on a seal?"
+          },
+          "muhtasari": {
+            "sw": "Muhuri wa kiserikali ni lazima uwe na mambo haya matatu: a. Jina la Mtoa sheria; b. Cheo chake, jina la kazi au mamlaka, na c. Eneo la utawala.",
+            "ru": "Государственная печать должна содержать три элемента: а) имя законодателя; б) его должность, наименование должности или полномочия; в) территорию его власти.",
+            "en": "An official seal must contain three elements: (a) the name of the lawgiver; (b) the lawgiver’s title or office and authority; and (c) the territory of the jurisdiction."
+          },
+          "rasmi": {
+            "sw": "Muhuri wa kiserikali ni lazima uwe na mambo haya matatu.\na. Jina la Mtoa sheria\nb. Cheo chake, jina la kazi au mamlaka, na\nc. Eneo la utawala",
+            "ru": "Государственная печать должна содержать три элемента:\na. Имя законодателя;\nb. Его должность или полномочия;\nc. Территорию его власти.",
+            "en": "An official seal must contain these three elements:\na. The name of the lawgiver;\nb. The lawgiver’s title, office, or authority; and\nc. The territory of the jurisdiction."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni mambo gani matatu yanayopatikana kwenye muhuri wa kiserikali?",
+              "ru": "Какие три элемента содержит государственная печать?",
+              "en": "What three elements are found on an official seal?"
+            },
+            "options": [
+              {
+                "sw": "Jina la mtoa sheria, cheo/mamlaka yake, na eneo la utawala.",
+                "ru": "Имя законодателя, его должность/полномочия и территория власти.",
+                "en": "The lawgiver’s name, title/authority, and territory."
+              },
+              {
+                "sw": "Jina la shahidi, tarehe na sahihi.",
+                "ru": "Имя свидетеля, дата и подпись.",
+                "en": "A witness’s name, date, and signature."
+              },
+              {
+                "sw": "Jina la mji, idadi ya watu na mwaka.",
+                "ru": "Название города, население и год.",
+                "en": "The city name, population, and year."
+              }
+            ],
+            "answer": 0,
+            "hint": "MUHURI: vipengele 3"
+          }
+        },
+        {
+          "n": 15,
+          "refs": [
+            "ISA.8.16"
+          ],
+          "swali": {
+            "sw": "Muhuri wa Mungu unahusiana na nini? Isaya 8:16.",
+            "ru": "С чем связана печать Божья? Исаия 8:16.",
+            "en": "What is the seal of God connected with? Isaiah 8:16."
+          },
+          "muhtasari": {
+            "sw": "Isaya 8:16 inahusisha kufungwa kwa ushuhuda na kutiwa muhuri kwa sheria kati ya wanafunzi wa Mungu.",
+            "ru": "Isaiah 8:16 связывает запечатывание свидетельства и утверждение закона среди учеников Бога.",
+            "en": "Isaiah 8:16 connects the sealing of the testimony and the law among God’s disciples."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Muhuri katika Amri ya Nne",
+        "ru": "Печать в четвёртой заповеди",
+        "en": "The Seal in the Fourth Commandment"
+      },
+      "questions": [
+        {
+          "n": 16,
+          "refs": [
+            "EXO.20.8",
+            "EXO.20.9",
+            "EXO.20.10",
+            "EXO.20.11"
+          ],
+          "swali": {
+            "sw": "Amri zipi kati ya zile kumi zinaonesha mtunga sheria? Kutoka 20:8–11.",
+            "ru": "Какая из Десяти заповедей указывает на Законодателя? Исход 20:8–11.",
+            "en": "Which of the Ten Commandments identifies the Lawgiver? Exodus 20:8–11."
+          },
+          "muhtasari": {
+            "sw": "Sehemu ya mwisho ya amri ya nne inasema: “Maana kwa siku sita Bwana alifanya mbingu, na nchi, bahari, na vyote vilivyomo” (Kutoka 20:11). Hapa jina lake ni Bwana; cheo chake ni Muumbaji; eneo la utawala wake ni mbingu na nchi. Kwa hiyo, amri ya nne inaonesha muhuri wa Mungu.",
+            "ru": "Последняя часть четвёртой заповеди говорит: «Ибо в шесть дней создал Господь небо и землю, море и всё, что в них» (Исход 20:11). Здесь Его имя — Господь, Его положение — Творец, а территория Его власти — небо и земля. Поэтому четвёртая заповедь содержит печать Божью.",
+            "en": "The final part of the fourth commandment says: “For in six days the LORD made heaven and earth, the sea, and all that in them is” (Exodus 20:11). Here His name is the LORD, His title is Creator, and the territory of His dominion is heaven and earth. Therefore, the fourth commandment reveals God’s seal."
+          },
+          "rasmi": {
+            "sw": "Sehemu ya mwisho ya amri ya nne inasomeka, “Maana kwa siku sita Bwana alifanya mbingu, na nchi, bahari, na vyote vilivyomo” (Kutoka 20:11). Hapa jina lake ni Bwana; cheo chake ni “alizifanya” (Muumbaji); eneo la utawala wake ni “mbingu na nchi.” Kwa hiyo, amri ya Nne inaonesha muhuri wa Mungu.",
+            "ru": "Последняя часть четвёртой заповеди гласит: «Ибо в шесть дней создал Господь небо и землю, море и всё, что в них» (Исход 20:11). Здесь Его имя — Господь; Его звание — Творец; область Его владычества — «небо и земля». Поэтому четвёртая заповедь раскрывает печать Божью.",
+            "en": "The final part of the fourth commandment reads: “For in six days the LORD made heaven and earth, the sea, and all that in them is” (Exodus 20:11). His name is the LORD; His title is Creator; and His dominion is “heaven and earth.” Therefore, the fourth commandment reveals God’s seal."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni amri ipi inayotambulisha Mungu kama Muumbaji na kuonesha mamlaka yake?",
+              "ru": "Какая заповедь представляет Бога как Творца и раскрывает Его власть?",
+              "en": "Which commandment identifies God as Creator and reveals His authority?"
+            },
+            "options": [
+              {
+                "sw": "Amri ya nne.",
+                "ru": "Четвёртая заповедь.",
+                "en": "The fourth commandment."
+              },
+              {
+                "sw": "Amri ya pili.",
+                "ru": "Вторая заповедь.",
+                "en": "The second commandment."
+              },
+              {
+                "sw": "Amri ya kumi.",
+                "ru": "Десятая заповедь.",
+                "en": "The tenth commandment."
+              }
+            ],
+            "answer": 0,
+            "hint": "EXO.20.8–11"
+          }
+        },
+        {
+          "n": 17,
+          "refs": [
+            "EXO.31.17",
+            "EZK.20.20"
+          ],
+          "swali": {
+            "sw": "Kitu gani Mungu anakitia Sabato? Kutoka 31:17; Ezekieli 20:20.",
+            "ru": "Что Бог называет субботу? Исход 31:17; Иезекииль 20:20.",
+            "en": "What does God make the Sabbath? Exodus 31:17; Ezekiel 20:20."
+          },
+          "muhtasari": {
+            "sw": "Mungu anaitaja Sabato kuwa ishara kati yake na watu wake.",
+            "ru": "Бог называет субботу знамением между Ним и Его народом.",
+            "en": "God identifies the Sabbath as a sign between Himself and His people."
+          }
+        },
+        {
+          "n": 18,
+          "refs": [
+            "REV.7.1",
+            "REV.7.2",
+            "REV.7.3",
+            "REV.7.4"
+          ],
+          "swali": {
+            "sw": "Kazi kubwa inayofanyika wakati wa mwisho ni ipi? Ufunuo 7:1–4.",
+            "ru": "Какое великое дело совершается в последнее время? Откровение 7:1–4.",
+            "en": "What great work takes place at the end time? Revelation 7:1–4."
+          },
+          "muhtasari": {
+            "sw": "Ufunuo 7:1–4 unaeleza kuhusu kutiwa muhuri kwa watumishi wa Mungu kabla ya madhara kuachiliwa juu ya nchi.",
+            "ru": "Откровение 7:1–4 говорит о запечатлении рабов Божьих прежде, чем бедствия будут отпущены на землю.",
+            "en": "Revelation 7:1–4 describes the sealing of God’s servants before the harm is released upon the earth."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Alama ya Mnyama",
+        "ru": "Начертание зверя",
+        "en": "The Mark of the Beast"
+      },
+      "questions": [
+        {
+          "n": 19,
+          "refs": [
+            "REV.14.9",
+            "REV.14.10"
+          ],
+          "swali": {
+            "sw": "Ujumbe gani maalum umetolewa wakati wa mwisho? Ufunuo 14:9, 10.",
+            "ru": "Какое особое предостережение дано для последнего времени? Откровение 14:9, 10.",
+            "en": "What special warning is given for the end time? Revelation 14:9, 10."
+          },
+          "muhtasari": {
+            "sw": "Ujumbe huu unaonya dhidi ya kumwabudu mnyama na sanamu yake na kupokea alama yake. Maelezo ya somo yanahusisha mnyama na nguvu za kishetani zinazoshindana na Mungu, na mamlaka zinazodai kubadili amri za Mungu.",
+            "ru": "Это предостережение против поклонения зверю и его образу и принятия его начертания. Пояснение урока связывает зверя с сатанинскими силами, противостоящими Богу, и властями, претендующими на изменение Божьих заповедей.",
+            "en": "This warning is against worshiping the beast and its image and receiving its mark. The lesson’s explanation connects the beast with satanic powers opposing God and authorities claiming the right to change God’s commandments."
+          },
+          "rasmi": {
+            "sw": "Mnyama ametajwa katika sura ya nyuma (ya 13) fungu la 1–10. Ni wazi kwamba ni nguvu za kishetani zinazoshindana na Mungu. Nguvu zake zinakaribia kufanana na zile ambazo zimetajwa katika Danieli 7:25. Nguvu hizi zina madai ya kubadili amri za Mungu. Katika sura iliyopita tumeona kuwa kanisa la Katoliki lilidai kubadili amri ya nne. (Pia wameacha wazi kuwa ziko kumi).",
+            "ru": "Зверь упоминается в предыдущей главе (13), стихах 1–10. Очевидно, что это сатанинские силы, противостоящие Богу. Их характеристики близки к описанным в Даниила 7:25. Эти силы претендуют на право изменить Божьи заповеди. В предыдущей главе мы увидели, что Католическая церковь заявляла об изменении четвёртой заповеди. (Также в тексте отмечается, что заповедей остаётся десять.)",
+            "en": "The beast is mentioned in the preceding chapter (13), verses 1–10. It is clear that these are satanic powers opposing God. Their characteristics resemble those described in Daniel 7:25. These powers claim the right to change God’s commandments. In the previous chapter we saw that the Catholic Church claimed to change the fourth commandment. (The text also notes that the commandments still number ten.)"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ujumbe wa Ufunuo 14:9, 10 unaonya dhidi ya nini?",
+              "ru": "От чего предостерегает весть из Откровения 14:9, 10?",
+              "en": "What does the message of Revelation 14:9, 10 warn against?"
+            },
+            "options": [
+              {
+                "sw": "Kumwabudu mnyama na sanamu yake na kupokea alama yake.",
+                "ru": "Поклонения зверю и его образу и принятия его начертания.",
+                "en": "Worshiping the beast and its image and receiving its mark."
+              },
+              {
+                "sw": "Kusahau siku za sikukuu.",
+                "ru": "Забывания праздничных дней.",
+                "en": "Forgetting festival days."
+              },
+              {
+                "sw": "Kukataa kujifunza historia.",
+                "ru": "Отказа изучать историю.",
+                "en": "Refusing to study history."
+              }
+            ],
+            "answer": 0,
+            "hint": "REV.14.9–10"
+          }
+        },
+        {
+          "n": 20,
+          "refs": [],
+          "swali": {
+            "sw": "Alama ya mnyama hufanywa na kitu gani?",
+            "ru": "Чем осуществляется начертание зверя?",
+            "en": "By what is the mark of the beast imposed?"
+          },
+          "muhtasari": {
+            "sw": "Maelezo yananukuu barua ya mwaka 1895, ambamo H. F. Thomas alisema kuwa mabadiliko ya Sabato yalikuwa tendo na alama ya mamlaka ya kanisa katika dini na mambo ya kidini.",
+            "ru": "В пояснении цитируется письмо 1895 года, в котором H. F. Thomas сказал, что изменение субботы было действием и знаком власти церкви в религиозных вопросах.",
+            "en": "The explanation quotes an 1895 letter in which H. F. Thomas said that the change of the Sabbath was an act and a sign of the church’s authority in religious matters."
+          },
+          "rasmi": {
+            "sw": "“Katika barua iliyoandikwa Novemba 1895, Mr. H. F. Thomas, mmoja wa wazee katika baraza la Cardinal Gibbons, akijibu kama kanisa la Katoliki lina madai ya kubadili Sabato, alisema, ‘Ndiyo kanisa la Katoliki linadai kuwa mabadiliko yalikuwa yao, na kitendo hiki ni alama ya mamlaka yaliyona nguvu katika dini na mambo ya kidini.’”",
+            "ru": "«В письме, написанном в ноябре 1895 года, мистер H. F. Thomas, один из старейшин совета кардинала Гиббонса, отвечая на вопрос, претендует ли Католическая церковь на право изменить субботу, сказал: „Да, Католическая церковь утверждает, что это изменение было её делом, и этот поступок является знаком власти, обладающей силой в религии и религиозных вопросах“».",
+            "en": "“In a letter written in November 1895, Mr. H. F. Thomas, one of the elders in Cardinal Gibbons’s council, answering whether the Catholic Church claimed the right to change the Sabbath, said: ‘Yes, the Catholic Church claims that the change was its own act, and this act is a mark of authority in religion and religious matters.’”"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Kupokea Alama ya Mnyama",
+        "ru": "Принятие начертания зверя",
+        "en": "Receiving the Mark of the Beast"
+      },
+      "questions": [
+        {
+          "n": 21,
+          "refs": [
+            "REV.13.16"
+          ],
+          "swali": {
+            "sw": "Je, alama hii italazimishwa? Ufunuo 13:16.",
+            "ru": "Будет ли это начертание навязываться? Откровение 13:16.",
+            "en": "Will this mark be enforced? Revelation 13:16."
+          },
+          "muhtasari": {
+            "sw": "Maelezo yanasema kuwa hakuna ambaye amekwisha kupokea alama ya mnyama; wakati wa majaribu haujafika bado. Yanataja kwamba watu watakabiliwa na uamuzi kuhusu Sabato na ibada, na kwamba alama itahusiana na utii kwa mamlaka inayodai kubadili sheria ya Mungu.",
+            "ru": "В пояснении говорится, что никто ещё не получил начертание зверя и время испытания пока не наступило. Людям предстоит сделать выбор относительно субботы и поклонения; начертание будет связано с повиновением власти, претендующей на изменение Божьего закона.",
+            "en": "The explanation says that no one has yet received the mark of the beast and that the time of trial has not yet come. People will face a decision concerning the Sabbath and worship; the mark will be connected with obedience to an authority claiming to change God’s law."
+          },
+          "rasmi": {
+            "sw": "Hakuna ambaye amekwisha kupokea alama ya mnyama. Wakati wa majaribu haujafika bado. Kuna Wakristo katika kila kanisa, pamoja na jumuiya ya kanisa Katoliki la Rumi. [Sehemu inayofuata ya maelezo haijasomeka vizuri kwenye picha; tazama review_notes.]",
+            "ru": "Никто ещё не получил начертание зверя. Время испытания ещё не наступило. Христиане есть в каждой церкви, в том числе в Римско-католической церкви. [Продолжение пояснения плохо читается на фотографии; см. review_notes.]",
+            "en": "No one has yet received the mark of the beast. The time of trial has not yet come. There are Christians in every church, including the Roman Catholic Church. [The continuation is not clearly legible in the photograph; see review_notes.]"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na maelezo, je, watu tayari wamepokea alama ya mnyama?",
+              "ru": "Согласно пояснению, получили ли люди уже начертание зверя?",
+              "en": "According to the explanation, have people already received the mark of the beast?"
+            },
+            "options": [
+              {
+                "sw": "Hapana, wakati wa majaribu haujafika bado.",
+                "ru": "Нет, время испытания ещё не наступило.",
+                "en": "No, the time of trial has not yet come."
+              },
+              {
+                "sw": "Ndiyo, kila mtu tayari ameipokea.",
+                "ru": "Да, каждый уже получил его.",
+                "en": "Yes, everyone has already received it."
+              },
+              {
+                "sw": "Ni viongozi pekee walioipokea.",
+                "ru": "Его получили только руководители.",
+                "en": "Only leaders have received it."
+              }
+            ],
+            "answer": 0,
+            "hint": "REV.13.16"
+          }
+        },
+        {
+          "n": 22,
+          "refs": [
+            "REV.12.17"
+          ],
+          "swali": {
+            "sw": "Uhusiano gani utakuwa kati ya wale watakao pokea alama ya mnyama na wale watakao pokea muhuri wa Mungu? Ufunuo 12:17.",
+            "ru": "Какие отношения будут между теми, кто примет начертание зверя, и теми, кто получит печать Божью? Откровение 12:17.",
+            "en": "What relationship will exist between those who receive the mark of the beast and those who receive the seal of God? Revelation 12:17."
+          },
+          "muhtasari": {
+            "sw": "Ufunuo 12:17 unaonesha mgongano kati ya wale wanaoshika amri za Mungu na wale wanaompinga Mungu; makundi hayo yanatofautishwa kwa utii wao.",
+            "ru": "Откровение 12:17 показывает противостояние между соблюдающими заповеди Божьи и теми, кто противится Богу; эти группы различаются своим послушанием.",
+            "en": "Revelation 12:17 shows a conflict between those who keep God’s commandments and those who oppose God; the groups are distinguished by their obedience."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ufunuo 12:17 inawatambulisha watu wa Mungu kwa sifa gani?",
+              "ru": "Каким признаком Откровение 12:17 характеризует народ Божий?",
+              "en": "By what characteristic does Revelation 12:17 identify God’s people?"
+            },
+            "options": [
+              {
+                "sw": "Wanashika amri za Mungu na kuwa na ushuhuda wa Yesu.",
+                "ru": "Они соблюдают заповеди Божьи и имеют свидетельство Иисуса.",
+                "en": "They keep the commandments of God and have the testimony of Jesus."
+              },
+              {
+                "sw": "Wanapokea mamlaka ya mnyama.",
+                "ru": "Они принимают власть зверя.",
+                "en": "They accept the beast’s authority."
+              },
+              {
+                "sw": "Wanaacha amri za Mungu.",
+                "ru": "Они оставляют заповеди Божьи.",
+                "en": "They abandon God’s commandments."
+              }
+            ],
+            "answer": 0,
+            "hint": "REV.12.17"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "questions": [
+        {
+          "n": 23,
+          "refs": [],
+          "swali": {
+            "sw": "Je, mateso haya yatakuwa makali kiasi gani? Ufunuo 13:15–17. [REVIEW: rejea ya mstari imefanyiwa usomaji wa karibu; picha haiko wazi kabisa.]",
+            "ru": "Насколько суровыми будут эти гонения? Откровение 13:15–17. [REVIEW: ссылка на стихи прочитана предположительно; изображение недостаточно чёткое.]",
+            "en": "How severe will this persecution be? Revelation 13:15–17. [REVIEW: the verse reference has been read provisionally; the image is not fully clear.]"
+          },
+          "muhtasari": {
+            "sw": "Swali linarejelea mateso na shinikizo linalohusishwa na alama ya mnyama katika Ufunuo 13.",
+            "ru": "Вопрос относится к гонениям и принуждению, связанным с начертанием зверя в Откровении 13.",
+            "en": "The question refers to persecution and coercion associated with the mark of the beast in Revelation 13."
+          }
+        },
+        {
+          "n": 24,
+          "refs": [
+            "REV.15.2"
+          ],
+          "swali": {
+            "sw": "Nani atakuwa mshindaji? Ufunuo 15:2.",
+            "ru": "Кто окажется победителем? Откровение 15:2.",
+            "en": "Who will be victorious? Revelation 15:2."
+          },
+          "muhtasari": {
+            "sw": "Ufunuo 15:2 unaeleza juu ya wale wanaoshinda mnyama, sanamu yake na hesabu ya jina lake.",
+            "ru": "Откровение 15:2 говорит о тех, кто побеждает зверя, его образ и число его имени.",
+            "en": "Revelation 15:2 describes those who overcome the beast, its image, and the number of its name."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni akina nani wanaoonekana kuwa washindi katika Ufunuo 15:2?",
+              "ru": "Кто представлен победителями в Откровении 15:2?",
+              "en": "Who are shown as victorious in Revelation 15:2?"
+            },
+            "options": [
+              {
+                "sw": "Wale wanaomshinda mnyama, sanamu yake na hesabu ya jina lake.",
+                "ru": "Те, кто побеждает зверя, его образ и число его имени.",
+                "en": "Those who overcome the beast, its image, and the number of its name."
+              },
+              {
+                "sw": "Wale wanaomwabudu mnyama.",
+                "ru": "Те, кто поклоняется зверю.",
+                "en": "Those who worship the beast."
+              },
+              {
+                "sw": "Wale wanaokataa ushuhuda wa Yesu.",
+                "ru": "Те, кто отвергает свидетельство Иисуса.",
+                "en": "Those who reject the testimony of Jesus."
+              }
+            ],
+            "answer": 0,
+            "hint": "REV.15.2"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": []
+    }
+  ],
+  "review_notes": [
+    {
+      "question": 21,
+      "note": "The explanation continues from the bottom of page 105 onto page 106. The first lines on page 106 are blurred and partly cut off. Only the clearly legible sentences have been transcribed; the rest has not been reconstructed."
+    },
+    {
+      "question": 23,
+      "note": "The verse reference after the question is blurry. It appears to be Revelation 13:15–17, but this needs confirmation from a clearer photograph."
+    },
+    {
+      "question": 20,
+      "note": "The historical quotation is transcribed as legible. The exact spelling of the quoted person's name and the source details should be checked against a clearer scan."
+    },
+    {
+      "question": 15,
+      "note": "No explanatory paragraph is visible for this question in the supplied pages; the short summary is based on Isaiah 8:16."
+    },
+    {
+      "question": 17,
+      "note": "No explanatory paragraph is visible for this question in the supplied pages; the short summary follows the cited verses."
+    },
+    {
+      "question": 18,
+      "note": "No explanatory paragraph is visible for this question in the supplied pages; the short summary follows Revelation 7:1–4."
+    },
+    {
+      "question": 22,
+      "note": "No explanatory paragraph is visible for this question in the supplied pages; the short summary follows Revelation 12:17."
+    },
+    {
+      "question": 23,
+      "note": "No explanatory paragraph is visible for this question in the supplied pages; the short summary is a cautious description of the cited topic."
+    },
+    {
+      "question": 24,
+      "note": "No explanatory paragraph is visible for this question in the supplied pages; the short summary follows Revelation 15:2."
+    }
+  ]
+}
