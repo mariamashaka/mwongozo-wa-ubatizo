@@ -182,9 +182,9 @@
             "en": "How many days is a person to work? Exodus 20:9."
           },
           "muhtasari": {
-            "sw": "Amri inasema tufanye kazi siku sita.",
-            "ru": "Заповедь повелевает трудиться шесть дней.",
-            "en": "The commandment instructs us to work six days."
+            "sw": "Mtu yeyote asiyetumia wakati wake katika kazi siku sita ana hatia kama yule anayefanya kazi siku ya Sabato. Kazi nzuri za siku sita zinapaswa kufanywa ili mtu afurahie baraka za siku ya mapumziko.",
+            "ru": "Всякий, кто не использует своё время для труда в течение шести дней, виновен так же, как тот, кто работает в субботу. Добрые дела шести рабочих дней следует выполнять заранее, чтобы человек мог радоваться благословению дня покоя.",
+            "en": "Anyone who does not use their time for work during the six days is as guilty as one who works on the Sabbath. The proper work of the six days should be done so that a person may enjoy the blessing of the day of rest."
           }
         },
         {
@@ -221,21 +221,6 @@
           "rasmi": {
             "sw": "“Katika siku ya Ijumaa ambayo ni siku ya maandalio inapaswa matayarisho yote yanayohusu Sabato yakamilike. Nguo zote ziwekwe tayari na mapishi yote yafanywe, vyombo vipigwe pasi na kuogwa yafanywe. Kuna uwezekano wa kufanya hivyo. Ukifanya kama mazoea, unaweza kufanya hivyo. Siku ya Sabato isitumiwe kwa kushona nguo zilizotatuka, kwa kufanya anasa au kufanya mambo ya ulimwengu. Kazi ya jua kuzama kazi zote ziache, na magazeti mengine yawekwe kando. Wazazi, inawapasa kueleza kazi kwa watoto wenu na maana ya kazi wanazofanya, waweze kugawa kazi za matayarisho ili kushika Sabato yafanywe kulingana na amri.” 6T, uk. 355. “Tungalikuwa na wivu katika kulinda mipaka ya Sabato. Kumbuka kila wakati ni mtakatifu.... Kabla ya Sabato kuanza, mawazo pamoja na mwili, utolewe kutoka ulimwenguni. Mungu ameweka Sabato yake mwisho mwa siku sita za kazi ili watu waweze kukumbuka ambayo wamepata katika juma katika matayarisho ya ufalme mtakatifu ambao haumkubali mvuja sheria. Kila Sabato inatupasa tutathmini kama juma ambalo limepita limeleta faida au hasara katika mambo ya kiroho.” 6T, uk. 356. [REVIEW: sehemu ya nukuu imefifia na maneno kadhaa hayana uhakika.]"
           }
-        },
-        {
-          "n": 8,
-          "refs": [
-            "ISA.58.13",
-            "ISA.58.14"
-          ],
-          "swali": {
-            "sw": "Kushikwa kwa Sabato kunakostahili kumelezwa? Isaya 58:13,14. [REVIEW: huenda maandishi ni “kunakostahili kuelezwa”; hakiki picha safi.]",
-            "ru": "Как следует соблюдать субботу? Исаия 58:13, 14. [REVIEW: формулировка вопроса неразборчива; требуется сверка.]",
-            "en": "How should the Sabbath be observed? Isaiah 58:13, 14. [REVIEW: the question wording is unclear and needs checking.]"
-          },
-          "muhtasari": {
-            "sw": "Mwelekeo wetu wa mawazo kuhusu Sabato ni muhimu. Tukiiitazama Sabato kama mzigo, hatutapata baraka. Tukiiitazama kama siku yenye furaha, tutaipokea baraka. Sabato ni alama ya nguvu ya Kristo ya uumbaji na ukombozi. [REVIEW: sehemu ya mwanzo wa maelezo imekatwa na baadhi ya maneno hayako wazi.]"
-          }
         }
       ]
     },
@@ -264,6 +249,23 @@
         "en": "How Can the Sabbath Be Kept Holy?"
       },
       "questions": [
+        {
+          "n": 8,
+          "refs": [
+            "ISA.58.13",
+            "ISA.58.14"
+          ],
+          "swali": {
+            "sw": "Kushikwa kwa Sabato kunakostahili kuelezwaje? Isaya 58:13, 14. [REVIEW: neno la mwisho katika picha limefifia; usomaji huu ni wa tahadhari.]",
+            "ru": "Как следует соблюдать субботу? Исаия 58:13, 14. [REVIEW: последнее слово вопроса на фотографии размыто; формулировка предположительная.]",
+            "en": "How should the Sabbath be observed? Isaiah 58:13, 14. [REVIEW: the final word in the photograph is blurred; this wording is tentative.]"
+          },
+          "muhtasari": {
+            "sw": "Mwelekeo wetu wa mawazo kuhusu Sabato ni muhimu sana. Tukiitazama Sabato kama siku yenye mzigo, hatutapata baraka. Wale wanaoipokea Sabato kama alama ya nguvu ya Kristo ya uumbaji na ukombozi wataiona kuwa siku ya furaha. [REVIEW: mwanzo wa maelezo kwenye ukurasa wa 103 umekatwa; maneno machache yamekamilishwa kwa muktadha.]",
+            "ru": "Наше отношение к субботе имеет большое значение. Если мы воспринимаем субботу как бремя, то не получим благословения. Те, кто принимает субботу как знамение творческой и искупительной силы Христа, будут считать её днём радости. [REVIEW: начало пояснения на странице 103 обрезано; несколько слов восстановлены по контексту.]",
+            "en": "Our attitude toward the Sabbath is very important. If we regard the Sabbath as a burden, we will not receive a blessing. Those who receive the Sabbath as a sign of Christ’s creative and redeeming power will regard it as a day of joy. [REVIEW: the beginning of the explanation on page 103 is cropped; a few words have been reconstructed from context.]"
+          }
+        },
         {
           "n": 9,
           "refs": [
@@ -396,6 +398,32 @@
             "sw": "Isaya anaeleza kuhusu wakati ujao ambapo wanadamu wote watakuja kuabudu mbele za Mungu, Sabato baada ya Sabato. [REVIEW: swali halina maelezo ya ziada kwenye picha; muhtasari umetolewa kutoka kwenye mistari iliyorejelewa.]",
             "ru": "Исаия описывает будущее время, когда все люди будут приходить поклоняться Богу от субботы к субботе. [REVIEW: на фото нет дополнительного пояснения; краткое содержание составлено по указанным стихам.]",
             "en": "Isaiah describes a future time when all people will come to worship before God from one Sabbath to another. [REVIEW: no additional explanation is visible in the photograph; this summary is based on the cited verses.]"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na Isaya 66:22, 23, watu wote watakuja kuabudu mbele za Mungu mara ngapi?",
+              "ru": "Согласно Исаии 66:22, 23, как часто все люди будут приходить поклоняться перед Богом?",
+              "en": "According to Isaiah 66:22, 23, how often will all people come to worship before God?"
+            },
+            "options": [
+              {
+                "sw": "Sabato baada ya Sabato.",
+                "ru": "От субботы к субботе.",
+                "en": "From one Sabbath to another."
+              },
+              {
+                "sw": "Mara moja tu kwa mwaka.",
+                "ru": "Только один раз в год.",
+                "en": "Only once a year."
+              },
+              {
+                "sw": "Siku ya kwanza ya kila mwezi pekee.",
+                "ru": "Только в первый день каждого месяца.",
+                "en": "Only on the first day of each month."
+              }
+            ],
+            "answer": 0,
+            "hint": "ISA.66.22–23"
           }
         }
       ]
