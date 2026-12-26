@@ -97,6 +97,32 @@
             "sw": "Mungu alijifunua kwa nabii katika maono na kusema naye katika ndoto.",
             "ru": "Бог открывал Себя пророку в видениях и говорил с ним во сне.",
             "en": "God revealed Himself to the prophet in visions and spoke to him in a dream."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Nabii alioneshaje kwamba alichaguliwa na Mungu achukue ujumbe wake? Hesabu 12:6.",
+              "ru": "Как пророк показывал, что Бог избрал его передать Свою весть? Числа 12:6.",
+              "en": "How did a prophet show that God had chosen him to receive His message? Numbers 12:6."
+            },
+            "options": [
+              {
+                "sw": "Mungu alijifunua kwake katika maono na kusema naye katika ndoto.",
+                "ru": "Бог открывался ему в видениях и говорил с ним во сне.",
+                "en": "God revealed Himself to him in visions and spoke to him in a dream."
+              },
+              {
+                "sw": "Nabii alichagua mwenyewe ujumbe bila uongozi wa Mungu.",
+                "ru": "Пророк сам выбирал весть без Божьего руководства.",
+                "en": "The prophet chose the message himself without God’s guidance."
+              },
+              {
+                "sw": "Alithibitishwa na viongozi wa watu pekee.",
+                "ru": "Его избирали только руководители народа.",
+                "en": "He was approved only by the leaders of the people."
+              }
+            ],
+            "answer": 0,
+            "hint": "NUM.12.6"
           }
         },
         {
