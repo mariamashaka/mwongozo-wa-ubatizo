@@ -1,0 +1,521 @@
+{
+  "title": {
+    "sw": "Kanisa la Mungu",
+    "ru": "Церковь Божья",
+    "en": "The Church of God"
+  },
+  "fungu_ref": [
+    "EPH.5.25"
+  ],
+  "fungu": {
+    "sw": "“Kama Kristo naye alivyolipenda kanisa akajitoa kwa ajili yake.” Waefeso 5:25.",
+    "ru": "«Как и Христос возлюбил Церковь и предал Себя за неё». Ефесянам 5:25.",
+    "en": "“As Christ also loved the church and gave Himself for her.” Ephesians 5:25."
+  },
+  "kusudi": {
+    "sw": "Kuonesha jinsi Kristo alivyoanzisha kanisa kuwa ushuhuda wa kweli wa wakati wa mwisho.",
+    "ru": "Показать, как Христос создал Церковь, чтобы она была истинным свидетельством в последнее время.",
+    "en": "To show how Christ established the church to be a true witness in the last days."
+  },
+  "utangulizi": {
+    "sw": "“Kanisa ni ngome ya Mungu. Ni mji wake wa kimbilio, ambao anaushikilia katika ulimwengu huu ulioasi.” AA, uk., 11.",
+    "ru": "«Церковь — крепость Божья. Это Его город-убежище, который Он удерживает в этом восставшем против Него мире». AA, стр. 11.",
+    "en": "“The church is God’s fortress. It is His city of refuge, which He upholds in this rebellious world.” AA, p. 11."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Msingi wa Kanisa",
+        "ru": "Основание Церкви",
+        "en": "The Foundation of the Church"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "1CO.3.11"
+          ],
+          "swali": {
+            "sw": "Ni nani aliye msingi wa kanisa la Mungu? 1 Wakorintho 3:11.",
+            "ru": "Кто является основанием Церкви Божьей? 1 Коринфянам 3:11.",
+            "en": "Who is the foundation of the church of God? 1 Corinthians 3:11."
+          },
+          "muhtasari": {
+            "sw": "Yesu Kristo ndiye msingi wa kanisa la Mungu; hakuna mtu awezaye kuweka msingi mwingine.",
+            "ru": "Иисус Христос — основание Церкви Божьей; никто не может положить другого основания.",
+            "en": "Jesus Christ is the foundation of God’s church; no one can lay another foundation."
+          },
+          "rasmi": {
+            "sw": "Mwanadamu hawezi kuweka msingi wa kanisa la Mungu. Msingi huo umekwisha kuwekwa tayari na Mungu, katika Kristo Yesu.",
+            "ru": "Человек не может заложить основание Церкви Божьей. Это основание уже было положено Богом во Христе Иисусе.",
+            "en": "Human beings cannot lay the foundation of God’s church. That foundation has already been laid by God in Christ Jesus."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani aliye msingi wa kanisa la Mungu? 1 Wakorintho 3:11.",
+              "ru": "Кто является основанием Церкви Божьей? 1 Коринфянам 3:11.",
+              "en": "Who is the foundation of the church of God? 1 Corinthians 3:11."
+            },
+            "options": [
+              {
+                "sw": "Yesu Kristo.",
+                "ru": "Иисус Христос.",
+                "en": "Jesus Christ."
+              },
+              {
+                "sw": "Musa.",
+                "ru": "Моисей.",
+                "en": "Moses."
+              },
+              {
+                "sw": "Mtume Petro.",
+                "ru": "Апостол Пётр.",
+                "en": "The apostle Peter."
+              }
+            ],
+            "answer": 0,
+            "hint": "1CO.3.11"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "MAT.16.18"
+          ],
+          "swali": {
+            "sw": "Yesu anaendelea kulijenga kanisa lake juu ya nini? Mathayo 16:18.",
+            "ru": "На чём Иисус продолжает созидать Свою Церковь? Матфея 16:18.",
+            "en": "Upon what does Jesus continue to build His church? Matthew 16:18."
+          },
+          "muhtasari": {
+            "sw": "Kristo mwenyewe ndiye Mwamba na msingi wa kanisa lake, si Petro kama mwanadamu.",
+            "ru": "Сам Христос — Скала и основание Своей Церкви, а не Пётр как человек.",
+            "en": "Christ Himself is the Rock and foundation of His church, not Peter as a man."
+          },
+          "rasmi": {
+            "sw": "Kifungu cha maneno “Mwamba huu” huelekeza kwa Yesu Kristo, si Petro. Hata Petro mwenyewe alielewa hili na akaandika kwamba Kristo ndiye aliyekuwa Mwamba ambaye kanisa lilijengwa juu yake. Angalia 1 Petro 2:6.\n\nNeno hili “Petro” kwa lugha ya Kiyunani linamaanisha jiwe dogo, dogo lililo huru. Kristo hakumtaja Petro kuwa ni Mwamba ambao juu yake atalijenga kanisa lake. Alijenga kanisa lake juu yake mwenyewe. Msemo wa Yesu “mwamba huu” huelekeza kwa Yesu mwenyewe akiwa ni msingi wa Kanisa la Kikristo. 5BC, uk., 1095.",
+            "ru": "Выражение «на этом камне» указывает на Иисуса Христа, а не на Петра. Сам Пётр понимал это и писал, что Христос — Тот Камень, на котором была построена Церковь. См. 1 Петра 2:6.\n\nСлово «Пётр» в греческом языке означает небольшой отдельный камень. Христос не называл Петра тем Камнем, на котором построит Свою Церковь. Он построил Свою Церковь на Самом Себе. Выражение Иисуса «на этом камне» указывает на Самого Иисуса как основание христианской Церкви. 5BC, стр. 1095.",
+            "en": "The expression “this rock” points to Jesus Christ, not Peter. Peter himself understood this and wrote that Christ was the Rock on which the church was built. See 1 Peter 2:6.\n\nThe word “Peter” in Greek means a small, separate stone. Christ did not call Peter the Rock upon which He would build His church. He built His church upon Himself. Jesus’ expression “this rock” points to Jesus Himself as the foundation of the Christian Church. 5BC, p. 1095."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "1CO.10.4"
+          ],
+          "swali": {
+            "sw": "Ni nani aliye Mwamba? 1 Wakorintho 10:4.",
+            "ru": "Кто является Скалою? 1 Коринфянам 10:4.",
+            "en": "Who is the Rock? 1 Corinthians 10:4."
+          },
+          "muhtasari": {
+            "sw": "Mwamba ni Kristo mwenyewe; ndiye aliyeanzisha kanisa lake na kujitoa kwa ajili yetu.",
+            "ru": "Скала — Сам Христос; Он основал Свою Церковь и отдал Себя за нас.",
+            "en": "The Rock is Christ Himself; He established His church and gave Himself for us."
+          },
+          "rasmi": {
+            "sw": "“Kristo alianza kanisa lake juu ya mwamba wa uhai; mwamba huo ni yeye mwenyewe, — mwili wake mwenyewe uliovunjwa na kuchubuliwa kwa ajili yetu.” DA, uk., 413.",
+            "ru": "«Христос основал Свою Церковь на Скале жизни; этой Скалой был Он Сам — Его собственное тело, сокрушённое и израненное ради нас». DA, стр. 413.",
+            "en": "“Christ began His church upon the Rock of life; that Rock was Himself, — His own body, broken and bruised for us.” DA, p. 413."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani aliye Mwamba? 1 Wakorintho 10:4.",
+              "ru": "Кто является Скалою? 1 Коринфянам 10:4.",
+              "en": "Who is the Rock? 1 Corinthians 10:4."
+            },
+            "options": [
+              {
+                "sw": "Musa.",
+                "ru": "Моисей.",
+                "en": "Moses."
+              },
+              {
+                "sw": "Petro.",
+                "ru": "Пётр.",
+                "en": "Peter."
+              },
+              {
+                "sw": "Kristo.",
+                "ru": "Христос.",
+                "en": "Christ."
+              }
+            ],
+            "answer": 2,
+            "hint": "1CO.10.4"
+          }
+        },
+        {
+          "n": 4,
+          "refs": [
+            "EPH.2.20"
+          ],
+          "swali": {
+            "sw": "Ni akina nani wajiungao na jiwe kuu la pembeni wanaofanya msingi wa kanisa? Waefeso 2:20.",
+            "ru": "Кто соединяется с главным краеугольным камнем, составляя основание Церкви? Ефесянам 2:20.",
+            "en": "Who are joined to the chief cornerstone to form the foundation of the church? Ephesians 2:20."
+          },
+          "muhtasari": {
+            "sw": "Mitume na manabii ni sehemu ya msingi wa kanisa, huku Kristo Yesu mwenyewe akiwa jiwe kuu la pembeni.",
+            "ru": "Апостолы и пророки составляют часть основания Церкви, а Сам Иисус Христос является главным краеугольным камнем.",
+            "en": "The apostles and prophets are part of the church’s foundation, while Christ Jesus Himself is the chief cornerstone."
+          },
+          "rasmi": {
+            "sw": "Kwa vile mitume na manabii wanaweka sehemu ya msingi wa kanisa, kanisa lo lote linalodai kuwa kanisa la kweli linapaswa kuwa na mafundisho na mawazo ambayo yameandikwa na mitume na manabii, wala lisiwe na mafundisho ambayo ni mapokeo ya wanadamu.",
+            "ru": "Поскольку апостолы и пророки составляют часть основания Церкви, всякая церковь, претендующая на то, чтобы быть истинной, должна иметь учения и положения, записанные апостолами и пророками, а не учения, являющиеся человеческими преданиями.",
+            "en": "Since the apostles and prophets form part of the church’s foundation, any church claiming to be the true church must hold the teachings and principles written by the apostles and prophets, and not teachings that are human traditions."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "refs": [
+            "ACT.7.38"
+          ],
+          "swali": {
+            "sw": "Kanisa ni la zamani kiasi gani? Matendo 7:38.",
+            "ru": "Насколько древней является Церковь? Деяния 7:38.",
+            "en": "How ancient is the church? Acts 7:38."
+          },
+          "muhtasari": {
+            "sw": "Kanisa la Mungu lilikuwepo hata jangwani, wakati Musa alipowaongoza watu kutoka Misri; Mungu aliwapa mafundisho yake.",
+            "ru": "Церковь Божья существовала уже в пустыне, когда Моисей вывел народ из Египта; Бог дал им Свои наставления.",
+            "en": "God’s church existed already in the wilderness when Moses led the people out of Egypt; God gave them His instructions."
+          },
+          "rasmi": {
+            "sw": "Kanisa la jangwani ndilo lililoongozwa na Musa kutoka Misri. Lilipewa mafundisho yote ya zamani, kama yaonekanavyo katika Agano la Kale, toka kwa Mungu.",
+            "ru": "Церковь в пустыне — это народ, ведомый Моисеем из Египта. Она получила от Бога все древние наставления, как они представлены в Ветхом Завете.",
+            "en": "The church in the wilderness was the people led by Moses out of Egypt. It received all the ancient teachings from God, as presented in the Old Testament."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kanisa ni la zamani kiasi gani? Matendo 7:38.",
+              "ru": "Насколько древней является Церковь? Деяния 7:38.",
+              "en": "How ancient is the church? Acts 7:38."
+            },
+            "options": [
+              {
+                "sw": "Lilianza wakati wa mitume tu.",
+                "ru": "Она началась только во времена апостолов.",
+                "en": "It began only in the time of the apostles."
+              },
+              {
+                "sw": "Lilikuwapo hata wakati wa Musa jangwani.",
+                "ru": "Она существовала уже во времена Моисея в пустыне.",
+                "en": "It already existed in the time of Moses in the wilderness."
+              },
+              {
+                "sw": "Lilianza baada ya ufufuo wa Kristo.",
+                "ru": "Она началась после воскресения Христа.",
+                "en": "It began after Christ’s resurrection."
+              }
+            ],
+            "answer": 1,
+            "hint": "ACT.7.38"
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "1PE.2.5",
+            "EPH.2.22"
+          ],
+          "swali": {
+            "sw": "Mshiriki wa Kanisa anashikilia sehemu gani katika kanisa? 1 Petro 2:5; Waefeso 2:22.",
+            "ru": "Какую роль занимает член Церкви в Церкви? 1 Петра 2:5; Ефесянам 2:22.",
+            "en": "What part does a church member have in the church? 1 Peter 2:5; Ephesians 2:22."
+          },
+          "muhtasari": {
+            "sw": "Kila mshiriki ni jiwe lililo hai katika jengo la kiroho na anapaswa kuwa mfereji wa neema ya Mungu kwa ulimwengu.",
+            "ru": "Каждый член Церкви — живой камень в духовном здании и должен быть проводником Божьей благодати для мира.",
+            "en": "Every church member is a living stone in the spiritual building and should be a channel of God’s grace to the world."
+          },
+          "rasmi": {
+            "sw": "“Kristo amelipa kanisa agizo takatifu. Kila mshiriki anapaswa kuwa mfereji ambaye kwa huo Mungu anaweza kuupa ulimwengu hazina za neema yake, utajiri usiochunguzika wa Kristo”. AA, uk., 600.\n\n“Kila mshiriki anapaswa kujisikia kwamba ameingia katika agano makini pamoja na Bwana la kufanya kazi kwa ajili ya matakwa bora ya kazi yake katika nyakati zote na katika mazingira yote. Kila mmoja anapaswa kuwa na sehemu fulani ya kufanya, mizigo fulani ya kubeba. Kama washiriki wote wa kanisa wangejisikia kuwajibika binafsi, hatua kubwa zaidi ingepigwa kwa mambo ya kiroho.” GW, uk., 200.",
+            "ru": "«Христос дал Церкви священное поручение. Каждый член должен быть каналом, через который Бог может явить миру сокровища Своей благодати, неисследимое богатство Христа». AA, стр. 600.\n\n«Каждый член должен чувствовать, что он вступил в торжественный завет с Господом — трудиться ради наивысших интересов Его дела во все времена и при любых обстоятельствах. У каждого должна быть своя часть работы и своя ноша. Если бы все члены Церкви ощущали личную ответственность, в духовном деле был бы достигнут гораздо больший успех». GW, стр. 200.",
+            "en": "“Christ has given the church a sacred commission. Every member should be a channel through which God can impart to the world the treasures of His grace, the unsearchable riches of Christ.” AA, p. 600.\n\n“Every member should feel that he has entered into a solemn covenant with the Lord to work for the best interests of His cause at all times and under all circumstances. Each should have some part to act and some burden to bear. If all church members felt personally responsible, much greater progress would be made in spiritual matters.” GW, p. 200."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Asili ya Kanisa",
+        "ru": "Происхождение Церкви",
+        "en": "The Origin of the Church"
+      },
+      "questions": []
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "refs": [
+            "EPH.2.13",
+            "EPH.2.19",
+            "EPH.2.20",
+            "EPH.2.21",
+            "EPH.2.22"
+          ],
+          "swali": {
+            "sw": "Je sisi tu nani katika kanisa la Mungu? Waefeso 2:13, 19-22.",
+            "ru": "Кто же мы в Церкви Божьей? Ефесянам 2:13, 19–22.",
+            "en": "Who are we in the church of God? Ephesians 2:13, 19–22."
+          },
+          "muhtasari": {
+            "sw": "Kanisa la Yesu Kristo si la taifa moja tu; liko wazi kwa watu wote wanaomwamini Kristo.",
+            "ru": "Церковь Иисуса Христа не принадлежит только одному народу; она открыта для всех, кто верит во Христа.",
+            "en": "The church of Jesus Christ does not belong to only one nation; it is open to all who believe in Christ."
+          },
+          "rasmi": {
+            "sw": "Kanisa la Yesu Kristo halikuwekwa taifa lo lote. “Kwa maana jinsi hii Mungu aliupenda ulimwengu, hata akamtoa Mwanawe pekee, ili kila mtu amwaminiye asipotee, bali awe na uzima wa milele.” (Yohana 3:16). Kwa hiyo kanisa liko wazi kwa wote.",
+            "ru": "Церковь Иисуса Христа не была учреждена для какой-либо одной нации. «Ибо так возлюбил Бог мир, что отдал Сына Своего Единородного, дабы всякий верующий в Него не погиб, но имел жизнь вечную» (Иоанна 3:16). Поэтому Церковь открыта для всех.",
+            "en": "The church of Jesus Christ was not established for any one nation. “For God so loved the world that He gave His only begotten Son, that whoever believes in Him should not perish but have everlasting life” (John 3:16). Therefore, the church is open to everyone."
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "EPH.5.27",
+            "EPH.5.28"
+          ],
+          "swali": {
+            "sw": "Kristo anataka kanisa la namna gani? Waefeso 5:27,28.",
+            "ru": "Какой Христос хочет видеть Свою Церковь? Ефесянам 5:27, 28.",
+            "en": "What kind of church does Christ want? Ephesians 5:27, 28."
+          },
+          "muhtasari": {
+            "sw": "Kristo anataka kanisa tukufu, takatifu na lisilo na waa, kunyanzi wala kitu kama hicho; kanisa liwe takatifu na lisilo na mawaa.",
+            "ru": "Христос хочет видеть Церковь славной, святой и непорочной, без пятна, порока или чего-либо подобного.",
+            "en": "Christ wants the church to be glorious, holy, and without spot, wrinkle, or anything of the kind."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kristo anataka kanisa la namna gani? Waefeso 5:27,28.",
+              "ru": "Какой Христос хочет видеть Свою Церковь? Ефесянам 5:27, 28.",
+              "en": "What kind of church does Christ want? Ephesians 5:27, 28."
+            },
+            "options": [
+              {
+                "sw": "Kanisa lenye mamlaka ya kisiasa.",
+                "ru": "Церковь с политической властью.",
+                "en": "A church with political power."
+              },
+              {
+                "sw": "Kanisa tukufu, takatifu na lisilo na waa.",
+                "ru": "Славную, святую и непорочную Церковь.",
+                "en": "A glorious, holy, and blameless church."
+              },
+              {
+                "sw": "Kanisa la taifa moja tu.",
+                "ru": "Церковь только одного народа.",
+                "en": "A church of only one nation."
+              }
+            ],
+            "answer": 1,
+            "hint": "EPH.5.27–28"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Kulitambua Kanisa la Mungu Siku Hizi",
+        "ru": "Как распознать Церковь Божью в наши дни",
+        "en": "Recognizing the Church of God Today"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "refs": [
+            "REV.12.17"
+          ],
+          "swali": {
+            "sw": "Kanisa la siku za mwisho lina alama gani? Ufunuo 12:17.",
+            "ru": "Какой признак имеет Церковь последнего времени? Откровение 12:17.",
+            "en": "What identifying mark does the last-day church have? Revelation 12:17."
+          },
+          "muhtasari": {
+            "sw": "Kanisa la Mungu la siku za mwisho linashika amri za Mungu na kuwa na ushuhuda wa Yesu Kristo.",
+            "ru": "Церковь Божья последнего времени соблюдает заповеди Божьи и имеет свидетельство Иисуса Христа.",
+            "en": "God’s last-day church keeps the commandments of God and has the testimony of Jesus Christ."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kanisa la siku za mwisho lina alama gani? Ufunuo 12:17.",
+              "ru": "Какой признак имеет Церковь последнего времени? Откровение 12:17.",
+              "en": "What identifying mark does the last-day church have? Revelation 12:17."
+            },
+            "options": [
+              {
+                "sw": "Linashika amri za Mungu na kuwa na ushuhuda wa Yesu.",
+                "ru": "Она соблюдает заповеди Божьи и имеет свидетельство Иисуса.",
+                "en": "It keeps God’s commandments and has the testimony of Jesus."
+              },
+              {
+                "sw": "Linafuata mapokeo ya wanadamu.",
+                "ru": "Она следует человеческим преданиям.",
+                "en": "It follows human traditions."
+              },
+              {
+                "sw": "Linajitenga na watu wote.",
+                "ru": "Она отделяется от всех людей.",
+                "en": "It separates itself from all people."
+              }
+            ],
+            "answer": 0,
+            "hint": "REV.12.17"
+          }
+        },
+        {
+          "n": 10,
+          "refs": [
+            "REV.14.12"
+          ],
+          "swali": {
+            "sw": "Je, amri zote za Mungu zitashikwa na kanisa hili? Ufunuo 14:12.",
+            "ru": "Будет ли эта Церковь соблюдать все заповеди Божьи? Откровение 14:12.",
+            "en": "Will this church keep all the commandments of God? Revelation 14:12."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Watakatifu wanaelezwa kuwa ni wale wazishikao amri za Mungu na imani ya Yesu.",
+            "ru": "Да. Святые описаны как соблюдающие заповеди Божьи и веру в Иисуса.",
+            "en": "Yes. The saints are described as those who keep the commandments of God and the faith of Jesus."
+          }
+        },
+        {
+          "n": 11,
+          "refs": [
+            "ISA.56.1",
+            "ISA.56.2"
+          ],
+          "swali": {
+            "sw": "Je, hii itakuwa pamoja na kuishika Sabato ya Kweli? Isaya 56:1,2.",
+            "ru": "Будет ли это включать соблюдение истинной субботы? Исаии 56:1, 2.",
+            "en": "Will this include keeping the true Sabbath? Isaiah 56:1, 2."
+          },
+          "muhtasari": {
+            "sw": "Maelezo haya yanahusisha baraka maalum kwa wale wanaoshika Sabato ya kweli na kuitakasa.",
+            "ru": "Это пророческое указание связывает особое благословение с теми, кто соблюдает истинную субботу и хранит её святой.",
+            "en": "This prophetic statement connects a special blessing with those who keep the true Sabbath and sanctify it."
+          },
+          "rasmi": {
+            "sw": "Maelezo haya “Kwa maana wokovu wangu u karibu kuja” ni lazima yawe yanataja kuja kwa Kristo. Kuna mbaraka maalum wakati huo kwa wale waishikao Sabato ya kweli na kuitakasa.",
+            "ru": "Слова «ибо близко спасение Моё» должны относиться к пришествию Христа. В то время особое благословение предназначено тем, кто соблюдает истинную субботу и хранит её святой.",
+            "en": "The words “For My salvation is near to come” must refer to the coming of Christ. At that time there is a special blessing for those who keep the true Sabbath and sanctify it."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, hii itakuwa pamoja na kuishika Sabato ya Kweli? Isaya 56:1,2.",
+              "ru": "Будет ли это включать соблюдение истинной субботы? Исаии 56:1, 2.",
+              "en": "Will this include keeping the true Sabbath? Isaiah 56:1, 2."
+            },
+            "options": [
+              {
+                "sw": "Hapana, Sabato haitajwi.",
+                "ru": "Нет, суббота не упоминается.",
+                "en": "No, the Sabbath is not mentioned."
+              },
+              {
+                "sw": "Ndiyo, pamoja na kuitakasa Sabato ya kweli.",
+                "ru": "Да, включая хранение истинной субботы в святости.",
+                "en": "Yes, including keeping the true Sabbath holy."
+              },
+              {
+                "sw": "Ni sikukuu za kila mwezi tu.",
+                "ru": "Только ежемесячные праздники.",
+                "en": "Only monthly festivals."
+              }
+            ],
+            "answer": 1,
+            "hint": "ISA.56.1–2"
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "MAT.28.19",
+            "MAT.28.20"
+          ],
+          "swali": {
+            "sw": "Kazi ya kanisa la masalio itaendelea jinsi gani? Mathayo 28:19,20.",
+            "ru": "Как будет продолжаться дело Церкви остатка? Матфея 28:19, 20.",
+            "en": "How will the work of the remnant church continue? Matthew 28:19, 20."
+          },
+          "muhtasari": {
+            "sw": "Kanisa litaendelea kwa kwenda kuwafanya mataifa yote kuwa wanafunzi, kuwabatiza na kuwafundisha kushika yote ambayo Yesu aliamuru.",
+            "ru": "Церковь будет продолжать своё дело, идя ко всем народам, делая их учениками, крестя их и уча соблюдать всё, что повелел Иисус.",
+            "en": "The church will continue its work by making disciples of all nations, baptizing them, and teaching them to observe everything Jesus commanded."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kazi ya kanisa la masalio itaendelea jinsi gani? Mathayo 28:19,20.",
+              "ru": "Как будет продолжаться дело Церкви остатка? Матфея 28:19, 20.",
+              "en": "How will the work of the remnant church continue? Matthew 28:19, 20."
+            },
+            "options": [
+              {
+                "sw": "Kwa kujitenga na mataifa yote.",
+                "ru": "Изолируя себя от всех народов.",
+                "en": "By isolating itself from all nations."
+              },
+              {
+                "sw": "Kwa kujenga majengo mengi pekee.",
+                "ru": "Только строя множество зданий.",
+                "en": "Only by building many buildings."
+              },
+              {
+                "sw": "Kwa kufanya mataifa kuwa wanafunzi, kubatiza na kufundisha amri za Yesu.",
+                "ru": "Делая людей из всех народов учениками, крестя их и уча заповедям Иисуса.",
+                "en": "By making disciples of all nations, baptizing them, and teaching Jesus’ commands."
+              }
+            ],
+            "answer": 2,
+            "hint": "MAT.28.19–20"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDИO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
