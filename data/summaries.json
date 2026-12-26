@@ -1278,6 +1278,60 @@
           "en": "The spirit of prophecy brings direction and guidance to the church; accepting a prophet’s message is accompanied by promised blessings."
         }
       ]
+    },
+    "2": {
+      "title": {
+        "sw": "Sheria ya Mungu",
+        "ru": "Закон Божий",
+        "en": "The Law of God"
+      },
+      "points": [
+        {
+          "sw": "Kazi ya mwanadamu ni kumcha Mungu na kushika amri zake (Mhubiri 12:13).",
+          "ru": "Обязанность человека — бояться Бога и соблюдать Его заповеди (Екклесиаст 12:13).",
+          "en": "Humanity’s duty is to fear God and keep His commandments (Ecclesiastes 12:13)."
+        },
+        {
+          "sw": "Mungu aliwapa watu amri zake na kuwafunulia agano lake; sheria yake ni kamili, takatifu, ya haki na njema.",
+          "ru": "Бог дал людям Свои заповеди и открыл им Свой завет; Его закон совершенен, свят, праведен и благ.",
+          "en": "God gave His people His commandments and revealed His covenant; His law is perfect, holy, righteous, and good."
+        },
+        {
+          "sw": "Yesu aliipenda sheria ya Mungu, aliitimiza na kuonyesha kwamba msingi wake ni upendo kwa Mungu na kwa mwanadamu.",
+          "ru": "Иисус любил Закон Божий, исполнил его и показал, что его основание — любовь к Богу и человеку.",
+          "en": "Jesus loved God’s law, fulfilled it, and showed that its foundation is love for God and humanity."
+        },
+        {
+          "sw": "Sheria huonyesha dhambi; dhambi ni uasi wa sheria (Warumi 3:20; 1 Yohana 3:4).",
+          "ru": "Закон открывает грех; грех есть беззаконие (Римлянам 3:20; 1 Иоанна 3:4).",
+          "en": "The law reveals sin; sin is lawlessness (Romans 3:20; 1 John 3:4)."
+        },
+        {
+          "sw": "Sheria yote inapaswa kutunzwa. Kuvunja amri moja ni kuvunja sheria; mapokeo ya wanadamu hayawezi kuchukua nafasi ya amri za Mungu.",
+          "ru": "Необходимо соблюдать весь закон. Нарушение одной заповеди означает нарушение закона; человеческие предания не могут заменить Божьи заповеди.",
+          "en": "The whole law must be kept. Breaking one commandment is breaking the law; human traditions cannot replace God’s commandments."
+        },
+        {
+          "sw": "Amri za Mungu ni za milele na zimewekwa imara na kweli (Zaburi 111:7,8).",
+          "ru": "Заповеди Божьи вечны, утверждены и истинны (Псалом 111:7–8).",
+          "en": "God’s commandments are eternal, established, and true (Psalm 111:7, 8)."
+        },
+        {
+          "sw": "Kristo alionyesha kwamba sheria inahusu pia mawazo, nia na hali ya moyo, si matendo ya nje pekee.",
+          "ru": "Христос показал, что закон касается также мыслей, намерений и состояния сердца, а не только внешних поступков.",
+          "en": "Christ showed that the law concerns thoughts, motives, and the condition of the heart, not only outward actions."
+        },
+        {
+          "sw": "Mwanadamu hawezi kushinda dhambi kwa nguvu zake mwenyewe; anahitaji msaada wa Mungu.",
+          "ru": "Человек не может победить грех собственными силами; ему нужна помощь Бога.",
+          "en": "A person cannot overcome sin by their own strength; they need God’s help."
+        },
+        {
+          "sw": "Kwa mfano wa ndoa, Paulo anaeleza kuwa waamini wamekufa kwa sheria kupitia mwili wa Kristo ili wawe wa Kristo aliyefufuka na kumzalia Mungu matunda.",
+          "ru": "На примере брака Павел объясняет, что верующие через тело Христа умерли для закона, чтобы принадлежать воскресшему Христу и приносить плод Богу.",
+          "en": "Through the marriage analogy, Paul explains that believers have died to the law through Christ’s body so that they may belong to the risen Christ and bear fruit to God."
+        }
+      ]
     }
   },
   "4": {
