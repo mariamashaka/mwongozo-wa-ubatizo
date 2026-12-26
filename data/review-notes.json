@@ -337,6 +337,50 @@
         "issue": "The explanation is readable overall, but punctuation and the precise wording around the quotation are slightly softened.",
         "used": "Retained the visible sentence linking “wokovu wangu u karibu kuja” with Christ’s coming and the blessing for Sabbath keepers; verify exact punctuation."
       }
+    ],
+    "8": [
+      {
+        "id": "robo2-somo8-p66-kusudi",
+        "page": 66,
+        "location": "Somo la 8, Kusudi",
+        "issue": "The right edge is curved and hides words in the purpose statement immediately before the clause about every member doing their duty.",
+        "used": "An explicit [HAISOMEKI] marker was retained; no missing wording was reconstructed."
+      },
+      {
+        "id": "robo2-somo8-p66-utangulizi",
+        "page": 66,
+        "location": "Somo la 8, Utangulizi",
+        "issue": "Several line endings are softened by the curved right edge.",
+        "used": "The readable wording was transcribed; any uncertain phrase should be checked against a flat scan or printed copy."
+      },
+      {
+        "id": "robo2-somo8-p66-p67-q2-maelezo",
+        "page": 66,
+        "location": "Jumapili, swali la 2, Maelezo",
+        "issue": "The quotation continues across the page break and the lower lines are blurred.",
+        "used": "Only the legible text and visible attribution AA, uk. 28 were entered; compare the complete quotation with the printed copy."
+      },
+      {
+        "id": "robo2-somo8-p67-q5-swali-maelezo",
+        "page": 67,
+        "location": "Jumanne, swali la 5, Maelezo",
+        "issue": "The verb in the question and one word in the sentence about the woman’s soul are not fully legible.",
+        "used": "Markers were retained in the Swahili original and corresponding translations; do not treat these words as verified."
+      },
+      {
+        "id": "robo2-somo8-p67-q6-maelezo",
+        "page": 67,
+        "location": "Jumanne, swali la 6, Maelezo",
+        "issue": "Some line endings in the long quotation are softened by the scan.",
+        "used": "The visible wording and attribution DA, uk. 141 were transcribed; verify punctuation and any softened endings."
+      },
+      {
+        "id": "robo2-somo8-p68-q10-q12",
+        "page": 68,
+        "location": "Alhamisi, maswali 10–12, Maelezo",
+        "issue": "The scan is slightly blurred; the Nile illustration and some sentence endings should be compared with the printed source. The attribution for the quotation under question 11 is not visible.",
+        "used": "Readable text was transcribed; no source attribution was invented for question 11. Question 12 retains the visible attribution GW, uk. 19."
+      }
     ]
   }
 }
