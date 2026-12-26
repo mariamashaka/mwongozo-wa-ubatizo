@@ -102,7 +102,16 @@
             "ru": "Выражение «на этом камне» указывает на Иисуса Христа, а не на Петра. Сам Пётр понимал это и писал, что Христос — Тот Камень, на котором была построена Церковь. См. 1 Петра 2:6.\n\nСлово «Пётр» в греческом языке означает небольшой отдельный камень. Христос не называл Петра тем Камнем, на котором построит Свою Церковь. Он построил Свою Церковь на Самом Себе. Выражение Иисуса «на этом камне» указывает на Самого Иисуса как основание христианской Церкви. 5BC, стр. 1095.",
             "en": "The expression “this rock” points to Jesus Christ, not Peter. Peter himself understood this and wrote that Christ was the Rock on which the church was built. See 1 Peter 2:6.\n\nThe word “Peter” in Greek means a small, separate stone. Christ did not call Peter the Rock upon which He would build His church. He built His church upon Himself. Jesus’ expression “this rock” points to Jesus Himself as the foundation of the Christian Church. 5BC, p. 1095."
           }
-        },
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "questions": [
         {
           "n": 3,
           "refs": [
@@ -172,14 +181,6 @@
           }
         }
       ]
-    },
-    {
-      "day": {
-        "sw": "Jumatatu",
-        "ru": "Понедельник",
-        "en": "Monday"
-      },
-      "questions": []
     },
     {
       "day": {
