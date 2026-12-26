@@ -1,0 +1,405 @@
+{
+  "title": {
+    "sw": "Siku Takatifu ya Mungu",
+    "ru": "Святой день Бога",
+    "en": "God’s Holy Day"
+  },
+  "fungu_ref": [
+    "MRK.2.27",
+    "MRK.2.28"
+  ],
+  "fungu": {
+    "sw": "“Sabato ilifanywa kwa ajili ya mwanadamu, si mwanadamu kwa ajili ya Sabato, Basi Mwana wa Adamu ndiye Bwana wa Sabato pia.” Marko 2:27, 28.",
+    "ru": "«Суббота для человека, а не человек для субботы; поэтому Сын Человеческий есть господин и субботы». Марка 2:27, 28.",
+    "en": "“The Sabbath was made for man, not man for the Sabbath. Therefore the Son of Man is also Lord of the Sabbath.” Mark 2:27, 28."
+  },
+  "kusudi": {
+    "sw": "Kufahamu ni siku gani imeitwa siku ya mapumziko ya Bwana na namna tunavyohusiana nayo.",
+    "ru": "Понять, какой день назван днём покоя Господа и как мы должны относиться к нему.",
+    "en": "To understand which day is called the Lord’s day of rest and how we are to relate to it."
+  },
+  "utangulizi": {
+    "sw": "Katika mambo yote Mungu anahitaji zaidi ishara halisi ya kuongoka. Ni lazima kumpima mtu kwa amri takatifu za Mungu kuona kuwa amri zimeshikwa. Watu wengi wanaharibu moja ya hizi. Ni ipi?",
+    "ru": "Во всём Бог прежде всего ожидает подлинного свидетельства обращения. Человека следует проверять по святым заповедям Бога, чтобы увидеть, соблюдаются ли они. Многие нарушают одну из этих заповедей. Какую?",
+    "en": "In all things, God requires above all a genuine evidence of conversion. A person must be tested by God’s holy commandments to see whether they are kept. Many people break one of these commandments. Which one?"
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Siku Ambayo Mungu Ameiweka Kama Siku ya Mapumziko",
+        "ru": "День, который Бог установил как день покоя",
+        "en": "The Day God Appointed as a Day of Rest"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "GEN.2.2"
+          ],
+          "swali": {
+            "sw": "Baada ya kuumba mbingu na nchi Mungu alipumzika siku gani? Mwanzo 2:2.",
+            "ru": "После сотворения неба и земли в какой день Бог почил? Бытие 2:2.",
+            "en": "After creating the heavens and the earth, on which day did God rest? Genesis 2:2."
+          },
+          "muhtasari": {
+            "sw": "Baada ya kumaliza kazi ya uumbaji, Mungu alipumzika siku ya saba.",
+            "ru": "Завершив дело творения, Бог почил в седьмой день.",
+            "en": "After completing the work of creation, God rested on the seventh day."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Baada ya kuumba mbingu na nchi Mungu alipumzika siku gani? Mwanzo 2:2.",
+              "ru": "После сотворения неба и земли в какой день Бог почил? Бытие 2:2.",
+              "en": "After creating the heavens and the earth, on which day did God rest? Genesis 2:2."
+            },
+            "options": [
+              {
+                "sw": "Siku ya saba.",
+                "ru": "В седьмой день.",
+                "en": "On the seventh day."
+              },
+              {
+                "sw": "Siku ya kwanza.",
+                "ru": "В первый день.",
+                "en": "On the first day."
+              },
+              {
+                "sw": "Siku ya sita.",
+                "ru": "В шестой день.",
+                "en": "On the sixth day."
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.2.2"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "GEN.2.3"
+          ],
+          "swali": {
+            "sw": "Mungu alitenda nini katika siku ya Sabato? Mwanzo 2:3.",
+            "ru": "Что Бог сделал в день субботний? Бытие 2:3.",
+            "en": "What did God do on the Sabbath day? Genesis 2:3."
+          },
+          "muhtasari": {
+            "sw": "Mungu aliibariki siku ya saba na kuitakasa, kwa sababu alipumzika katika siku hiyo baada ya kazi yote ya uumbaji.",
+            "ru": "Бог благословил седьмой день и освятил его, потому что в этот день почил от всего дела творения.",
+            "en": "God blessed the seventh day and sanctified it, because He rested on that day from all His work of creation."
+          },
+          "rasmi": {
+            "sw": "“Uumbaji ulikuwa umekamilika. . . Muumbaji akapumzika, si kama aliyechoka, lakini kama mwenye furaha aliyetoshelezwa na matunda ya hekima zake, wema wake, na udhihirisho wa utukufu wake. Baada ya kupumzika katika siku ya saba Mungu aliitakasa na kuitenga kama siku ya mapumziko kwa wanadamu. Kuufuata mfano wa Muumba, ilimpasa mwanadamu kupumzika katika siku hii, ili anapozingalia mbingu na nchi, aweze kutafakari kazi kuu ya uumbaji wa Mungu, na kwamba kadiri anavyoutazama udhihirisho wa hekima na wema wa Mungu, moyo wake uweze kujazwa na upendo pamoja na utifu kwa Muumbaji wake.” PP, uk. 47.",
+            "ru": "«Творение было завершено… Творец почил не потому, что устал, но потому, что был исполнен радости, удовлетворённый плодами Своей мудрости, Своей благости и явлением Своей славы. После покоя в седьмой день Бог благословил его и отделил как день покоя для людей. Следуя примеру Создателя, человеку надлежало отдыхать в этот день, чтобы, созерцая небо и землю, размышлять о великом деле Божьего творения и, рассматривая проявления Божьей мудрости и благости, наполнять сердце любовью и послушанием своему Творцу». PP, с. 47.",
+            "en": "“The work of creation was completed. . . The Creator rested, not because He was weary, but because He was pleased, satisfied with the fruits of His wisdom, goodness, and the revelation of His glory. After resting on the seventh day, God blessed it and set it apart as a day of rest for humanity. Following the example of the Creator, human beings were to rest on this day, so that as they looked upon heaven and earth, they might reflect on God’s great work of creation; and as they beheld the manifestations of God’s wisdom and goodness, their hearts might be filled with love and obedience to their Creator.” PP, p. 47."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "JHN.1.3",
+            "COL.1.16"
+          ],
+          "swali": {
+            "sw": "Je, Kristo alikuwa na sehemu katika uumbaji pamoja na kufanya sabato? Yohana 1:3; Wakolosai 1:16.",
+            "ru": "Участвовал ли Христос в творении и установлении субботы? Иоанна 1:3; Колоссянам 1:16.",
+            "en": "Did Christ have a part in creation, including the making of the Sabbath? John 1:3; Colossians 1:16."
+          },
+          "muhtasari": {
+            "sw": "Kristo alishiriki katika uumbaji; vitu vyote viliumbwa kwa njia yake na kwa ajili yake.",
+            "ru": "Христос участвовал в творении: всё было создано через Него и для Него.",
+            "en": "Christ took part in creation; all things were created through Him and for Him."
+          }
+        },
+        {
+          "n": 4,
+          "refs": [
+            "MRK.2.27"
+          ],
+          "swali": {
+            "sw": "Sabato ilifanywa kwa ajili ya nani? Marko 2:27.",
+            "ru": "Для кого была установлена суббота? Марка 2:27.",
+            "en": "For whom was the Sabbath made? Mark 2:27."
+          },
+          "muhtasari": {
+            "sw": "Sabato iliwekwa kwa ajili ya mwanadamu, si kwa ajili ya kundi moja la watu pekee. Adamu alikuwa mwanadamu, si Myahudi.",
+            "ru": "Суббота была установлена для человека, а не только для одной группы людей. Адам был человеком, а не иудеем.",
+            "en": "The Sabbath was made for humanity, not for one particular group alone. Adam was a human being, not a Jew."
+          },
+          "rasmi": {
+            "sw": "Sabato haikufanywa kwa ajili ya Wayahudi pekee. Wayahudi wanapata jina lao kutokana na Yuda, mmoja wa wana wa Yakobo. Sabato ilifanywa miaka 2,000 kabla ya kuwapo kwa Wayahudi. Adamu alikuwa mtu wa kwanza kutunza siku ya saba, na yeye hakuwa Myahudi.",
+            "ru": "Суббота была установлена не только для иудеев. Иудеи получили своё название от Иуды, одного из сыновей Иакова. Суббота была установлена за 2000 лет до появления иудеев. Адам был первым человеком, соблюдавшим седьмой день, и он не был иудеем.",
+            "en": "The Sabbath was not made for the Jews alone. The Jews take their name from Judah, one of the sons of Jacob. The Sabbath was made 2,000 years before the Jews came into existence. Adam was the first person to keep the seventh day, and he was not a Jew."
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "EXO.20.8",
+            "EXO.20.9",
+            "EXO.20.10",
+            "EXO.20.11"
+          ],
+          "swali": {
+            "sw": "Agizo la Mungu ni nini kuhusu siku ya mapumziko? Kutoka 20:8–11.",
+            "ru": "Каково Божье повеление относительно дня покоя? Исход 20:8–11.",
+            "en": "What is God’s command concerning the day of rest? Exodus 20:8–11."
+          },
+          "muhtasari": {
+            "sw": "Amri ya nne inasema tukumbuke siku ya Sabato na kuitakasa. Siku sita tufanye kazi, lakini siku ya saba ni Sabato ya Bwana Mungu wetu.",
+            "ru": "Четвёртая заповедь повелевает помнить день субботний и святить его. Шесть дней следует трудиться, а седьмой день — суббота Господу Богу.",
+            "en": "The fourth commandment tells us to remember the Sabbath day and keep it holy. We are to work for six days, but the seventh day is the Sabbath of the Lord our God."
+          },
+          "rasmi": {
+            "sw": "Katika amri ya nne Mungu ameeleza wazi mahitaji yake. Mwanadamu hakuachwa huru kuchagua siku anayoipenda mwenyewe. Ni siku ya saba kila juma ambayo inapaswa kukumbukwa. Na haitakosa kuwa hivyo kwani siku ya saba ni sabato. Jinsi sheria takatifu za Mungu zinavyoendelea, ndivyo siku ya saba itaendelea kuwa siku yake takatifu.",
+            "ru": "В четвёртой заповеди Бог ясно изложил Свои требования. Человеку не предоставлено право самостоятельно выбирать понравившийся ему день. Каждую неделю следует помнить именно седьмой день. Так будет всегда, потому что седьмой день — суббота. Пока действует святой закон Божий, седьмой день будет оставаться Его святым днём.",
+            "en": "In the fourth commandment God has clearly stated His requirements. Human beings are not free to choose whichever day they prefer. It is the seventh day of each week that is to be remembered. This will remain so, for the seventh day is the Sabbath. As God’s holy law continues, the seventh day will continue to be His holy day."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Sabato na Amri ya Mungu",
+        "ru": "Суббота и Божья заповедь",
+        "en": "The Sabbath and God’s Commandment"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "refs": [
+            "EXO.20.11"
+          ],
+          "swali": {
+            "sw": "Sababu gani imetolewa katika amri hii ya kushiriki kutunza sabato takatifu? Kutoka 20:11.",
+            "ru": "Какую причину эта заповедь приводит для соблюдения святой субботы? Исход 20:11.",
+            "en": "What reason does this commandment give for keeping the holy Sabbath? Exodus 20:11."
+          },
+          "muhtasari": {
+            "sw": "Sabato inatukumbusha kwamba Mungu aliumba mbingu, nchi, bahari na vyote vilivyomo kwa siku sita, kisha akapumzika siku ya saba.",
+            "ru": "Суббота напоминает, что Бог за шесть дней сотворил небо, землю, море и всё, что в них, а в седьмой день почил.",
+            "en": "The Sabbath reminds us that God made heaven, earth, the sea, and everything in them in six days, and rested on the seventh day."
+          },
+          "rasmi": {
+            "sw": "“Umuhimu wa Sabato kama ukumbusho wa uumbaji kuwa inatunza ukweli wa kudumu juu ya sababu ya ibada inayomfanya Mungu astahili ibada.” — Yeye ni Muumbaji, sisi ni viumbe vyake. “Kwa hiyo Sabato, imesimama kwenye msingi hasa wa ibada ya Mungu; kwa sababu inaufundisha ukweli huu muhimu katika namna iliyo na mguso mkubwa sana, na hakuna msingi mwingine wowote wa kufanya hili. . . Kama Sabato ingalishikwa na watu wote ulimwenguni, mawazo ya mwanadamu pamoja na nia zao zingaliongozwa kwa Muumbaji wao kama anayestahili kuabudiwa na kuheshimiwa, na kamwe pasingalikuwapo wa kuabudu sanamu, mshenzi (mpagani), au kafiri (mzinzi).” GC, uk. 437–438.",
+            "ru": "«Важность субботы как памятника творения заключается в том, что она сохраняет непреходящую истину о причине, по которой Бог достоин поклонения. Он — Творец, а мы — Его творения. Поэтому суббота лежит в самом основании поклонения Богу, поскольку самым сильным образом преподаёт эту важную истину, и никакое другое установление не делает этого… Если бы субботу соблюдали все люди во всём мире, мысли и намерения людей направлялись бы к их Творцу как к Тому, Кто достоин поклонения и почитания; и никогда не существовало бы идолопоклонника, язычника или неверующего». GC, с. 437–438.",
+            "en": "“The importance of the Sabbath as a memorial of creation is that it preserves the enduring truth of the reason God is worthy of worship. He is the Creator, and we are His creatures. Thus the Sabbath stands at the very foundation of the worship of God, because it teaches this important truth in the most powerful way, and no other institution does this. . . If the Sabbath had been kept by all people throughout the world, their thoughts and affections would have been led to the Creator as the One worthy of worship and reverence; and there would never have been an idolater, a heathen, or an unbeliever.” GC, pp. 437–438."
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "EXO.16.22",
+            "EXO.16.23",
+            "EXO.16.24",
+            "EXO.16.25",
+            "EXO.16.26",
+            "EXO.16.27",
+            "EXO.16.28",
+            "EXO.16.29",
+            "EXO.16.30"
+          ],
+          "swali": {
+            "sw": "Kabla ya kutoa amri katika mlima wa Sinai, watu wa Mungu walijua wangaliishika siku yake ya mapumziko? Kutoka 16:22–30.",
+            "ru": "До провозглашения заповеди на горе Синай знали ли Божьи люди, что должны соблюдать Его день покоя? Исход 16:22–30.",
+            "en": "Before the commandment was given at Mount Sinai, did God’s people know that they were to keep His day of rest? Exodus 16:22–30."
+          },
+          "muhtasari": {
+            "sw": "Kabla ya Sinai, Mungu aliwafundisha Waisraeli kuhusu Sabato kupitia maagizo ya kukusanya mana: siku ya sita walikusanya sehemu maradufu, na siku ya saba hawakupata mana.",
+            "ru": "Ещё до Синая Бог учил израильтян соблюдать субботу через указания о сборе манны: в шестой день они собирали двойную порцию, а в седьмой манны не было.",
+            "en": "Before Sinai, God taught the Israelites about the Sabbath through the instructions for gathering manna: on the sixth day they gathered twice as much, and on the seventh day there was no manna."
+          },
+          "rasmi": {
+            "sw": "Wakiwa katika jangwani, Mungu aliwapa wana wa Israeli chakula bure. Kila siku katika juma watu waliteremshiwa mana. Siku ya sita mana ilishuka maradufu ya siku nyingine. Siku iliyofuata (yaani siku ya saba) mana haikundondoka hivyo wana wa Israeli wakatakiwa kupumzika na kula ziada waliyopata jana yake. Hivyo ndivyo sabato ilivyokaziwa katika vichwa vya watu.",
+            "ru": "Находясь в пустыне, Бог бесплатно давал сынам Израиля пищу. Каждый день недели им ниспосылалась манна. В шестой день манны выпадало вдвое больше, чем в другие дни. На следующий день, то есть в седьмой день, манна не выпадала, поэтому израильтянам следовало отдыхать и есть остаток, собранный накануне. Так суббота была запечатлена в сознании людей.",
+            "en": "While they were in the wilderness, God gave the children of Israel food freely. Every day of the week manna was provided for them. On the sixth day, twice as much manna fell as on the other days. On the following day, that is, the seventh day, no manna fell; therefore the Israelites were to rest and eat the extra portion they had gathered the day before. In this way the Sabbath was impressed upon the minds of the people."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Kristo Alitunza Siku ya Mapumziko ya Mungu",
+        "ru": "Христос соблюдал Божий день покоя",
+        "en": "Christ Kept God’s Day of Rest"
+      },
+      "questions": [
+        {
+          "n": 8,
+          "refs": [
+            "EZK.20.12",
+            "EZK.20.20"
+          ],
+          "swali": {
+            "sw": "Sabato ni ishara ya nini? Ezekieli 20:12, 20.",
+            "ru": "Знамением чего является суббота? Иезекииль 20:12, 20.",
+            "en": "What is the Sabbath a sign of? Ezekiel 20:12, 20."
+          },
+          "muhtasari": {
+            "sw": "Sabato ni ishara kati ya Mungu na watu wake, ili wajue kwamba Bwana ndiye anayewatakasa.",
+            "ru": "Суббота — знамение между Богом и Его народом, чтобы они знали, что Господь освящает их.",
+            "en": "The Sabbath is a sign between God and His people, so that they may know that the Lord sanctifies them."
+          }
+        },
+        {
+          "n": 9,
+          "refs": [
+            "LUK.4.16"
+          ],
+          "swali": {
+            "sw": "Je, Kristo alitunza sabato alipokuwa duniani? Luka 4:16.",
+            "ru": "Соблюдал ли Христос субботу, когда жил на земле? Луки 4:16.",
+            "en": "Did Christ keep the Sabbath while He was on earth? Luke 4:16."
+          },
+          "muhtasari": {
+            "sw": "Yesu alienda katika sinagogi siku ya Sabato kama ilivyokuwa desturi yake.",
+            "ru": "Иисус, по Своему обыкновению, приходил в синагогу в субботний день.",
+            "en": "Jesus went to the synagogue on the Sabbath day, as was His custom."
+          },
+          "rasmi": {
+            "sw": "“Kama desturi yake ilivyokuwa”. Kristo hakukosa kwenda kukutana na watu wa Mungu siku ya sabato.",
+            "ru": "«По Своему обыкновению». Христос не пропускал встреч с народом Божьим в субботний день.",
+            "en": "“As His custom was.” Christ did not fail to meet with the people of God on the Sabbath day."
+          }
+        },
+        {
+          "n": 10,
+          "refs": [
+            "LUK.6.6",
+            "LUK.6.7",
+            "LUK.6.8",
+            "LUK.6.9",
+            "LUK.6.10",
+            "LUK.6.11"
+          ],
+          "swali": {
+            "sw": "Kwa nini maadui wa Kristo walitaka kumuua? Luka 6:6–11.",
+            "ru": "Почему враги Христа хотели убить Его? Луки 6:6–11.",
+            "en": "Why did Christ’s enemies want to kill Him? Luke 6:6–11."
+          },
+          "muhtasari": {
+            "sw": "Maadui wa Yesu walikasirika kwa sababu aliwaponya watu siku ya Sabato. Yesu alionyesha kwamba ni halali kutenda mema na kuokoa maisha siku ya Sabato.",
+            "ru": "Враги Иисуса разгневались, потому что Он исцелял людей в субботу. Иисус показал, что в субботу позволительно делать добро и спасать жизнь.",
+            "en": "Jesus’ enemies were angry because He healed people on the Sabbath. Jesus showed that it is lawful to do good and to save life on the Sabbath."
+          },
+          "rasmi": {
+            "sw": "“Yesu alipowageukia Mafarisayo kwa swali kuwa ni halali kufanya au kutenda mema katika siku ya sabato au kufanya maovu, kuokoa maisha au kuua, aliwatanisha na makusudi yao maovu. Waliwinda maisha yake kwa hasira nyingi sana, wakati alipokuwa akiokoa maisha, na kuleta furaha kwa watu wengi. . . Bwana (Yesu), wala wanafunzi wake hawakuharibu Sabato. Kristo alisimamia sheria kabisa. Mashindano ya maandiko hayakupatikana katika maisha yake.” DA, uk. 287.",
+            "ru": "«Когда Иисус обратился к фарисеям с вопросом, законно ли в субботу делать добро или зло, спасать жизнь или губить её, Он столкнулся с их злыми намерениями. Они с сильной злобой искали Его жизни в то время, когда Он спасал жизнь и приносил радость многим людям… Господь (Иисус) и Его ученики не нарушали субботу. Христос в точности соблюдал закон. В Его жизни не было противоречия с Писанием». DA, с. 287.",
+            "en": "“When Jesus turned to the Pharisees with the question whether it was lawful to do good or evil on the Sabbath, to save life or to destroy it, He confronted their evil intentions. They sought His life with great anger while He was saving lives and bringing joy to many people. . . The Lord (Jesus), nor His disciples, did not break the Sabbath. Christ strictly upheld the law. No contradiction with Scripture was found in His life.” DA, p. 287."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Sabato Imekusudiwa Kuendelea Kutunzwa",
+        "ru": "Суббота предназначена для дальнейшего соблюдения",
+        "en": "The Sabbath Was Intended to Continue to Be Kept"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "refs": [
+            "MAT.24.20"
+          ],
+          "swali": {
+            "sw": "Je, Kristo alitabiri kuwa Sabato itaendelea baada ya kufa kwake? Mathayo 24:20.",
+            "ru": "Предсказал ли Христос, что суббота будет соблюдаться и после Его смерти? Матфея 24:20.",
+            "en": "Did Christ foretell that the Sabbath would continue to be observed after His death? Matthew 24:20."
+          },
+          "muhtasari": {
+            "sw": "Yesu aliwaambia wanafunzi wake waombe ili kukimbia kwao kusiwe wakati wa baridi wala siku ya Sabato, akionyesha kwamba Sabato ingeendelea kuwepo baada ya kifo chake.",
+            "ru": "Иисус сказал ученикам молиться, чтобы их бегство не пришлось на зиму или субботу, показывая, что суббота останется значимой и после Его смерти.",
+            "en": "Jesus told His disciples to pray that their flight would not take place in winter or on the Sabbath, showing that the Sabbath would remain significant after His death."
+          },
+          "rasmi": {
+            "sw": "Hapa Kristo anataabiri juu ya kuharibiwa kwa Yerusalemu (Mathayo 24:15, 20), na ni kweli kuwa anawaambia wanafunzi wake kuomba kusudi kukimbia kwao kusiwe siku ya sabato, hii inaonesha ya kuwa sabato ilikuwa ikiendelea kutunzwa kwa miaka 40 baada ya kufa kwake.",
+            "ru": "Здесь Христос предсказывает разрушение Иерусалима (Матфея 24:15, 20). Он действительно говорит ученикам молиться, чтобы их бегство не пришлось на субботу. Это показывает, что суббота продолжала соблюдаться и спустя 40 лет после Его смерти.",
+            "en": "Here Christ foretells the destruction of Jerusalem (Matthew 24:15, 20). He indeed tells His disciples to pray that their flight would not take place on the Sabbath. This shows that the Sabbath continued to be observed for 40 years after His death."
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "ISA.58.13",
+            "ISA.58.14"
+          ],
+          "swali": {
+            "sw": "Ahadi gani ilitolewa kwa wale ambao wamekumbuka siku ya sabato na kuitunza? Isaya 58:13,14.",
+            "ru": "Какое обещание дано тем, кто помнит субботний день и соблюдает его? Исаия 58:13, 14.",
+            "en": "What promise was given to those who remember the Sabbath day and keep it? Isaiah 58:13, 14."
+          },
+          "muhtasari": {
+            "sw": "Mungu anaahidi furaha ndani ya Bwana, kupandishwa juu ya mahali pa juu pa nchi, na kurithi urithi wa Yakobo.",
+            "ru": "Бог обещает радость в Господе, возвышение над высотами земли и наследие Иакова.",
+            "en": "God promises delight in the Lord, being lifted up upon the high places of the earth, and the heritage of Jacob."
+          },
+          "rasmi": {
+            "sw": "“Sabato ni mojawapo ya mibaraka ambayo Mungu anawapa wanadamu”. 4BC, uk. 307.",
+            "ru": "«Суббота — одно из благословений, которые Бог даёт людям». 4BC, с. 307.",
+            "en": "“The Sabbath is one of the blessings that God gives to humanity.” 4BC, p. 307."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ahadi gani ilitolewa kwa wale ambao wamekumbuka siku ya sabato na kuitunza? Isaya 58:13,14.",
+              "ru": "Какое обещание дано тем, кто помнит субботний день и соблюдает его? Исаия 58:13, 14.",
+              "en": "What promise was given to those who remember the Sabbath day and keep it? Isaiah 58:13, 14."
+            },
+            "options": [
+              {
+                "sw": "Watapata utajiri na mamlaka duniani.",
+                "ru": "Они получат богатство и власть на земле.",
+                "en": "They will receive wealth and power on earth."
+              },
+              {
+                "sw": "Watapata furaha ndani ya Bwana na urithi wa Yakobo.",
+                "ru": "Они найдут радость в Господе и получат наследие Иакова.",
+                "en": "They will delight in the Lord and receive the heritage of Jacob."
+              },
+              {
+                "sw": "Hawatawahi kukutana na majaribu.",
+                "ru": "Они никогда не столкнутся с испытаниями.",
+                "en": "They will never face trials."
+              }
+            ],
+            "answer": 1,
+            "hint": "ISA.58.13–14"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": []
+    }
+  ]
+}
