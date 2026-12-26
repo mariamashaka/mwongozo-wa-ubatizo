@@ -1,0 +1,335 @@
+{
+  "title": {
+    "sw": "Ubatizo",
+    "ru": "Крещение",
+    "en": "Baptism"
+  },
+  "fungu_ref": [
+    "MRK.16.16"
+  ],
+  "fungu": {
+    "sw": "“Aaminiye na kubatizwa ataokoka: asiyeamini atahukumiwa.” Marko 16:16.",
+    "ru": "«Кто будет веровать и креститься, спасён будет; а кто не будет веровать, осуждён будет». Марка 16:16.",
+    "en": "“He that believeth and is baptized shall be saved; but he that believeth not shall be damned.” Mark 16:16."
+  },
+  "kusudi": {
+    "sw": "Kufahamu maana ya ubatizo wa Biblia.",
+    "ru": "Понять значение библейского крещения.",
+    "en": "To understand the meaning of Bible baptism."
+  },
+  "utangulizi": {
+    "sw": "Ubatizo ni ukumbusho mwingine wa kanisa. Ni mlango wa kuingilia kanisani; nayo kawaida ya ubatizo wa Biblia ina maana kubwa ya kiroho. Hii inapaswa kufahamika na wote wafikiri kuchukua hatua hii.",
+    "ru": "Крещение — ещё одно установление Церкви. Это дверь, через которую входят в Церковь; библейский порядок крещения имеет глубокое духовное значение. Это должны понимать все, кто размышляет о том, чтобы сделать этот шаг.",
+    "en": "Baptism is another ordinance of the church. It is the door of entrance into the church, and the Bible practice of baptism has great spiritual significance. This should be understood by all who are considering taking this step."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Je, Kristo Alisisitiza Umuhimu wa Ubatizo?",
+        "ru": "Подчёркивал ли Христос важность крещения?",
+        "en": "Did Christ Emphasize the Importance of Baptism?"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "MAT.3.13",
+            "MAT.3.14",
+            "MAT.3.15"
+          ],
+          "swali": {
+            "sw": "Kristo alijiweka chini ya kawaida gani, alipoanzisha kazi yake? Na kwa nini? Mathayo 3:13-15.",
+            "ru": "Какому установлению подчинился Христос, когда начал Своё служение? И почему? Матфея 3:13–15.",
+            "en": "What ordinance did Christ submit to when He began His ministry, and why? Matthew 3:13–15."
+          },
+          "muhtasari": {
+            "sw": "Kristo alibatizwa na Yohana ili kuitimiza haki yote na kuweka mfano kwa wafuasi wake.",
+            "ru": "Христос крестился у Иоанна, чтобы исполнить всякую правду и оставить пример Своим последователям.",
+            "en": "Christ was baptized by John to fulfil all righteousness and to set an example for His followers."
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "MAT.28.19",
+            "MRK.16.16"
+          ],
+          "swali": {
+            "sw": "Je, Kristo anataka wote waingiao kanisani mwake wabatizwe? Mathayo 28:19; Marko 16:16.",
+            "ru": "Желает ли Христос, чтобы все входящие в Его Церковь крестились? Матфея 28:19; Марка 16:16.",
+            "en": "Does Christ want all who enter His church to be baptized? Matthew 28:19; Mark 16:16."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Kristo aliwaagiza wanafunzi wake kuwafanya mataifa yote kuwa wanafunzi na kuwabatiza; alisema kwamba aaminiye na kubatizwa ataokoka.",
+            "ru": "Да. Христос повелел ученикам научить все народы и крестить их; Он сказал, что верующий и крестившийся спасётся.",
+            "en": "Yes. Christ commanded His disciples to make disciples of all nations and baptize them; He said that whoever believes and is baptized will be saved."
+          },
+          "rasmi": {
+            "sw": "“Kristo ameufanya ubatizo kuwa alama ya kuingia katika ufalme wake wa kiroho. Ametoa sharti hili dhahiri ambalo kwalo wote wanaotaka kujulikana kuwa chini ya mamlaka ya Baba, Mwana na Roho Mtakatifu, wanapaswa kutii. Mtu anapaswa kupokea alama ya jina hili, ‘Bwana haki yetu’ kabla ya kupata makao kanisani, na kabla ya kuingia nyumbani mwa ufalme wa Kristo.” 6T, uk., 91.",
+            "ru": "«Христос сделал крещение знаком вступления в Его духовное Царство. Он установил ясное условие, которому должны повиноваться все желающие быть признанными под властью Отца, Сына и Святого Духа. Прежде чем получить место в Церкви и войти в дом Царства Христа, человек должен принять знак этого имени: “Господь — оправдание наше”». 6T, стр. 91.",
+            "en": "“Christ has made baptism the sign of entrance to His spiritual kingdom. He has made this a positive condition with which all must comply who wish to be acknowledged as under the authority of the Father, the Son, and the Holy Spirit. Before man can find a home in the church, before passing the threshold of God's spiritual kingdom, he is to receive the impress of the divine name, ‘The Lord Our Righteousness.’” 6T, p. 91."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "ACT.2.38"
+          ],
+          "swali": {
+            "sw": "Je, wanafunzi waliyatimiza maagizo haya? Matendo 2:38.",
+            "ru": "Исполняли ли ученики эти повеления? Деяния 2:38.",
+            "en": "Did the disciples carry out these instructions? Acts 2:38."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Petro aliwaagiza watu watubu na kubatizwa kila mmoja kwa jina la Yesu Kristo.",
+            "ru": "Да. Пётр призвал людей покаяться и креститься каждому во имя Иисуса Христа.",
+            "en": "Yes. Peter instructed the people to repent and be baptized, each one in the name of Jesus Christ."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Njia Sahihi ya Ubatizo",
+        "ru": "Правильный способ крещения",
+        "en": "The Correct Method of Baptism"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "MRK.1.5"
+          ],
+          "swali": {
+            "sw": "Ubatizo wa Biblia ulikuwa wa aina gani? Marko 1:5.",
+            "ru": "Каким было библейское крещение? Марка 1:5.",
+            "en": "What kind of baptism was practised in the Bible? Mark 1:5."
+          },
+          "muhtasari": {
+            "sw": "Ubatizo wa Biblia ulifanyika kwa kuingia majini; watu walibatizwa katika maji.",
+            "ru": "Библейское крещение совершалось с погружением в воду; людей крестили в воде.",
+            "en": "Bible baptism involved going into the water; people were baptized in water."
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "JHN.3.23"
+          ],
+          "swali": {
+            "sw": "Kwa nini Yohana Mbatizaji alichagua mto wa Yordani kuwa wa kubatizia? Yohana 3:23.",
+            "ru": "Почему Иоанн Креститель выбрал реку Иордан для крещения? Иоанна 3:23.",
+            "en": "Why did John the Baptist choose the Jordan River as a place for baptizing? John 3:23."
+          },
+          "muhtasari": {
+            "sw": "Kwa sababu huko kulikuwa na maji mengi ya kutosha kwa ajili ya kubatiza.",
+            "ru": "Потому что там было много воды, достаточной для крещения.",
+            "en": "Because there was plenty of water there for baptizing."
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "ACT.8.38",
+            "ACT.8.39"
+          ],
+          "swali": {
+            "sw": "Eleza kubatizwa kwa towashi. Matendo 8:38, 39.",
+            "ru": "Опишите крещение евнуха. Деяния 8:38, 39.",
+            "en": "Describe the baptism of the eunuch. Acts 8:38, 39."
+          },
+          "muhtasari": {
+            "sw": "Filipo na towashi walishuka wote wawili majini, kisha Filipo akambatiza. Walipopanda kutoka majini, Roho wa Bwana akamnyakua Filipo.",
+            "ru": "Филипп и евнух оба сошли в воду, и Филипп крестил его. Когда они вышли из воды, Дух Господень восхитил Филиппа.",
+            "en": "Philip and the eunuch both went down into the water, and Philip baptized him. When they came up out of the water, the Spirit of the Lord caught Philip away."
+          },
+          "rasmi": {
+            "sw": "Kulikuwa na aina moja tu ya ubatizo katika nyakati za Biblia. Paulo alijua ubatizo wa aina moja tu, Waefeso 4:5.\n\nKila mara mwenye kubatizwa aliingia majini na kutoka. Kulikuwa na maji ya kutosha kumzamisha mbatizwaji. Kawaida ya kunyunyiza maji kichwani haikufuatwa na kanisa mpaka miaka mamia baada ya Kristo, na hivyo haina amri au maana ya ki-Biblia.",
+            "ru": "Во времена Библии существовал только один вид крещения. Павел знал только одно крещение (Ефесянам 4:5).\n\nКаждый раз крещаемый входил в воду и выходил из неё. Воды было достаточно, чтобы погрузить крещаемого. Практика окропления головы водой не применялась Церковью до тех пор, пока не прошли сотни лет после Христа, поэтому она не имеет библейского повеления или значения.",
+            "en": "There was only one kind of baptism in Bible times. Paul knew only one baptism (Ephesians 4:5).\n\nEach time, the person being baptized went into the water and came out of it. There was enough water to immerse the person being baptized. The practice of sprinkling water on the head was not followed by the church until hundreds of years after Christ; therefore, it has no biblical command or meaning."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Ubatizo una Maana Gani?",
+        "ru": "Что означает крещение?",
+        "en": "What Does Baptism Mean?"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "refs": [
+            "ROM.6.3",
+            "ROM.6.4",
+            "ROM.6.5",
+            "ROM.6.11"
+          ],
+          "swali": {
+            "sw": "Kuzamishwa ndani ya maji kunasimama badala ya nini? Warumi 6:3-5.",
+            "ru": "Что символизирует погружение в воду? Римлянам 6:3–5.",
+            "en": "What does immersion in water represent? Romans 6:3–5."
+          },
+          "muhtasari": {
+            "sw": "Kuzamishwa ndani ya maji kunawakilisha kuzikwa pamoja na Kristo katika mauti yake na kufufuka pamoja naye ili tuenende katika upya wa uzima. Tunapaswa kujihesabu kuwa wafu kwa dhambi.",
+            "ru": "Погружение в воду символизирует погребение со Христом в Его смерти и воскресение вместе с Ним для обновлённой жизни. Мы должны считать себя мёртвыми для греха.",
+            "en": "Immersion in water represents being buried with Christ in His death and being raised with Him to walk in newness of life. We are to reckon ourselves dead to sin."
+          },
+          "rasmi": {
+            "sw": "Tunaifia dhambi kwa kumpokea Kristo kama Mwokozi wetu. Mtu aliyekufa ni lazima azikwe. Lakini ni dhambi kumzika mtu akiwa hai. Huyo mtu ajitoaye kuzikwa ndani ya maji ni lazima awe amefia dhambi. “Vivyo hivyo ninyi nanyi jihesabuni kuwa wafu kwa dhambi”. {Warumi 6:11}. Kubatizwa na kuendelea na dhambi ya siri ni kuharibu maana ya ubatizo.",
+            "ru": "Мы умираем для греха, принимая Христа как нашего Спасителя. Умершего человека необходимо похоронить. Но было бы неправильно хоронить живого человека. Тот, кто отдаёт себя для погребения в воде, должен умереть для греха. «Так и вы почитайте себя мёртвыми для греха» (Римлянам 6:11). Принять крещение и продолжать жить в тайном грехе — значит разрушить смысл крещения.",
+            "en": "We die to sin by accepting Christ as our Saviour. A person who has died must be buried. But it is wrong to bury someone who is alive. A person who gives himself to be buried in water must have died to sin. “Likewise reckon ye also yourselves to be dead indeed unto sin” (Romans 6:11). To be baptized and continue in secret sin is to destroy the meaning of baptism."
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "ACT.22.16",
+            "TIT.3.5"
+          ],
+          "swali": {
+            "sw": "Ni maelezo gani mengine yatumiwayo kueleza ubatizo? Matendo 22:16; Tito 3:5.",
+            "ru": "Какие ещё выражения используются для объяснения крещения? Деяния 22:16; Титу 3:5.",
+            "en": "What other expressions are used to explain baptism? Acts 22:16; Titus 3:5."
+          },
+          "muhtasari": {
+            "sw": "Ubatizo unaelezwa kwa lugha ya kuoshwa na kusafishwa dhambi, na kwa lugha ya kuoshwa kwa kuzaliwa upya na kufanywa upya na Roho Mtakatifu.",
+            "ru": "Крещение объясняется образами омовения и очищения от грехов, а также омовения возрождения и обновления Святым Духом.",
+            "en": "Baptism is described in terms of washing away sins and the washing of regeneration and renewal by the Holy Spirit."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Ni lazima masharti gani yatimizwe kabla ya ubatizo?",
+        "ru": "Какие условия необходимо выполнить перед крещением?",
+        "en": "What Conditions Must Be Met Before Baptism?"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "refs": [
+            "MAT.3.5",
+            "MAT.3.6"
+          ],
+          "swali": {
+            "sw": "Nini kinapaswa kufanywa kabla ya ubatizo? Mathayo 3:5, 6.",
+            "ru": "Что следует сделать перед крещением? Матфея 3:5, 6.",
+            "en": "What should be done before baptism? Matthew 3:5, 6."
+          },
+          "muhtasari": {
+            "sw": "Watu walitoka kwenda kwa Yohana, wakaungama dhambi zao na kubatizwa naye katika Mto Yordani. Kwa hiyo, kabla ya ubatizo mtu anapaswa kuungama dhambi zake.",
+            "ru": "Люди приходили к Иоанну, исповедовали свои грехи и крестились от него в реке Иордан. Следовательно, перед крещением человек должен исповедать свои грехи.",
+            "en": "People went out to John, confessed their sins, and were baptized by him in the Jordan River. Therefore, before baptism a person should confess their sins."
+          }
+        },
+        {
+          "n": 10,
+          "refs": [
+            "ACT.8.37"
+          ],
+          "swali": {
+            "sw": "Tunapaswaje kuamini kabisa ili tupate ubatizo? Matendo 8:37.",
+            "ru": "Во что мы должны твёрдо верить, чтобы принять крещение? Деяния 8:37.",
+            "en": "What must we firmly believe in order to be baptized? Acts 8:37."
+          },
+          "muhtasari": {
+            "sw": "Tunapaswa kuamini kwa moyo wote kwamba Yesu Kristo ni Mwana wa Mungu.",
+            "ru": "Мы должны всем сердцем верить, что Иисус Христос — Сын Божий.",
+            "en": "We must believe with all our heart that Jesus Christ is the Son of God."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 11,
+          "refs": [
+            "ACT.2.41",
+            "ACT.2.42"
+          ],
+          "swali": {
+            "sw": "Tunapaswa kuyaitikiaje mafundisho yanayotangulia ubatizo? Matendo 2:41, 42.",
+            "ru": "Как мы должны относиться к учениям, предшествующим крещению? Деяния 2:41, 42.",
+            "en": "How should we respond to the teachings that precede baptism? Acts 2:41, 42."
+          },
+          "muhtasari": {
+            "sw": "Tunapaswa kuyafuata mafundisho tuliyoyapokea. Waliolipokea neno walibatizwa, wakadumu katika mafundisho ya mitume, katika ushirika, katika kuumega mkate na katika kusali.",
+            "ru": "Мы должны следовать полученным наставлениям. Принявшие слово крестились и постоянно пребывали в учении апостолов, в общении, преломлении хлеба и молитвах.",
+            "en": "We should follow the teachings we have received. Those who accepted the word were baptized and continued steadfastly in the apostles’ teaching, fellowship, breaking of bread, and prayers."
+          },
+          "rasmi": {
+            "sw": "Tunapaswa kuyafuata mafundisho tuliyoyapokea. Ubatizo hautatupa nguvu ya muuujiza. Ni alama ya nje tu ya yale tuyasemayo kwamba yamo mioyoni mwetu. Ni ushuhuda wetu kwa ulimwengu kwamba tumekuwa Wakristo waaminifu. Kwa sababu hii kuna haja ya kujifunza masomo ya Biblia na kuyafahamu.",
+            "ru": "Мы должны следовать полученным наставлениям. Крещение не наделяет нас чудесной силой. Это лишь внешний знак того, что, как мы говорим, находится в наших сердцах. Это наше свидетельство миру о том, что мы стали верными христианами. Поэтому необходимо изучать библейские уроки и понимать их.",
+            "en": "We should follow the teachings we have received. Baptism does not give us miraculous power. It is only an outward sign of what we say is in our hearts. It is our testimony to the world that we have become faithful Christians. For this reason, we need to study the Bible lessons and understand them."
+          }
+        },
+        {
+          "n": 12,
+          "refs": [],
+          "swali": {
+            "sw": "Kristo aliyebatizwa anazikubali shughuli gani?",
+            "ru": "Какие обязанности принимает на себя крещённый во Христа человек?",
+            "en": "What responsibilities does a person baptized into Christ accept?"
+          },
+          "muhtasari": {
+            "sw": "Mfuasi mpya aliyebatizwa anapaswa kukubali shughuli za kanisa na kuahidi kuzisaidia. Zaka zake zinasaidia kazi ya Mungu, sadaka zake zinaeneza ufalme wa Mungu, ana wajibu kwa washiriki wote wa kanisa na anapaswa kuhudhuria mikutano yote na kushiriki katika kazi ya kuongoa roho kwa Kristo.",
+            "ru": "Новый крещёный последователь Христа должен принять церковные обязанности и обещать поддерживать их. Его десятина поддерживает Божье дело, пожертвования распространяют Царство Божье; он несёт ответственность перед всеми членами Церкви, должен посещать все собрания и участвовать в деле приобретения душ для Христа.",
+            "en": "A newly baptized follower of Christ should accept the responsibilities of the church and promise to support them. Their tithe supports God’s work, their offerings advance God’s kingdom, they have a responsibility toward all church members, and they should attend all meetings and take part in winning souls for Christ."
+          },
+          "rasmi": {
+            "sw": "“Nadhiri tunazoweka kwa ubatizo zinafahamika sana. Tunazikwa katika mfano wa mauti ya Kristo, kwa jina la Baba, Mwana na Roho mtakatifu, na kufufuka kwa mfano wa kufufuka kwake, na kuishi maisha mapya. Maisha yetu yanafungamana na maisha ya Kristo. Mwenye kuamini tangu sasa anakumbuka kwamba amekuwa wakfu kwa Mungu kwa Kristo na kwa Roho Mtakatifu... amefia ulimwengu. Anaishi kwa Bwana, ili azitumie nguvu zote alizopewa kwa ajili hii, hasahau kamwe kwamba amechukua jina la Mungu, kwamba yeye ni raia wa ufalme wa Kristo, mshiriki wa tabia takatifu. Anapaswa kujitoa kwa Mungu na vyote alivyonavyo, akizitumia nguvu zake zote kwa kulisifu Jina Lake.” 6T, uk., 98-99.\n\nMfuasi mpya aliyebatizwa anapaswa kuzichukubali shughuli za kanisa, na anaahidi kuzisaidia. Zaka zake zinaisaidia kazi. Sadaka zake zinaeneza ufalme wa Mungu. Anao wajibu kwa washiriki wote wa kanisa. Anapaswa kuhudhuria mikutano yote na hivyo anaongozwa kushiriki katika utaratibu wa kuongoa roho kwa Kristo.",
+            "ru": "«Обеты, которые мы даём при крещении, имеют глубокое значение. Мы погребаемся по подобию смерти Христа во имя Отца, Сына и Святого Духа и воскресаем по подобию Его воскресения, чтобы жить новой жизнью. Наша жизнь соединяется с жизнью Христа. Отныне верующий помнит, что он посвящён Богу через Христа и Святого Духа… он умер для мира. Он живёт для Господа, чтобы использовать все данные ему силы для этой цели; он никогда не забывает, что принял имя Бога, что он — гражданин Царства Христа и участник святого характера. Он должен посвятить Богу себя и всё, чем обладает, используя все свои силы для прославления Его имени». 6T, стр. 98–99.\n\nНовый крещёный последователь должен принять обязанности Церкви и обещать поддерживать её деятельность. Его десятина помогает Божьему делу. Его пожертвования распространяют Царство Божье. Он несёт ответственность перед всеми членами Церкви. Он должен посещать все собрания, и таким образом его направляют к участию в деле приобретения душ для Христа.",
+            "en": "“The vows we take at baptism have a deep meaning. We are buried in the likeness of Christ’s death, in the name of the Father, the Son, and the Holy Spirit, and raised in the likeness of His resurrection, to live a new life. Our lives are bound up with the life of Christ. From now on, the believer remembers that he has been consecrated to God through Christ and the Holy Spirit… he has died to the world. He lives for the Lord, to use all the powers given to him for this purpose; he never forgets that he has taken the name of God, that he is a citizen of Christ’s kingdom and a partaker of the divine nature. He should give himself and all that he has to God, using all his powers to glorify His name.” 6T, pp. 98–99.\n\nA newly baptized follower should accept the activities of the church and promise to support them. Their tithe supports the work. Their offerings advance the kingdom of God. They have a responsibility toward all church members. They should attend all meetings and are thereby led to take part in the work of winning souls for Christ."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
