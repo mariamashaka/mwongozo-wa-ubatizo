@@ -419,5 +419,57 @@
         "used": "A [REVIEW] marker was retained in all three language versions for the unclear phrase."
       }
     ]
+  },
+  "robo3": {
+    "1": [
+      {
+        "page": 82,
+        "location": "Fungu la Kukariri; Kusudi; Utangulizi",
+        "issue": "Picha imepinda na kukata baadhi ya maneno kwenye ukingo wa kulia. Sehemu za mwisho za fungu, sentensi ya Kusudi na mistari kadhaa ya Utangulizi hazisomeki kikamilifu.",
+        "used_text": "Maneno yamekamilishwa kwa muktadha kama yanavyoonekana katika nakala ya sasa; linganisha na kitabu cha karatasi."
+      },
+      {
+        "page": 82,
+        "location": "Jumapili, swali la 1, Maelezo",
+        "issue": "Ukingo wa kulia unaficha mwisho wa mistari kadhaa katika nukuu; maneno machache na alama za uakifishaji haziko wazi.",
+        "used_text": "Nukuu imetafsiriwa kutokana na sehemu inayosomeka; thibitisha maneno halisi na nukuu ya DA, uk. 234."
+      },
+      {
+        "page": 82,
+        "location": "Jumapili, swali la 3, Maelezo; inaendelea ukurasa 83",
+        "issue": "Mstari wa mwisho wa ukurasa 82 na mwanzo wa ukurasa 83 umefunikwa na ukingo uliopinda; baadhi ya maneno ya nukuu hayawezi kuthibitishwa kwa uhakika.",
+        "used_text": "Aya imeunganishwa na kukamilishwa kwa muktadha; hakiki maandishi halisi ya nukuu na rejea Ed, uk. 171."
+      },
+      {
+        "page": 83,
+        "location": "Jumatatu, swali la 5",
+        "issue": "Sehemu ya mwisho wa mstari wa swali iko karibu na ukingo wa kulia; rejea zinaonekana lakini alama za uakifishaji si kali.",
+        "used_text": "Swali limenakiliwa kama 1 Petro 1:10, 11; Danieli 9:2."
+      },
+      {
+        "page": 83,
+        "location": "Jumanne, maswali 6–7; kichwa cha siku",
+        "issue": "Namba ya swali la 6 na baadhi ya herufi za kichwa zimefifia; swali la 6 limefuatishwa kwa mfuatano wa namba.",
+        "used_text": "Swali limewekwa kama namba 6: “Watu wanachaguliwa na nani kuwa manabii? Amosi 7:14, 15; 2 Petro 1:21.” Hakiki dhidi ya nakala ya karatasi."
+      },
+      {
+        "page": 83,
+        "location": "Jumanne, swali la 7, Maelezo; inaendelea ukurasa 84",
+        "issue": "Nukuu ya GC inaendelea kwenye ukurasa unaofuata; mistari ya mwisho ya ukurasa 83 imekatwa na ukingo wa picha.",
+        "used_text": "Nukuu imeunganishwa na sehemu inayoonekana ukurasa 84; hakiki maneno na rejea GC, uk. vii–viii."
+      },
+      {
+        "page": 84,
+        "location": "Jumanne, swali la 8, Maelezo",
+        "issue": "Baadhi ya majina na tarakimu za marejeo ziko karibu na ukingo uliopinda; maandishi ya Luka 1:41–43 na Matendo 21:8, 9 yanasomeka kwa kiasi.",
+        "used_text": "Orodha imeandikwa kulingana na maandishi yanayoonekana; hakiki tahajia na marejeo dhidi ya kitabu."
+      },
+      {
+        "page": 84,
+        "location": "Alhamisi, maswali 9–10",
+        "issue": "Mwisho wa swali la 9 na sehemu ya swali la 10 ziko karibu na ukingo uliopinda; nukta na nafasi katika marejeo haziko wazi.",
+        "used_text": "Marejeo yamenakiliwa kama Mithali 29:18; 2 Mambo ya Nyakati 20:20; Mathayo 10:41."
+      }
+    ]
   }
 }
