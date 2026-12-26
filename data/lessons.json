@@ -110,7 +110,11 @@
     "Umoja Kanisani",
     "Ubatizo",
     "Meza ya Bwana",
-    "Karama za Kiroho na Huduma",
+    {
+      "sw": "Karama za Kiroho",
+      "ru": "Духовные дары",
+      "en": "Spiritual Gifts"
+    },
     "Jikumbushe: robo nzima"
   ],
   "3": [
