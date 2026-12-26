@@ -544,6 +544,50 @@
         "issue": "Nukuu ya COL uk. 315 inasomeka kwa sehemu kubwa, lakini herufi za baadhi ya maneno ni laini.",
         "used_text": "Nukuu imeandikwa kwa kufuata maandishi yanayoonekana; thibitisha tahajia na alama za uakifishaji."
       }
+    ],
+    "3": [
+      {
+        "page": 88,
+        "location": "Fungu la kukariri",
+        "issue": "Ukingo wa kulia umeficha sehemu ndogo za mwisho wa mistari; alama za uakifishaji haziko wazi kabisa.",
+        "used_text": "Fungu limeandikwa kwa kufuata Warumi 1:16 na maandishi yanayoonekana; linganisha maneno na alama za uakifishaji na kitabu cha karatasi."
+      },
+      {
+        "page": 88,
+        "location": "Kusudi na Utangulizi",
+        "issue": "Maneno machache karibu na ukingo wa kulia yamefifia.",
+        "used_text": "Kusudi limerekodiwa kama: “Kuonesha kuwa injili ya Kristo haikuchukua mahali pa amri ya Mungu ya milele bali iliwapa wanadamu nguvu za kuishika.” Utangulizi umekamilishwa kutokana na maneno yanayoonekana."
+      },
+      {
+        "page": 88,
+        "location": "Jumapili, swali la 1, Maelezo",
+        "issue": "Mistari kadhaa ya nukuu ya PP, uk. 365 na sehemu ya nukuu ya 6BC, uk. 1094–1095 imekatwa na ukingo wa kulia.",
+        "used_text": "Nukuu zimeandikwa kwa kuzingatia sehemu zinazoonekana na muktadha; thibitisha maandishi kamili na maneno yaliyofichwa."
+      },
+      {
+        "page": 89,
+        "location": "Jumanne, swali la 5, Maelezo",
+        "issue": "Ukingo wa kulia unaficha mwisho wa mistari kadhaa ya nukuu ya EV, uk. 598.",
+        "used_text": "Nukuu imerejeshwa kwa muktadha kutoka sehemu inayosomeka; linganisha maneno halisi na kitabu."
+      },
+      {
+        "page": 89,
+        "location": "Jumatano, swali la 9, Maelezo",
+        "issue": "Mistari ya mwisho ya nukuu ya MH, uk. 161 ina sehemu zilizofifia kwenye ukingo wa kulia.",
+        "used_text": "Maandishi yamenakiliwa kwa kufuata sehemu zinazoonekana; hakiki sentensi ya mwisho na uakifishaji."
+      },
+      {
+        "page": 90,
+        "location": "Alhamisi, swali la 10",
+        "issue": "Mwisho wa swali uko karibu na mkunjo wa ukurasa; maneno ya mwisho hayaonekani yote.",
+        "used_text": "Swali limeandikwa kwa muda kama “Je, hali hii ya kuwa chini ya neema inamruhusu mtu kufanya dhambi? Warumi 6:15.” Hakiki maneno halisi ya mwisho."
+      },
+      {
+        "page": 90,
+        "location": "Alhamisi, swali la 12",
+        "issue": "Ukingo wa kulia umeficha sehemu ya mwisho wa mstari baada ya “injili kwa...”.",
+        "used_text": "Swali limeandikwa kwa muda kama “Je, maisha ya Mtume Paulo yaliathiriwaje na injili? Wafilipi 3:8, 9; Wagalatia 2:20.” Hakiki kama maneno ya ziada yalikuwepo."
+      }
     ]
   }
 }
