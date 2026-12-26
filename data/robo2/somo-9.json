@@ -1,0 +1,662 @@
+{
+  "title": {
+    "sw": "Umoja Kanisani",
+    "ru": "Единство в Церкви",
+    "en": "Unity in the Church"
+  },
+  "fungu_ref": [
+    "JHN.17.21"
+  ],
+  "fungu": {
+    "sw": "“Wote wawe na umoja; kama wewe, Baba, ulivyo ndani yangu, nami ndani yako; hao nao wawe ndani yetu; ili ulimwengu upate kusadiki ya kwamba wewe ndiwe uliyenituma.” Yohana 17:21.",
+    "ru": "«Да будут все едино; как Ты, Отче, во Мне, и Я в Тебе, так и они да будут в Нас едино, — да уверует мир, что Ты послал Меня». Иоанна 17:21.",
+    "en": "“That they all may be one; as thou, Father, art in me, and I in thee, that they also may be one in us: that the world may believe that thou hast sent me.” John 17:21."
+  },
+  "kusudi": {
+    "sw": "Kuonyesha kuwa umoja ni ushahidi mkubwa wa ufuasi wa Yesu, na kiini na chanzo chake ni katika umoja wa nafsi tatu za uungu.",
+    "ru": "Показать, что единство — великое свидетельство о последователях Иисуса, а его сущность и источник заключаются в единстве трёх Личностей Божества.",
+    "en": "To show that unity is a great testimony of Jesus’ followers, and that its essence and source are found in the unity of the three Persons of the Godhead."
+  },
+  "utangulizi": {
+    "sw": "Kanisa la Mungu limefananishwa na mwili, msisitizo ukitolewa katika usawa na uthamani wa washiriki wote. Tofauti za rangi, mila, desturi, elimu, utaifa, walio juu kwa walio chini, masikini kwa matajiri, wanaume kwa wanawake, visiruhusiwe kutugawanya.",
+    "ru": "Церковь Божья сравнивается с телом, при этом подчёркивается равенство и ценность всех её членов. Различия в цвете кожи, обычаях, традициях, образовании, национальности, социальном положении, богатстве и поле не должны разделять нас.",
+    "en": "The church of God is compared to a body, with emphasis placed on the equality and value of all its members. Differences in race, customs, traditions, education, nationality, social standing, wealth, or sex must not divide us."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Utatu Mtakatifu na Umoja wa Kanisa",
+        "ru": "Святая Троица и единство Церкви",
+        "en": "The Holy Trinity and the Unity of the Church"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "JHN.17.21"
+          ],
+          "swali": {
+            "sw": "Nini lilikuwa ombi la Kristo alilowaombea wanafunzi wake? Yohana 17:21.",
+            "ru": "О чём Христос молился за Своих учеников? Иоанна 17:21.",
+            "en": "What was Christ’s prayer for His disciples? John 17:21."
+          },
+          "muhtasari": {
+            "sw": "Kristo aliomba wanafunzi wake wawe na umoja, kama Yeye alivyo mmoja na Baba, ili ulimwengu uamini kwamba Baba ndiye aliyemtuma.",
+            "ru": "Христос молился о том, чтобы Его ученики были едины, как Он един с Отцом, чтобы мир уверовал, что Отец послал Его.",
+            "en": "Christ prayed that His disciples might be one, as He is one with the Father, so that the world would believe that the Father sent Him."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kristo aliomba nini kwa ajili ya wanafunzi wake?",
+              "ru": "О чём Христос молился за Своих учеников?",
+              "en": "What did Christ pray for His disciples?"
+            },
+            "options": [
+              {
+                "sw": "Wawe na umoja kama Yeye na Baba walivyo umoja.",
+                "ru": "Чтобы они были едины, как Он и Отец.",
+                "en": "That they might be one as He and the Father are one."
+              },
+              {
+                "sw": "Watawale mataifa yote.",
+                "ru": "Чтобы они правили всеми народами.",
+                "en": "That they might rule all nations."
+              },
+              {
+                "sw": "Wasihitaji msaada wa Roho Mtakatifu.",
+                "ru": "Чтобы они не нуждались в помощи Святого Духа.",
+                "en": "That they would not need the help of the Holy Spirit."
+              }
+            ],
+            "answer": 0,
+            "hint": "JHN.17.21"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "1CO.12.13",
+            "EPH.4.3"
+          ],
+          "swali": {
+            "sw": "Mtume Paulo anamtaja nani kuwa ni kiunganishi kiletecho umoja wa kanisa? 1 Wakorintho 12:13; Waefeso 4:3.",
+            "ru": "Кого апостол Павел называет Тем, Кто соединяет Церковь в единство? 1 Коринфянам 12:13; Ефесянам 4:3.",
+            "en": "Whom does the apostle Paul identify as the One who brings the church into unity? 1 Corinthians 12:13; Ephesians 4:3."
+          },
+          "muhtasari": {
+            "sw": "Roho Mtakatifu ndiye anayewaunganisha waumini katika mwili mmoja; tunapaswa kuuhifadhi umoja wa Roho katika kifungo cha amani.",
+            "ru": "Святой Дух объединяет верующих в одно тело; мы призваны сохранять единство Духа в союзе мира.",
+            "en": "The Holy Spirit unites believers into one body; we are to keep the unity of the Spirit in the bond of peace."
+          },
+          "rasmi": {
+            "sw": "Roho Mtakatifu ndani ya mwili wa Kristo ni nguvu iunganishayo na uwepo wake huunganisha kila sehemu ya mwili wa Kristo.",
+            "ru": "Святой Дух в теле Христа — объединяющая сила, и Его присутствие соединяет каждую часть тела Христа.",
+            "en": "The Holy Spirit within the body of Christ is the unifying power, and His presence unites every part of Christ’s body."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani anayewaunganisha waumini katika mwili mmoja?",
+              "ru": "Кто объединяет верующих в одно тело?",
+              "en": "Who unites believers into one body?"
+            },
+            "options": [
+              {
+                "sw": "Roho Mtakatifu.",
+                "ru": "Roho Mtakatifu.",
+                "en": "The Holy Spirit."
+              },
+              {
+                "sw": "Utaifa.",
+                "ru": "Национальность.",
+                "en": "Nationality."
+              },
+              {
+                "sw": "Utajiri.",
+                "ru": "Богатство.",
+                "en": "Wealth."
+              }
+            ],
+            "answer": 0,
+            "hint": "1CO.12.13"
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "1CO.12.4",
+            "1CO.12.5",
+            "1CO.12.6"
+          ],
+          "swali": {
+            "sw": "Umoja wa nafsi tatu za uungu una uhusiano gani na umoja kanisani? 1 Wakorintho 12:4-6.",
+            "ru": "Как связано единство трёх Личностей Божества с единством в Церкви? 1 Коринфянам 12:4–6.",
+            "en": "What relationship does the unity of the three Persons of the Godhead have to unity in the church? 1 Corinthians 12:4–6."
+          },
+          "muhtasari": {
+            "sw": "Kuna karama mbalimbali, huduma mbalimbali na matendo mbalimbali, lakini Roho ni yeye yule, Bwana ni yeye yule, na Mungu ndiye atendaye yote katika wote. Umoja wa Uungu unaonyesha umoja wenye tofauti za huduma.",
+            "ru": "Есть различные дары, служения и действия, но Дух один, Господь один и Бог производит всё во всех. Единство Божества показывает единство, допускающее различие служений.",
+            "en": "There are different gifts, ministries, and activities, but the Spirit is the same, the Lord is the same, and God works all things in all. The unity of the Godhead illustrates unity amid different ministries."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nini kinachobaki kilekile licha ya tofauti za karama na huduma?",
+              "ru": "Что остаётся неизменным несмотря на различие даров и служений?",
+              "en": "What remains the same despite differences in gifts and ministries?"
+            },
+            "options": [
+              {
+                "sw": "Roho, Bwana na Mungu ni mmoja.",
+                "ru": "Дух, Господь и Бог едины.",
+                "en": "The Spirit, the Lord, and God are one."
+              },
+              {
+                "sw": "Kila mtu ana karama ileile.",
+                "ru": "У каждого один и тот же дар.",
+                "en": "Everyone has the same gift."
+              },
+              {
+                "sw": "Huduma zote zinafanana.",
+                "ru": "Все служения одинаковы.",
+                "en": "All ministries are identical."
+              }
+            ],
+            "answer": 0,
+            "hint": "1CO.12.4-6"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Umoja katika Utofauti",
+        "ru": "Единство в многообразии",
+        "en": "Unity in Diversity"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "1CO.12.11",
+            "1CO.12.12"
+          ],
+          "swali": {
+            "sw": "Je umoja unatoa nafasi ya kila mtu kuwa na mawazo, hisia, na matendo tofauti na ya mwingine? 1 Wakorintho 12:11, 12.",
+            "ru": "Оставляет ли единство место для того, чтобы каждый человек имел отличные от других мысли, чувства и действия? 1 Коринфянам 12:11, 12.",
+            "en": "Does unity allow each person to have thoughts, feelings, and actions different from those of another? 1 Corinthians 12:11, 12."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Roho mmoja hugawa karama kwa kila mtu apendavyo, kama vile mwili ulivyo mmoja lakini una viungo vingi vyenye kazi tofauti.",
+            "ru": "Да. Один и тот же Дух распределяет дары каждому, как Ему угодно, подобно тому как тело одно, но имеет много членов с разными функциями.",
+            "en": "Yes. The one Spirit distributes gifts to each person as He wills, just as the body is one but has many members with different functions."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Umoja wa kanisa unamaanisha nini kuhusu washiriki?",
+              "ru": "Что единство Церкви означает для её членов?",
+              "en": "What does church unity mean for its members?"
+            },
+            "options": [
+              {
+                "sw": "Wote wawe na kazi na karama zinazofanana.",
+                "ru": "Все должны иметь одинаковые служения и дары.",
+                "en": "Everyone must have identical ministries and gifts."
+              },
+              {
+                "sw": "Washiriki wanaweza kuwa na karama na kazi tofauti, lakini ni mwili mmoja.",
+                "ru": "У членов могут быть разные дары и служения, но они составляют одно тело.",
+                "en": "Members may have different gifts and tasks, yet they are one body."
+              },
+              {
+                "sw": "Tofauti zote lazima ziondolewe.",
+                "ru": "Все различия должны быть устранены.",
+                "en": "All differences must be eliminated."
+              }
+            ],
+            "answer": 1,
+            "hint": "1CO.12.11-12"
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "JHN.15.1",
+            "JHN.15.2",
+            "JHN.15.3",
+            "JHN.15.4",
+            "JHN.15.5",
+            "JHN.15.6"
+          ],
+          "swali": {
+            "sw": "Mfano wa mzabibu na matawi yake unatufundisha nini juu ya kuwa na umoja huku tukiwa tofauti? Yohana 15:1-6.",
+            "ru": "Чему пример виноградной лозы и её ветвей учит нас о единстве при сохранении различий? Иоанна 15:1–6.",
+            "en": "What does the illustration of the vine and its branches teach us about being united while remaining different? John 15:1–6."
+          },
+          "muhtasari": {
+            "sw": "Matawi ni tofauti, lakini yote yanaunganishwa na shina moja. Vivyo hivyo waumini, wakiwa na karama tofauti, wanapaswa kukaa ndani ya Kristo ili kuzaa matunda.",
+            "ru": "Ветви различны, но все соединены с одной лозой. Так и верующие, имея разные дары, должны пребывать во Христе, чтобы приносить плод.",
+            "en": "The branches are different, but all are connected to one vine. Likewise, believers with different gifts must abide in Christ in order to bear fruit."
+          },
+          "rasmi": {
+            "sw": "Mfano wa mzabibu unaonyesha kuwa matawi ya mzabibu (yanayowakilisha washiriki yako tofauti, hayajabebana moja ndani ya lingine, la; bali yote yameunganishwa na shina moja (Yesu Kristo).",
+            "ru": "Пример виноградной лозы показывает, что её ветви (символизирующие верующих) различны и не срастаются одна с другой; все они соединены с одним стволом — Иисусом Христом.",
+            "en": "The illustration of the vine shows that its branches (representing believers) are different and are not fused into one another; rather, they are all connected to one stem, Jesus Christ."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nini kinachowaunganisha matawi ya mzabibu?",
+              "ru": "Что соединяет ветви виноградной лозы?",
+              "en": "What connects the branches of the vine?"
+            },
+            "options": [
+              {
+                "sw": "Kila tawi jingine.",
+                "ru": "Другие ветви.",
+                "en": "The other branches."
+              },
+              {
+                "sw": "Shina moja.",
+                "ru": "Одна лоза.",
+                "en": "One vine."
+              },
+              {
+                "sw": "Udongo pekee.",
+                "ru": "Только почва.",
+                "en": "The soil alone."
+              }
+            ],
+            "answer": 1,
+            "hint": "JHN.15.1-6"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Umuhimu wa Umoja Kanisani",
+        "ru": "Важность единства в Церкви",
+        "en": "The Importance of Unity in the Church"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "refs": [
+            "JHN.13.34",
+            "JHN.13.35"
+          ],
+          "swali": {
+            "sw": "Ni kanuni gani kuu inayoletea umoja kanisani? Yohana 13:34,35.",
+            "ru": "Какой главный принцип приносит единство в Церковь? Иоанна 13:34, 35.",
+            "en": "What great principle brings unity to the church? John 13:34, 35."
+          },
+          "muhtasari": {
+            "sw": "Amri mpya ya Yesu ni kupendana kama alivyotupenda. Upendo huo ndio alama ambayo watu watatambua kuwa sisi ni wanafunzi wake.",
+            "ru": "Новая заповедь Иисуса — любить друг друга, как Он возлюбил нас. Эта любовь станет признаком, по которому люди узнают Его учеников.",
+            "en": "Jesus’ new commandment is that we love one another as He loved us. This love is the sign by which people will recognize His disciples."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni kanuni gani kuu inayojenga umoja wa kanisa?",
+              "ru": "Какой главный принцип созидает единство Церкви?",
+              "en": "What central principle builds church unity?"
+            },
+            "options": [
+              {
+                "sw": "Upendo wa Kristo unaoonekana katika kupendana.",
+                "ru": "Любовь Христа, проявляющаяся во взаимной любви.",
+                "en": "Christ’s love expressed in loving one another."
+              },
+              {
+                "sw": "Kufanana kwa kila mshiriki.",
+                "ru": "Одинаковость всех членов.",
+                "en": "All members being alike."
+              },
+              {
+                "sw": "Mamlaka ya mwanadamu.",
+                "ru": "Человеческая власть.",
+                "en": "Human authority."
+              }
+            ],
+            "answer": 0,
+            "hint": "JHN.13.34-35"
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "JHN.13.35",
+            "JHN.17.21",
+            "JHN.17.22",
+            "JHN.17.23"
+          ],
+          "swali": {
+            "sw": "Kazi za kanisa za kutangaza habari za wokovu zitafanikishwa kiasi gani panapokuwapo na umoja huu? Yohana 13:35; 17:21-23.",
+            "ru": "Насколько успешно церковь сможет возвещать весть о спасении, если будет иметь такое единство? Иоанна 13:35; 17:21–23.",
+            "en": "How successfully will the church’s work of proclaiming salvation be accomplished when this unity exists? John 13:35; 17:21–23."
+          },
+          "muhtasari": {
+            "sw": "Umoja wa upendo miongoni mwa waumini utakuwa ushuhuda kwa ulimwengu kwamba Baba alimtuma Yesu na kwamba Mungu anawapenda watu wake.",
+            "ru": "Единство любви среди верующих станет свидетельством миру о том, что Отец послал Иисуса и что Бог любит Свой народ.",
+            "en": "The unity of love among believers will testify to the world that the Father sent Jesus and that God loves His people."
+          },
+          "rasmi": {
+            "sw": "“Mungu anawataka watu wake wafungamanishwe pamoja kwenye vifungo imara vya ushirika wa kikristo; imani katika ndugu zetu ni jambo la maana sana katika mafanikio ya maendeleo ya kanisa; umoja katika kutenda ni jambo la muhimu sana panapotokea majanga ya kidini.…… Yesu angependa kuwaona wafuasi wake wanayeneyekea wao kwa wao; ndipo Mungu anaweza kuwatumia kama vyombo vya kuokoa watu kwao; kwa maana mmoja anaweza asione hatari ambayo jicho la mwingine linaweza kuona kwa haraka; lakini kama yule ambaye haoni atatii onyo kwa kumwamini aliyelitoa, wengi wataokolewa kutoka kwenye taabu na majaribu…\n\n“Mungu anaongoza watu wake kutoka ulimwenguni juu ya jukwaa lililoinuliwa la ukweli wa milele, amri za Mungu na imani ya Yesu. Atawaongoza watu wake na kuwafanya wafae. Hawatatafautiana, mmoja akiakini jambo moja, na mwingine akiwa na imani na mitazamo iliyo tofauti kabisa, kila mmoja akielekea katika mwelekeo tofauti na ule wa mwili wa Kristo. Kwa kupitia karama tofauti tofauti na utawala alioweka ndani ya kanisa, watafikia umoja wa imani.” 3T, uk., 446.",
+            "ru": "Бог желает, чтобы Его народ был соединён прочными узами христианского общения; доверие к нашим братьям имеет большое значение для успеха и развития Церкви; единство в действиях особенно важно во время религиозных кризисов. Иисус желает видеть, чтобы Его последователи уступали друг другу. Тогда Бог сможет использовать их как орудия спасения людей: один может не заметить опасности, которую другой быстро увидит. Если же тот, кто не заметил её, прислушается к предупреждению, доверившись тому, кто его высказал, многие будут избавлены от бед и испытаний…\n\nБог ведёт Свой народ из мира на возвышенную платформу вечной истины, Божьих заповедей и веры Иисуса. Он будет вести Свой народ и делать его пригодным для этого. Они не будут расходиться во мнениях так, чтобы один сосредоточивался на одном, а другой придерживался совершенно иных верований и взглядов, каждый направляясь в сторону, отличную от тела Христа. Через различные дары и установленное в Церкви руководство они достигнут единства веры». 3T, стр. 446.",
+            "en": "God desires His people to be bound together in the strong ties of Christian fellowship; confidence in our brethren is very important to the success and progress of the church; unity in action is especially important when religious crises arise. Jesus would like to see His followers yielding to one another. Then God can use them as instruments to save people: one person may fail to see a danger that another eye can quickly discern; but if the one who does not see it heeds the warning in trust of the one who gave it, many will be saved from trouble and trials…\n\n“God is leading His people out of the world upon the elevated platform of eternal truth, the commandments of God and the faith of Jesus. He will lead His people and make them fit. They will not disagree so that one is fixed on one thing and another holds entirely different beliefs and views, each moving in a direction different from the body of Christ. Through the various gifts and the government He has placed within the church, they will attain unity of faith.” 3T, p. 446."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kwa nini umoja wa kanisa ni ushuhuda kwa ulimwengu?",
+              "ru": "Почему единство Церкви является свидетельством для мира?",
+              "en": "Why is church unity a witness to the world?"
+            },
+            "options": [
+              {
+                "sw": "Kwa sababu unaonyesha upendo wa Kristo na kwamba Baba alimtuma Yesu.",
+                "ru": "Потому что оно показывает любовь Христа и то, что Отец послал Иисуса.",
+                "en": "Because it shows Christ’s love and that the Father sent Jesus."
+              },
+              {
+                "sw": "Kwa sababu huondoa hitaji la kuhubiri.",
+                "ru": "Потому что оно устраняет необходимость проповедовать.",
+                "en": "Because it removes the need to preach."
+              },
+              {
+                "sw": "Kwa sababu kila mtu anakuwa na mawazo sawa.",
+                "ru": "Потому что все начинают думать одинаково.",
+                "en": "Because everyone begins to think alike."
+              }
+            ],
+            "answer": 0,
+            "hint": "JHN.17.21-23"
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "PSA.133.1",
+            "PSA.133.2",
+            "PSA.133.3"
+          ],
+          "swali": {
+            "sw": "Mtunga Zaburi amekufananisha na nini kuishi kwa umoja? Zaburi 133:1-3.",
+            "ru": "С чем псалмопевец сравнивает жизнь в единстве? Псалом 132:1–3 (133:1–3).",
+            "en": "To what does the psalmist compare living in unity? Psalm 133:1–3."
+          },
+          "muhtasari": {
+            "sw": "Kuishi pamoja kwa umoja ni jambo jema na la kupendeza; kunafananishwa na mafuta ya thamani yaliyomiminwa juu ya kichwa cha Haruni na umande wa Hermoni.",
+            "ru": "Жить вместе в единстве — хорошо и приятно; это сравнивается с драгоценным елеем, возлитым на голову Аарона, и росой Ермонской.",
+            "en": "Living together in unity is good and pleasant; it is compared to precious oil poured on Aaron’s head and the dew of Hermon."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Namna ya Kuwa na Umoja",
+        "ru": "Как сохранять единство",
+        "en": "How to Have Unity"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "refs": [
+            "GAL.3.26",
+            "GAL.3.27",
+            "GAL.3.28"
+          ],
+          "swali": {
+            "sw": "Ni maeneo gani ya kiubaguzi ambayo hayapaswi kufanywa kuwa sababu ya kuleta mtengano? Wagalatia 3:26-28.",
+            "ru": "Какие виды дискриминации не должны становиться причиной разделения? Галатам 3:26–28.",
+            "en": "What forms of discrimination should never be made a cause of division? Galatians 3:26–28."
+          },
+          "muhtasari": {
+            "sw": "Katika Kristo hakuna tofauti ya Myahudi au Myunani, mtumwa au huru, mwanamume au mwanamke; wote ni mmoja katika Kristo Yesu. Tofauti za rangi, kabila, jinsia au hali ya kijamii hazipaswi kuleta ubaguzi kanisani.",
+            "ru": "Во Христе нет различия между Иудеем и Еллином, рабом и свободным, мужчиной и женщиной: все едины во Христе Иисусе. Различия в расе, племени, поле или общественном положении не должны становиться причиной дискриминации в Церкви.",
+            "en": "In Christ there is no distinction between Jew and Greek, slave and free, male and female; all are one in Christ Jesus. Differences of race, tribe, sex, or social status must not cause discrimination in the church."
+          },
+          "rasmi": {
+            "sw": "Ukweli kwamba wanadamu wote wameumbwa kwa mfano wa Mungu, kwamba wote wana haki ya kufaidii matunda ya kafara ya Yesu pale msalabani, kwa sababu Yesu alifia wote, na kwamba wanadamu wote wanasimama mbele za Mungu kama wadham[REVIEW: neno linaonekana kama “wadham...”], unaondoa kila aina ya ubaguzi. Kwa msingi huu wa uumbaji na wokovu, wanadamu wote ni sawa, na kila aina ya ubaguzi umetoka kwa yule mwovu, uwe ni kati ya matajiri na masikini, wanaume kwa wanawake, kabila moja kwa kabila jingine.\n\nUbaguzi ni sumu kubwa ya umoja na usingeruhusiwa kuwa na sehemu kati ya wafuasi wa Kristo.\n\n“[Hakuna] tofauti inayotambulishwa na Mungu ambayo imejengwa juu ya misingi ya utaifa, rangi, au daraja la mtu katika jamii. Yeye ni muumbaji wa wanadamu wote. Wanadamu wote ni watu wa familia moja kwa sababu ya uumbaji, na wote ni wamoja kwa sababu ya ukombozi. Kristo alikuja kuvunjilia mbali kila ukuta unaotenganisha, kufungua na kuacha wazi kila chumba cha hekalu, ili kwamba kila roho iwe na uhuru wa kumfikia Mungu.” COL, uk. 386.",
+            "ru": "Тот факт, что все люди созданы по образу Божьему, что все имеют право воспользоваться плодами жертвы Иисуса на кресте, потому что Иисус умер за всех, и что все люди предстают перед Богом как [НЕРАЗБОРЧИВО: слово после «как»], устраняет всякий вид дискриминации. На основании творения и спасения все люди равны, а всякая дискриминация исходит от лукавого — будь то между богатыми и бедными, мужчинами и женщинами, одним племенем и другим.\n\nДискриминация — великий яд для единства, и ей не должно быть места среди последователей Христа.\n\n«[Богом не признаётся] различие, основанное на национальности, расе или общественном положении человека. Он — Творец всех людей. Все люди принадлежат к одной семье благодаря творению, и все едины благодаря искуплению. Христос пришёл разрушить всякую разделяющую стену, открыть каждое отделение храма, чтобы каждая душа имела свободу приблизиться к Богу». COL, стр. 386.",
+            "en": "The fact that all human beings are created in God’s image, that all have the right to benefit from the fruits of Jesus’ sacrifice on the cross because Jesus died for all, and that all people stand before God as [REVIEW: word after “as” is unclear], removes every form of discrimination. On the basis of creation and salvation, all people are equal, and every form of discrimination comes from the evil one—whether between rich and poor, men and women, or one tribe and another.\n\nDiscrimination is a great poison to unity and should have no place among Christ’s followers.\n\n“[No] distinction is recognized by God that is based on nationality, race, or a person’s rank in society. He is the Creator of all humanity. All human beings belong to one family by creation, and all are one by redemption. Christ came to break down every separating wall, to open every compartment of the temple, so that every soul might have freedom to approach God.” COL, p. 386."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni mambo gani yasiyopaswa kuwa sababu ya ubaguzi kanisani?",
+              "ru": "Что не должно становиться причиной дискриминации в Церкви?",
+              "en": "What should never be a cause of discrimination in the church?"
+            },
+            "options": [
+              {
+                "sw": "Rangi, kabila, jinsia na hali ya kijamii.",
+                "ru": "Цвет кожи, племя, пол и общественное положение.",
+                "en": "Race, tribe, sex, and social status."
+              },
+              {
+                "sw": "Imani katika Kristo.",
+                "ru": "Вера во Христа.",
+                "en": "Faith in Christ."
+              },
+              {
+                "sw": "Kumfuata Yesu.",
+                "ru": "Следование за Иисусом.",
+                "en": "Following Jesus."
+              }
+            ],
+            "answer": 0,
+            "hint": "GAL.3.26-28"
+          }
+        },
+        {
+          "n": 10,
+          "refs": [
+            "EPH.4.11",
+            "EPH.4.12",
+            "EPH.4.13"
+          ],
+          "swali": {
+            "sw": "Karama za Roho zinalenga kutufikisha kwenye umoja wa aina gani? Waefeso 4:11-13.",
+            "ru": "К какому единству должны привести нас духовные дары? Ефесянам 4:11–13.",
+            "en": "What kind of unity are the gifts of the Spirit intended to bring us to? Ephesians 4:11–13."
+          },
+          "muhtasari": {
+            "sw": "Karama za huduma zimetolewa kwa kusudi la kuwakamilisha watakatifu kwa kazi ya huduma na kuujenga mwili wa Kristo, mpaka wote tufikie umoja wa imani na kumjua Mwana wa Mungu.",
+            "ru": "Дары служения даны для приготовления святых к делу служения и созидания тела Христова, пока все не придём к единству веры и познанию Сына Божьего.",
+            "en": "The gifts of ministry are given to equip the saints for service and build up the body of Christ until all attain unity of faith and knowledge of the Son of God."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Karama za huduma zinatolewa kwa kusudi gani?",
+              "ru": "Для чего даются дары служения?",
+              "en": "For what purpose are ministry gifts given?"
+            },
+            "options": [
+              {
+                "sw": "Kuwakamilisha watakatifu na kuujenga mwili wa Kristo.",
+                "ru": "Совершать святых и созидать тело Христа.",
+                "en": "To equip the saints and build up the body of Christ."
+              },
+              {
+                "sw": "Kuwafanya washiriki washindane.",
+                "ru": "Заставить членов Церкви соперничать.",
+                "en": "To make church members compete."
+              },
+              {
+                "sw": "Kuondoa huduma zote tofauti.",
+                "ru": "Устранить все различные служения.",
+                "en": "To eliminate all different ministries."
+              }
+            ],
+            "answer": 0,
+            "hint": "EPH.4.11-13"
+          }
+        },
+        {
+          "n": 11,
+          "refs": [
+            "1CO.1.10",
+            "1CO.1.11",
+            "1CO.1.12",
+            "1CO.1.13"
+          ],
+          "swali": {
+            "sw": "Mtume Paulo alitatuaje shida ya mgawanyiko na fitina iliyokuwa kule Korintho? Tunajifunza kanuni gani kutoka kwa maneno yake? 1 Wakorintho 1:10-13.",
+            "ru": "Как апостол Павел решал проблему разделений и распрей в Коринфе? Какой принцип мы извлекаем из его слов? 1 Коринфянам 1:10–13.",
+            "en": "How did the apostle Paul address the problem of divisions and quarrels in Corinth? What principle do we learn from his words? 1 Corinthians 1:10–13."
+          },
+          "muhtasari": {
+            "sw": "Paulo aliwasihi waumini waseme mamoja, wasiwe na faraka, bali wafanywe wakamilifu katika nia moja na shauri moja. Kristo hagawanyiki; hakuna budi kujitambulisha kwa viongozi wa kibinadamu.",
+            "ru": "Павел призвал верующих говорить одно, не иметь разделений, но быть соединёнными в одном духе и мысли. Христос не разделился; нельзя делить себя по именам человеческих руководителей.",
+            "en": "Paul urged believers to speak the same thing, have no divisions, and be united in the same mind and judgment. Christ is not divided; believers must not identify themselves by human leaders."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Paulo aliwaomba waumini wa Korintho wafanye nini?",
+              "ru": "К чему Павел призвал верующих в Коринфе?",
+              "en": "What did Paul urge the believers in Corinth to do?"
+            },
+            "options": [
+              {
+                "sw": "Wawe na nia moja na wasiwe na faraka.",
+                "ru": "Быть единомысленными и не иметь разделений.",
+                "en": "Be united in mind and have no divisions."
+              },
+              {
+                "sw": "Wafuate viongozi tofauti.",
+                "ru": "Следовать разным руководителям.",
+                "en": "Follow different leaders."
+              },
+              {
+                "sw": "Waache kukutana.",
+                "ru": "Перестать собираться вместе.",
+                "en": "Stop meeting together."
+              }
+            ],
+            "answer": 0,
+            "hint": "1CO.1.10-13"
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "PHP.2.2",
+            "PHP.2.3",
+            "PHP.2.4",
+            "PHP.2.5"
+          ],
+          "swali": {
+            "sw": "Ni mielekeo gani ya mawazo huhamasisha roho ya umoja? Wafilipi 2:2-5.",
+            "ru": "Какие настроения и мысли поддерживают дух единства? Филиппийцам 2:2–5.",
+            "en": "What attitudes of mind encourage a spirit of unity? Philippians 2:2–5."
+          },
+          "muhtasari": {
+            "sw": "Kuwa na nia moja, upendo mmoja, moyo mmoja na kusudi moja; kutotenda kwa kushindana wala kwa majivuno, bali kwa unyenyekevu kuwahesabu wengine kuwa bora kuliko nafsi zetu na kujali mambo ya wengine.",
+            "ru": "Иметь одни мысли, одну любовь, одно сердце и одну цель; ничего не делать из соперничества или тщеславия, но в смирении считать других выше себя и заботиться об их интересах.",
+            "en": "Having one mind, one love, one spirit, and one purpose; doing nothing through rivalry or conceit, but in humility considering others better than ourselves and looking to their interests."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Umoja Usiofaa",
+        "ru": "Неправильное единство",
+        "en": "False Unity"
+      },
+      "questions": [
+        {
+          "n": 13,
+          "refs": [
+            "GEN.11.1",
+            "GEN.11.2",
+            "GEN.11.3",
+            "GEN.11.4",
+            "GEN.11.5",
+            "GEN.11.6",
+            "GEN.11.7",
+            "GEN.11.8",
+            "GEN.11.9"
+          ],
+          "swali": {
+            "sw": "Ni umoja gani unaopingwa na Mungu wa mbinguni? Mwanzo 11:1-9.",
+            "ru": "Какое единство отвергает Небесный Бог? Бытие 11:1–9.",
+            "en": "What kind of unity is opposed by the God of heaven? Genesis 11:1–9."
+          },
+          "muhtasari": {
+            "sw": "Mungu alipinga umoja wa watu wa Babeli uliotokana na uasi, kiburi na kusudi la kujitukuza badala ya kumtukuza Mungu. Umoja unaounganisha watu katika uovu na upinzani dhidi ya Mungu si umoja anaoutaka.",
+            "ru": "Бог воспротивился единству строителей Вавилонской башни, возникшему из мятежа, гордости и стремления прославить себя вместо Бога. Единство, объединяющее людей во зле и противлении Богу, не является тем единством, которого Он желает.",
+            "en": "God opposed the unity of the people at Babel because it arose from rebellion, pride, and the desire to exalt themselves rather than glorify God. Unity that joins people in evil and opposition to God is not the unity He desires."
+          },
+          "rasmi": {
+            "sw": "Ni jambo lililo wazi sana ya kuwa wajenzi hawa wa mnara wa Babeli walikuwa na umoja. “Kuwa na lugha moja kunaendana na kuwa na asili moja ya mababu, na lugha moja inachangia sana kuleta umoja wa mawazo na matendo” 1BC 283 (1953). Lakini je huu ndio umoja ambao Yesu aliomba tuwe nao? Bila shaka jibu ni la.\n\n“Shirikisho hili lilichipuka kutoka kwenye uasi dhidi ya Mungu. Wakazi wa tambarare ya Shinari waliusimamisha ufalme wao kwa kusudi la kujitukuza nafsi zao, na si kwa utukufu wa Mungu. Wangefanikiwa, nguvu yao kubwa ingeongoza kwenye ukengeufu, ingebatilisha haki, na pangekuwa ndani mipya [REVIEW: neno baada ya “ndani” halisomeki vizuri]. Dunia ingeporomoka kimaadili. Mchanganyiko wa mawazo ya kidini na nadharia potofu kungeleteleza kufungwa kwa mlango wa amani, furaha, na usalama.” 1BC 1092 (1953).",
+            "ru": "Очевидно, что строители Вавилонской башни были едины. «Общий язык обычно связан с общим происхождением, а один язык в значительной степени способствует единству мыслей и действий». 1BC 283 (1953). Но было ли это тем единством, о котором молился Иисус? Несомненно, ответ — нет.\n\n«Этот союз возник из восстания против Бога. Жители равнины Сеннаар основали своё царство с целью прославить самих себя, а не Бога. Если бы им это удалось, их огромная сила привела бы к отступничеству, попранию правды, и внутри возникли бы [REVIEW: слово после «внутри» неразборчиво]. Мир погрузился бы в нравственное падение. Смешение религиозных идей и ложных теорий привело бы к закрытию источника мира, счастья и безопасности». 1BC 1092 (1953).",
+            "en": "It is clear that the builders of the Tower of Babel were united. “A common language is associated with a common ancestry, and one language contributes greatly to unity of thought and action.” 1BC 283 (1953). But was this the unity Jesus prayed that we might have? The answer is certainly no.\n\n“This confederacy sprang from rebellion against God. The inhabitants of the plain of Shinar established their kingdom for the purpose of glorifying themselves, not God. Had they succeeded, their great power would have led to apostasy, would have overthrown righteousness, and there would have been [REVIEW: the word after ‘there would have been’ is unclear]. The world would have morally deteriorated. The mingling of religious ideas and false theories would have brought about the closing of the door to peace, happiness, and security.” 1BC 1092 (1953)."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kwa nini Mungu alipinga umoja wa wajenzi wa Babeli?",
+              "ru": "Почему Бог воспротивился единству строителей Вавилонской башни?",
+              "en": "Why did God oppose the unity of the builders of Babel?"
+            },
+            "options": [
+              {
+                "sw": "Kwa sababu uliendeshwa na uasi na kujitukuza badala ya utukufu wa Mungu.",
+                "ru": "Потому что оно было основано на мятеже и самопрославлении, а не на славе Бога.",
+                "en": "Because it was driven by rebellion and self-exaltation rather than God’s glory."
+              },
+              {
+                "sw": "Kwa sababu walizungumza lugha moja tu.",
+                "ru": "Потому что они говорили только на одном языке.",
+                "en": "Because they spoke only one language."
+              },
+              {
+                "sw": "Kwa sababu walifanya kazi pamoja.",
+                "ru": "Потому что они работали вместе.",
+                "en": "Because they worked together."
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.11.1-9"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
