@@ -135,6 +135,32 @@
             "sw": "Sabato haikufanywa kwa ajili ya Wayahudi pekee. Wayahudi wanapata jina lao kutokana na Yuda, mmoja wa wana wa Yakobo. Sabato ilifanywa miaka 2,000 kabla ya kuwapo kwa Wayahudi. Adamu alikuwa mtu wa kwanza kutunza siku ya saba, na yeye hakuwa Myahudi.",
             "ru": "Суббота была установлена не только для иудеев. Иудеи получили своё название от Иуды, одного из сыновей Иакова. Суббота была установлена за 2000 лет до появления иудеев. Адам был первым человеком, соблюдавшим седьмой день, и он не был иудеем.",
             "en": "The Sabbath was not made for the Jews alone. The Jews take their name from Judah, one of the sons of Jacob. The Sabbath was made 2,000 years before the Jews came into existence. Adam was the first person to keep the seventh day, and he was not a Jew."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Sabato ilifanywa kwa ajili ya nani? Marko 2:27.",
+              "ru": "Для кого была установлена суббота? Марка 2:27.",
+              "en": "For whom was the Sabbath made? Mark 2:27."
+            },
+            "options": [
+              {
+                "sw": "Kwa ajili ya mwanadamu.",
+                "ru": "Для человека.",
+                "en": "For humanity."
+              },
+              {
+                "sw": "Kwa ajili ya Wayahudi pekee.",
+                "ru": "Только для иудеев.",
+                "en": "For the Jews alone."
+              },
+              {
+                "sw": "Kwa ajili ya makuhani pekee.",
+                "ru": "Только для священников.",
+                "en": "For the priests alone."
+              }
+            ],
+            "answer": 0,
+            "hint": "MRK.2.27"
           }
         },
         {
@@ -194,6 +220,32 @@
             "sw": "“Umuhimu wa Sabato kama ukumbusho wa uumbaji kuwa inatunza ukweli wa kudumu juu ya sababu ya ibada inayomfanya Mungu astahili ibada.” — Yeye ni Muumbaji, sisi ni viumbe vyake. “Kwa hiyo Sabato, imesimama kwenye msingi hasa wa ibada ya Mungu; kwa sababu inaufundisha ukweli huu muhimu katika namna iliyo na mguso mkubwa sana, na hakuna msingi mwingine wowote wa kufanya hili. . . Kama Sabato ingalishikwa na watu wote ulimwenguni, mawazo ya mwanadamu pamoja na nia zao zingaliongozwa kwa Muumbaji wao kama anayestahili kuabudiwa na kuheshimiwa, na kamwe pasingalikuwapo wa kuabudu sanamu, mshenzi (mpagani), au kafiri (mzinzi).” GC, uk. 437–438.",
             "ru": "«Важность субботы как памятника творения заключается в том, что она сохраняет непреходящую истину о причине, по которой Бог достоин поклонения. Он — Творец, а мы — Его творения. Поэтому суббота лежит в самом основании поклонения Богу, поскольку самым сильным образом преподаёт эту важную истину, и никакое другое установление не делает этого… Если бы субботу соблюдали все люди во всём мире, мысли и намерения людей направлялись бы к их Творцу как к Тому, Кто достоин поклонения и почитания; и никогда не существовало бы идолопоклонника, язычника или неверующего». GC, с. 437–438.",
             "en": "“The importance of the Sabbath as a memorial of creation is that it preserves the enduring truth of the reason God is worthy of worship. He is the Creator, and we are His creatures. Thus the Sabbath stands at the very foundation of the worship of God, because it teaches this important truth in the most powerful way, and no other institution does this. . . If the Sabbath had been kept by all people throughout the world, their thoughts and affections would have been led to the Creator as the One worthy of worship and reverence; and there would never have been an idolater, a heathen, or an unbeliever.” GC, pp. 437–438."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Sababu gani imetolewa katika amri hii ya kushiriki kutunza sabato takatifu? Kutoka 20:11.",
+              "ru": "Какую причину эта заповедь приводит для соблюдения святой субботы? Исход 20:11.",
+              "en": "What reason does this commandment give for keeping the holy Sabbath? Exodus 20:11."
+            },
+            "options": [
+              {
+                "sw": "Kwa sababu Mungu aliumba vitu vyote kwa siku sita na kupumzika siku ya saba.",
+                "ru": "Потому что Бог сотворил всё за шесть дней и почил в седьмой день.",
+                "en": "Because God created all things in six days and rested on the seventh day."
+              },
+              {
+                "sw": "Kwa sababu Waisraeli walichagua siku hiyo.",
+                "ru": "Потому что израильтяне выбрали этот день.",
+                "en": "Because the Israelites chose that day."
+              },
+              {
+                "sw": "Kwa sababu siku hiyo ilikuwa siku ya kwanza ya juma.",
+                "ru": "Потому что этот день был первым днём недели.",
+                "en": "Because that day was the first day of the week."
+              }
+            ],
+            "answer": 0,
+            "hint": "EXO.20.11"
           }
         },
         {
@@ -275,6 +327,32 @@
             "sw": "“Kama desturi yake ilivyokuwa”. Kristo hakukosa kwenda kukutana na watu wa Mungu siku ya sabato.",
             "ru": "«По Своему обыкновению». Христос не пропускал встреч с народом Божьим в субботний день.",
             "en": "“As His custom was.” Christ did not fail to meet with the people of God on the Sabbath day."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, Kristo alitunza sabato alipokuwa duniani? Luka 4:16.",
+              "ru": "Соблюдал ли Христос субботу, когда жил на земле? Луки 4:16.",
+              "en": "Did Christ keep the Sabbath while He was on earth? Luke 4:16."
+            },
+            "options": [
+              {
+                "sw": "Kwa sababu Yesu alikataa kwenda katika sinagogi.",
+                "ru": "Потому что Иисус отказался идти в синагогу.",
+                "en": "Because Jesus refused to go to the synagogue."
+              },
+              {
+                "sw": "Kwa sababu Yesu aliwaponya watu siku ya Sabato, jambo ambalo waliliona kuwa kosa.",
+                "ru": "Потому что Иисус исцелял людей в субботу, что они считали нарушением.",
+                "en": "Because Jesus healed people on the Sabbath, which they considered wrong."
+              },
+              {
+                "sw": "Kwa sababu Yesu aliwaambia watu wasisali.",
+                "ru": "Потому что Иисус велел людям не молиться.",
+                "en": "Because Jesus told people not to pray."
+              }
+            ],
+            "answer": 1,
+            "hint": "LUK.6.6–11"
           }
         },
         {
