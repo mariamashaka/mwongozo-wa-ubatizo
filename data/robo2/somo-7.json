@@ -179,6 +179,19 @@
         "ru": "Понедельник",
         "en": "Monday"
       },
+      "questions": []
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Asili ya Kanisa",
+        "ru": "Происхождение Церкви",
+        "en": "The Origin of the Church"
+      },
       "questions": [
         {
           "n": 5,
@@ -253,19 +266,6 @@
     },
     {
       "day": {
-        "sw": "Jumanne",
-        "ru": "Вторник",
-        "en": "Tuesday"
-      },
-      "title": {
-        "sw": "Asili ya Kanisa",
-        "ru": "Происхождение Церкви",
-        "en": "The Origin of the Church"
-      },
-      "questions": []
-    },
-    {
-      "day": {
         "sw": "Jumatano",
         "ru": "Среда",
         "en": "Wednesday"
@@ -311,32 +311,6 @@
             "sw": "Kristo anataka kanisa tukufu, takatifu na lisilo na waa, kunyanzi wala kitu kama hicho; kanisa liwe takatifu na lisilo na mawaa.",
             "ru": "Христос хочет видеть Церковь славной, святой и непорочной, без пятна, порока или чего-либо подобного.",
             "en": "Christ wants the church to be glorious, holy, and without spot, wrinkle, or anything of the kind."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Kristo anataka kanisa la namna gani? Waefeso 5:27,28.",
-              "ru": "Какой Христос хочет видеть Свою Церковь? Ефесянам 5:27, 28.",
-              "en": "What kind of church does Christ want? Ephesians 5:27, 28."
-            },
-            "options": [
-              {
-                "sw": "Kanisa lenye mamlaka ya kisiasa.",
-                "ru": "Церковь с политической властью.",
-                "en": "A church with political power."
-              },
-              {
-                "sw": "Kanisa tukufu, takatifu na lisilo na waa.",
-                "ru": "Славную, святую и непорочную Церковь.",
-                "en": "A glorious, holy, and blameless church."
-              },
-              {
-                "sw": "Kanisa la taifa moja tu.",
-                "ru": "Церковь только одного народа.",
-                "en": "A church of only one nation."
-              }
-            ],
-            "answer": 1,
-            "hint": "EPH.5.27–28"
           }
         }
       ]
@@ -431,32 +405,6 @@
             "sw": "Maelezo haya “Kwa maana wokovu wangu u karibu kuja” ni lazima yawe yanataja kuja kwa Kristo. Kuna mbaraka maalum wakati huo kwa wale waishikao Sabato ya kweli na kuitakasa.",
             "ru": "Слова «ибо близко спасение Моё» должны относиться к пришествию Христа. В то время особое благословение предназначено тем, кто соблюдает истинную субботу и хранит её святой.",
             "en": "The words “For My salvation is near to come” must refer to the coming of Christ. At that time there is a special blessing for those who keep the true Sabbath and sanctify it."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Je, hii itakuwa pamoja na kuishika Sabato ya Kweli? Isaya 56:1,2.",
-              "ru": "Будет ли это включать соблюдение истинной субботы? Исаии 56:1, 2.",
-              "en": "Will this include keeping the true Sabbath? Isaiah 56:1, 2."
-            },
-            "options": [
-              {
-                "sw": "Hapana, Sabato haitajwi.",
-                "ru": "Нет, суббота не упоминается.",
-                "en": "No, the Sabbath is not mentioned."
-              },
-              {
-                "sw": "Ndiyo, pamoja na kuitakasa Sabato ya kweli.",
-                "ru": "Да, включая хранение истинной субботы в святости.",
-                "en": "Yes, including keeping the true Sabbath holy."
-              },
-              {
-                "sw": "Ni sikukuu za kila mwezi tu.",
-                "ru": "Только ежемесячные праздники.",
-                "en": "Only monthly festivals."
-              }
-            ],
-            "answer": 1,
-            "hint": "ISA.56.1–2"
           }
         },
         {
@@ -511,7 +459,7 @@
         "en": "Friday"
       },
       "title": {
-        "sw": "MARUDИO",
+        "sw": "MARUDIO",
         "ru": "ПОВТОРЕНИЕ",
         "en": "REVIEW"
       },
