@@ -850,6 +850,36 @@
         "issue": "Pages 109–110: the quotation is cut/blurred at the page break and near the top of page 110. The ending has been represented with ellipses rather than invented; compare with a clearer scan. The question asks 'Mungu aliwateaje?' which may be a print/scan ambiguity; verify.",
         "used": "Matini imerejeshwa kwa kadiri picha inavyoruhusu; mahali pasipo wazi pamewekewa maelezo ya REVIEW kwenye kumbukumbu za ndani."
       }
+    ],
+    "11": [
+      {
+        "id": "robo3-somo11-q4",
+        "page": 116,
+        "location": "Somo la 11, swali la 4",
+        "issue": "The explanation continues from page 115 to 116. The paragraph is readable overall, but its final lines are soft/blurred; the ending was reconstructed from context and should be checked against a sharper scan.",
+        "used_text": "Maandishi yamenakiliwa kwa karibu kadiri picha inavyoruhusu; sehemu zisizo na uhakika zimewekewa alama ya REVIEW."
+      },
+      {
+        "id": "robo3-somo11-q6",
+        "page": 116,
+        "location": "Somo la 11, swali la 6",
+        "issue": "The long quotation attributed to 3BC, p. 1162 is readable but a few words near the line endings are softened. Verify exact wording and punctuation.",
+        "used_text": "Maandishi yamenakiliwa kwa karibu kadiri picha inavyoruhusu; sehemu zisizo na uhakika zimewekewa alama ya REVIEW."
+      },
+      {
+        "id": "robo3-somo11-q10",
+        "page": 117,
+        "location": "Somo la 11, swali la 10",
+        "issue": "The 4T quotation is mostly readable, but several words in the middle of the paragraph are blurred. The transcription follows the visible text; compare with the printed source.",
+        "used_text": "Maandishi yamenakiliwa kwa karibu kadiri picha inavyoruhusu; sehemu zisizo na uhakika zimewekewa alama ya REVIEW."
+      },
+      {
+        "id": "robo3-somo11-q12",
+        "page": "117–118",
+        "location": "Somo la 11, swali la 12",
+        "issue": "The quotations about tobacco, tea, coffee, and intoxicating drinks continue across the supplied page images. Some wording is blurred, especially in the final quotation on page 118. The text is reconstructed from legible portions; verify exact wording and bibliographic references MH, pp. 326–328, 335.",
+        "used_text": "Maandishi yamenakiliwa kwa karibu kadiri picha inavyoruhusu; sehemu zisizo na uhakika zimewekewa alama ya REVIEW."
+      }
     ]
   }
 }
