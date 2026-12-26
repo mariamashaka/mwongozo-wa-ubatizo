@@ -690,6 +690,64 @@
         "issue": "The right side of several lines in the DA p. 287 quotation is softened and clipped by the page curve.",
         "used": "The quotation was transcribed from the visible wording and translated; verify exact wording and punctuation against the printed copy."
       }
+    ],
+    "6": [
+      {
+        "id": "robo3-somo6-p98-heading-number",
+        "page": 98,
+        "location": "Kichwa cha somo",
+        "issue": "Picha inaonekana kuonyesha 'Somo la 4' katika kona ya juu kulia, lakini orodha ya masomo ya Robo ya III katika tovuti inalitaja 'Majaribio ya Kubadili Sabato' kama somo la 6, baada ya masomo 4 na 5.",
+        "used": "Faili limewekwa kama data/robo3/somo-6.json kwa kufuata mpangilio wa tovuti na orodha ya masomo; namba iliyochapishwa kwenye picha inahitaji kuhakikiwa."
+      },
+      {
+        "id": "robo3-somo6-p98-q2-references",
+        "page": 98,
+        "location": "Jumapili, swali la 2",
+        "issue": "Marejeo yanaonekana kama Matendo 13:14, 42; 16:13, lakini namba ya mwisho iko karibu na ukingo uliopinda.",
+        "used": "Imenakiliwa kama ACT.13.14, ACT.13.42 na ACT.16.13; hakiki rejeo la mwisho."
+      },
+      {
+        "id": "robo3-somo6-p98-q5-interpretation",
+        "page": 98,
+        "location": "Jumatatu, swali la 5",
+        "issue": "Swali na rejeo Ufunuo 1:10 vinasomeka, lakini maelezo ya kitabu kuhusu 'siku ya Bwana' yanaendelea chini ya ukurasa na sehemu imekatwa kwenye picha iliyotumwa.",
+        "used": "Muhtasari umetolewa kwa tahadhari kutokana na madai yanayoonekana kwenye maandishi ya somo na muktadha wa Zaburi/Isaya; tafsiri ya Ufunuo 1:10 imewekewa alama ya REVIEW na haijawasilishwa kama ukweli wa moja kwa moja wa mstari."
+      },
+      {
+        "id": "robo3-somo6-p99-q8-reference",
+        "page": 99,
+        "location": "Jumanne, swali la 8",
+        "issue": "Swali linasomeka, lakini hakuna rejeo la Biblia linaloonekana baada yake kwenye picha.",
+        "used": "Swali limeingizwa bila refs; hakuna rejeo lililobuniwa."
+      },
+      {
+        "id": "robo3-somo6-p99-q9-history",
+        "page": 99,
+        "location": "Jumatano, swali la 9, Maelezo",
+        "issue": "Maelezo yanataja Konstantino na amri ya mwaka 321; chanzo cha kihistoria kinaonekana kuwa Encyclopaedia Britannica, lakini nukuu ya bibliografia ina sehemu ndogo zisizo wazi.",
+        "used": "Maelezo yameandikwa kwa kufuata maandishi yanayoonekana; rejeo la kihistoria limehifadhiwa kama maandishi, si kama Bible ref. Thibitisha maelezo ya amri ya 321 dhidi ya chanzo cha Britannica."
+      },
+      {
+        "id": "robo3-somo6-p100-q10-quotation",
+        "page": 100,
+        "location": "Jumatano, swali la 10, Maelezo",
+        "issue": "Mkunjo wa ukurasa unaficha maneno kadhaa, hasa utambulisho wa msemaji kabla ya nukuu inayohusishwa na Cardinal Gibbons na miisho ya mistari ya nukuu ya Catholic Press.",
+        "used": "Nukuu zimejengwa kwa sehemu zinazosomeka; maneno yaliyokosekana hayajafanywa kana kwamba yamethibitishwa. Hakiki na ukurasa wa kitabu."
+      },
+      {
+        "id": "robo3-somo6-p100-q11-quotations",
+        "page": 100,
+        "location": "Alhamisi, swali la 11, Maelezo",
+        "issue": "Nukuu za D. B. M. Dale, Canon Eyton na Explanation of Catechism zinaonekana, lakini baadhi ya maneno yamefifia na maandishi ya ukingo wa kulia yamepinda.",
+        "used": "Nukuu zimeandikwa kwa karibu kadiri picha inavyoruhusu; linganisha maneno halisi, majina na alama za uakifishaji na nakala safi."
+      },
+      {
+        "id": "robo3-somo6-p100-q12",
+        "page": 100,
+        "location": "Alhamisi, swali la 12",
+        "issue": "Swali na rejeo Mathayo 15:8, 9 zinasomeka wazi; hakuna maelezo marefu yanayoonekana chini yake.",
+        "used": "Muhtasari umeandaliwa moja kwa moja kutoka kwenye rejeo la Biblia; hakuna nukuu rasmi iliyoongezwa."
+      }
     ]
   }
 }
