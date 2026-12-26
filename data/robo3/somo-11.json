@@ -1,0 +1,494 @@
+{
+  "title": {
+    "sw": "Kuwa na Kiasi na Kujitawala",
+    "ru": "Воздержание и самообладание",
+    "en": "Temperance and Self-Control"
+  },
+  "fungu_ref": [
+    "1CO.6.20"
+  ],
+  "fungu": {
+    "sw": "“Maana mlinunuliwa kwa thamani, sasa basi, mtukuzeni Mungu katika miili yenu.” 1 Wakorintho 6:20.",
+    "ru": "«Ибо вы куплены дорогою ценою. Посему прославляйте Бога и в телах ваших». 1 Коринфянам 6:20.",
+    "en": "“For you were bought at a price; therefore glorify God in your body.” 1 Corinthians 6:20."
+  },
+  "kusudi": {
+    "sw": "Kujua kwamba ni wajibu wetu kujitawala katika mazoea yote yahusuyo miili yetu ambayo ni hekalu la Roho Mtakatifu.",
+    "ru": "Понять, что мы обязаны владеть собой во всех привычках, связанных с нашим телом, которое является храмом Святого Духа.",
+    "en": "To understand that it is our duty to exercise self-control in all habits concerning our bodies, which are the temple of the Holy Spirit."
+  },
+  "utangulizi": {
+    "sw": "Maisha ya Mkristo kila mara yanaonekana ulimwenguni. Nyumba yake, mavazi yake, mawazo yake na tabia yake hueleza habari ya Kristo. Kadhalika mazoea yake ya kula na kunywa.",
+    "ru": "Жизнь христианина всегда заметна миру. Его дом, одежда, мысли и поведение свидетельствуют о Христе. То же относится к его привычкам в еде и питье.",
+    "en": "A Christian’s life is always visible to the world. His home, clothing, thoughts, and conduct tell others about Christ. The same is true of his habits of eating and drinking."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Chakula Bora cha Mwili",
+        "ru": "Здоровая пища для тела",
+        "en": "Healthful Food for the Body"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "1CO.3.16",
+            "1CO.3.17",
+            "1CO.6.19",
+            "1CO.6.20"
+          ],
+          "swali": {
+            "sw": "Wakristo wote inawapasa kufahamu kanuni gani ya asili? 1 Wakorintho 3:16, 17; 1 Wakorintho 6:19, 20.",
+            "ru": "Какой естественный принцип должны понимать все христиане? 1 Коринфянам 3:16, 17; 6:19, 20.",
+            "en": "What natural principle should all Christians understand? 1 Corinthians 3:16, 17; 6:19, 20."
+          },
+          "muhtasari": {
+            "sw": "Miili yetu ni hekalu la Mungu na la Roho Mtakatifu. Hatupaswi kuitumia vibaya; tunapaswa kumtukuza Mungu kwa miili yetu, kwa sababu tumenunuliwa kwa thamani.",
+            "ru": "Наше тело — храм Бога и Святого Духа. Мы не должны обращаться с ним неправильно; мы призваны прославлять Бога своим телом, потому что были куплены дорогой ценой.",
+            "en": "Our bodies are God’s temple and the temple of the Holy Spirit. We must not misuse them but glorify God in our bodies, because we were bought at a price."
+          },
+          "rasmi": {
+            "sw": "“Watu wote wamenunuliwa kwa bei isiyopimika. Kwa kumwaga hazina yote ya mbinguni hapa duniani, na kwa kutupatia mbingu yote kupitia kwa Kristo, Mungu amenunua matakwa yetu, kupenda kwetu, akili zetu, roho zetu, na kila mwanadamu. Watu wote ni mali ya Bwana, kwamba ni waumini au si waumini. Wote wameitwa kumtumikia Bwana, na kwa namna ambayo wanadamu wameitimizia matakwa haya, wote watatakiwa kutoa hesabu ya kazi zao mbele ya kiti kikubwa cha hukumu.” COL, uk. 326.",
+            "ru": "«Все люди куплены бесценной ценой. Излив на этот мир все небесные сокровища и даровав нам через Христа всё небо, Бог приобрёл наши желания, чувства, разум, душу — всего человека. Все люди принадлежат Господу, верующие они или неверующие. Все призваны служить Господу, и каждый даст отчёт за то, как исполнил это призвание, перед великим судом». COL, с. 326.",
+            "en": "“All people have been bought at an immeasurable price. By pouring out all heaven’s treasure upon this world and giving us all heaven through Christ, God has purchased our desires, affections, minds, souls, and every human being. All people belong to the Lord, whether believers or unbelievers. All are called to serve the Lord, and each will give an account of how they fulfilled this calling before the great judgment seat.” COL, p. 326."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Wakristo wanapaswa kuelewa nini kuhusu miili yao? 1 Wakorintho 3:16, 17; 6:19, 20.",
+              "ru": "Что христиане должны понимать о своём теле? 1 Коринфянам 3:16, 17; 6:19, 20.",
+              "en": "What should Christians understand about their bodies? 1 Corinthians 3:16, 17; 6:19, 20."
+            },
+            "options": [
+              {
+                "sw": "Miili yao ni hekalu la Mungu na wanapaswa kumtukuza Mungu kwayo.",
+                "ru": "Их тело — храм Бога, и они должны прославлять Бога своим телом.",
+                "en": "Their bodies are God’s temple, and they should glorify God with them."
+              },
+              {
+                "sw": "Miili yao haina uhusiano na maisha ya kiroho.",
+                "ru": "Их тело не связано с духовной жизнью.",
+                "en": "Their bodies have no connection with spiritual life."
+              },
+              {
+                "sw": "Wanaweza kutumia miili yao bila kujali matokeo.",
+                "ru": "Они могут использовать тело, не заботясь о последствиях.",
+                "en": "They may use their bodies without regard to the consequences."
+              }
+            ],
+            "answer": 0,
+            "hint": "1CO.3.16–17; 1CO.6.19–20"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "GEN.1.29"
+          ],
+          "swali": {
+            "sw": "Ni chakula gani kilichotolewa kwanza kwa kumpa mtu uhai? Mwanzo 1:29.",
+            "ru": "Какая пища была первоначально дана человеку для поддержания жизни? Бытие 1:29.",
+            "en": "What food was first given to human beings for nourishment? Genesis 1:29."
+          },
+          "muhtasari": {
+            "sw": "Mungu alimpa mwanadamu mimea yote izaayo mbegu na matunda ya miti kuwa chakula. Huo ndio mpango wa awali wa chakula.",
+            "ru": "Бог дал человеку все растения, дающие семена, и плоды деревьев в пищу. Таков был первоначальный план питания.",
+            "en": "God gave human beings every plant yielding seed and the fruit of trees for food. This was the original diet."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "GEN.3.18"
+          ],
+          "swali": {
+            "sw": "Ni chakula gani mwanadamu alipewa baada ya dhambi? Mwanzo 3:18.",
+            "ru": "Какая пища была дана человеку после грехопадения? Бытие 3:18.",
+            "en": "What food was given to humanity after sin entered the world? Genesis 3:18."
+          },
+          "muhtasari": {
+            "sw": "Baada ya dhambi, mwanadamu angekula mimea ya shambani; ardhi pia ingetoa miiba na michongoma.",
+            "ru": "После грехопадения человек должен был питаться полевыми растениями; земля также стала производить тернии и волчцы.",
+            "en": "After sin, humanity was to eat the plants of the field; the ground would also produce thorns and thistles."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Chakula Safi na Kisicho Safi",
+        "ru": "Чистая и нечистая пища",
+        "en": "Clean and Unclean Food"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "LEV.20.25",
+            "LEV.11.1",
+            "LEV.11.2",
+            "LEV.11.20",
+            "LEV.11.42"
+          ],
+          "swali": {
+            "sw": "Mwanadamu ilimpasa kufahamu tofauti gani katika wanyama, chakula cha nyama kiliporuhusiwa baadaye? Mambo ya Walawi 20:25; Mambo ya Walawi 11:1–20, 42.",
+            "ru": "Какое различие между животными человеку следовало учитывать, когда позднее было разрешено употреблять мясо? Левит 20:25; 11:1–20, 42.",
+            "en": "What distinction among animals was humanity to understand when meat eating was later permitted? Leviticus 20:25; 11:1–20, 42."
+          },
+          "muhtasari": {
+            "sw": "Biblia inatofautisha wanyama safi na wasio safi. Tofauti hii ilijulikana kabla ya gharika: wanyama safi waliingizwa katika safina saba saba, na wasio safi wawili wawili (Mwanzo 7:2). Maelezo ya mwisho ya aya yamekamilishwa kwa muktadha; angalia REVIEW.",
+            "ru": "Библия различает чистых и нечистых животных. Это различие было известно до потопа: чистых животных взяли в ковчег по семь, а нечистых — по два (Бытие 7:2). Конец объяснения восстановлен по контексту; см. REVIEW.",
+            "en": "The Bible distinguishes clean and unclean animals. This distinction was known before the Flood: clean animals entered the ark by sevens, and unclean animals by twos (Genesis 7:2). The end of the explanation has been reconstructed from context; see REVIEW."
+          },
+          "rasmi": {
+            "sw": "Tofauti kati ya wanyama safi na wasio safi ilijulikana kabla ya gharika ya Nuhu, kwa maana wanyama safi waliingizwa katika safina saba saba, lakini wasio safi wawili tu (Mwanzo 7:2). Si Wayahudi walioleta tofauti kati ya wanyama bali ni Mungu aliyewaumba hao wanyama na kuwapa amri yake. Wanyama wasio safi wanaotajwa katika kitabu cha Walawi hawajabadilika; kwa hiyo hawafai kuliwa. [REVIEW: mwisho wa aya kwenye ukurasa wa 116 umefifia; maneno yamejengwa upya kwa muktadha.]",
+            "ru": "Различие между чистыми и нечистыми животными было известно ещё до потопа Ноя: чистых животных ввели в ковчег по семь, а нечистых — только по два (Бытие 7:2). Это различие установили не евреи, а Бог, сотворивший животных и давший Своё повеление. Нечистые животные, перечисленные в книге Левит, не изменились и потому не предназначены в пищу. [REVIEW: конец абзаца на странице 116 нечёткий; текст восстановлен по контексту.]",
+            "en": "The distinction between clean and unclean animals was known before Noah’s Flood: clean animals were taken into the ark by sevens, while unclean animals were taken by twos (Genesis 7:2). The distinction was not introduced by the Jews, but by God, who created the animals and gave His command. The unclean animals listed in Leviticus have not changed and are therefore not intended as food. [REVIEW: the end of the paragraph on page 116 is blurred; wording has been reconstructed from context.]"
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "DAN.1.8",
+            "DAN.1.12",
+            "DAN.1.13",
+            "DAN.1.14",
+            "DAN.1.15",
+            "DAN.1.16",
+            "DAN.1.20"
+          ],
+          "swali": {
+            "sw": "Ni chakula gani kilichozisitawisha akili ya Danieli na ya marafiki zake? Danieli 1:8, 12–16, 20.",
+            "ru": "Какая пища помогла Даниилу и его друзьям сохранить ясность ума и здоровье? Даниил 1:8, 12–16, 20.",
+            "en": "What food helped Daniel and his friends maintain clear minds and good health? Daniel 1:8, 12–16, 20."
+          },
+          "muhtasari": {
+            "sw": "Danieli alikataa kujitia unajisi kwa chakula cha mfalme. Aliomba apewe mboga za majani na maji. Baada ya siku kumi, yeye na marafiki zake walionekana wenye afya bora; Mungu akawapa maarifa na hekima.",
+            "ru": "Даниил отказался осквернять себя царской пищей. Он попросил давать ему овощи и воду. Через десять дней он и его друзья выглядели здоровее; Бог даровал им знание и мудрость.",
+            "en": "Daniel refused to defile himself with the king’s food. He asked for vegetables and water. After ten days, he and his friends appeared healthier; God gave them knowledge and wisdom."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Vileo na Hatari Zake",
+        "ru": "Алкоголь и его опасности",
+        "en": "Alcohol and Its Dangers"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "refs": [
+            "PRO.20.1"
+          ],
+          "swali": {
+            "sw": "Biblia inasema nini kuhusu kileo? Mithali 20:1.",
+            "ru": "Что Библия говорит об опьяняющем напитке? Притчи 20:1.",
+            "en": "What does the Bible say about intoxicating drink? Proverbs 20:1."
+          },
+          "muhtasari": {
+            "sw": "Mvinyo hudhihaki na kileo huleta ugomvi; anayepotoshwa navyo hana hekima. Biblia inaonya kwamba pombe huharibu busara na kujitawala.",
+            "ru": "Вино — глумливо, крепкий напиток — буен; кто увлекается ими, тот неразумен. Библия предупреждает, что алкоголь разрушает рассудительность и самообладание.",
+            "en": "Wine is a mocker and strong drink is raging; whoever is led astray by them is not wise. The Bible warns that alcohol damages judgment and self-control."
+          },
+          "rasmi": {
+            "sw": "“Mtu ambaye ametengeneza desturi ya kunywa pombe yuko katika hali mbaya. Hawezi akashauriana na mtu, kushawishiwa kuacha anasa. Tumbo lake na ubongo wake vina ugonjwa, na uwezo wake wa kuchagua umeondolewa nayo hamu yake ya chakula haitawaliki. Mkuu wa nguvu za giza amemweka utumwani hata hana nguvu ya kutoka na kuwa huru.” 3BC, uk. 1162.",
+            "ru": "«Человек, привыкший пить алкоголь, находится в тяжёлом положении. Его трудно вразумить или убедить отказаться от удовольствий. Его желудок и мозг больны, способность выбирать ослаблена, а аппетит не подчиняется ему. Князь тьмы держит его в рабстве, и у него нет сил освободиться». 3BC, с. 1162.",
+            "en": "“A person who has formed the habit of drinking alcohol is in a serious condition. He cannot be reasoned with or persuaded to give up indulgence. His stomach and brain are diseased, his power of choice has been weakened, and his appetite is uncontrolled. The prince of the powers of darkness has enslaved him, and he has no strength to break free.” 3BC, p. 1162."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mithali 20:1 inaonya nini kuhusu kileo?",
+              "ru": "О чём предупреждает Притчи 20:1 в отношении алкоголя?",
+              "en": "What warning about alcohol is given in Proverbs 20:1?"
+            },
+            "options": [
+              {
+                "sw": "Kileo kinaweza kumfanya mtu apoteze hekima na kujitawala.",
+                "ru": "Алкоголь может лишить человека мудрости и самообладания.",
+                "en": "Alcohol can cause a person to lose wisdom and self-control."
+              },
+              {
+                "sw": "Kileo humfanya kila mtu awe na hekima zaidi.",
+                "ru": "Алкоголь делает каждого человека мудрее.",
+                "en": "Alcohol makes everyone wiser."
+              },
+              {
+                "sw": "Kileo hakina athari kwa tabia.",
+                "ru": "Алкоголь не влияет на поведение.",
+                "en": "Alcohol has no effect on behaviour."
+              }
+            ],
+            "answer": 0,
+            "hint": "PRO.20.1"
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "PRO.23.29",
+            "PRO.23.30",
+            "PRO.23.31",
+            "PRO.23.32"
+          ],
+          "swali": {
+            "sw": "Onyo gani linatolewa juu ya vinywaji vinavyolevya? Mithali 23:29–32.",
+            "ru": "Какое предостережение даётся относительно опьяняющих напитков? Притчи 23:29–32.",
+            "en": "What warning is given about intoxicating drinks? Proverbs 23:29–32."
+          },
+          "muhtasari": {
+            "sw": "Maandiko yanaeleza huzuni, ugomvi, malalamiko, majeraha na macho mekundu yanayohusiana na kukaa muda mrefu katika kileo. Mtu asitamani mvinyo kwa sababu mwishowe huuma kama nyoka na kuumiza kama fira.",
+            "ru": "Писание описывает горе, ссоры, жалобы, раны и покрасневшие глаза, связанные с долгим пребыванием у вина. Не следует желать вина: в конце оно укусит, как змей, и ужалит, как аспид.",
+            "en": "Scripture describes sorrow, strife, complaints, wounds, and red eyes associated with lingering over wine. One should not desire wine, for in the end it bites like a serpent and stings like an adder."
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "ISA.28.7"
+          ],
+          "swali": {
+            "sw": "Matokeo ya kutokuwa na kiasi ni nini? Isaya 28:7.",
+            "ru": "Каковы последствия невоздержанности? Исаия 28:7.",
+            "en": "What are the consequences of intemperance? Isaiah 28:7."
+          },
+          "muhtasari": {
+            "sw": "Kutokuwa na kiasi huathiri uamuzi na uwezo wa kutambua yaliyo sawa. Isaya anaeleza kwamba hata makuhani na manabii walipotoshwa na kileo, wakakosea katika maono na hukumu.",
+            "ru": "Невоздержанность нарушает рассудительность и способность отличать правильное. Исаия говорит, что даже священники и пророки были увлечены крепким напитком и ошибались в видениях и суждениях.",
+            "en": "Intemperance impairs judgment and the ability to discern what is right. Isaiah describes priests and prophets being overcome by strong drink and making errors in vision and judgment."
+          }
+        },
+        {
+          "n": 9,
+          "refs": [
+            "1CO.6.9",
+            "1CO.6.10"
+          ],
+          "swali": {
+            "sw": "Je, mlevi aweza kuingia katika ufalme wa mbinguni? 1 Wakorintho 6:9, 10.",
+            "ru": "Может ли пьяница наследовать Царство Божье? 1 Коринфянам 6:9, 10.",
+            "en": "Can a drunkard inherit the kingdom of God? 1 Corinthians 6:9, 10."
+          },
+          "muhtasari": {
+            "sw": "Paulo anataja walevi miongoni mwa watu ambao hawataurithi ufalme wa Mungu. Mtu anapaswa kuacha ulevi na kuishi maisha yanayoonyesha mabadiliko ya Kristo.",
+            "ru": "Павел перечисляет пьяниц среди тех, кто не наследует Царства Божьего. Человеку следует оставить пьянство и жить так, чтобы проявлялось преобразующее действие Христа.",
+            "en": "Paul lists drunkards among those who will not inherit the kingdom of God. A person should turn away from drunkenness and live a life that shows Christ’s transforming work."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Kujitawala",
+        "ru": "Самообладание",
+        "en": "Self-Control"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "refs": [
+            "GAL.5.22",
+            "GAL.5.23"
+          ],
+          "swali": {
+            "sw": "Tunda la kujitawala nafsi ni la nini? Wagalatia 5:22, 23.",
+            "ru": "К чему относится самообладание? Галатам 5:22, 23.",
+            "en": "What is self-control a fruit of? Galatians 5:22, 23."
+          },
+          "muhtasari": {
+            "sw": "Kujitawala ni sehemu ya tunda la Roho Mtakatifu. Roho anapotuongoza, tunajifunza kutawala tamaa na hamu zetu badala ya kutawaliwa nazo.",
+            "ru": "Самообладание — часть плода Святого Духа. Когда Дух руководит нами, мы учимся управлять своими желаниями и аппетитами, а не подчиняться им.",
+            "en": "Self-control is part of the fruit of the Holy Spirit. As the Spirit guides us, we learn to govern our desires and appetites instead of being governed by them."
+          },
+          "rasmi": {
+            "sw": "“Neno la Mungu huweka mbele yetu ukweli huu kwamba asili yetu ya kimwili italetwa kwenye mapambano ya kiroho. Mtume anatuagiza tupukane na tamaa za kimwili, ambazo zinapinga na roho. Kila hamu ya chakula iliyoongozwa vibaya huwa ni tamaa inayopingana. Tamaa ya chakula inayotendekezwa kufikia kiwango cha kuzimisha nguvu za kimwili husababisha ugonjwa wa roho. Tamaa ambayo mtume anaitaja haihusiani tu na kujivunia amri ya saba, bali kila tamaa ya ladha ya chakula ambayo huzipunguza nguvu za mwili ni tamaa ipiganayo vita. Mtume anaeleza kwamba yeye atakayepata ushindi maalum na kupata mafanikio makubwa katika haki ni lazima ‘awe na kiasi katika mambo yote’.” 4T, uk. 215. [REVIEW: baadhi ya maneno yamefifia.]",
+            "ru": "«Слово Божье открывает нам истину: наша физическая природа вступает в духовную борьбу. Апостол призывает нас воздерживаться от плотских желаний, которые воюют против души. Всякое неправильно направленное желание пищи становится противоборствующим влечением. Потворство аппетиту до такой степени, что ослабляются физические силы, приводит к духовной болезни. Речь апостола относится не только к нарушению седьмой заповеди: всякое стремление к пище, ослабляющее тело, становится воюющей страстью. Желающий одержать победу и достичь успехов в праведности должен „быть воздержан во всём“». 4T, с. 215. [REVIEW: некоторые слова размыты.]",
+            "en": "“The Word of God sets before us this truth: our physical nature is brought into spiritual conflict. The apostle urges us to abstain from fleshly desires that war against the soul. Every wrongly directed appetite becomes a conflicting desire. Indulgence of appetite to the point of weakening physical powers brings spiritual sickness. The apostle’s reference is not limited to the violation of the seventh commandment; every appetite for food that weakens the body is a warring passion. Whoever would gain victory and make progress in righteousness must ‘be temperate in all things.’” 4T, p. 215. [REVIEW: some words are blurred.]"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na Wagalatia 5:22, 23, kujitawala ni nini?",
+              "ru": "Согласно Галатам 5:22, 23, что такое самообладание?",
+              "en": "According to Galatians 5:22, 23, what is self-control?"
+            },
+            "options": [
+              {
+                "sw": "Sehemu ya tunda la Roho.",
+                "ru": "Часть плода Духа.",
+                "en": "Part of the fruit of the Spirit."
+              },
+              {
+                "sw": "Tamaa ya mwili.",
+                "ru": "Плотское желание.",
+                "en": "A desire of the flesh."
+              },
+              {
+                "sw": "Jambo lisilohusiana na maisha ya Kikristo.",
+                "ru": "То, что не связано с христианской жизнью.",
+                "en": "Something unrelated to Christian life."
+              }
+            ],
+            "answer": 0,
+            "hint": "GAL.5.22–23"
+          }
+        },
+        {
+          "n": 11,
+          "refs": [
+            "2PE.1.5",
+            "2PE.1.6",
+            "2PE.1.7"
+          ],
+          "swali": {
+            "sw": "Je, kuwa na kiasi kuna sehemu katika hatua za Ukristo? 2 Petro 1:5–7.",
+            "ru": "Занимает ли воздержание место в христианском возрастании? 2 Петра 1:5–7.",
+            "en": "Does temperance have a place in Christian growth? 2 Peter 1:5–7."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Petro anaorodhesha kiasi au kujitawala miongoni mwa sifa zinazopaswa kuongezwa katika imani, pamoja na wema, maarifa, saburi, utauwa, upendano wa ndugu na upendo.",
+            "ru": "Да. Пётр перечисляет воздержание среди качеств, которые следует прилагать к вере, наряду с добродетелью, познанием, терпением, благочестием, братолюбием и любовью.",
+            "en": "Yes. Peter lists temperance among the qualities to be added to faith, together with virtue, knowledge, perseverance, godliness, brotherly kindness, and love."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Miili Yetu na Mazoea Yetu",
+        "ru": "Наше тело и наши привычки",
+        "en": "Our Bodies and Our Habits"
+      },
+      "questions": [
+        {
+          "n": 12,
+          "refs": [
+            "ROM.12.1"
+          ],
+          "swali": {
+            "sw": "Miili yetu inapaswa kutolewa kwa Mungu kuwa nini? Warumi 12:1.",
+            "ru": "Чем мы должны представить наши тела Богу? Римлянам 12:1.",
+            "en": "What should we present our bodies to God as? Romans 12:1."
+          },
+          "muhtasari": {
+            "sw": "Tunapaswa kuitoa miili yetu iwe dhabihu iliyo hai, takatifu na ya kumpendeza Mungu. Maelezo yanaonya kuhusu vitu vinavyodhuru mwili na akili, kama tumbaku, pombe, chai na kahawa; baadhi ya maneno ya nukuu yanahitaji kuhakikiwa.",
+            "ru": "Мы должны представить наши тела в живую, святую и благоугодную Богу жертву. В пояснении содержится предостережение о веществах, вредящих телу и разуму, таких как табак, алкоголь, чай и кофе; некоторые слова цитаты требуют проверки.",
+            "en": "We should present our bodies as a living, holy, and acceptable sacrifice to God. The explanation warns about substances harmful to body and mind, such as tobacco, alcohol, tea, and coffee; some words in the quotation need checking."
+          },
+          "rasmi": {
+            "sw": "“Tumbaku ni sumu, ifanyayo kazi polepole, ndani kwa ndani, lakini inadhuru sana. Haijalishi inatumiwa kwa mtindo gani, jinsi tu ilivyo ni ya hatari sana kwa sababu madhara yake ni ya taratibu na kwa mara ya kwanza ni vigumu kuyaona. Husisimua na kisha hupooza neva. Hudhoofisha na hutengeneza uungu kwenye ubongo. Mara nyingi huleta madhara kwa neva kwa nguvu zaidi ya hata jinsi pombe inavyodhuru. Inafanya kazi kwa kujificha zaidi, na madhara yake ni vigumu kuyaondoa kutoka mwilini. Matumizi ya tumbaku huamsha kiu ya kunywa pombe kali na katika mazingira mengi, msingi wa tabia ya ulevi huwekwa.” MH, uk. 327–328.\n\n“Chai hufanya kazi kama vichocheo (stimulants), na kwa kiwango fulani inalevya. Utendaji wa kahawa na vinywaji vingine vinavyofanana sana unafanana. Matokeo yake ni kwanza kuchangamsha na kufurahisha. Kwa sababu ya matokeo haya, wengi hudhani kwamba chai na kahawa huwaletea manufaa sana. Lakini hili ni kosa. Chai na kahawa havililishi mwili. Wakati mvuto wa viamsho unapotoweka, nguvu zile ambazo si za asili hudhoofika, na matokeo ni kiwango kinachopatikana cha udhaifu mwingi na ulegevu.” MH, uk. 326.\n\n“...Kuhusu chai, kahawa, tumbaku, na vinywaji vya kulevya, njia salama ni kutovigusa, kutovionja, na kutovishika.” MH, uk. 335. [REVIEW: baadhi ya maneno yamefifia, hasa katika aya ya mwisho.]",
+            "ru": "«Табак — медленно действующий яд, который разрушает организм изнутри, но причиняет большой вред. Он опасен, потому что его действие постепенное и сначала его трудно заметить. Он сначала возбуждает, а затем парализует нервы; ослабляет и затуманивает мозг. Его действие скрытое, а последствия трудно устранить из организма. Употребление табака пробуждает жажду крепких спиртных напитков и во многих случаях становится основой привычки к пьянству». MH, с. 327–328.\n\n«Чай действует как стимулятор и в определённой степени вызывает опьянение. Действие кофе и подобных напитков сходно. Сначала они возбуждают и создают приятное ощущение. Многие считают, что чай и кофе полезны, но это ошибка. Когда действие стимуляторов проходит, естественные силы ослабевают, наступают слабость и вялость». MH, с. 326.\n\n«…Что касается чая, кофе, табака и опьяняющих напитков, безопаснее всего не прикасаться к ним, не пробовать их и не употреблять». MH, с. 335. [REVIEW: некоторые слова размыты, особенно в последнем абзаце.]",
+            "en": "“Tobacco is a slow-acting poison, working inwardly and gradually, but it is very harmful. It is dangerous because its effects are gradual and at first difficult to notice. It first stimulates and then paralyzes the nerves; it weakens and clouds the brain. Its action is concealed, and its effects are difficult to remove from the body. The use of tobacco awakens a thirst for strong drink and, in many cases, lays the foundation for habits of intemperance.” MH, pp. 327–328.\n\n“Tea acts as a stimulant and is, to some extent, intoxicating. The action of coffee and similar beverages is much the same. Their first effect is to excite and exhilarate. Many think tea and coffee are beneficial, but this is a mistake. When the stimulation passes, natural strength declines, and weakness and languor follow.” MH, p. 326.\n\n“...As to tea, coffee, tobacco, and intoxicating drinks, the only safe course is not to touch, not to taste, not to handle them.” MH, p. 335. [REVIEW: some words are blurred, especially in the final paragraph.]"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Warumi 12:1 inatufundisha kuitoa miili yetu kwa Mungu iwe nini?",
+              "ru": "Чему учит нас Римлянам 12:1 — чем представить Богу наши тела?",
+              "en": "According to Romans 12:1, what should we present our bodies to God as?"
+            },
+            "options": [
+              {
+                "sw": "Dhabihu iliyo hai, takatifu na ya kumpendeza Mungu.",
+                "ru": "Живую, святую и благоугодную Богу жертву.",
+                "en": "A living, holy, and acceptable sacrifice to God."
+              },
+              {
+                "sw": "Chombo cha kutimiza tamaa zote.",
+                "ru": "Средство для исполнения любых желаний.",
+                "en": "An instrument for satisfying every desire."
+              },
+              {
+                "sw": "Jambo lisilo na umuhimu wa kiroho.",
+                "ru": "То, что не имеет духовного значения.",
+                "en": "Something with no spiritual significance."
+              }
+            ],
+            "answer": 0,
+            "hint": "ROM.12.1"
+          }
+        },
+        {
+          "n": 13,
+          "refs": [
+            "1CO.10.31"
+          ],
+          "swali": {
+            "sw": "Ni kusudi gani kuu lipasalo kuyatawala mazoea yetu ya kula na kunywa? 1 Wakorintho 10:31.",
+            "ru": "Какая главная цель должна руководить нашими привычками в еде и питье? 1 Коринфянам 10:31.",
+            "en": "What main purpose should govern our habits of eating and drinking? 1 Corinthians 10:31."
+          },
+          "muhtasari": {
+            "sw": "Kila tunachofanya, hata kula na kunywa, kinapaswa kufanywa kwa utukufu wa Mungu. Kiasi cha kweli hutufundisha kuepuka kabisa kile kinachodhuru na kutumia kwa busara kile kinachofaa afya. Hamu ya chakula inapaswa kutawaliwa na akili; mwili uwe mtumishi wa akili, si akili mtumishi wa mwili.",
+            "ru": "Всё, что мы делаем, включая еду и питьё, должно совершаться во славу Божью. Истинное воздержание учит избегать вредного и разумно употреблять полезное. Аппетит должен подчиняться разуму; тело должно быть слугой разума, а не наоборот.",
+            "en": "Everything we do, including eating and drinking, should be done to God’s glory. True temperance teaches us to avoid what is harmful and use wisely what is beneficial. Appetite should be governed by reason; the body should serve the mind, not the other way around."
+          },
+          "rasmi": {
+            "sw": "“Kuwa na kiasi kwa kweli hutufundisha kutotumia kabisa kila kitu kinachodhuru, na kutumia kwa busara kile kinachofaa afya. Wapo wachache wanaofahamu, vile inavyowapasa kufahamu, ni kwa kiwango gani mazoea yao ya chakula wanachokula yanahusiana na afya zao, tabia zao, kufaa kwao, faida yao katika ulimwengu huu, na umilele wao. Hamu ya chakula inapaswa daima kutawaliwa na nguvu takatifu za akili. Mwili unatakiwa kuwa mtumishi wa akili, wala si akili kuwa mtumishi wa mwili.” PP, uk. 562.",
+            "ru": "«Истинное воздержание учит нас полностью отказываться от всего вредного и разумно употреблять то, что полезно для здоровья. Немногие понимают, насколько привычки питания связаны с их здоровьем, характером, полезностью, благополучием в этом мире и вечной участью. Аппетит всегда должен находиться под управлением освящённых сил разума. Тело должно быть слугой разума, а не разум — слугой тела». PP, с. 562.",
+            "en": "“True temperance teaches us to abstain entirely from everything harmful and to use wisely that which is beneficial to health. Few understand how their eating habits are connected with their health, character, usefulness, well-being in this world, and eternal destiny. Appetite should always be governed by the sanctified powers of the mind. The body should be the servant of the mind, not the mind the servant of the body.” PP, p. 562."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": []
+    }
+  ],
+  "review_notes": [
+    {
+      "question": 4,
+      "page": 116,
+      "note": "The explanation continues from page 115 to 116. The paragraph is readable overall, but its final lines are soft/blurred; the ending was reconstructed from context and should be checked against a sharper scan."
+    },
+    {
+      "question": 6,
+      "page": 116,
+      "note": "The long quotation attributed to 3BC, p. 1162 is readable but a few words near the line endings are softened. Verify exact wording and punctuation."
+    },
+    {
+      "question": 10,
+      "page": 117,
+      "note": "The 4T quotation is mostly readable, but several words in the middle of the paragraph are blurred. The transcription follows the visible text; compare with the printed source."
+    },
+    {
+      "question": 12,
+      "page": "117–118",
+      "note": "The quotations about tobacco, tea, coffee, and intoxicating drinks continue across the supplied page images. Some wording is blurred, especially in the final quotation on page 118. The text is reconstructed from legible portions; verify exact wording and bibliographic references MH, pp. 326–328, 335."
+    }
+  ]
+}
