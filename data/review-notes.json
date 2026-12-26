@@ -748,6 +748,50 @@
         "issue": "Swali na rejeo Mathayo 15:8, 9 zinasomeka wazi; hakuna maelezo marefu yanayoonekana chini yake.",
         "used": "Muhtasari umeandaliwa moja kwa moja kutoka kwenye rejeo la Biblia; hakuna nukuu rasmi iliyoongezwa."
       }
+    ],
+    "7": [
+      {
+        "id": "robo3-somo7-p101-q5-reference",
+        "page": 101,
+        "location": "Jumatatu, swali la 5",
+        "issue": "Rejeo la Biblia liko karibu na ukingo wa kulia uliopinda; namba ya mwisho haionekani kikamilifu.",
+        "used": "Limenakiliwa kwa tahadhari kama Kutoka 20:9 kwa kuzingatia maneno ya swali na muktadha wa amri ya nne. Hakiki kwenye nakala safi."
+      },
+      {
+        "id": "robo3-somo7-p101-q4-explanation",
+        "page": 101,
+        "location": "Jumatatu, swali la 4, Maelezo",
+        "issue": "Maneno kadhaa katika maelezo yamefifia, hasa karibu na ukingo wa kulia.",
+        "used": "Maelezo yamewasilishwa kwa muhtasari wa maana inayoonekana; si unukuzi kamili wa maandishi rasmi."
+      },
+      {
+        "id": "robo3-somo7-p102-q5-q7-explanation",
+        "page": 102,
+        "location": "Jumanne, maswali 5–7, Maelezo",
+        "issue": "Ukurasa umepinda na ukingo wa kulia unaficha maneno kadhaa; nukuu ndefu ya 6T ina sehemu zisizo wazi.",
+        "used": "Maswali na marejeo yamenakiliwa kadiri yanavyoonekana. Maelezo ya swali la 7 yamefupishwa na baadhi ya nukuu haijajazwa kwa kubahatisha."
+      },
+      {
+        "id": "robo3-somo7-p102-q8-question",
+        "page": 102,
+        "location": "Jumatano, swali la 8",
+        "issue": "Maneno ya swali yanafifia na ukingo wa kulia umekatwa; neno la mwisho halisomeki kwa uhakika.",
+        "used": "Limewasilishwa kama swali la namna ya kushika Sabato, lakini limewekewa alama ya REVIEW ili lisahihishwe kwa picha/nakala safi."
+      },
+      {
+        "id": "robo3-somo7-p102-103-q8-explanation",
+        "page": "102–103",
+        "location": "Jumatano, swali la 8, Maelezo",
+        "issue": "Maelezo yanaendelea kwenye ukurasa unaofuata; mwanzo wa ukurasa wa 103 umekatwa na baadhi ya maneno yamefichwa.",
+        "used": "Maana inayoonekana imejengwa upya kwa tahadhari; nukuu ya DA, uk. 289 imehifadhiwa. Hakiki maandishi kamili."
+      },
+      {
+        "id": "robo3-somo7-p103-q12-summary",
+        "page": 103,
+        "location": "Alhamisi, swali la 12",
+        "issue": "Hakuna maelezo ya ziada yanayoonekana baada ya swali na rejeo.",
+        "used": "Muhtasari umeandaliwa kutokana na Isaya 66:22–23 pekee; hauwasilishwi kama nukuu ya kitabu."
+      }
     ]
   }
 }
