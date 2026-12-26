@@ -1,0 +1,417 @@
+{
+  "title": {
+    "sw": "Namna ya Kuishika Sabato",
+    "ru": "Как соблюдать субботу",
+    "en": "How to Keep the Sabbath"
+  },
+  "fungu_ref": [
+    "EXO.20.8",
+    "EXO.20.9",
+    "EXO.20.10",
+    "EXO.20.11"
+  ],
+  "fungu": {
+    "sw": "Ikariri amri ya nne. Kutoka 20:8–11.",
+    "ru": "Выучи четвёртую заповедь. Исход 20:8–11.",
+    "en": "Memorize the fourth commandment. Exodus 20:8–11."
+  },
+  "kusudi": {
+    "sw": "Namna ya kupokea baraka ambazo Mungu ameziweka katika Sabato yake ya kweli.",
+    "ru": "Как получить благословения, которые Бог заложил в Свою истинную субботу.",
+    "en": "How to receive the blessings that God has placed in His true Sabbath."
+  },
+  "utangulizi": {
+    "sw": "Biblia inaonesha kuwa Sabato iliyoanzishwa na Mungu hapo mwanzo, bado ni Sabato yake hata leo. Mtu ameweka siku yake ambayo haina baraka za Mungu. Ili tupokee baraka inatupasa kujifunza namna ya kuishika Sabato takatifu ya Mungu.",
+    "ru": "Библия показывает, что суббота, установленная Богом в самом начале, и сегодня остаётся Его субботой. Люди установили свой день, на котором нет Божьего благословения. Чтобы получить благословение, нам необходимо узнать, как соблюдать святую субботу Бога.",
+    "en": "The Bible shows that the Sabbath established by God at the beginning is still His Sabbath today. Human beings have appointed their own day, which does not have God’s blessing. In order to receive the blessing, we need to learn how to keep God’s holy Sabbath."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Mungu Aibariki Siku",
+        "ru": "Бог благословил этот день",
+        "en": "God Blessed the Day"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "EXO.20.8"
+          ],
+          "swali": {
+            "sw": "Mahitaji ya kwanza katika amri ya Sabato ni yapi? Kutoka 20:8.",
+            "ru": "Каково первое требование заповеди о субботе? Исход 20:8.",
+            "en": "What is the first requirement in the Sabbath commandment? Exodus 20:8."
+          },
+          "muhtasari": {
+            "sw": "Amri inaanza kwa kusema: “Ikumbuke siku ya Sabato uitakase.”",
+            "ru": "Заповедь начинается словами: «Помни день субботний, чтобы святить его».",
+            "en": "The commandment begins: “Remember the Sabbath day, to keep it holy.”"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Amri ya nne inaanza kwa agizo gani? Kutoka 20:8.",
+              "ru": "С каким повелением начинается четвёртая заповедь? Исход 20:8.",
+              "en": "With what instruction does the fourth commandment begin? Exodus 20:8."
+            },
+            "options": [
+              {
+                "sw": "Ikumbuke siku ya Sabato uitakase.",
+                "ru": "Помни день субботний, чтобы святить его.",
+                "en": "Remember the Sabbath day, to keep it holy."
+              },
+              {
+                "sw": "Fanya kazi siku zote.",
+                "ru": "Работай во все дни.",
+                "en": "Work every day."
+              },
+              {
+                "sw": "Chagua siku yoyote ya kupumzika.",
+                "ru": "Выбери любой день для отдыха.",
+                "en": "Choose any day for rest."
+              }
+            ],
+            "answer": 0,
+            "hint": "EXO.20.8"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "EXO.20.8"
+          ],
+          "swali": {
+            "sw": "Kusudi gani linatufanya tukumbuke siku ya Sabato? Kutoka 20:8.",
+            "ru": "С какой целью нам велено помнить день субботний? Исход 20:8.",
+            "en": "For what purpose are we told to remember the Sabbath day? Exodus 20:8."
+          },
+          "muhtasari": {
+            "sw": "Tunapaswa kuikumbuka Sabato ili kuitakasa; si siku ya kawaida ya juma.",
+            "ru": "Мы должны помнить субботу, чтобы святить её; это не обычный день недели.",
+            "en": "We are to remember the Sabbath in order to keep it holy; it is not an ordinary day of the week."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "EXO.20.11"
+          ],
+          "swali": {
+            "sw": "Nani alitakasa siku ya Sabato? Kutoka 20:11.",
+            "ru": "Кто освятил день субботний? Исход 20:11.",
+            "en": "Who sanctified the Sabbath day? Exodus 20:11."
+          },
+          "muhtasari": {
+            "sw": "Mungu ndiye aliyeitakasa siku ya Sabato.",
+            "ru": "Именно Бог освятил день субботний.",
+            "en": "God Himself sanctified the Sabbath day."
+          }
+        },
+        {
+          "n": 4,
+          "refs": [
+            "GEN.1.5",
+            "GEN.1.8",
+            "MRK.1.32",
+            "LEV.23.32"
+          ],
+          "swali": {
+            "sw": "Kulingana na Biblia, Sabato inaanza lini? Mwanzo 1:5, 8; Marko 1:32; Mambo ya Walawi 23:32.",
+            "ru": "Согласно Библии, когда начинается суббота? Бытие 1:5, 8; Марка 1:32; Левит 23:32.",
+            "en": "According to the Bible, when does the Sabbath begin? Genesis 1:5, 8; Mark 1:32; Leviticus 23:32."
+          },
+          "muhtasari": {
+            "sw": "Siku ya Biblia huhesabiwa kuanzia jioni. Kwa hiyo Sabato huanza Ijumaa jua linapozama na kumalizika Sabato jioni jua linapozama.",
+            "ru": "Библейский день отсчитывается от вечера. Поэтому суббота начинается в пятницу на закате и заканчивается в субботу на закате.",
+            "en": "The biblical day is counted from evening. Therefore, the Sabbath begins at sunset on Friday and ends at sunset on Saturday."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kwa mujibu wa mpangilio wa siku katika Biblia, Sabato huanza lini?",
+              "ru": "Согласно библейскому порядку исчисления дней, когда начинается суббота?",
+              "en": "According to the biblical reckoning of days, when does the Sabbath begin?"
+            },
+            "options": [
+              {
+                "sw": "Ijumaa jua linapozama.",
+                "ru": "В пятницу на закате.",
+                "en": "At sunset on Friday."
+              },
+              {
+                "sw": "Jumamosi asubuhi.",
+                "ru": "В субботу утром.",
+                "en": "On Saturday morning."
+              },
+              {
+                "sw": "Jumamosi saa sita mchana.",
+                "ru": "В субботу в полдень.",
+                "en": "At noon on Saturday."
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.1.5; LEV.23.32"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Maandalio ya Sabato",
+        "ru": "Приготовление к субботе",
+        "en": "Preparation for the Sabbath"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "refs": [
+            "EXO.20.9"
+          ],
+          "swali": {
+            "sw": "Mtu anatakiwa kufanya kazi siku ngapi? Kutoka 20:9.",
+            "ru": "Сколько дней человек должен трудиться? Исход 20:9.",
+            "en": "How many days is a person to work? Exodus 20:9."
+          },
+          "muhtasari": {
+            "sw": "Amri inasema tufanye kazi siku sita.",
+            "ru": "Заповедь повелевает трудиться шесть дней.",
+            "en": "The commandment instructs us to work six days."
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "LUK.23.54"
+          ],
+          "swali": {
+            "sw": "Siku inayokuja kabla ya Sabato inaitwaje? Luka 23:54.",
+            "ru": "Как называется день, предшествующий субботе? Луки 23:54.",
+            "en": "What is the day before the Sabbath called? Luke 23:54."
+          },
+          "muhtasari": {
+            "sw": "Siku inayotangulia Sabato huitwa siku ya maandalio.",
+            "ru": "День перед субботой называется днём приготовления.",
+            "en": "The day preceding the Sabbath is called the preparation day."
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "EXO.16.23"
+          ],
+          "swali": {
+            "sw": "Mambo gani yanapaswa kufanywa katika siku ya maandalio? Kutoka 16:23.",
+            "ru": "Что следует делать в день приготовления? Исход 16:23.",
+            "en": "What should be done on the preparation day? Exodus 16:23."
+          },
+          "muhtasari": {
+            "sw": "Matayarisho ya Sabato yanapaswa kufanywa kabla ya Sabato kuanza: chakula kipikwe na kazi zinazohitajika zipangwe mapema. Maelezo yanasisitiza kutayarisha mavazi, chakula na kazi za nyumbani ili Sabato itumike kwa ibada na pumziko.",
+            "ru": "Приготовления к субботе следует завершить до её наступления: приготовить пищу и заранее устроить необходимые дела. В пояснении подчёркивается, что одежду, еду и домашние дела нужно подготовить заранее, чтобы субботу посвятить поклонению и отдыху.",
+            "en": "Preparation for the Sabbath should be completed before it begins: food should be cooked and necessary tasks arranged in advance. The explanation emphasizes preparing clothing, food, and household work ahead of time so the Sabbath can be devoted to worship and rest."
+          },
+          "rasmi": {
+            "sw": "“Katika siku ya Ijumaa ambayo ni siku ya maandalio inapaswa matayarisho yote yanayohusu Sabato yakamilike. Nguo zote ziwekwe tayari na mapishi yote yafanywe, vyombo vipigwe pasi na kuogwa yafanywe. Kuna uwezekano wa kufanya hivyo. Ukifanya kama mazoea, unaweza kufanya hivyo. Siku ya Sabato isitumiwe kwa kushona nguo zilizotatuka, kwa kufanya anasa au kufanya mambo ya ulimwengu. Kazi ya jua kuzama kazi zote ziache, na magazeti mengine yawekwe kando. Wazazi, inawapasa kueleza kazi kwa watoto wenu na maana ya kazi wanazofanya, waweze kugawa kazi za matayarisho ili kushika Sabato yafanywe kulingana na amri.” 6T, uk. 355. “Tungalikuwa na wivu katika kulinda mipaka ya Sabato. Kumbuka kila wakati ni mtakatifu.... Kabla ya Sabato kuanza, mawazo pamoja na mwili, utolewe kutoka ulimwenguni. Mungu ameweka Sabato yake mwisho mwa siku sita za kazi ili watu waweze kukumbuka ambayo wamepata katika juma katika matayarisho ya ufalme mtakatifu ambao haumkubali mvuja sheria. Kila Sabato inatupasa tutathmini kama juma ambalo limepita limeleta faida au hasara katika mambo ya kiroho.” 6T, uk. 356. [REVIEW: sehemu ya nukuu imefifia na maneno kadhaa hayana uhakika.]"
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "ISA.58.13",
+            "ISA.58.14"
+          ],
+          "swali": {
+            "sw": "Kushikwa kwa Sabato kunakostahili kumelezwa? Isaya 58:13,14. [REVIEW: huenda maandishi ni “kunakostahili kuelezwa”; hakiki picha safi.]",
+            "ru": "Как следует соблюдать субботу? Исаия 58:13, 14. [REVIEW: формулировка вопроса неразборчива; требуется сверка.]",
+            "en": "How should the Sabbath be observed? Isaiah 58:13, 14. [REVIEW: the question wording is unclear and needs checking.]"
+          },
+          "muhtasari": {
+            "sw": "Mwelekeo wetu wa mawazo kuhusu Sabato ni muhimu. Tukiiitazama Sabato kama mzigo, hatutapata baraka. Tukiiitazama kama siku yenye furaha, tutaipokea baraka. Sabato ni alama ya nguvu ya Kristo ya uumbaji na ukombozi. [REVIEW: sehemu ya mwanzo wa maelezo imekatwa na baadhi ya maneno hayako wazi.]"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Maandalio ya Sabato",
+        "ru": "Приготовление к субботе",
+        "en": "Preparation for the Sabbath"
+      },
+      "questions": []
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Sabato Inawezaje Kushikwa na Kuwa Takatifu?",
+        "ru": "Как соблюдать субботу и хранить её святость?",
+        "en": "How Can the Sabbath Be Kept Holy?"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "refs": [
+            "MAT.12.10",
+            "MAT.12.11",
+            "MAT.12.12"
+          ],
+          "swali": {
+            "sw": "Je, matendo ya rehema huhusiana na kutunza Sabato? Mathayo 12:10–12.",
+            "ru": "Связаны ли дела милосердия с соблюдением субботы? Матфея 12:10–12.",
+            "en": "Are acts of mercy connected with keeping the Sabbath? Matthew 12:10–12."
+          },
+          "muhtasari": {
+            "sw": "Matendo ya rehema na kufanya mema yanafaa siku ya Sabato. Yesu alifundisha kwamba ni halali kutenda mema siku hiyo.",
+            "ru": "Дела милосердия и добрые поступки уместны в субботу. Иисус учил, что в этот день позволительно делать добро.",
+            "en": "Acts of mercy and doing good are appropriate on the Sabbath. Jesus taught that it is lawful to do good on that day."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na Mathayo 12:10–12, ni jambo gani linalofaa kufanywa siku ya Sabato?",
+              "ru": "Согласно Матфея 12:10–12, что уместно делать в субботу?",
+              "en": "According to Matthew 12:10–12, what is appropriate to do on the Sabbath?"
+            },
+            "options": [
+              {
+                "sw": "Kutenda mema na kusaidia wengine.",
+                "ru": "Делать добро и помогать другим.",
+                "en": "To do good and help others."
+              },
+              {
+                "sw": "Kukataa kumsaidia mtu yeyote.",
+                "ru": "Отказываться помогать кому-либо.",
+                "en": "To refuse to help anyone."
+              },
+              {
+                "sw": "Kufanya biashara kama kawaida.",
+                "ru": "Заниматься торговлей как обычно.",
+                "en": "To conduct business as usual."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.12.10–12"
+          }
+        },
+        {
+          "n": 10,
+          "refs": [
+            "LUK.4.16"
+          ],
+          "swali": {
+            "sw": "Yesu alitoa mfano gani kuhusu ibada za siku ya Sabato? Luka 4:16.",
+            "ru": "Какой пример Иисус подал относительно богослужения в субботу? Луки 4:16.",
+            "en": "What example did Jesus set concerning worship on the Sabbath? Luke 4:16."
+          },
+          "muhtasari": {
+            "sw": "Yesu alienda katika sinagogi siku ya Sabato kama ilivyokuwa desturi yake.",
+            "ru": "Иисус, по Своему обыкновению, приходил в синагогу в субботу.",
+            "en": "Jesus went to the synagogue on the Sabbath, as was His custom."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "refs": [
+            "AMO.8.5",
+            "HEB.10.25"
+          ],
+          "swali": {
+            "sw": "Hali gani ya kuishika Sabato ambayo haileti baraka? Amosi 8:5; Waebrania 10:25.",
+            "ru": "Какое отношение к соблюдению субботы не приносит благословения? Амос 8:5; Евреям 10:25.",
+            "en": "What attitude toward Sabbath observance does not bring a blessing? Amos 8:5; Hebrews 10:25."
+          },
+          "muhtasari": {
+            "sw": "Kuitunza Sabato kwa nje huku moyo ukiwa kwenye biashara na mipango ya kidunia hakumpendezi Mungu. Tunapaswa kuacha shughuli za kidunia na kukusanyika kwa ajili ya ibada.",
+            "ru": "Внешнее соблюдение субботы, когда сердце занято торговлей и мирскими планами, не угодно Богу. Следует оставить мирские занятия и собираться для поклонения.",
+            "en": "Outwardly keeping the Sabbath while the heart is occupied with business and worldly plans does not please God. We should set aside worldly activities and gather for worship."
+          },
+          "rasmi": {
+            "sw": "“Wale wanaojadili masuala ya biashara au kupanga mipango siku ya Sabato, wanahesabiwa na Mungu kama watu ambao wamejizingiza katika biashara yenyewe. Kuitakasa Sabato, kunamaanisha kutoruhusu hata mawazo yetu kuwaza mambo mengine ya ulimwengu. Amri hii inawahusu na wengine wote waliomo ndani ya malango yetu. Wana familia wote inawapasa kuachilia mbali shughuli zao za kidunia katika saa hizi takatifu. Wote waungane kumheshimu Mungu kwa kumpa huduma yao ya hiari katika siku yake takatifu.” PP, uk. 307.",
+            "ru": "«Те, кто обсуждает деловые вопросы или строит планы в субботу, считаются Богом людьми, погружёнными в саму деловую деятельность. Освящать субботу означает не позволять даже нашим мыслям заниматься другими мирскими делами. Эта заповедь относится и ко всем, кто находится в наших домах. Всем членам семьи следует оставить свои мирские занятия в эти священные часы. Пусть все вместе чтят Бога, добровольно служа Ему в Его святой день». PP, с. 307.",
+            "en": "“Those who discuss business matters or make plans on the Sabbath are regarded by God as engaging in business itself. To sanctify the Sabbath means not even to allow our thoughts to dwell on other worldly matters. This commandment applies also to all who are within our gates. All members of the family should lay aside their worldly occupations during these sacred hours. Let all unite in honoring God by willingly serving Him on His holy day.” PP, p. 307."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na maelezo, kuitakasa Sabato kunamaanisha nini?",
+              "ru": "Что, согласно пояснению, означает освящать субботу?",
+              "en": "According to the explanation, what does it mean to sanctify the Sabbath?"
+            },
+            "options": [
+              {
+                "sw": "Kuacha shughuli na mawazo ya kidunia na kumheshimu Mungu.",
+                "ru": "Оставить мирские занятия и мысли и чтить Бога.",
+                "en": "To set aside worldly activities and thoughts and honor God."
+              },
+              {
+                "sw": "Kupanga biashara ya wiki nzima.",
+                "ru": "Планировать дела на всю неделю.",
+                "en": "To plan business for the whole week."
+              },
+              {
+                "sw": "Kufanya kazi za kawaida nyumbani.",
+                "ru": "Выполнять обычную домашнюю работу.",
+                "en": "To do ordinary household work."
+              }
+            ],
+            "answer": 0,
+            "hint": "AMO.8.5; HEB.10.25"
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "ISA.66.22",
+            "ISA.66.23"
+          ],
+          "swali": {
+            "sw": "Je, kushika Sabato kamili kunatutayarisha kwa jambo gani? Isaya 66:22, 23.",
+            "ru": "К чему готовит нас полное соблюдение субботы? Исаия 66:22, 23.",
+            "en": "What does faithful Sabbath observance prepare us for? Isaiah 66:22, 23."
+          },
+          "muhtasari": {
+            "sw": "Isaya anaeleza kuhusu wakati ujao ambapo wanadamu wote watakuja kuabudu mbele za Mungu, Sabato baada ya Sabato. [REVIEW: swali halina maelezo ya ziada kwenye picha; muhtasari umetolewa kutoka kwenye mistari iliyorejelewa.]",
+            "ru": "Исаия описывает будущее время, когда все люди будут приходить поклоняться Богу от субботы к субботе. [REVIEW: на фото нет дополнительного пояснения; краткое содержание составлено по указанным стихам.]",
+            "en": "Isaiah describes a future time when all people will come to worship before God from one Sabbath to another. [REVIEW: no additional explanation is visible in the photograph; this summary is based on the cited verses.]"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": []
+    }
+  ]
+}
