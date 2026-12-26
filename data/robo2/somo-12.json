@@ -91,32 +91,6 @@
             "sw": "Tunapoongozwa na Roho na kuenenda kwa Roho, hatutazitimiza tamaa za mwili.",
             "ru": "Когда мы руководствуемся Духом и поступаем по Духу, мы не исполняем вожделений плоти.",
             "en": "When we are led by the Spirit and walk in the Spirit, we will not fulfil the desires of the flesh."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Anatusaidiaje kuzishinda tamaa za mwili? Wagalatia 5:16.",
-              "ru": "Как Он помогает нам побеждать желания плоти? Галатам 5:16.",
-              "en": "How does He help us overcome the desires of the flesh? Galatians 5:16."
-            },
-            "options": [
-              {
-                "sw": "Kwa kutuondolea wajibu wa kuchagua.",
-                "ru": "Освобождая нас от необходимости делать выбор.",
-                "en": "By removing our responsibility to choose."
-              },
-              {
-                "sw": "Kwa kutuongoza kuenenda kwa Roho.",
-                "ru": "Наставляя нас поступать по Духу.",
-                "en": "By leading us to walk in the Spirit."
-              },
-              {
-                "sw": "Kwa kuturuhusu kufuata tamaa zote.",
-                "ru": "Позволяя нам следовать всем желаниям.",
-                "en": "By allowing us to follow every desire."
-              }
-            ],
-            "answer": 1,
-            "hint": "GAL.5.16"
           }
         }
       ]
@@ -190,32 +164,6 @@
             "sw": "Upendo ni kifungo cha ukamilifu kinachounganisha sifa nyingine zote.",
             "ru": "Любовь есть совокупность совершенства, соединяющая все остальные качества.",
             "en": "Love is the bond of perfection that binds all the other qualities together."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Upendo unaweza kutuongoza katika nini? Wakolosai 3:14.",
-              "ru": "К чему может вести нас любовь? Колоссянам 3:14.",
-              "en": "What can love lead us into? Colossians 3:14."
-            },
-            "options": [
-              {
-                "sw": "Katika kifungo cha ukamilifu.",
-                "ru": "К совершенному союзу.",
-                "en": "Into the bond of perfection."
-              },
-              {
-                "sw": "Katika kujitukuza wenyewe.",
-                "ru": "К самовозвеличиванию.",
-                "en": "Into self-exaltation."
-              },
-              {
-                "sw": "Katika kugawanyika kwa kanisa.",
-                "ru": "К разделению церкви.",
-                "en": "Into division in the church."
-              }
-            ],
-            "answer": 0,
-            "hint": "COL.3.14"
           }
         }
       ]
@@ -295,9 +243,9 @@
             "en": "Paul does not want believers to be ignorant about spiritual gifts; we should understand them and their purpose."
           },
           "rasmi": {
-            "sw": "“Ahadi ya Mathayo 28:19, 20 inakaa na waumini kwa muda mrefu sawa na agizo. Sio kwamba vipawa vinatolewa kwa kila muumini. ‘Roho humgawia kila mtu kama apendavyo yeye.’ 1 Wakorintho 12:11. Lakini vipawa vya Roho vinaahidiwa kwa kila mfuasi sawasawa na hitaji lake kwa kazi ya Bwana. Ahadi hii sasa ina nguvu thabiti kama ilivyokuwa katika siku za mitume.” DA, uk. [REVIEW].",
-            "ru": "«Обетование из Матфея 28:19, 20 остаётся с верующими так же долго, как и само поручение. Это не означает, что каждый верующий получает одинаковые дары. “Всё же сие производит один и тот же Дух, разделяя каждому особо, как Ему угодно” (1 Коринфянам 12:11). Но дары Духа обещаны каждому последователю сообразно его нужде для дела Господня. Это обетование обладает такой же силой и сегодня, как и во дни апостолов». DA, с. [REVIEW].",
-            "en": "“The promise of Matthew 28:19, 20 remains with believers as long as the commission itself. This does not mean that the gifts are given to every believer in the same way. ‘But all these worketh that one and the selfsame Spirit, dividing to every man severally as he will.’ 1 Corinthians 12:11. But the gifts of the Spirit are promised to every follower according to his need for the work of the Lord. This promise is as sure now as it was in the days of the apostles.” DA, p. [REVIEW]."
+            "sw": "“Ahadi ya Mathayo 28:19, 20 inakaa na waumini kwa muda mrefu sawa na agizo. Sio kwamba vipawa vinatolewa kwa kila muumini. ‘Roho humgawia kila mtu kama apendavyo yeye.’ 1 Wakorintho 12:11. Lakini vipawa vya Roho vinaahidiwa kwa kila mfuasi sawasawa na hitaji lake kwa kazi ya Bwana. Ahadi hii sasa ina nguvu thabiti kama ilivyokuwa katika siku za mitume.”",
+            "ru": "«Обетование из Матфея 28:19, 20 остаётся с верующими так же долго, как и само поручение. Это не означает, что каждый верующий получает одинаковые дары. “Всё же сие производит один и тот же Дух, разделяя каждому особо, как Ему угодно” (1 Коринфянам 12:11). Но дары Духа обещаны каждому последователю сообразно его нужде для дела Господня. Это обетование обладает такой же силой и сегодня, как и во дни апостолов».",
+            "en": "“The promise of Matthew 28:19, 20 remains with believers as long as the commission itself. This does not mean that the gifts are given to every believer in the same way. ‘But all these worketh that one and the selfsame Spirit, dividing to every man severally as he will.’ 1 Corinthians 12:11. But the gifts of the Spirit are promised to every follower according to his need for the work of the Lord. This promise is as sure now as it was in the days of the apostles.”"
           }
         }
       ]
@@ -328,32 +276,6 @@
             "sw": "“Mungu amewweka vipawa mbalimbali kanisani. Hivyo vipawa vinapotumika katika mahali pake maalumu, vyote vinaweza kufanya kazi ya kuwatayarisha watu kurudi kwa Kristo kuliko karibuni.” GW, uk. 481.",
             "ru": "«Бог поместил в церкви различные дары. Когда эти дары используются на предназначенных им местах, все они могут совершать работу по приготовлению людей к скорому возвращению Христа». GW, с. 481.",
             "en": "“God has set different gifts in the church. When these gifts are used in their proper place, all can do their work of preparing a people for the soon coming of Christ.” GW, p. 481."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Baadhi ya vipawa vya Roho ni nini? Waefeso 4:11.",
-              "ru": "Какие существуют некоторые из даров Духа? Ефесянам 4:11.",
-              "en": "What are some of the gifts of the Spirit? Ephesians 4:11."
-            },
-            "options": [
-              {
-                "sw": "Mitume, manabii, wainjilisti, wachungaji na waalimu.",
-                "ru": "Апостолы, пророки, благовестники, пастыри и учители.",
-                "en": "Apostles, prophets, evangelists, pastors, and teachers."
-              },
-              {
-                "sw": "Wafalme, askari, wafanyabiashara na waamuzi.",
-                "ru": "Цари, воины, торговцы и судьи.",
-                "en": "Kings, soldiers, merchants, and judges."
-              },
-              {
-                "sw": "Waimbaji, wajenzi na wakulima pekee.",
-                "ru": "Только певцы, строители и земледельцы.",
-                "en": "Only singers, builders, and farmers."
-              }
-            ],
-            "answer": 0,
-            "hint": "EPH.4.11"
           }
         },
         {
@@ -415,32 +337,6 @@
             "sw": "Roho mmoja ndiye anayezigawa karama hizo kwa kila mtu kama apendavyo yeye.",
             "ru": "Один и тот же Дух распределяет эти дары каждому особо, как Ему угодно.",
             "en": "The one and the same Spirit distributes these gifts to each person as He wills."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Karama hizi za kiroho zinatolewaje? 1 Wakorintho 12:8–11.",
-              "ru": "Как даются эти духовные дары? 1 Коринфянам 12:8–11.",
-              "en": "How are these spiritual gifts given? 1 Corinthians 12:8–11."
-            },
-            "options": [
-              {
-                "sw": "Kila mtu huchagua karama zote anazotaka.",
-                "ru": "Каждый выбирает все дары, какие пожелает.",
-                "en": "Each person chooses all the gifts they want."
-              },
-              {
-                "sw": "Kanisa huamua karama za kila mtu bila Roho.",
-                "ru": "Церковь определяет дары каждого без участия Духа.",
-                "en": "The church decides each person’s gifts without the Spirit."
-              },
-              {
-                "sw": "Roho mmoja huzigawa kwa kila mtu kama apendavyo yeye.",
-                "ru": "Один Дух распределяет их каждому, как Ему угодно.",
-                "en": "One Spirit distributes them to each person as He wills."
-              }
-            ],
-            "answer": 2,
-            "hint": "1CO.12.8-11"
           }
         }
       ]
@@ -521,32 +417,6 @@
             "sw": "Mungu hujifunua kwa nabii katika maono na ndoto, na huzungumza kupitia maono mengi na mifano ya manabii.",
             "ru": "Бог открывает Себя пророку в видениях и снах и говорит через многие видения и образы пророков.",
             "en": "God reveals Himself to a prophet in visions and dreams and speaks through many visions and illustrations given to the prophets."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Bwana anasemaje kwa njia ya manabii? Hesabu 12:6; Hosea 12:10.",
-              "ru": "Как Господь говорит через пророков? Числа 12:6; Осия 12:10.",
-              "en": "How does the Lord speak through the prophets? Numbers 12:6; Hosea 12:10."
-            },
-            "options": [
-              {
-                "sw": "Kwa maono na ndoto, na kwa maono mengi na mifano.",
-                "ru": "Через видения и сны, а также через многие видения и образы.",
-                "en": "Through visions and dreams, and through many visions and illustrations."
-              },
-              {
-                "sw": "Kwa sheria za wafalme pekee.",
-                "ru": "Только через законы царей.",
-                "en": "Only through the laws of kings."
-              },
-              {
-                "sw": "Kwa ishara zisizo na maana wala ujumbe.",
-                "ru": "Через знаки, не имеющие смысла или послания.",
-                "en": "Through signs with no meaning or message."
-              }
-            ],
-            "answer": 0,
-            "hint": "NUM.12.6; HOS.12.10"
           }
         },
         {
@@ -568,32 +438,6 @@
             "sw": "“Ushuhuda wa Yesu ndio Roho ya Unabii.” Ufunuo 19:10. Roho ya Unabii imekuwa mojawapo ya njia kubwa ambazo kwazo Mungu alishirikiana na watu wake katika nyakati za zamani. Isifikiriwe kuwa jambo geni kama anataka kutumia njia hii katika siku za mwisho.",
             "ru": "«Свидетельство Иисусово есть дух пророчества» (Откровение 19:10). Дух пророчества был одним из главных способов, посредством которых Бог общался со Своим народом в древние времена. Не следует считать чем-то необычным, если Он пожелает использовать этот способ и в последние дни.",
             "en": "“The testimony of Jesus is the spirit of prophecy.” Revelation 19:10. The spirit of prophecy has been one of the great means through which God communicated with His people in ancient times. It should not be thought strange if He wishes to use this means in the last days."
-          },
-          "quiz": {
-            "q": {
-              "sw": "Je, karama ya unabii itaonekana katika kanisa la masalio? Ufunuo 12:17.",
-              "ru": "Будет ли дар пророчества проявляться в церкви остатка? Откровение 12:17.",
-              "en": "Will the gift of prophecy be seen in the remnant church? Revelation 12:17."
-            },
-            "options": [
-              {
-                "sw": "Hapana, kwa sababu unabii ulikoma kabla ya kanisa la kwanza.",
-                "ru": "Нет, потому что пророчество прекратилось до появления первой церкви.",
-                "en": "No, because prophecy ceased before the first church."
-              },
-              {
-                "sw": "Ndiyo, somo linafundisha kuwa ushuhuda wa Yesu na Roho ya Unabii vitahusiana na kanisa la masalio.",
-                "ru": "Да, урок учит, что свидетельство Иисуса и дух пророчества будут связаны с церковью остатка.",
-                "en": "Yes. The lesson teaches that the testimony of Jesus and the spirit of prophecy will be associated with the remnant church."
-              },
-              {
-                "sw": "Ni katika taifa moja tu la kale.",
-                "ru": "Только в одном древнем народе.",
-                "en": "Only in one ancient nation."
-              }
-            ],
-            "answer": 1,
-            "hint": "REV.12.17; REV.19.10"
           }
         }
       ]
@@ -617,7 +461,7 @@
       "page": 80,
       "section": "Jumanne, swali la 6 na Maelezo",
       "issue": "Ukingo wa kulia umefunikwa na vidhibiti vya simu; mwisho wa dondoo na rejea ya chanzo haviwezi kusomwa kikamilifu.",
-      "used_text": "Dondoo limeandikwa kwa kusoma sehemu zinazoonekana; rejea ya DA imeachwa kama [REVIEW] kwa ukurasa."
+      "used_text": "Текст пояснения перенесён по читаемой части; библиографическая ссылка на источник не включена, поскольку номер страницы закрыт элементами интерфейса."
     },
     {
       "page": 80,
