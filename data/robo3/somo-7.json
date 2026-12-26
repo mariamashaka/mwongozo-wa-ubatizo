@@ -95,7 +95,16 @@
             "ru": "Мы должны помнить субботу, чтобы святить её; это не обычный день недели.",
             "en": "We are to remember the Sabbath in order to keep it holy; it is not an ordinary day of the week."
           }
-        },
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "questions": [
         {
           "n": 3,
           "refs": [
@@ -223,19 +232,6 @@
           }
         }
       ]
-    },
-    {
-      "day": {
-        "sw": "Jumanne",
-        "ru": "Вторник",
-        "en": "Tuesday"
-      },
-      "title": {
-        "sw": "Maandalio ya Sabato",
-        "ru": "Приготовление к субботе",
-        "en": "Preparation for the Sabbath"
-      },
-      "questions": []
     },
     {
       "day": {
