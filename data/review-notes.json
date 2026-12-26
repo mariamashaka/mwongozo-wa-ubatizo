@@ -588,6 +588,50 @@
         "issue": "Ukingo wa kulia umeficha sehemu ya mwisho wa mstari baada ya “injili kwa...”.",
         "used_text": "Swali limeandikwa kwa muda kama “Je, maisha ya Mtume Paulo yaliathiriwaje na injili? Wafilipi 3:8, 9; Wagalatia 2:20.” Hakiki kama maneno ya ziada yalikuwepo."
       }
+    ],
+    "4": [
+      {
+        "id": "robo3-somo4-p91-q4-quotation",
+        "page": 91,
+        "location": "Jumapili, swali la 4, Maelezo (inaendelea ukurasa wa 92)",
+        "issue": "Nukuu inaanza chini ya ukurasa wa 91 na kuendelea ukurasa wa 92; sehemu ya mwisho imefifia karibu na ukingo wa kulia.",
+        "used_text": "Nukuu imenakiliwa kwa sehemu zinazosomeka; hakiki maneno ya mwisho na nukuu kamili dhidi ya nakala ya karatasi."
+      },
+      {
+        "id": "robo3-somo4-p92-q6-explanation",
+        "page": 92,
+        "location": "Jumanne, swali la 6, Maelezo",
+        "issue": "Maelezo yanaendelea hadi mwisho wa ukurasa na sehemu ya mwisho haionekani kikamilifu.",
+        "used_text": "Muhtasari umeandikwa kutokana na maandishi yanayoonekana; nukuu kamili haijaingizwa kama nukuu rasmi."
+      },
+      {
+        "id": "robo3-somo4-p93-q8-explanation",
+        "page": 93,
+        "location": "Jumatano, swali la 8, Maelezo",
+        "issue": "Baadhi ya mistari ya maelezo imepinda na kufifia karibu na ukingo wa kulia.",
+        "used_text": "Maudhui yamefupishwa katika muhtasari; thibitisha maandishi kamili ya maelezo kwenye kitabu."
+      },
+      {
+        "id": "robo3-somo4-p94-q10-explanation",
+        "page": 94,
+        "location": "Jumatano, swali la 10, Maelezo",
+        "issue": "Maneno kadhaa ya nukuu yamefifia au kukatwa kwenye ukingo wa kulia.",
+        "used_text": "Muhtasari umejengwa kwa sehemu zinazoonekana; usichukulie maneno yaliyofupishwa kuwa nakala kamili ya nukuu."
+      },
+      {
+        "id": "robo3-somo4-p94-q11-references",
+        "page": 94,
+        "location": "Jumatano, swali la 11, marejeo",
+        "issue": "Marejeo baada ya Mithali 12:22 yana ukungu; inaonekana kutaja Mithali 6:16–19, na mwisho pia Malaki 2:6, lakini tarakimu hazisomeki kikamilifu.",
+        "used_text": "Marejeo yaliyoonekana yamewekwa kwa muda kama PRO.6.16–19 na MAL.2.6; hakiki dhidi ya picha iliyo wazi au kitabu."
+      },
+      {
+        "id": "robo3-somo4-p94-q13-references",
+        "page": 94,
+        "location": "Alhamisi, swali la 13, marejeo",
+        "issue": "Marejeo ya mwanzo na baadhi ya namba za mistari yamefifia karibu na mkunjo wa ukurasa.",
+        "used_text": "Marejeo yameandikwa kwa kusoma picha kadiri inavyowezekana; hakiki Zaburi 51:6 na Malaki 2:6 dhidi ya nakala iliyo wazi."
+      }
     ]
   }
 }
