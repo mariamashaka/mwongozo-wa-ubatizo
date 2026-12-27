@@ -851,6 +851,36 @@
         "used": "Matini imerejeshwa kwa kadiri picha inavyoruhusu; mahali pasipo wazi pamewekewa maelezo ya REVIEW kwenye kumbukumbu za ndani."
       }
     ],
+    "10": [
+      {
+        "id": "robo3-somo10-p111-q3",
+        "page": 111,
+        "location": "Jumapili, swali la 3, Maelezo",
+        "issue": "The quotation attributed to 3T, p. 388 is slightly blurred in the scan; verify exact wording and punctuation.",
+        "used": "Transcribed the legible text and marked the quotation for verification."
+      },
+      {
+        "id": "robo3-somo10-p112-q4-q5",
+        "page": 112,
+        "location": "Jumatatu, maswali ya 4–5",
+        "issue": "Some words in the explanation for question 4 are blurred at the right edge. The Bible reference after Malachi 3 in question 5 is not fully legible.",
+        "used": "Question 5 reference is tentatively interpreted as Malachi 3:8–9 from context; verify against a clearer copy."
+      },
+      {
+        "id": "robo3-somo10-p113-q10-q11",
+        "page": 113,
+        "location": "Jumatano, swali la 10; Alhamisi, swali la 11",
+        "issue": "Long quotations have blurred words and page-edge distortion.",
+        "used": "Rendered only the readable wording; omissions are shown with ellipses and REVIEW markers."
+      },
+      {
+        "id": "robo3-somo10-p114-q12",
+        "page": 114,
+        "location": "Alhamisi, swali la 12, Maelezo",
+        "issue": "The opening of the quotation and several words near its ending are blurred.",
+        "used": "Transcribed the readable wording and marked the passage for comparison with a clearer scan."
+      }
+    ],
     "11": [
       {
         "id": "robo3-somo11-q4",
