@@ -1884,6 +1884,60 @@
         }
       ]
     },
+    "3": {
+      "title": {
+        "sw": "Mavazi na Tabia ya Mkristo",
+        "ru": "Одежда и характер христианина",
+        "en": "The Christian’s Dress and Character"
+      },
+      "points": [
+        {
+          "sw": "Mungu huchukia kiburi na majivuno; unyenyekevu ni muhimu katika maisha ya Mkristo.",
+          "ru": "Бог ненавидит гордость и высокомерие; смирение важно в жизни христианина.",
+          "en": "God hates pride and arrogance; humility is essential in Christian life."
+        },
+        {
+          "sw": "Kiburi hutangulia uharibifu na kinaweza kumfanya mtu aanguke, kama mfano wa Shetani unavyoonyesha.",
+          "ru": "Гордость предшествует погибели и может привести человека к падению, как показывает пример сатаны.",
+          "en": "Pride goes before destruction and can lead a person to fall, as Satan’s example shows."
+        },
+        {
+          "sw": "Mungu huwapinga wenye kiburi, lakini huwapa wanyenyekevu neema.",
+          "ru": "Бог противится гордым, но даёт благодать смиренным.",
+          "en": "God opposes the proud but gives grace to the humble."
+        },
+        {
+          "sw": "Mavazi ya Mkristo yanapaswa kuwa ya kiasi na kuonyesha uzuri wa ndani, si majivuno ya nje.",
+          "ru": "Одежда христианина должна быть скромной и отражать внутреннюю красоту, а не внешнее тщеславие.",
+          "en": "A Christian’s clothing should be modest and reflect inner beauty rather than outward vanity."
+        },
+        {
+          "sw": "Mkristo anapaswa kujiepusha na kupenda dunia na kuonyesha imani kwa matendo ya haki.",
+          "ru": "Христианину следует избегать любви к миру и показывать веру праведными делами.",
+          "en": "A Christian should avoid love of the world and show faith through righteous deeds."
+        },
+        {
+          "sw": "Yesu ndiye Kielelezo cha unyenyekevu, upole, kutolipiza kisasi na huruma.",
+          "ru": "Иисус — пример смирения, кротости, отказа от мести и сострадания.",
+          "en": "Jesus is the example of humility, gentleness, refusing revenge, and compassion."
+        },
+        {
+          "sw": "Roho Mtakatifu hukuza ndani yetu upendo, furaha, amani, uvumilivu, wema, upole na kiasi.",
+          "ru": "Святой Дух развивает в нас любовь, радость, мир, терпение, доброту, кротость и воздержание.",
+          "en": "The Holy Spirit develops love, joy, peace, patience, kindness, gentleness, and self-control in us."
+        },
+        {
+          "sw": "Tunapaswa kuwaheshimu wengine, kuwajali, kulipa mabaya kwa mema na kutafuta amani.",
+          "ru": "Нам следует уважать других, заботиться о них, воздавать за зло добром и искать мира.",
+          "en": "We should respect others, care for them, repay evil with good, and seek peace."
+        },
+        {
+          "sw": "Yesu aliahidi kwamba wenye upole watairithi nchi.",
+          "ru": "Иисус обещал, что кроткие наследуют землю.",
+          "en": "Jesus promised that the meek will inherit the earth."
+        }
+      ]
+    },
     "6": {
       "title": {
         "sw": "Hukumu",
