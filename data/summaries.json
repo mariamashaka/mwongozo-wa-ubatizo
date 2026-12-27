@@ -1771,6 +1771,65 @@
     }
   },
   "4": {
+    "1": {
+      "title": {
+        "sw": "Uaminifu na Haki",
+        "ru": "Верность и честность",
+        "en": "Faithfulness and Honesty"
+      },
+      "points": [
+        {
+          "sw": "Amri ya nane inakataza kuiba. Wizi hauhusu mali na fedha pekee, bali pia unaweza kuharibu jina la mtu na kuhusisha kutokuwa mwaminifu katika kazi na biashara.",
+          "ru": "Восьмая заповедь запрещает воровство. Оно касается не только денег и имущества, но также может выражаться в порочащих словах о человеке, нечестности на работе и обмане в торговле.",
+          "en": "The eighth commandment forbids stealing. Theft concerns not only money and property but can also include damaging another person’s reputation, dishonesty at work, and deception in business."
+        },
+        {
+          "sw": "Uaminifu unahitajika katika mambo madogo na makubwa; mbele za Mungu hakuna wizi mdogo unaokubalika.",
+          "ru": "Верность необходима как в малом, так и в большом; перед Богом нет допустимого «маленького» воровства.",
+          "en": "Faithfulness is required in both small and great matters; in God’s sight, no ‘small’ theft is acceptable."
+        },
+        {
+          "sw": "Mungu anataka watu wenye hekima, tabia njema, uaminifu na moyo mkamilifu wamwakilishe.",
+          "ru": "Бог желает, чтобы Его представляли люди мудрые, обладающие добрым характером, верностью и цельностью сердца.",
+          "en": "God wants people who are wise, of good character, faithful, and wholehearted to represent Him."
+        },
+        {
+          "sw": "Wakristo wanapaswa kuonyesha imani yao kwa mwenendo mzuri na kuwatendea wanyonge kwa haki, bila kuwadhulumu.",
+          "ru": "Христиане должны показывать свою веру добрым поведением, справедливо относиться к слабым и не притеснять их.",
+          "en": "Christians should demonstrate their faith through good conduct, treat the vulnerable justly, and not oppress them."
+        },
+        {
+          "sw": "Udanganyifu huwadhuru wengine na pia humdhuru mtu mwenyewe; faida inayopatikana kwa kuwadhuru wengine hugeuka kuwa hasara.",
+          "ru": "Обман причиняет вред другим и самому обманщику; выгода, полученная за счёт других, оборачивается потерей.",
+          "en": "Deception harms others and the deceiver; gain obtained by injuring others becomes a loss."
+        },
+        {
+          "sw": "Maandiko yanaonya kwamba siku za mwisho zitakuwa na udanganyifu mwingi. Mifano ya Anania na Safira, Gehazi na Akani inaonyesha madhara ya kuchukua kisicho chako na kuficha dhambi kwa uongo.",
+          "ru": "Писание предупреждает, что в последние дни будет много обмана. Примеры Анании и Сапфиры, Гиезия и Ахана показывают последствия присвоения чужого и сокрытия греха ложью.",
+          "en": "Scripture warns that the last days will be marked by much deception. The examples of Ananias and Sapphira, Gehazi, and Achan show the consequences of taking what is not ours and hiding sin through lies."
+        },
+        {
+          "sw": "Ibilisi ndiye mwanzilishi wa uongo. Mungu anachukia uongo na anapendezwa na wale wanaotenda kwa uaminifu.",
+          "ru": "Дьявол является источником лжи. Бог ненавидит ложь и радуется тем, кто поступает честно.",
+          "en": "The devil is the originator of lies. God hates falsehood and delights in those who act faithfully."
+        },
+        {
+          "sw": "Uongo unaweza kufanywa hata bila maneno, kwa ishara au kwa kukaa kimya. Hakuna uongo mdogo machoni pa Mungu.",
+          "ru": "Лгать можно и без слов — жестами или молчанием. В глазах Бога нет незначительной лжи.",
+          "en": "A person can lie without words, through gestures or silence. No lie is insignificant in God’s sight."
+        },
+        {
+          "sw": "Yesu ndiye kweli; Roho wa kweli yuko pamoja na waumini. Mawazo yetu huathiri maisha na matendo yetu.",
+          "ru": "Иисус есть истина; Дух истины пребывает с верующими. Наши мысли влияют на нашу жизнь и поступки.",
+          "en": "Jesus is the truth, and the Spirit of truth is with believers. Our thoughts influence our lives and actions."
+        },
+        {
+          "sw": "Tunapaswa kuwa na mawazo mema na kusema kweli. Mungu anataka watu wake wawe katika umoja.",
+          "ru": "Нам следует иметь добрые мысли и говорить правду. Бог желает, чтобы Его народ пребывал в единстве.",
+          "en": "We should have good thoughts and speak the truth. God desires His people to live in unity."
+        }
+      ]
+    },
     "6": {
       "title": {
         "sw": "Hukumu",
