@@ -46,9 +46,9 @@
             "EXO.20.15"
           ],
           "rasmi": {
-            "sw": "Kuiba hakuhusiani tu na pesa na mali. Mtu anaweza kuiba jina zuri la mwingine kwa kumsema vibaya. Mwanafunzi anaweza kuiba mali ya mwingine au kutokuwa mwaminifu kwa mwenzake. Mfanyakazi anaweza kupuuza kazi na hivyo kutokuwa mwaminifu kwa mwajiri wake, ambaye humlipa mshahara. Mungu anawahukumu wale watumiao mizani na vipimo vya uongo katika biashara (Mambo ya Walawi 19:35, 36). Mahali pengine tunasoma, “Kuuza kitu kwa bei isiyo sawa na thamani yake, kwa kutumia kutokujua kwa yule anayenunua ili upate faida kubwa, ni udanganyifu.” 4T, uk. ... Uaminifu unahusu mambo madogo na makubwa. Mtu aibaye kitu kidogo leo anatazamiwa kuchukua kitu kikubwa kesho. Mbele za Mungu haidhuru unaiba kitu kikubwa au kidogo.",
-            "ru": "Воровство связано не только с деньгами и имуществом. Человек может украсть доброе имя другого, злословя о нём. Ученик может присвоить чужую вещь или поступить нечестно по отношению к товарищу. Работник может пренебрегать работой и тем самым быть неверным работодателю, который платит ему зарплату. Бог осуждает тех, кто использует в торговле неверные весы и меры (Левит 19:35, 36). В другом месте говорится: «Продать вещь по цене, не соответствующей её действительной стоимости, воспользовавшись незнанием покупателя ради большой выгоды, — это обман». 4T, с. ... Верность касается как малых, так и больших дел. Тот, кто сегодня крадёт что-то малое, завтра может присвоить большее. Перед Богом не имеет значения, украдено большое или малое.",
-            "en": "Stealing does not concern money and property alone. A person can steal another person’s good name by speaking evil of them. A student can take another person’s property or act dishonestly towards a fellow student. A worker can neglect the work and thus be unfaithful to the employer who pays the wages. God condemns those who use dishonest scales and measures in business (Leviticus 19:35, 36). Elsewhere we read, “To sell an article for a price that does not match its value, taking advantage of the buyer’s lack of knowledge in order to make a large profit, is deception.” 4T, p. ... Faithfulness concerns both small and great matters. A person who steals something small today may take something greater tomorrow. Before God it makes no difference whether what is stolen is great or small."
+            "sw": "Kuiba hakuhusiani tu na pesa na mali. Mtu anaweza kuiba jina zuri la mwingine kwa kumsema vibaya. Mwanafunzi anaweza kuiba mali ya mwingine au kutokuwa mwaminifu kwa mwenzake. Mfanyakazi anaweza kupuuza kazi na hivyo kutokuwa mwaminifu kwa mwajiri wake, ambaye humlipa mshahara. Mungu anawahukumu wale watumiao mizani na vipimo vya uongo katika biashara (Mambo ya Walawi 19:35, 36). Mahali pengine tunasoma, “Kuuza kitu kwa bei isiyo sawa na thamani yake, kwa kutumia kutokujua kwa yule anayenunua ili upate faida kubwa, ni udanganyifu.” 4T, uk. 458 Uaminifu unahusu mambo madogo na makubwa. Mtu aibaye kitu kidogo leo anatazamiwa kuchukua kitu kikubwa kesho. Mbele za Mungu haidhuru unaiba kitu kikubwa au kidogo.",
+            "ru": "Воровство связано не только с деньгами и имуществом. Человек может украсть доброе имя другого, злословя о нём. Ученик может присвоить чужую вещь или поступить нечестно по отношению к товарищу. Работник может пренебрегать работой и тем самым быть неверным работодателю, который платит ему зарплату. Бог осуждает тех, кто использует в торговле неверные весы и меры (Левит 19:35, 36). В другом месте говорится: «Продать вещь по цене, не соответствующей её действительной стоимости, воспользовавшись незнанием покупателя ради большой выгоды, — это обман». 4T, с. 458 Верность касается как малых, так и больших дел. Тот, кто сегодня крадёт что-то малое, завтра может присвоить большее. Перед Богом не имеет значения, украдено большое или малое.",
+            "en": "Stealing does not concern money and property alone. A person can steal another person’s good name by speaking evil of them. A student can take another person’s property or act dishonestly towards a fellow student. A worker can neglect the work and thus be unfaithful to the employer who pays the wages. God condemns those who use dishonest scales and measures in business (Leviticus 19:35, 36). Elsewhere we read, “To sell an article for a price that does not match its value, taking advantage of the buyer’s lack of knowledge in order to make a large profit, is deception.” 4T, p. 458 Faithfulness concerns both small and great matters. A person who steals something small today may take something greater tomorrow. Before God it makes no difference whether what is stolen is great or small."
           },
           "quiz": {
             "q": {
@@ -75,6 +75,11 @@
             ],
             "answer": 0,
             "hint": "EXO.20.15"
+          },
+          "muhtasari": {
+            "sw": "Amri ya nane inakataza kuiba. Wajibu wa uaminifu unahusu mali, kazi, biashara na jina la mtu; hata kuchukua kitu kidogo ni kosa.",
+            "ru": "Восьмая заповедь запрещает красть. Верность касается имущества, работы, торговли и доброго имени человека; даже присвоение малого является неправильным поступком.",
+            "en": "The eighth commandment forbids stealing. Faithfulness concerns property, work, business, and a person’s good name; taking even a small thing is wrong."
           }
         },
         {
@@ -87,12 +92,17 @@
           "refs": [
             "ACT.6.3",
             "MAT.5.48",
-            "PSA.15"
+            "PSA.15.1-5"
           ],
           "rasmi": {
             "sw": "",
             "ru": "",
             "en": ""
+          },
+          "muhtasari": {
+            "sw": "Mungu anataka wawakilishi wake wawe watu wenye hekima, wanaojulikana kwa uaminifu na ukamilifu wa tabia, wanaotenda haki na kusema kweli.",
+            "ru": "Бог желает, чтобы Его представляли мудрые люди, известные верностью и цельностью характера, поступающие справедливо и говорящие правду.",
+            "en": "God wants His representatives to be wise people, known for faithfulness and integrity, who act justly and speak the truth."
           }
         }
       ]
@@ -152,6 +162,11 @@
             ],
             "answer": 2,
             "hint": "MAT.5.16; 1PE.2.12"
+          },
+          "muhtasari": {
+            "sw": "Watu wanapaswa kuona matendo mema katika maisha ya Wakristo. Mwenendo wao unapaswa kuwa wa uaminifu na wa haki mbele za Mungu na wanadamu.",
+            "ru": "Люди должны видеть добрые дела в жизни христиан. Их поведение должно быть честным и справедливым перед Богом и людьми.",
+            "en": "People should see good works in the lives of Christians. Their conduct should be honest and just before God and humanity."
           }
         },
         {
@@ -169,6 +184,11 @@
             "sw": "Watu wasipokuwa waaminifu, hawawadhuru wale tu wawakooseao, bali pia mtu asiye kuwa mwaminifu huidhuru nafsi yake mwenyewe. Udanganyifu ni mwanzo wa kupoa kunakowakumba watu wengi wanaodai kuiamini kweli. “Kadiri mtu anapojinufaisha huku akiwadhurumu wenzake ndivyo ambavyo roho yake itabakia kuwa ngumu kuvutwa na Roho wa Mungu. Mapato yaliyopatikana kwa namna hiyo ni hasara ya kutisha.” 4T, uk. 490.",
             "ru": "Когда люди поступают нечестно, они вредят не только тем, кого обманывают: нечестный человек причиняет вред и собственной душе. Обман становится началом духовного охлаждения, которое постигает многих, заявляющих о вере в истину. «Чем больше человек извлекает выгоду для себя, причиняя вред другим, тем более ожесточённой становится его душа и тем труднее Святому Духу воздействовать на неё. Доход, полученный таким образом, оборачивается страшной потерей». 4T, с. 490.",
             "en": "When people are dishonest, they harm not only those whom they wrong; a dishonest person also harms their own soul. Deception is the beginning of the spiritual decline that affects many who claim to believe the truth. “The more a person benefits himself while injuring others, the more his soul remains hardened against the influence of the Spirit of God. The gain obtained in this way is a terrible loss.” 4T, p. 490."
+          },
+          "muhtasari": {
+            "sw": "Wakristo hawapaswi kuwadhulumu wanyonge au kuwanyang’anya haki zao. Wanapaswa kuwatendea kwa haki na kuwalinda dhidi ya ukandamizaji.",
+            "ru": "Христиане не должны притеснять слабых или лишать их прав. Им следует поступать с ними справедливо и защищать от угнетения.",
+            "en": "Christians should not oppress the vulnerable or deprive them of their rights. They should treat them justly and protect them from oppression."
           }
         }
       ]
@@ -226,6 +246,11 @@
             ],
             "answer": 1,
             "hint": "MAT.24.24; 2TI.3.13"
+          },
+          "muhtasari": {
+            "sw": "Siku za mwisho kutakuwa na udanganyifu mkuu na wa namna nyingi; hali hii itazidi kuwa mbaya tunapokaribia mwisho wa dunia.",
+            "ru": "В последние дни будет великое и разнообразное обольщение; по мере приближения конца мира положение будет ухудшаться.",
+            "en": "The last days will be marked by great and varied deception; this condition will worsen as the end of the world approaches."
           }
         },
         {
@@ -244,6 +269,11 @@
             "sw": "Kuivunja ahadi takatifu ni sawa na kuiba, ni kama kumwibia mwanadamu au Mungu.",
             "ru": "Нарушить священное обещание — всё равно что украсть, словно обокрасть человека или Бога.",
             "en": "To break a sacred promise is equivalent to stealing; it is like robbing a human being or God."
+          },
+          "muhtasari": {
+            "sw": "Anania na Safira walidanganya kuhusu fedha walizotoa. Gehazi alichukua zawadi kwa udanganyifu, na Akani alichukua vitu vilivyokatazwa na kuvificha. Kila mmoja alijaribu kuficha kosa lake kwa uongo.",
+            "ru": "Анания и Сапфира солгали о деньгах, которые принесли. Гиезий обманом получил подарки, а Ахан взял запрещённые вещи и спрятал их. Каждый пытался скрыть свой проступок ложью.",
+            "en": "Ananias and Sapphira lied about the money they brought. Gehazi deceitfully took gifts, and Achan took forbidden goods and hid them. Each tried to conceal wrongdoing through deception."
           }
         }
       ]
@@ -276,9 +306,9 @@
             "en": ""
           },
           "muhtasari": {
-            "sw": "Yesu anamtaja Ibilisi kuwa mwongo na baba wa uongo.",
-            "ru": "Иисус называет дьявола лжецом и отцом лжи.",
-            "en": "Jesus identifies the devil as a liar and the father of lies."
+            "sw": "Ibilisi ndiye mwanzilishi wa uongo; Yesu anamwita mwongo na baba wa uongo.",
+            "ru": "Дьявол — источник лжи; Иисус называет его лжецом и отцом лжи.",
+            "en": "The devil is the originator of lies; Jesus calls him a liar and the father of lies."
           },
           "quiz": {
             "q": {
@@ -324,9 +354,9 @@
             "en": "We should remember that God knows everything; we cannot deceive Him. Read Hebrews 4:13."
           },
           "muhtasari": {
-            "sw": "Uongo ni chukizo kwa Mungu, lakini watu wanaotenda kwa uaminifu humpendeza. Mungu anajua yote na hakuna kinachofichika mbele zake.",
-            "ru": "Ложь отвратительна Богу, а поступающие честно радуют Его. Бог знает всё, и ничто не скрыто от Него.",
-            "en": "Lying is an abomination to God, but those who act faithfully please Him. God knows everything, and nothing is hidden from Him."
+            "sw": "Mungu huchukia midomo ya uongo, lakini wale wanaotenda kwa uaminifu humpendeza. Mungu anajua yote, hivyo hakuna udanganyifu unaoweza kufichwa kwake.",
+            "ru": "Бог ненавидит лживые уста, но поступающие верно радуют Его. Бог знает всё, поэтому от Него невозможно скрыть обман.",
+            "en": "God hates lying lips, but those who act faithfully delight Him. God knows everything, so no deception can be hidden from Him."
           }
         },
         {
@@ -344,6 +374,11 @@
             "sw": "Watu wanaweza kudanganya bila kusema neno. Wanaweza kufanya hivyo kwa kuinamisha kichwa, kukunja uso, kupunga mkono, au kwa kukaa kimya. Lakini, hakuna uongo mdogo machoni pa Mungu. “Ni bora kufa kuliko kufanya dhambi; ni bora kupungukiwa kuliko kudanganya; ni bora kuwa na njaa kuliko kudanganya.” uk., 495.",
             "ru": "Люди могут обманывать, не произнося ни слова. Они могут делать это, кивая головой, хмурясь, махая рукой или храня молчание. Но в глазах Бога нет маленькой лжи. «Лучше умереть, чем согрешить; лучше терпеть недостаток, чем обманывать; лучше голодать, чем обманывать». с. 495.",
             "en": "People can deceive without saying a word. They may do so by nodding, frowning, waving a hand, or remaining silent. But no lie is small in the sight of God. “It is better to die than to sin; better to suffer want than to deceive; better to be hungry than to deceive.” p. 495."
+          },
+          "muhtasari": {
+            "sw": "Waongo hawataepuka hukumu ya Mungu. Ufunuo unaeleza mwisho wao katika ziwa la moto; Mungu pia atawahukumu wale wanaoshuhudia uongo.",
+            "ru": "Лжецы не избегут Божьего суда. Откровение говорит об их конце в озере огненном; Бог также будет судить лжесвидетелей.",
+            "en": "Liars will not escape God’s judgment. Revelation describes their end in the lake of fire; God will also judge those who bear false witness."
           }
         }
       ]
@@ -378,9 +413,9 @@
             "en": ""
           },
           "muhtasari": {
-            "sw": "Yesu ndiye njia, kweli na uzima. Roho wa kweli hukaa pamoja na waumini, na Neno lilifanyika mwili.",
-            "ru": "Иисус есть путь, истина и жизнь. Дух истины пребывает с верующими, и Слово стало плотью.",
-            "en": "Jesus is the way, the truth, and the life. The Spirit of truth remains with believers, and the Word became flesh."
+            "sw": "Yesu ndiye njia, kweli na uzima. Roho Mtakatifu ni Roho wa kweli, na Neno lilifanyika mwili.",
+            "ru": "Иисус есть путь, истина и жизнь. Святой Дух — Дух истины, и Слово стало плотью.",
+            "en": "Jesus is the way, the truth, and the life. The Holy Spirit is the Spirit of truth, and the Word became flesh."
           },
           "quiz": {
             "q": {
@@ -424,6 +459,11 @@
             "sw": "Tunaishi na kutenda kulingana na namna tufikiriavyo. “Kama aonavyo nafsini mwake, ndivyo alivyo.” Mithali 23:7.",
             "ru": "Мы живём и поступаем в соответствии с тем, как мыслим. «Каковы мысли в душе его, таков и он». Притчи 23:7.",
             "en": "We live and act according to the way we think. “As he thinks in his heart, so is he.” Proverbs 23:7."
+          },
+          "muhtasari": {
+            "sw": "Tunapaswa kuwa na mawazo ya kweli na ya ndani, kwa kuwa maisha na matendo yetu hufuata namna tunavyofikiri.",
+            "ru": "Нам следует иметь истинные и искренние мысли, потому что наша жизнь и поступки соответствуют нашему мышлению.",
+            "en": "We should have truthful and sincere thoughts, because our lives and actions follow the way we think."
           }
         },
         {
@@ -442,6 +482,11 @@
             "sw": "",
             "ru": "",
             "en": ""
+          },
+          "muhtasari": {
+            "sw": "Tunapaswa kusema kweli na kutenda kwa uaminifu, kuacha uongo na kuishi kwa amani. Mungu anafanya watu wake kuwa taifa moja na kuwaunganisha.",
+            "ru": "Нам следует говорить правду, поступать честно, отказаться от лжи и жить в мире. Бог делает Свой народ одним народом и объединяет его.",
+            "en": "We should speak the truth, act faithfully, reject lies, and live in peace. God makes His people one nation and unites them."
           }
         }
       ]
