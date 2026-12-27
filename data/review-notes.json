@@ -986,6 +986,43 @@
         "issue": "The second reference appears to be Galatians 2:20; verify against the original page.",
         "used_text": "Colossians 3:5 and Galatians 2:20 are included as read from the image."
       }
+    ],
+    "3": [
+      {
+        "id": "robo4-somo3-p129-q6",
+        "page": 129,
+        "location": "Jumanne, swali la 6, Maelezo",
+        "issue": "The explanation continues across the page break. Main passage is legible across pages 129–130.",
+        "used_text": "Transcribed as a continuous paragraph from both page images."
+      },
+      {
+        "id": "robo4-somo3-p130-q7",
+        "page": 130,
+        "location": "Jumanne, swali la 7, Maelezo",
+        "issue": "Several words near the right margin are obscured. The phrase 'Haku[takiwi]' is uncertain.",
+        "used_text": "Unclear phrase marked with brackets in the Swahili transcription; translations follow the likely reading."
+      },
+      {
+        "id": "robo4-somo3-p130-q8",
+        "page": 130,
+        "location": "Jumanne, swali la 8, Maelezo",
+        "issue": "Right-edge text is partly obscured in the second quotation. Main meaning and references Ev p.272 and 1T p.132 are visible.",
+        "used_text": "Passage transcribed conservatively; verify words at right margin."
+      },
+      {
+        "id": "robo4-somo3-p130-p131-q9",
+        "page": 130,
+        "location": "Jumatano, swali la 9, Maelezo continued on page 131",
+        "issue": "Quotation continues across the page break. Both pages were used; far-right words are slightly blurred.",
+        "used_text": "The page 131 continuation about bearing one another's burdens is included."
+      },
+      {
+        "id": "robo4-somo3-p129-q1-q5",
+        "page": 129,
+        "location": "Jumapili–Jumatatu, maswali ya 1–5",
+        "issue": "Text and Bible references are clear in the supplied scan.",
+        "used_text": "Transcribed from the visible text."
+      }
     ]
   }
 }
