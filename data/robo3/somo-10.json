@@ -251,6 +251,32 @@
             "sw": "Kabila la Lawi halikupewa kazi ya kugawanya nchi ya ahadi. Mungu alikuwa amewawekea kazi ya hema yake ya kukutania. Hawakujishughulisha na kazi za kawaida bali walijishughulisha na kazi zao takatifu. Mungu aliwaamuru watumie zaka. Nao pia walikuwa wakirudisha zaka zao.",
             "ru": "Колену Левия не было поручено разделять землю обетованную. Бог назначил им служение при Своей скинии собрания. Они не занимались обычным трудом, но исполняли своё священное служение. Бог повелел обеспечивать их десятиной. Они также возвращали свою десятину.",
             "en": "The tribe of Levi was not given a share in dividing the promised land. God had assigned them the work of His tent of meeting. They did not engage in ordinary occupations but devoted themselves to their sacred service. God commanded that they be supported by the tithe. They too returned their own tithe."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Zaka ilitolewa kwa Walawi kwa sababu gani?",
+              "ru": "Почему десятина отдавалась левитам?",
+              "en": "Why was the tithe given to the Levites?"
+            },
+            "options": [
+              {
+                "sw": "Ili kuwategemeza katika huduma yao takatifu.",
+                "ru": "Чтобы поддерживать их в священном служении.",
+                "en": "To support them in their sacred ministry."
+              },
+              {
+                "sw": "Ili wanunue mashamba mengi.",
+                "ru": "Чтобы они покупали больше полей.",
+                "en": "So they could buy more fields."
+              },
+              {
+                "sw": "Ili wasiwe na wajibu wowote wa kidini.",
+                "ru": "Чтобы у них не было никаких религиозных обязанностей.",
+                "en": "So they would have no religious duties."
+              }
+            ],
+            "answer": 0,
+            "hint": "NUM.18.21"
           }
         },
         {
