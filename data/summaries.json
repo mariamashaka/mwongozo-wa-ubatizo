@@ -1830,6 +1830,60 @@
         }
       ]
     },
+    "2": {
+      "title": {
+        "sw": "Usafi wa Maisha",
+        "ru": "Чистота жизни",
+        "en": "Purity of Life"
+      },
+      "points": [
+        {
+          "sw": "Choyo na kupenda tamaa za mwili ni dhambi; maisha ya Kikristo yanahitaji moyo na mawazo safi.",
+          "ru": "Алчность и потакание плотским желаниям являются грехом; христианская жизнь требует чистого сердца и мыслей.",
+          "en": "Greed and indulgence in bodily desires are sinful; Christian life requires a pure heart and mind."
+        },
+        {
+          "sw": "Amri ya saba inakataza uzinzi na pia mawazo, tamaa na desturi zinazochochea uchafu.",
+          "ru": "Седьмая заповедь запрещает прелюбодеяние, а также мысли, желания и привычки, ведущие к нечистоте.",
+          "en": "The seventh commandment forbids adultery as well as thoughts, desires, and habits that lead to impurity."
+        },
+        {
+          "sw": "Paulo alilinganisha maisha ya Mkristo na mashindano ya riadha: tunahitaji nidhamu, kujizuia na juhudi za kudumu.",
+          "ru": "Павел сравнил христианскую жизнь со спортивным состязанием: нам нужны дисциплина, самообладание и постоянные усилия.",
+          "en": "Paul compared Christian life to an athletic contest: we need discipline, self-control, and sustained effort."
+        },
+        {
+          "sw": "Mithali 6:32 inaonya kwamba anayefanya uzinzi hana akili na anajiangamiza mwenyewe.",
+          "ru": "Притчи 6:32 предупреждают, что совершающий прелюбодеяние лишён рассудительности и губит самого себя.",
+          "en": "Proverbs 6:32 warns that a person who commits adultery lacks understanding and destroys himself."
+        },
+        {
+          "sw": "Yesu alisema uchafu hutoka ndani ya moyo; tamaa huanza moyoni kabla ya tendo la nje.",
+          "ru": "Иисус сказал, что нечистота исходит из сердца; желание начинается внутри, прежде чем проявиться во внешнем поступке.",
+          "en": "Jesus said impurity comes from the heart; desire begins within before it becomes an outward action."
+        },
+        {
+          "sw": "Maneno yanapaswa kujenga na kutoa neema, si kuharibu. Mawazo yetu yaelekezwe kwenye yaliyo ya kweli, safi na yenye sifa njema.",
+          "ru": "Слова должны созидать и приносить благодать, а не разрушать. Наши мысли следует направлять на истинное, чистое и достойное похвалы.",
+          "en": "Words should build others up and give grace, not harm. Our thoughts should be directed towards what is true, pure, and praiseworthy."
+        },
+        {
+          "sw": "Kujitawala huimarishwa kwa mazoezi; mawazo na matendo mema yanaweza kuwa mazoea.",
+          "ru": "Самообладание укрепляется практикой; добрые мысли и поступки могут стать привычкой.",
+          "en": "Self-control is strengthened through practice; good thoughts and actions can become habits."
+        },
+        {
+          "sw": "Tunapaswa kuyaua matendo ya mwili na kuishi kwa imani katika Kristo, tukitegemea nguvu zake.",
+          "ru": "Нам следует умерщвлять дела плоти и жить верой во Христа, полагаясь на Его силу.",
+          "en": "We should put to death the deeds of the flesh and live by faith in Christ, relying on His strength."
+        },
+        {
+          "sw": "Mtu anayemtarajia Kristo anapaswa kuwa na moyo safi na kujitakasa kama Kristo alivyo.",
+          "ru": "Человек, ожидающий Христа, должен иметь чистое сердце и очищать себя, как чист Христос.",
+          "en": "A person who awaits Christ should have a pure heart and purify themselves as Christ is pure."
+        }
+      ]
+    },
     "6": {
       "title": {
         "sw": "Hukumu",
