@@ -1,0 +1,463 @@
+{
+  "title": {
+    "sw": "Uaminifu na Haki",
+    "ru": "Верность и честность",
+    "en": "Faithfulness and Honesty"
+  },
+  "fungu_ref": [
+    "PRO.12.22"
+  ],
+  "fungu": {
+    "sw": "“Midomo ya uongo ni chukizo kwa Bwana, Bali watendao uaminifu ndio furaha yake.” Mithali 12:22.",
+    "ru": "«Лживые уста — мерзость пред Господом, а поступающие верно — благоугодны Ему». Притчи 12:22.",
+    "en": "“Lying lips are an abomination to the LORD, but those who deal faithfully are His delight.” Proverbs 12:22."
+  },
+  "kusudi": {
+    "sw": "Kumfahamu Mungu katika sura yake ya uaminifu na haki.",
+    "ru": "Познать Бога в Его верности и справедливости.",
+    "en": "To know God in His faithfulness and righteousness."
+  },
+  "utangulizi": {
+    "sw": "Somo hili litaelezea kanuni inayokataza kutamani, kama inavyofafanuliwa katika moja ya Amri Kumi za Mungu. Kanuni hii inahusiana sana na kuiba na kudanganya. Tutaona kwamba uaminifu na haki havielezei tu wajibu wetu kwa Mungu, bali pia huelezea wajibu wetu kwa mwanadamu.",
+    "ru": "Этот урок объясняет принцип, запрещающий пожелание чужого, как он представлен в одной из Десяти Божьих заповедей. Этот принцип тесно связан с воровством и обманом. Мы увидим, что верность и честность определяют не только наши обязанности перед Богом, но и наши обязанности перед людьми.",
+    "en": "This lesson explains the principle that forbids coveting, as presented in one of God’s Ten Commandments. This principle is closely related to stealing and deception. We will see that faithfulness and honesty describe not only our duties to God but also our duties to other people."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Uaminifu Wafasiliwa",
+        "ru": "Что означает верность",
+        "en": "Faithfulness Defined"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Ujumbe wa amri ya nane ni nini? Kutoka 20:15.",
+            "ru": "Каково содержание восьмой заповеди? Исход 20:15.",
+            "en": "What is the message of the eighth commandment? Exodus 20:15."
+          },
+          "refs": [
+            "EXO.20.15"
+          ],
+          "rasmi": {
+            "sw": "Kuiba hakuhusiani tu na pesa na mali. Mtu anaweza kuiba jina zuri la mwingine kwa kumsema vibaya. Mwanafunzi anaweza kuiba mali ya mwingine au kutokuwa mwaminifu kwa mwenzake. Mfanyakazi anaweza kupuuza kazi na hivyo kutokuwa mwaminifu kwa mwajiri wake, ambaye humlipa mshahara. Mungu anawahukumu wale watumiao mizani na vipimo vya uongo katika biashara (Mambo ya Walawi 19:35, 36). Mahali pengine tunasoma, “Kuuza kitu kwa bei isiyo sawa na thamani yake, kwa kutumia kutokujua kwa yule anayenunua ili upate faida kubwa, ni udanganyifu.” 4T, uk. ... Uaminifu unahusu mambo madogo na makubwa. Mtu aibaye kitu kidogo leo anatazamiwa kuchukua kitu kikubwa kesho. Mbele za Mungu haidhuru unaiba kitu kikubwa au kidogo.",
+            "ru": "Воровство связано не только с деньгами и имуществом. Человек может украсть доброе имя другого, злословя о нём. Ученик может присвоить чужую вещь или поступить нечестно по отношению к товарищу. Работник может пренебрегать работой и тем самым быть неверным работодателю, который платит ему зарплату. Бог осуждает тех, кто использует в торговле неверные весы и меры (Левит 19:35, 36). В другом месте говорится: «Продать вещь по цене, не соответствующей её действительной стоимости, воспользовавшись незнанием покупателя ради большой выгоды, — это обман». 4T, с. ... Верность касается как малых, так и больших дел. Тот, кто сегодня крадёт что-то малое, завтра может присвоить большее. Перед Богом не имеет значения, украдено большое или малое.",
+            "en": "Stealing does not concern money and property alone. A person can steal another person’s good name by speaking evil of them. A student can take another person’s property or act dishonestly towards a fellow student. A worker can neglect the work and thus be unfaithful to the employer who pays the wages. God condemns those who use dishonest scales and measures in business (Leviticus 19:35, 36). Elsewhere we read, “To sell an article for a price that does not match its value, taking advantage of the buyer’s lack of knowledge in order to make a large profit, is deception.” 4T, p. ... Faithfulness concerns both small and great matters. A person who steals something small today may take something greater tomorrow. Before God it makes no difference whether what is stolen is great or small."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ujumbe wa amri ya nane ni nini? Kutoka 20:15.",
+              "ru": "Каково содержание восьмой заповеди? Исход 20:15.",
+              "en": "What is the message of the eighth commandment? Exodus 20:15."
+            },
+            "options": [
+              {
+                "sw": "Amri ya nane inakataza kuiba.",
+                "ru": "Восьмая заповедь запрещает красть.",
+                "en": "The eighth commandment forbids stealing."
+              },
+              {
+                "sw": "Amri ya nane inakataza kusema kweli pekee.",
+                "ru": "Восьмая заповедь запрещает только говорить правду.",
+                "en": "The eighth commandment forbids only telling the truth."
+              },
+              {
+                "sw": "Amri ya nane inahusu ibada ya sanamu.",
+                "ru": "Восьмая заповедь касается поклонения идолам.",
+                "en": "The eighth commandment concerns idol worship."
+              }
+            ],
+            "answer": 0,
+            "hint": "EXO.20.15"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Ni watu wa namna gani unadhani Mungu anataka wamwakilishe? Matendo 6:3; Mathayo 5:48; Zaburi 15.",
+            "ru": "Какого рода людей, по вашему мнению, Бог желает видеть Своими представителями? Деяния 6:3; Матфея 5:48; Псалом 14.",
+            "en": "What kind of people do you think God wants to represent Him? Acts 6:3; Matthew 5:48; Psalm 15."
+          },
+          "refs": [
+            "ACT.6.3",
+            "MAT.5.48",
+            "PSA.15"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Uaminifu na Wajibu kwa Wengine",
+        "ru": "Верность и обязанности перед другими",
+        "en": "Faithfulness and Our Duty to Others"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Watu wanaweza kutazamia nini kwa wale wajifitao kuwa Wakristo? Mathayo 5:16; Warumi 3:13 (Sehemu ya Kwanza); 2 Wakorintho 8:21; 1 Petro 2:12.",
+            "ru": "Чего люди могут ожидать от тех, кто называет себя христианами? Матфея 5:16; Римлянам 3:13 (первая часть); 2 Коринфянам 8:21; 1 Петра 2:12.",
+            "en": "What may people expect from those who profess to be Christians? Matthew 5:16; Romans 3:13 (first part); 2 Corinthians 8:21; 1 Peter 2:12."
+          },
+          "refs": [
+            "MAT.5.16",
+            "ROM.3.13",
+            "2CO.8.21",
+            "1PE.2.12"
+          ],
+          "rasmi": {
+            "sw": "Watu hawatawahukumu Wakristo kwa sababu ya utambulisho wao wa kikabila au kwa kutegemea mafundisho yao, isipokuwa kwa mwenendo wa maisha yao.",
+            "ru": "Люди будут судить о христианах не по их этнической принадлежности и не только по их учениям, а по образу их жизни.",
+            "en": "People will judge Christians not by their ethnic identity or merely by their teachings, but by the conduct of their lives."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Watu wanaweza kutazamia nini kwa wale wajifitao kuwa Wakristo? Mathayo 5:16; Warumi 3:13 (Sehemu ya Kwanza); 2 Wakorintho 8:21; 1 Petro 2:12.",
+              "ru": "Чего люди могут ожидать от тех, кто называет себя христианами? Матфея 5:16; Римлянам 3:13 (первая часть); 2 Коринфянам 8:21; 1 Петра 2:12.",
+              "en": "What may people expect from those who profess to be Christians? Matthew 5:16; Romans 3:13 (first part); 2 Corinthians 8:21; 1 Peter 2:12."
+            },
+            "options": [
+              {
+                "sw": "Kwa mwenendo wao wa maisha.",
+                "ru": "По образу их жизни.",
+                "en": "By the conduct of their lives."
+              },
+              {
+                "sw": "Kwa mali zao.",
+                "ru": "По их богатству.",
+                "en": "By their wealth."
+              },
+              {
+                "sw": "Kwa kabila lao pekee.",
+                "ru": "Только по их племени.",
+                "en": "Only by their tribe."
+              }
+            ],
+            "answer": 2,
+            "hint": "MAT.5.16; 1PE.2.12"
+          }
+        },
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Wakristo wanatazamiwa kuwatendeaje wanyonge? Isaya 10:2 na Mithali 22:22.",
+            "ru": "Как христиане должны относиться к слабым и беззащитным? Исаия 10:2 и Притчи 22:22.",
+            "en": "How are Christians expected to treat the weak and vulnerable? Isaiah 10:2 and Proverbs 22:22."
+          },
+          "refs": [
+            "ISA.10.2",
+            "PRO.22.22"
+          ],
+          "rasmi": {
+            "sw": "Watu wasipokuwa waaminifu, hawawadhuru wale tu wawakooseao, bali pia mtu asiye kuwa mwaminifu huidhuru nafsi yake mwenyewe. Udanganyifu ni mwanzo wa kupoa kunakowakumba watu wengi wanaodai kuiamini kweli. “Kadiri mtu anapojinufaisha huku akiwadhurumu wenzake ndivyo ambavyo roho yake itabakia kuwa ngumu kuvutwa na Roho wa Mungu. Mapato yaliyopatikana kwa namna hiyo ni hasara ya kutisha.” 4T, uk. 490.",
+            "ru": "Когда люди поступают нечестно, они вредят не только тем, кого обманывают: нечестный человек причиняет вред и собственной душе. Обман становится началом духовного охлаждения, которое постигает многих, заявляющих о вере в истину. «Чем больше человек извлекает выгоду для себя, причиняя вред другим, тем более ожесточённой становится его душа и тем труднее Святому Духу воздействовать на неё. Доход, полученный таким образом, оборачивается страшной потерей». 4T, с. 490.",
+            "en": "When people are dishonest, they harm not only those whom they wrong; a dishonest person also harms their own soul. Deception is the beginning of the spiritual decline that affects many who claim to believe the truth. “The more a person benefits himself while injuring others, the more his soul remains hardened against the influence of the Spirit of God. The gain obtained in this way is a terrible loss.” 4T, p. 490."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Maonyo Dhidi ya Udanganyifu",
+        "ru": "Предостережения против обмана",
+        "en": "Warnings Against Deception"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Ni jambo gani lililobaki la siku za mwisho? Mathayo 24:24; 2 Timotheo 3:13.",
+            "ru": "Какое явление будет характерно для последних дней? Матфея 24:24; 2 Тимофею 3:13.",
+            "en": "What condition will prevail in the last days? Matthew 24:24; 2 Timothy 3:13."
+          },
+          "refs": [
+            "MAT.24.24",
+            "2TI.3.13"
+          ],
+          "rasmi": {
+            "sw": "Imetabiriwa kwamba siku zetu zitakuwa na udanganyifu mkuu. Tutazamia kuona udanganyifu wa namna nyingi. Kama vile nabii alivyosema zamani sana, “Maana kweli imeanguka katika njia kuu, na unyofu hauwezi kuingia.” (Isaya 59:14). Hali hii inaweza kutazamiwa kuwa mbaya zaidi tunapoukaribia mwisho wa dunia.",
+            "ru": "Предсказано, что в наши дни будет великое обольщение. Следует ожидать обмана самых разных видов. Как давно сказал пророк: «Истина преткнулась на площади, и честность не может войти» (Исаия 59:14). Можно ожидать, что по мере приближения конца мира положение будет становиться ещё хуже.",
+            "en": "It has been foretold that our days will be marked by great deception. We should expect to see many kinds of deception. As the prophet said long ago, “Truth has fallen in the street, and uprightness cannot enter” (Isaiah 59:14). This condition may be expected to become worse as we approach the end of the world."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni jambo gani lililobaki la siku za mwisho? Mathayo 24:24; 2 Timotheo 3:13.",
+              "ru": "Какое явление будет характерно для последних дней? Матфея 24:24; 2 Тимофею 3:13.",
+              "en": "What condition will prevail in the last days? Matthew 24:24; 2 Timothy 3:13."
+            },
+            "options": [
+              {
+                "sw": "Amani ya kudumu bila majaribu.",
+                "ru": "Постоянный мир без испытаний.",
+                "en": "Lasting peace without trials."
+              },
+              {
+                "sw": "Udanganyifu mkuu na wa namna nyingi.",
+                "ru": "Великое и разнообразное обольщение.",
+                "en": "Great and varied deception."
+              },
+              {
+                "sw": "Kutokuwepo kwa uongo kabisa.",
+                "ru": "Полное отсутствие лжи.",
+                "en": "The complete absence of lies."
+              }
+            ],
+            "answer": 1,
+            "hint": "MAT.24.24; 2TI.3.13"
+          }
+        },
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Simulia maisha ya watu wawili ambao walichukua kile kilichokuwa si mali yao, na kujaribu kudanganya ili kuficha dhambi zao. Matendo 5:1-10; 2 Wafalme 5:20-27; Yoshua 7:13-25.",
+            "ru": "Расскажите о жизни двух людей, которые взяли то, что им не принадлежало, и попытались обмануть, чтобы скрыть свои грехи. Деяния 5:1–10; 4 Царств 5:20–27; Иисус Навин 7:13–25.",
+            "en": "Describe the lives of two people who took what did not belong to them and tried to deceive others to hide their sins. Acts 5:1–10; 2 Kings 5:20–27; Joshua 7:13–25."
+          },
+          "refs": [
+            "ACT.5.1-10",
+            "2KI.5.20-27",
+            "JOS.7.13-25"
+          ],
+          "rasmi": {
+            "sw": "Kuivunja ahadi takatifu ni sawa na kuiba, ni kama kumwibia mwanadamu au Mungu.",
+            "ru": "Нарушить священное обещание — всё равно что украсть, словно обокрасть человека или Бога.",
+            "en": "To break a sacred promise is equivalent to stealing; it is like robbing a human being or God."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Uongo na Waongo",
+        "ru": "Ложь и лжецы",
+        "en": "Lies and Liars"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Uongo ulianzishwa na nani? Yohana 8:44.",
+            "ru": "Кем была введена ложь? Иоанна 8:44.",
+            "en": "Who originated the lie? John 8:44."
+          },
+          "refs": [
+            "JHN.8.44"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Yesu anamtaja Ibilisi kuwa mwongo na baba wa uongo.",
+            "ru": "Иисус называет дьявола лжецом и отцом лжи.",
+            "en": "Jesus identifies the devil as a liar and the father of lies."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Uongo ulianzishwa na nani? Yohana 8:44.",
+              "ru": "Кем была введена ложь? Иоанна 8:44.",
+              "en": "Who originated the lie? John 8:44."
+            },
+            "options": [
+              {
+                "sw": "Ibilisi.",
+                "ru": "Дьявол.",
+                "en": "The devil."
+              },
+              {
+                "sw": "Musa.",
+                "ru": "Моисей.",
+                "en": "Moses."
+              },
+              {
+                "sw": "Mfalme Daudi.",
+                "ru": "Царь Давид.",
+                "en": "King David."
+              }
+            ],
+            "answer": 0,
+            "hint": "JHN.8.44"
+          }
+        },
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Mungu anawachukuliaje wale wanaosema uongo, wale wasemao ukweli? Mithali 12:22; Mithali 5:18.",
+            "ru": "Как Бог относится к тем, кто говорит ложь, и к тем, кто говорит правду? Притчи 12:22; Притчи 5:18.",
+            "en": "How does God regard those who tell lies and those who speak the truth? Proverbs 12:22; Proverbs 5:18."
+          },
+          "refs": [
+            "PRO.12.22",
+            "PRO.5.18"
+          ],
+          "rasmi": {
+            "sw": "Tunatakiwa kukumbuka kwamba Mungu anajua yote; hatuwezi kumdanganya. Soma Waebrania 4:13.",
+            "ru": "Мы должны помнить, что Бог знает всё; мы не можем обмануть Его. Прочитайте Евреям 4:13.",
+            "en": "We should remember that God knows everything; we cannot deceive Him. Read Hebrews 4:13."
+          },
+          "muhtasari": {
+            "sw": "Uongo ni chukizo kwa Mungu, lakini watu wanaotenda kwa uaminifu humpendeza. Mungu anajua yote na hakuna kinachofichika mbele zake.",
+            "ru": "Ложь отвратительна Богу, а поступающие честно радуют Его. Бог знает всё, и ничто не скрыто от Него.",
+            "en": "Lying is an abomination to God, but those who act faithfully please Him. God knows everything, and nothing is hidden from Him."
+          }
+        },
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Mwisho wa waongo utakuwa lini? Ufunuo 21:8; Malaki 3:5.",
+            "ru": "Каков будет конец лжецов? Откровение 21:8; Малахия 3:5.",
+            "en": "What will be the end of liars? Revelation 21:8; Malachi 3:5."
+          },
+          "refs": [
+            "REV.21.8",
+            "MAL.3.5"
+          ],
+          "rasmi": {
+            "sw": "Watu wanaweza kudanganya bila kusema neno. Wanaweza kufanya hivyo kwa kuinamisha kichwa, kukunja uso, kupunga mkono, au kwa kukaa kimya. Lakini, hakuna uongo mdogo machoni pa Mungu. “Ni bora kufa kuliko kufanya dhambi; ni bora kupungukiwa kuliko kudanganya; ni bora kuwa na njaa kuliko kudanganya.” uk., 495.",
+            "ru": "Люди могут обманывать, не произнося ни слова. Они могут делать это, кивая головой, хмурясь, махая рукой или храня молчание. Но в глазах Бога нет маленькой лжи. «Лучше умереть, чем согрешить; лучше терпеть недостаток, чем обманывать; лучше голодать, чем обманывать». с. 495.",
+            "en": "People can deceive without saying a word. They may do so by nodding, frowning, waving a hand, or remaining silent. But no lie is small in the sight of God. “It is better to die than to sin; better to suffer want than to deceive; better to be hungry than to deceive.” p. 495."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Namna ya Kuwa Mwaminifu",
+        "ru": "Как быть верным",
+        "en": "How to Be Faithful"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Asili ya kweli ni nini? Yohana 14:6, 16-17; Yohana 1:14.",
+            "ru": "Какова природа истины? Иоанна 14:6, 16–17; Иоанна 1:14.",
+            "en": "What is the nature of truth? John 14:6, 16–17; John 1:14."
+          },
+          "refs": [
+            "JHN.14.6",
+            "JHN.14.16-17",
+            "JHN.1.14"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Yesu ndiye njia, kweli na uzima. Roho wa kweli hukaa pamoja na waumini, na Neno lilifanyika mwili.",
+            "ru": "Иисус есть путь, истина и жизнь. Дух истины пребывает с верующими, и Слово стало плотью.",
+            "en": "Jesus is the way, the truth, and the life. The Spirit of truth remains with believers, and the Word became flesh."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Asili ya kweli ni nini? Yohana 14:6, 16-17; Yohana 1:14.",
+              "ru": "Какова природа истины? Иоанна 14:6, 16–17; Иоанна 1:14.",
+              "en": "What is the nature of truth? John 14:6, 16–17; John 1:14."
+            },
+            "options": [
+              {
+                "sw": "Kweli ni mali na cheo.",
+                "ru": "Истина — это богатство и положение.",
+                "en": "Truth is wealth and status."
+              },
+              {
+                "sw": "Kweli hubadilika kulingana na watu.",
+                "ru": "Истина меняется в зависимости от людей.",
+                "en": "Truth changes according to people."
+              },
+              {
+                "sw": "Yesu alisema Yeye ndiye njia, kweli na uzima.",
+                "ru": "Иисус сказал, что Он есть путь, истина и жизнь.",
+                "en": "Jesus said that He is the way, the truth, and the life."
+              }
+            ],
+            "answer": 2,
+            "hint": "JHN.14.6"
+          }
+        },
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Inatupasa kuwa na fikira za namna gani? Zaburi 51:6; Mathayo 2:6.",
+            "ru": "Какими должны быть наши мысли? Псалом 50:8; Матфея 2:6.",
+            "en": "What kind of thoughts should we have? Psalm 51:6; Matthew 2:6."
+          },
+          "refs": [
+            "PSA.51.6",
+            "MAT.2.6"
+          ],
+          "rasmi": {
+            "sw": "Tunaishi na kutenda kulingana na namna tufikiriavyo. “Kama aonavyo nafsini mwake, ndivyo alivyo.” Mithali 23:7.",
+            "ru": "Мы живём и поступаем в соответствии с тем, как мыслим. «Каковы мысли в душе его, таков и он». Притчи 23:7.",
+            "en": "We live and act according to the way we think. “As he thinks in his heart, so is he.” Proverbs 23:7."
+          }
+        },
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Tutafanya nini tunapokuwa na mawazo mema? Waefeso 4:25; Zekaria 8:16. Naye Mungu atatufanyia nini? Ezekieli 37:18, 19.",
+            "ru": "Что мы должны делать, когда у нас добрые мысли? Ефесянам 4:25; Захария 8:16. И что Бог сделает для нас? Иезекииль 37:18, 19.",
+            "en": "What should we do when we have good thoughts? Ephesians 4:25; Zechariah 8:16. And what will God do for us? Ezekiel 37:18, 19."
+          },
+          "refs": [
+            "EPH.4.25",
+            "ZEC.8.16",
+            "EZK.37.18-19"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
