@@ -1938,6 +1938,60 @@
         }
       ]
     },
+    "4": {
+      "title": {
+        "sw": "Ndoa na Familia",
+        "ru": "Брак и семья",
+        "en": "Marriage and Family"
+      },
+      "points": [
+        {
+          "sw": "Mungu alianzisha ndoa Edeni na kumuumba mwanamke awe mwenzi na msaidizi wa mwanamume.",
+          "ru": "Бог установил брак в Едеме и создал женщину как спутницу и помощницу мужчины.",
+          "en": "God established marriage in Eden and created woman as man’s companion and helper."
+        },
+        {
+          "sw": "Mpango wa Mungu ni ndoa ya mume mmoja na mke mmoja, wakiwa mwili mmoja.",
+          "ru": "Божий замысел — брак одного мужчины и одной женщины, становящихся одной плотью.",
+          "en": "God’s design is marriage between one man and one woman, becoming one flesh."
+        },
+        {
+          "sw": "Ndoa ni agano takatifu lililowekwa na Mungu na linapaswa kulindwa kwa uaminifu.",
+          "ru": "Брак — священный союз, установленный Богом, который следует хранить в верности.",
+          "en": "Marriage is a sacred covenant established by God and should be protected through faithfulness."
+        },
+        {
+          "sw": "Amri za Mungu zinakataza uzinzi na kutamani mwenzi wa mwingine.",
+          "ru": "Божьи заповеди запрещают прелюбодеяние и желание супруга другого человека.",
+          "en": "God’s commandments forbid adultery and coveting another person’s spouse."
+        },
+        {
+          "sw": "Biblia inaonya kuhusu kufunga ndoa na mtu asiye na imani moja, kwa sababu tofauti za kiroho zinaweza kuleta matatizo.",
+          "ru": "Библия предостерегает от брака с человеком другой веры, поскольку духовные различия могут привести к трудностям.",
+          "en": "The Bible warns against marrying someone of a different faith because spiritual differences can bring difficulties."
+        },
+        {
+          "sw": "Mume anapaswa kumpenda mke wake, kumheshimu na kumtunza; mke anapaswa kumheshimu mume wake na kuwa na roho ya upole.",
+          "ru": "Муж должен любить, уважать и заботиться о жене; жена должна уважать мужа и иметь кроткий дух.",
+          "en": "A husband should love, respect, and care for his wife; a wife should respect her husband and have a gentle spirit."
+        },
+        {
+          "sw": "Wazazi wanapaswa kushirikiana katika malezi na kuwa mfano mwema kwa watoto.",
+          "ru": "Родители должны сотрудничать в воспитании и быть хорошим примером для детей.",
+          "en": "Parents should cooperate in raising children and be a good example to them."
+        },
+        {
+          "sw": "Watoto wanapaswa kufundishwa Neno la Mungu tangu utotoni, na familia inapaswa kuomba pamoja.",
+          "ru": "Детей следует с детства учить Слову Божьему, а семье следует молиться вместе.",
+          "en": "Children should be taught God’s Word from an early age, and the family should pray together."
+        },
+        {
+          "sw": "Watoto wanapaswa kuwatii na kuwaheshimu wazazi wao katika Bwana; watoto ni urithi wa thamani kutoka kwa Mungu.",
+          "ru": "Дети должны повиноваться родителям и уважать их в Господе; дети — драгоценное наследие от Бога.",
+          "en": "Children should obey and honour their parents in the Lord; children are a precious heritage from God."
+        }
+      ]
+    },
     "6": {
       "title": {
         "sw": "Hukumu",
