@@ -1,0 +1,460 @@
+{
+  "title": {
+    "sw": "Zaka na Sadaka",
+    "ru": "Десятина и пожертвования",
+    "en": "Tithes and Offerings"
+  },
+  "fungu_ref": [
+    "PRO.3.9"
+  ],
+  "fungu": {
+    "sw": "“Mheshimu Bwana kwa mali yako na kwa malimbuko ya mazao yako yote.” Mithali 3:9.",
+    "ru": "«Чти Господа от имения твоего и от начатков всех прибытков твоих». Притчи 3:9.",
+    "en": "“Honor the LORD with your possessions, and with the firstfruits of all your increase.” Proverbs 3:9."
+  },
+  "kusudi": {
+    "sw": "Kujifunza mpango wa Mungu ambao kwa huo kanisa lake litakuwa na njia ya kuendeleza kazi yake.",
+    "ru": "Изучить Божий план, благодаря которому Его церковь будет иметь средства для продолжения Его дела.",
+    "en": "To learn God’s plan through which His church will have the means to advance His work."
+  },
+  "utangulizi": {
+    "sw": "Kazi ya Mungu ulimwenguni inaendelezwa kwa njia ya Kanisa. Ni lazima liwe na pesa ya kutosha ili kwamba ushuhuda wake uweze kufaa. Mungu ameweka kazi hii mikononi mwa washiriki wa kanisa.",
+    "ru": "Дело Божье в мире совершается через Церковь. У неё должно быть достаточно средств, чтобы её свидетельство было действенным. Бог поручил эту работу членам церкви.",
+    "en": "God’s work in the world is carried forward through the Church. It must have sufficient funds for its witness to be effective. God has placed this work in the hands of church members."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Mmiliki wa Zaka",
+        "ru": "Владелец десятины",
+        "en": "The Owner of the Tithe"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "PRO.3.9"
+          ],
+          "swali": {
+            "sw": "Mwanadamu inampasa kukumbuka kanuni gani kuu? Mithali 3:9.",
+            "ru": "Какой главный принцип должен помнить человек? Притчи 3:9.",
+            "en": "What great principle should a person remember? Proverbs 3:9."
+          },
+          "muhtasari": {
+            "sw": "Tunapaswa kumheshimu Bwana kwa mali zetu na kwa malimbuko ya mazao yetu yote.",
+            "ru": "Мы должны чтить Господа своим имением и начальными плодами всего нашего урожая.",
+            "en": "We should honor the Lord with our possessions and with the firstfruits of all our increase."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Tunapaswa kumheshimu Bwana kwa namna gani?",
+              "ru": "Как мы должны чтить Господа?",
+              "en": "How should we honor the Lord?"
+            },
+            "options": [
+              {
+                "sw": "Kwa mali zetu na malimbuko ya mazao yetu yote.",
+                "ru": "Своим имением и начальными плодами всего нашего урожая.",
+                "en": "With our possessions and the firstfruits of all our increase."
+              },
+              {
+                "sw": "Kwa maneno pekee, bila matendo.",
+                "ru": "Только словами, без поступков.",
+                "en": "With words alone, without actions."
+              },
+              {
+                "sw": "Kwa kutoa tu kile kinachobaki baada ya kila kitu kingine.",
+                "ru": "Отдавая только то, что остаётся после всего остального.",
+                "en": "By giving only what remains after everything else."
+              }
+            ],
+            "answer": 0,
+            "hint": "PRO.3.9"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "PSA.24.1",
+            "PSA.50.10",
+            "HAG.2.8"
+          ],
+          "swali": {
+            "sw": "Tunafundishwa nini katika kanuni hii? Zaburi 24:1; Zaburi 50:10; Hagai 2:8.",
+            "ru": "Чему нас учит этот принцип? Псалом 23:1; Псалом 49:10; Аггей 2:8.",
+            "en": "What are we taught by this principle? Psalm 24:1; Psalm 50:10; Haggai 2:8."
+          },
+          "muhtasari": {
+            "sw": "Mungu ndiye mmiliki wa dunia na vyote vilivyomo. Fedha, dhahabu na viumbe vyote ni vyake; sisi ni wasimamizi tu wa mali alizotukabidhi.",
+            "ru": "Бог — Владыка земли и всего, что на ней. Серебро, золото и все живые существа принадлежат Ему; мы лишь управители доверенного нам имущества.",
+            "en": "God owns the earth and everything in it. Silver, gold, and all living creatures belong to Him; we are only stewards of what He has entrusted to us."
+          }
+        },
+        {
+          "n": 3,
+          "refs": [
+            "LEV.27.30",
+            "LEV.27.32"
+          ],
+          "swali": {
+            "sw": "Tunatakiwa kumrudishia Mungu kiasi gani cha mapato yetu? Mambo ya Walawi 27:30, 32.",
+            "ru": "Какую часть нашего дохода мы должны возвращать Богу? Левит 27:30, 32.",
+            "en": "What portion of our increase are we to return to God? Leviticus 27:30, 32."
+          },
+          "muhtasari": {
+            "sw": "Sehemu ya kumi ya mazao ya nchi na ya mifugo ni takatifu kwa Bwana. Zaka ni ya Mungu; tunairudisha kwa uaminifu kama sehemu inayomstahili.",
+            "ru": "Десятая часть урожая земли и приплода скота свята Господу. Десятина принадлежит Богу; мы верно возвращаем Ему то, что Ему причитается.",
+            "en": "A tenth of the produce of the land and of the increase of the herd is holy to the Lord. The tithe belongs to God; we faithfully return to Him what is His."
+          },
+          "rasmi": {
+            "sw": "“Mpango wa Mungu katika mfumo wa zaka na katika urahisi wake na usawa wake. Wote wanaweza kuushikilia kwa imani na ujasiri, kwa kuwa una asili ya uungu ndani yake. Ndani yake kuna urahisi na ufanisi, na hauhitaji kuusomea sana ili kuelewa na kufanyia kazi. Wote wanaweza kuona kwamba washiriki wanaweza kushiriki katika kuendeleza kazi ya ukombozi.” 3T, uk. 388. [REVIEW: hakiki maneno ya nukuu dhidi ya nakala safi.]",
+            "ru": "«Божий план в системе десятины прост и справедлив. Все могут следовать ему с верой и мужеством, ибо в нём заключено божественное начало. Он прост и действенен, и для его понимания и исполнения не требуется долгого изучения. Каждый может увидеть, что все члены церкви способны участвовать в продвижении дела искупления». 3T, с. 388. [REVIEW: сверьте формулировку цитаты с печатным оригиналом.]",
+            "en": "“God’s plan in the system of tithing is simple and equitable. All may take hold of it with faith and courage, for it is divine in its origin. It is simple and effective, and does not require much study to understand and carry out. All can see that members may participate in advancing the work of redemption.” 3T, p. 388. [REVIEW: verify the quotation against the printed source.]"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Uaminifu katika Kutoa Zaka",
+        "ru": "Верность в возвращении десятины",
+        "en": "Faithfulness in Returning the Tithe"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [
+            "GEN.14.17",
+            "GEN.14.18",
+            "GEN.14.19",
+            "GEN.14.20",
+            "GEN.28.20",
+            "GEN.28.21",
+            "GEN.28.22"
+          ],
+          "swali": {
+            "sw": "Ni vielelezo gani vya kutoa zaka kwa uaminifu tunavyopata katika nyakati za zamani? Mwanzo 14:17–20; Mwanzo 28:20–22.",
+            "ru": "Какие примеры верного возвращения десятины мы находим в древние времена? Бытие 14:17–20; 28:20–22.",
+            "en": "What examples of faithful tithing do we find in ancient times? Genesis 14:17–20; Genesis 28:20–22."
+          },
+          "muhtasari": {
+            "sw": "Abramu alimpa Melkizedeki sehemu ya kumi ya nyara. Yakobo naye akaahidi kumtolea Mungu sehemu ya kumi ya yote ambayo Mungu angempa. Mifano hii inaonyesha kuwa utoaji wa zaka ulifanyika kabla ya taifa la Israeli kuanzishwa. [REVIEW: mwisho wa maelezo umefifia.]",
+            "ru": "Аврам отдал Мелхиседеку десятую часть добычи. Иаков также пообещал отдавать Богу десятую часть всего, что Бог ему даст. Эти примеры показывают, что десятину возвращали ещё до образования израильского народа. [REVIEW: конец пояснения нечёткий.]",
+            "en": "Abram gave Melchizedek a tenth of the spoils. Jacob also promised to give God a tenth of all that God would give him. These examples show that tithing was practised before the nation of Israel was established. [REVIEW: the end of the explanation is blurred.]"
+          },
+          "rasmi": {
+            "sw": "“Mfumo wa zaka haukuanzia kwa Waebrania. Bwana alidai zaka kuwa ni yake tangu nyakati za zamani, na dai hili lilitambuliwa na kuheshimiwa… Waisraeli walipokaribu kuamriwa kuwa taifa, sheria ya kutoa zaka ilithibitishwa tena kama sheria takatifu iliyoamriwa na Mungu ambayo mafanikio ya Israeli yalitegemea utiifu kwa sheria hii.” PP, uk. 525. [REVIEW: maneno machache karibu na ukingo wa kulia hayako wazi.]",
+            "ru": "«Система десятины возникла не у евреев. Господь объявил десятину Своей ещё в древние времена, и это требование признавалось и почиталось… Когда израильтяне были близки к тому, чтобы стать народом, закон о десятине был вновь утверждён как священный закон, данный Богом, от послушания которому зависело благополучие Израиля». PP, с. 525. [REVIEW: несколько слов у правого края нечёткие.]",
+            "en": "“The tithing system did not originate with the Hebrews. The Lord claimed the tithe as His in the earliest times, and this claim was recognized and honored… As the Israelites were about to be established as a nation, the law of tithing was reaffirmed as a sacred law ordained by God, upon obedience to which Israel’s prosperity depended.” PP, p. 525. [REVIEW: a few words near the right edge are unclear.]"
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "MAL.3.8",
+            "MAL.3.9"
+          ],
+          "swali": {
+            "sw": "Mungu anamwangaliaje mtu azuiaye zaka yake? Malaki 3:8, 9. [REVIEW: namba za mistari kwenye picha hazionekani zote; rejeo limewekwa kwa muktadha.]",
+            "ru": "Как Бог рассматривает человека, удерживающего свою десятину? Малахии 3:8, 9. [REVIEW: номера стихов на снимке видны не полностью; ссылка восстановлена по контексту.]",
+            "en": "How does God regard a person who withholds the tithe? Malachi 3:8, 9. [REVIEW: the verse numbers are not fully visible; the reference is supplied from context.]"
+          },
+          "muhtasari": {
+            "sw": "Mtu anayezuilia zaka anamwibia Mungu, kwa sababu zaka ni mali ya Bwana. Mungu anaita kutokutoa zaka na sadaka zake kuwa ni kumwibia Yeye.",
+            "ru": "Человек, удерживающий десятину, обкрадывает Бога, потому что десятина принадлежит Господу. Бог называет удержание десятин и приношений обкрадыванием Его.",
+            "en": "A person who withholds the tithe robs God, because the tithe belongs to the Lord. God calls the withholding of tithes and offerings robbing Him."
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "MAL.3.10",
+            "MAL.3.11"
+          ],
+          "swali": {
+            "sw": "Mwenye kurudisha zaka kwa uaminifu anapewa ahadi gani? Malaki 3:10, 11.",
+            "ru": "Какое обещание дано тому, кто верно возвращает десятину? Малахии 3:10, 11.",
+            "en": "What promise is given to the person who faithfully returns the tithe? Malachi 3:10, 11."
+          },
+          "muhtasari": {
+            "sw": "Mungu anaahidi kufungua madirisha ya mbinguni na kumwaga baraka tele. Pia anaahidi kumkemea alaye na kulinda mazao ya nchi.",
+            "ru": "Бог обещает открыть небесные окна и излить обильные благословения. Он также обещает остановить пожирающего и защитить урожай земли.",
+            "en": "God promises to open the windows of heaven and pour out abundant blessings. He also promises to rebuke the devourer and protect the produce of the land."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni ahadi gani inayotolewa kwa wale wanaomrudishia Mungu zaka kwa uaminifu?",
+              "ru": "Какое обещание дано тем, кто верно возвращает Богу десятину?",
+              "en": "What promise is given to those who faithfully return the tithe to God?"
+            },
+            "options": [
+              {
+                "sw": "Mungu atafungua madirisha ya mbinguni na kumwaga baraka.",
+                "ru": "Бог откроет небесные окна и изольёт благословения.",
+                "en": "God will open the windows of heaven and pour out blessings."
+              },
+              {
+                "sw": "Hawatawahi kukutana na changamoto yoyote.",
+                "ru": "Они никогда не столкнутся ни с какими трудностями.",
+                "en": "They will never face any difficulties."
+              },
+              {
+                "sw": "Watakuwa matajiri kuliko watu wote.",
+                "ru": "Они станут богаче всех остальных.",
+                "en": "They will become richer than everyone else."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAL.3.10–11"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Matumizi ya Zaka",
+        "ru": "Использование десятины",
+        "en": "The Use of the Tithe"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "refs": [
+            "NUM.18.21"
+          ],
+          "swali": {
+            "sw": "Mungu anatumia zaka kufanyia nini? Hesabu 18:21.",
+            "ru": "Для чего Бог предназначил десятину? Числа 18:21.",
+            "en": "For what purpose did God appoint the tithe? Numbers 18:21."
+          },
+          "muhtasari": {
+            "sw": "Mungu aliwapa Walawi zaka kuwa urithi wao kwa ajili ya huduma yao katika hema ya kukutania. Walawi hawakugawiwa urithi wa ardhi kama makabila mengine; zaka iliwasaidia katika huduma yao takatifu.",
+            "ru": "Бог отдал левитам десятину в наследие за их служение при скинии собрания. Левиты не получили земельного удела, как другие колена; десятина обеспечивала их священное служение.",
+            "en": "God gave the tithe to the Levites as their inheritance in return for their service at the tent of meeting. The Levites did not receive a land inheritance like the other tribes; the tithe supported their sacred ministry."
+          },
+          "rasmi": {
+            "sw": "Kabila la Lawi halikupewa kazi ya kugawanya nchi ya ahadi. Mungu alikuwa amewawekea kazi ya hema yake ya kukutania. Hawakujishughulisha na kazi za kawaida bali walijishughulisha na kazi zao takatifu. Mungu aliwaamuru watumie zaka. Nao pia walikuwa wakirudisha zaka zao.",
+            "ru": "Колену Левия не было поручено разделять землю обетованную. Бог назначил им служение при Своей скинии собрания. Они не занимались обычным трудом, но исполняли своё священное служение. Бог повелел обеспечивать их десятиной. Они также возвращали свою десятину.",
+            "en": "The tribe of Levi was not given a share in dividing the promised land. God had assigned them the work of His tent of meeting. They did not engage in ordinary occupations but devoted themselves to their sacred service. God commanded that they be supported by the tithe. They too returned their own tithe."
+          }
+        },
+        {
+          "n": 8,
+          "refs": [
+            "1CO.9.13",
+            "1CO.9.14"
+          ],
+          "swali": {
+            "sw": "Je, mpango huu ungali unatumika kwa wale wanaoihubiri Injili? 1 Wakorintho 9:13, 14.",
+            "ru": "Применяется ли этот принцип и сегодня к тем, кто проповедует Евангелие? 1 Коринфянам 9:13, 14.",
+            "en": "Does this principle still apply to those who preach the gospel? 1 Corinthians 9:13, 14."
+          },
+          "muhtasari": {
+            "sw": "Kama wale waliohudumu katika patakatifu walivyopata riziki kutokana na huduma yao, vivyo hivyo Bwana ameamuru kwamba wale wanaohubiri Injili wapate riziki yao kwa Injili.",
+            "ru": "Как служившие в святилище получали содержание благодаря своему служению, так и Господь повелел, чтобы проповедующие Евангелие жили от благовествования.",
+            "en": "Just as those who served in the sanctuary received their support through their ministry, the Lord has likewise ordained that those who preach the gospel should live from the gospel."
+          },
+          "rasmi": {
+            "sw": "“Hapa mtume anaongelea mpango wa Bwana wa kuwafunza makuhani waliokuwa wakitumika hekaluni. Wale waliokuwa wametengwa kwa kazi hii takatifu walikuwa wakisaidiwa na ndugu zao, ambao nao makuhani waliwapa baraka za kiroho. … Ulikuwa ni kwa mpango huu wa kusaidia kazi ambao Paulo aliutaja aliposema Bwana vivyo hivyo ameamuru kwamba wale wahubiri Injili wapate riziki kwa hiyo Injili.” Na baadaye, mtume akasema, alipomwandikia Timotheo, “Mtenda kazi anastahili ujira wake.” 1 Timotheo 5:18. AA, uk. 336. [REVIEW: baadhi ya maneno yamefifia.]",
+            "ru": "«Здесь апостол говорит о Божьем установлении для содержания священников, служивших в храме. Посвящённые этому священному труду получали поддержку от своих братьев, которым священники передавали духовные благословения. … Именно этот порядок поддержки служения имел в виду Павел, когда сказал, что Господь повелел проповедующим Евангелие жить от благовествования». Позднее, обращаясь к Тимофею, апостол написал: «Трудящийся достоин награды своей». 1 Тимофею 5:18. AA, с. 336. [REVIEW: некоторые слова нечёткие.]",
+            "en": "“Here the apostle speaks of the Lord’s arrangement for supporting the priests who ministered in the temple. Those set apart for this sacred work were supported by their brethren, to whom the priests imparted spiritual blessings. … It was this arrangement for supporting the work that Paul referred to when he said that the Lord had ordained that those who preach the gospel should live from the gospel.” Later, writing to Timothy, the apostle said, “The laborer is worthy of his wages.” 1 Timothy 5:18. AA, p. 336. [REVIEW: some words are blurred.]"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Matoleo Mengine",
+        "ru": "Другие приношения",
+        "en": "Other Offerings"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "refs": [
+            "PSA.96.8"
+          ],
+          "swali": {
+            "sw": "Inatupasa kumletea Mungu nini zaidi ya zaka? Zaburi 96:8.",
+            "ru": "Что, помимо десятины, мы должны приносить Богу? Псалом 95:8.",
+            "en": "What should we bring to God besides the tithe? Psalm 96:8."
+          },
+          "muhtasari": {
+            "sw": "Tunapaswa kumletea Mungu sadaka na kumheshimu kwa matoleo yetu. Hata asiye na mali nyingi anaweza kutoa kwa moyo wa shukrani; Mungu huangalia moyo na nia ya mtoaji.",
+            "ru": "Мы должны приносить Богу дары и чтить Его своими приношениями. Даже человек с небольшими средствами может давать с благодарным сердцем; Бог смотрит на сердце и намерение дающего.",
+            "en": "We should bring offerings to God and honor Him with our gifts. Even a person with limited means can give with a grateful heart; God looks at the giver’s heart and intention."
+          }
+        },
+        {
+          "n": 10,
+          "refs": [
+            "2CO.9.7"
+          ],
+          "swali": {
+            "sw": "Sadaka zinapaswa kutolewa kwa moyo gani? 2 Wakorintho 9:7.",
+            "ru": "С каким сердцем следует приносить пожертвования? 2 Коринфянам 9:7.",
+            "en": "With what kind of heart should offerings be given? 2 Corinthians 9:7."
+          },
+          "muhtasari": {
+            "sw": "Sadaka inapaswa kutolewa kwa moyo wa ukarimu na furaha, si kwa huzuni wala kwa kulazimishwa. Mungu humpenda atoaye kwa moyo wa ukunjufu.",
+            "ru": "Пожертвование следует приносить щедро и с радостью, не с огорчением и не по принуждению. Бог любит доброхотно дающего.",
+            "en": "An offering should be given generously and joyfully, not reluctantly or under compulsion. God loves a cheerful giver."
+          },
+          "rasmi": {
+            "sw": "“Roho ya ukarimu ni roho ya mbinguni. Roho hii inadhihirika wazi sana katika kafara ya Kristo msalabani. Baba alimtoa Mwanawe wa pekee kwa ajili yetu; naye Kristo, baada ya kuacha vyote alivyokuwa navyo, alijitoa mwenyewe ili kwamba mwanadamu aweze kuokoka. Msalaba wa Kalvari unamtaka kila mfuasi wa Mwokozi awe mkarimu. Kanuni inayoelezwayo ni ya kutoa, toa. ‘Yeye asemaye ya kuwa anakaa ndani yake, imempasa kwenda mwenyewe vile vile kama yeye alivyoenenda’ 1 Yohana 2:6. Kwa upande mwingine, roho ya ubinafsi ni roho ya shetani. Kanuni inayoelezwayo katika maisha ya wapendao anasa za dunia ni kupata, pata. Hivyo wanatumaini kupata furaha na urahisi wa maisha, lakini matunda ya walichokipanda ni huzuni na mauti. … Ni mpaka pale Mungu atakapokoma kuwabariki watoto wake ndipo nao watakapokoma kuwa chini ya kifungo cha kumrudishia sehemu anayodai kuwa ni yake.” AA, uk. 339. [REVIEW: baadhi ya maneno yamefifia; sehemu iliyokosekana imeonyeshwa kwa nukta.]",
+            "ru": "«Дух щедрости — это дух Неба. Он особенно ясно проявился в жертве Христа на кресте. Отец отдал ради нас Своего единственного Сына; Христос, оставив всё, чем обладал, отдал Себя, чтобы человек мог быть спасён. Голгофский крест призывает каждого последователя Спасителя быть щедрым. Его принцип — отдавать. „Кто говорит, что пребывает в Нём, тот должен поступать так, как Он поступал“ (1 Иоанна 2:6). Напротив, эгоизм — это дух сатаны. Принцип любящих мирские удовольствия — получать, получать. Они надеются обрести счастье и удобство жизни, но плоды посеянного ими — печаль и смерть. … Лишь когда Бог перестанет благословлять Своих детей, они перестанут быть обязанными возвращать Ему ту часть, которую Он называет Своей». AA, с. 339. [REVIEW: некоторые слова нечёткие; пропуск обозначен многоточием.]",
+            "en": "“The spirit of liberality is the spirit of heaven. This spirit is most clearly manifested in the sacrifice of Christ on the cross. The Father gave His only Son for us; Christ, leaving all that He had, gave Himself so that humanity might be saved. The cross of Calvary calls every follower of the Saviour to be generous. Its principle is to give. ‘He that saith he abideth in him ought himself also so to walk, even as he walked’ (1 John 2:6). On the other hand, selfishness is the spirit of Satan. The principle of those who love worldly pleasure is to get, get. They hope to gain happiness and ease, but the harvest of what they have sown is sorrow and death. … Only when God ceases to bless His children will they cease to be under obligation to return the portion He claims as His own.” AA, p. 339. [REVIEW: some words are blurred; an omission is marked with an ellipsis.]"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Sadaka inapaswa kutolewa kwa namna gani?",
+              "ru": "Как следует приносить пожертвования?",
+              "en": "How should offerings be given?"
+            },
+            "options": [
+              {
+                "sw": "Kwa moyo wa furaha na ukarimu, si kwa kulazimishwa.",
+                "ru": "Радостно и щедро, а не по принуждению.",
+                "en": "Joyfully and generously, not under compulsion."
+              },
+              {
+                "sw": "Kwa huzuni na manung’uniko.",
+                "ru": "С огорчением и ропотом.",
+                "en": "Reluctantly and with complaints."
+              },
+              {
+                "sw": "Ili watu wengine watuone tu.",
+                "ru": "Только для того, чтобы другие нас заметили.",
+                "en": "Only so that other people will notice us."
+              }
+            ],
+            "answer": 0,
+            "hint": "2CO.9.7"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Moyo wa Kutoa",
+        "ru": "Сердце, готовое отдавать",
+        "en": "A Giving Heart"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "refs": [
+            "ACT.20.35"
+          ],
+          "swali": {
+            "sw": "Kristo alisema nini juu ya kutoa? Matendo 20:35.",
+            "ru": "Что Христос сказал о даянии? Деяния 20:35.",
+            "en": "What did Christ say about giving? Acts 20:35."
+          },
+          "muhtasari": {
+            "sw": "Yesu alifundisha kwamba ni heri kutoa kuliko kupokea. Kutoa kwa upendo na kuwasaidia wengine huleta baraka.",
+            "ru": "Иисус учил, что блаженнее давать, нежели принимать. Любовь, проявляющаяся в щедрости и помощи другим, приносит благословение.",
+            "en": "Jesus taught that it is more blessed to give than to receive. Giving in love and helping others bring blessing."
+          },
+          "rasmi": {
+            "sw": "“Si kusudi la Mungu kwamba Wakristo, ambao baraka zao zinazidi zile za taifa la Kiyahudi kwa kiwango kikubwa, watoe kwa hiari kiasi kidogo kuliko walivyotoa Wayahudi. ‘Na kila aliyepewa vingi,’ Mwokozi alisema, ‘kwake huyo vitatakwa vingi.’ Luka 12:48. Ukarimu uliotakiwa kwa Waebrania ulikuwa hasa ni kwa kusudi la kulitajirisha taifa lao wenyewe; siku hizi kazi ya Mungu inaenea katika ulimwengu wote. Kristo ameweka hazina za Injili katika mikono ya wafuasi wake, na amewapa kazi ya kuupa ulimwengu habari njema ya wokovu. Kwa hakika majukumu yetu ni makubwa zaidi kuliko yalivyokuwa yale ya Israeli ya zamani.” AA, uk. 337, 338. [REVIEW: nukuu inaanza kwa mwendelezo kutoka ukurasa uliotangulia; mwisho umefifia.]",
+            "ru": "«Бог не желает, чтобы христиане, чьи благословения намного превосходят благословения иудейского народа, жертвовали добровольно меньше, чем жертвовали иудеи. „От всякого, кому дано много, много и потребуется“ (Луки 12:48), — сказал Спаситель. Щедрость, требовавшаяся от евреев, была направлена главным образом на укрепление их собственного народа; сегодня Божье дело распространяется по всему миру. Христос доверил сокровища Евангелия Своим последователям и поручил им возвещать миру благую весть о спасении. Поэтому наши обязанности действительно больше, чем обязанности древнего Израиля». AA, с. 337–338. [REVIEW: цитата начинается продолжением предыдущей страницы; конец нечёткий.]",
+            "en": "“It is not God’s purpose that Christians, whose blessings far exceed those of the Jewish nation, should give voluntarily less than the Jews gave. ‘Unto whomsoever much is given, of him shall be much required’ (Luke 12:48), the Saviour said. The liberality required of the Hebrews was chiefly intended to enrich their own nation; today the work of God extends throughout the world. Christ has placed the treasures of the gospel in the hands of His followers and given them the work of proclaiming the good news of salvation to the world. Surely our responsibilities are greater than those of ancient Israel.” AA, pp. 337–338. [REVIEW: the quotation begins as a continuation from the previous page; its ending is blurred.]"
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "2CO.8.12"
+          ],
+          "swali": {
+            "sw": "Sadaka zinakubaliwa na Mungu kwa msingi gani? 2 Wakorintho 8:12.",
+            "ru": "На каком основании Бог принимает пожертвование? 2 Коринфянам 8:12.",
+            "en": "On what basis does God accept an offering? 2 Corinthians 8:12."
+          },
+          "muhtasari": {
+            "sw": "Mungu hukubali sadaka kulingana na kile mtu alicho nacho, si kwa kile asicho nacho. Kutoa kunapaswa kutoka moyoni na kulingana na uwezo aliopewa mtu.",
+            "ru": "Бог принимает пожертвование по тому, что человек имеет, а не по тому, чего у него нет. Даяние должно исходить из сердца и соответствовать возможностям человека.",
+            "en": "God accepts an offering according to what a person has, not according to what they do not have. Giving should come from the heart and be in keeping with a person’s means."
+          },
+          "rasmi": {
+            "sw": "“Haitupasi kujisikia kwamba tunaweza kufanya, au kutoa kitu cho chote ambacho kitastahili kumpendeza Mungu. Hakuna sadaka ambayo inatolewa kwa kweli na kwa furaha iliyo ndogo.” “Mungu hapokei sadaka za mtu yeyote kwa sababu anazihitaji, na kwamba hawezi kuwa na utukufu na utoshelevu pasipo kuwa nazo, bali ni kwa sababu ni manufaa ya watumishi wake kumtolea Mungu vile vilivyo vyake. … Huzipokea sadaka za hiari, za wenye shukrani, wenye moyo uliochochewa na upendo safi. Sadaka ya thamani kubwa sana ni duni sana bila upendo safi; Mungu hawezi kuipokea.” 2T, uk. 652, 653. [REVIEW: mwanzo wa nukuu na baadhi ya maneno ya mwisho yamefifia.]",
+            "ru": "«Нам не следует думать, будто мы можем сделать или принести что-либо, что само по себе было бы достойно Бога. Ни одно искреннее и радостное приношение не является слишком малым». «Бог принимает дары не потому, что нуждается в них или не может быть славным и самодостаточным без них, но потому, что отдавать Богу принадлежащее Ему полезно Его слугам. … Он принимает добровольные дары благодарных людей, чьи сердца побуждены чистой любовью. Даже самое ценное приношение ничтожно без чистой любви; Бог не может принять его». 2T, с. 652–653. [REVIEW: начало цитаты и некоторые заключительные слова нечёткие.]",
+            "en": "“We should not feel that we can do or give anything that would in itself be worthy of God. No offering that is made sincerely and cheerfully is too small.” “God does not accept anyone’s gifts because He needs them, or because He cannot be glorious and self-sufficient without them, but because it is for the good of His servants to give to God what is His own. … He accepts the freewill offerings of thankful people whose hearts are moved by pure love. Even the most valuable offering is worthless without pure love; God cannot accept it.” 2T, pp. 652–653. [REVIEW: the beginning of the quotation and some final words are blurred.]"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu hukubali sadaka kwa kuzingatia nini?",
+              "ru": "Что учитывает Бог, принимая пожертвование?",
+              "en": "What does God take into account when accepting an offering?"
+            },
+            "options": [
+              {
+                "sw": "Kile mtu alicho nacho na moyo anaotoa nao.",
+                "ru": "То, что человек имеет, и состояние его сердца.",
+                "en": "What a person has and the attitude of the heart."
+              },
+              {
+                "sw": "Kiasi kikubwa tu, bila kujali nia.",
+                "ru": "Только большую сумму, независимо от намерения.",
+                "en": "Only a large amount, regardless of intention."
+              },
+              {
+                "sw": "Kiasi ambacho mtu hana uwezo nacho.",
+                "ru": "Сумму, которой человек не располагает.",
+                "en": "An amount the person cannot afford."
+              }
+            ],
+            "answer": 0,
+            "hint": "2CO.8.12"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": []
+    }
+  ],
+  "review_notes": [
+    "Ukurasa 111: baadhi ya mistari ya maelezo ya swali la 3 imefifia; hakiki nukuu ya 3T, uk. 388 dhidi ya nakala safi.",
+    "Ukurasa 112: rejeo la swali la 5 baada ya Malaki 3 halisomeki kikamilifu; limefasiriwa kwa muktadha kama Malaki 3:8–9, lakini hakiki namba za mistari.",
+    "Ukurasa 112: baadhi ya maneno katika maelezo ya swali la 4 na nukuu ya PP, uk. 525 yamefifia karibu na ukingo wa kulia.",
+    "Ukurasa 113: nukuu ndefu za maswali ya 10 na 11 zina sehemu zilizofifia; sehemu isiyosomeka imeonyeshwa kwa nukta au [REVIEW].",
+    "Ukurasa 114: mwanzo wa nukuu ya swali la 12 na mwisho wa aya vimefifia; hakiki dhidi ya nakala safi."
+  ]
+}
