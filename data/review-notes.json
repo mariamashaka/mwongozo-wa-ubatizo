@@ -1023,6 +1023,57 @@
         "issue": "Text and Bible references are clear in the supplied scan.",
         "used_text": "Transcribed from the visible text."
       }
+    ],
+    "4": [
+      {
+        "id": "robo4-somo4-p132-q1",
+        "page": 132,
+        "location": "Jumapili, swali la 1, Maelezo",
+        "issue": "The scan is readable; punctuation and a few inflections were normalized in transcription.",
+        "used_text": "Transcribed from page 132."
+      },
+      {
+        "id": "robo4-somo4-p132-133-q3",
+        "page": 132,
+        "location": "Jumatatu, swali la 3, Maelezo continued on page 133",
+        "issue": "The explanation crosses the page break. One word in the phrase about maintaining the principle of love and human happiness is slightly unclear.",
+        "used_text": "Combined the visible continuation from pages 132–133; verify the uncertain word against the print copy."
+      },
+      {
+        "id": "robo4-somo4-p133-q6",
+        "page": 133,
+        "location": "Jumanne, swali la 6, Maelezo",
+        "issue": "The quotations are legible overall, but several words are softened by the scan and were translated conservatively.",
+        "used_text": "Three quoted passages and references 4T p.504; 5T pp.364–365 and p.363 are included."
+      },
+      {
+        "id": "robo4-somo4-p133-134-q7",
+        "page": 133,
+        "location": "Jumatano, swali la 7, Maelezo continued on page 134",
+        "issue": "The quotation continues across the page break; several words on page 134 are obscured by scan blur.",
+        "used_text": "Combined visible text from both pages; wording near the transition should be checked."
+      },
+      {
+        "id": "robo4-somo4-p134-q8-q9",
+        "page": 134,
+        "location": "Jumatano, maswali ya 8–9, Maelezo",
+        "issue": "Some words at the right edge of the page are blurred. The main text and references are legible.",
+        "used_text": "Transcribed conservatively; compare exact quotation wording with print copy."
+      },
+      {
+        "id": "robo4-somo4-p134-135-q10",
+        "page": 134,
+        "location": "Alhamisi, swali la 10, Maelezo continued on page 135",
+        "issue": "The explanation begins at the bottom of page 134 and continues on page 135. The repeated sentence about children choosing a song appears to be a scan/text layout overlap.",
+        "used_text": "Combined the visible continuation; the repeated wording is retained in review notes for verification."
+      },
+      {
+        "id": "robo4-somo4-p135-q11-q12",
+        "page": 135,
+        "location": "Alhamisi, maswali ya 11–12",
+        "issue": "Text is mostly legible; a few words in the long quotation for question 11 are blurred.",
+        "used_text": "Transcribed the visible text and preserved the source references."
+      }
     ]
   }
 }
