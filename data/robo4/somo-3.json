@@ -1,0 +1,502 @@
+{
+  "title": {
+    "sw": "Mavazi na Tabia ya Mkristo",
+    "ru": "Одежда и характер христианина",
+    "en": "The Christian’s Dress and Character"
+  },
+  "fungu_ref": [
+    "MAT.5.16"
+  ],
+  "fungu": {
+    "sw": "“Vivyo hivyo nuru yenu na iangaze mbele ya watu, wapate kuyaona matendo yenu mema, wamtukuze Baba yenu aliye mbinguni.” Mathayo 5:16.",
+    "ru": "«Так да светит свет ваш пред людьми, чтобы они видели ваши добрые дела и прославляли Отца вашего Небесного». Матфея 5:16.",
+    "en": "“Let your light so shine before men, that they may see your good works and glorify your Father in heaven.” Matthew 5:16."
+  },
+  "kusudi": {
+    "sw": "Kujifunza vile inavyompasa Mkristo kuonekana katika ulimwengu kwa mavazi na tabia.",
+    "ru": "Узнать, как христианину следует являть себя миру через одежду и характер.",
+    "en": "To learn how a Christian should present themselves to the world through dress and character."
+  },
+  "utangulizi": {
+    "sw": "",
+    "ru": "",
+    "en": ""
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Maonyo Dhidi ya Kiburi",
+        "ru": "Предостережения против гордости",
+        "en": "Warnings Against Pride"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Mungu anamwangaliaje mwenye kiburi? Mithali 16:5; Mithali 6:16, 17.",
+            "ru": "Как Бог относится к гордому человеку? Притчи 16:5; 6:16–17.",
+            "en": "How does God regard a proud person? Proverbs 16:5; 6:16–17."
+          },
+          "refs": [
+            "PRO.16.5",
+            "PRO.6.16-17"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Mungu huchukia kiburi na moyo wa majivuno. Mtu mwenye kiburi hujiweka juu ya wengine, lakini Mungu anataka unyenyekevu.",
+            "ru": "Бог ненавидит гордость и надменное сердце. Гордый человек ставит себя выше других, но Бог желает видеть смирение.",
+            "en": "God hates pride and a haughty heart. A proud person places themselves above others, but God desires humility."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu anamwangaliaje mwenye kiburi? Mithali 16:5; Mithali 6:16, 17.",
+              "ru": "Как Бог относится к гордому человеку? Притчи 16:5; 6:16–17.",
+              "en": "How does God regard a proud person? Proverbs 16:5; 6:16–17."
+            },
+            "options": [
+              {
+                "sw": "Mungu anapendezwa na moyo wa majivuno.",
+                "ru": "Богу угодно гордое сердце.",
+                "en": "God is pleased with a proud heart."
+              },
+              {
+                "sw": "Mungu huchukia kiburi na majivuno.",
+                "ru": "Бог ненавидит гордость и высокомерие.",
+                "en": "God hates pride and arrogance."
+              },
+              {
+                "sw": "Kiburi hakina athari kwa maisha ya mtu.",
+                "ru": "Гордость никак не влияет на жизнь человека.",
+                "en": "Pride has no effect on a person’s life."
+              }
+            ],
+            "answer": 1,
+            "hint": "PRO.16.5"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Ni nini kifuatacho kiburi? Mithali 16:18; Mithali 29:23.",
+            "ru": "Что следует за гордостью? Притчи 16:18; 29:23.",
+            "en": "What follows pride? Proverbs 16:18; 29:23."
+          },
+          "refs": [
+            "PRO.16.18",
+            "PRO.29.23"
+          ],
+          "rasmi": {
+            "sw": "“Bustani ya moyo inapoachwa kutunzwa, magugu yaliyo na sumu ya kiburi, kujisifu, huanza kumea.” Ev, uk. 342.",
+            "ru": "«Когда сад сердца остаётся без ухода, в нём начинают расти ядовитые сорняки гордости и самовосхваления». Ev, с. 342.",
+            "en": "“When the garden of the heart is left untended, the poisonous weeds of pride and self-exaltation begin to grow.” Ev, p. 342."
+          },
+          "muhtasari": {
+            "sw": "Kiburi hutangulia uharibifu na huleta anguko. Unyenyekevu humsaidia mtu asijikweze na kujiletea aibu.",
+            "ru": "Гордость предшествует погибели и приводит к падению. Смирение помогает человеку не превозносить себя и не навлекать позор.",
+            "en": "Pride goes before destruction and leads to a fall. Humility helps a person avoid exalting themselves and bringing disgrace."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nini kifuatacho kiburi? Mithali 16:18; Mithali 29:23.",
+              "ru": "Что следует за гордостью? Притчи 16:18; 29:23.",
+              "en": "What follows pride? Proverbs 16:18; 29:23."
+            },
+            "options": [
+              {
+                "sw": "Kiburi hutangulia uharibifu na anguko.",
+                "ru": "Гордость предшествует погибели и падению.",
+                "en": "Pride goes before destruction and a fall."
+              },
+              {
+                "sw": "Kiburi huleta hekima na amani.",
+                "ru": "Гордость приносит мудрость и мир.",
+                "en": "Pride brings wisdom and peace."
+              },
+              {
+                "sw": "Kiburi humfanya mtu awe mnyenyekevu.",
+                "ru": "Гордость делает человека смиренным.",
+                "en": "Pride makes a person humble."
+              }
+            ],
+            "answer": 0,
+            "hint": "PRO.16.18"
+          }
+        },
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Ni nani kwanza aliyeonyesha moyo wa kiburi? Ezekieli 28:12–17.",
+            "ru": "Кто первым проявил гордое сердце? Иезекииль 28:12–17.",
+            "en": "Who first displayed a proud heart? Ezekiel 28:12–17."
+          },
+          "refs": [
+            "EZK.28.12-17"
+          ],
+          "rasmi": {
+            "sw": "“Kilikua kiburi na tamaa ya cheo katika moyo wa Shetani vilivyomfukuza mbinguni. 5T, uk. 242.”",
+            "ru": "«Гордость и стремление к возвышению, возникшие в сердце сатаны, привели к его изгнанию с небес». 5T, с. 242.",
+            "en": "“It was pride and ambition for position in Satan’s heart that caused him to be expelled from heaven.” 5T, p. 242."
+          },
+          "muhtasari": {
+            "sw": "Shetani alijawa na kiburi na kutamani cheo cha juu. Kiburi chake kilimfanya aasi na kufukuzwa mbinguni.",
+            "ru": "Сатана исполнился гордости и захотел возвыситься. Его гордость привела к восстанию и изгнанию с небес.",
+            "en": "Satan became proud and desired a higher position. His pride led him to rebel and be cast out of heaven."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Mtazamo wa Mungu kuhusu Kiburi",
+        "ru": "Отношение Бога к гордости",
+        "en": "God’s View of Pride"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Mtazamo wa Mungu dhidi ya mwenye kiburi ni nini? Yakobo 4:6; Zaburi 101:5.",
+            "ru": "Каково отношение Бога к гордому человеку? Иакова 4:6; Псалом 100:5.",
+            "en": "What is God’s attitude towards a proud person? James 4:6; Psalm 101:5."
+          },
+          "refs": [
+            "JAS.4.6",
+            "PSA.101.5"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Mungu huwapinga wenye kiburi, lakini huwapa wanyenyekevu neema. Anamkataa mtu anayejivuna na kumsema jirani yake kwa siri.",
+            "ru": "Бог противится гордым, но даёт благодать смиренным. Он отвергает того, кто превозносится и тайно злословит ближнего.",
+            "en": "God opposes the proud but gives grace to the humble. He rejects the person who is arrogant and secretly slanders a neighbour."
+          }
+        },
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Je, kiburi ni dhambi? Mithali 21:4.",
+            "ru": "Является ли гордость грехом? Притчи 21:4.",
+            "en": "Is pride a sin? Proverbs 21:4."
+          },
+          "refs": [
+            "PRO.21.4"
+          ],
+          "rasmi": {
+            "sw": "“Hakuna kitu kilicho kibaya sana kwa Mungu au cha hatari sana kwa roho ya mwanadamu kuliko kiburi na majivuno. Ni dhambi mbaya kabisa, na isiyoponyeka kuliko dhambi zote.” COL, uk. 154.",
+            "ru": "«Нет ничего столь отвратительного для Бога и столь опасного для человеческой души, как гордость и тщеславие. Это один из самых тяжёлых и трудноисцелимых грехов». COL, с. 154.",
+            "en": "“Nothing is so offensive to God or so dangerous to the human soul as pride and self-sufficiency. It is among the worst and most difficult sins to cure.” COL, p. 154."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Mithali 21:4 inahesabu macho ya kiburi na moyo wa majivuno kuwa dhambi. Kiburi ni hatari kwa roho na kinapaswa kuachwa.",
+            "ru": "Да. Притчи 21:4 относят надменные глаза и гордое сердце к греху. Гордость опасна для души, и от неё следует отказаться.",
+            "en": "Yes. Proverbs 21:4 identifies haughty eyes and a proud heart as sinful. Pride is dangerous to the soul and must be abandoned."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, kiburi ni dhambi? Mithali 21:4.",
+              "ru": "Является ли гордость грехом? Притчи 21:4.",
+              "en": "Is pride a sin? Proverbs 21:4."
+            },
+            "options": [
+              {
+                "sw": "Kiburi ni jambo lisilo na madhara.",
+                "ru": "Гордость безвредна.",
+                "en": "Pride is harmless."
+              },
+              {
+                "sw": "Kiburi ni sifa inayopaswa kutafutwa.",
+                "ru": "Гордость — качество, к которому следует стремиться.",
+                "en": "Pride is a quality to pursue."
+              },
+              {
+                "sw": "Kiburi ni dhambi na ni hatari kwa roho.",
+                "ru": "Гордость — грех и опасность для души.",
+                "en": "Pride is a sin and a danger to the soul."
+              }
+            ],
+            "answer": 2,
+            "hint": "PRO.21.4"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Jinsi Inavyompasa Mkristo Kuvaa",
+        "ru": "Как следует одеваться христианину",
+        "en": "How a Christian Should Dress"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Wanawake Wakristo inawapasa kuvaaje? 1 Timotheo 2:9; 1 Petro 3:3, 4.",
+            "ru": "Как следует одеваться христианкам? 1 Тимофею 2:9; 1 Петра 3:3–4.",
+            "en": "How should Christian women dress? 1 Timothy 2:9; 1 Peter 3:3–4."
+          },
+          "refs": [
+            "1TI.2.9",
+            "1PE.3.3-4"
+          ],
+          "rasmi": {
+            "sw": "Kwa ujumla, maagizo yatolewayo hapa yanakataza majivuno na kiburi kupitia mavazi. Haimpasi Mkristo kuvaa kama vile yuko kwenye tamasha la nguo na urembo. Mungu anawataka Wakristo wahangaikie mapambo ya ndani ya moyo badala ya nje. Hivyo mavazi ya Mkristo yanatakiwa yaakisi uzuri wao wa moyo na usafi wa tabia.",
+            "ru": "В целом эти наставления предостерегают от тщеславия и гордости в одежде. Христианину не следует одеваться так, словно он участвует в показе мод и украшений. Бог желает, чтобы христиане заботились о внутреннем украшении сердца, а не о внешнем. Поэтому одежда христианина должна отражать красоту сердца и чистоту характера.",
+            "en": "In general, these instructions warn against vanity and pride in dress. A Christian should not dress as though taking part in a fashion and beauty show. God wants Christians to care about the adornment of the inner heart rather than outward appearance. A Christian’s clothing should therefore reflect the beauty of the heart and purity of character."
+          },
+          "muhtasari": {
+            "sw": "Mavazi yanapaswa kuwa ya kiasi, yenye heshima na yasiyoonyesha majivuno. Uzuri wa ndani wa moyo, roho ya upole na utulivu vina thamani mbele za Mungu kuliko mapambo ya nje.",
+            "ru": "Одежда должна быть скромной, благопристойной и не выражать тщеславия. Внутренняя красота сердца, кроткий и спокойный дух ценнее для Бога, чем внешние украшения.",
+            "en": "Clothing should be modest, respectable, and free from vanity. The inner beauty of the heart and a gentle, quiet spirit are more valuable to God than outward adornment."
+          }
+        },
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Je, Bwana amesemaje zaidi kuhusiana na mapambo? Isaya 3:16–21.",
+            "ru": "Что ещё Господь говорит об украшениях? Исаия 3:16–21.",
+            "en": "What else has the Lord said about adornment? Isaiah 3:16–21."
+          },
+          "refs": [
+            "ISA.3.16-21"
+          ],
+          "rasmi": {
+            "sw": "“Kupenda mavazi ni ugonjwa wa kujitakia. Haku[takiwi] kuingizwa katika maisha mapya [ya Mkristo]… Kujikana nafsi katika mavazi ni sehemu ya wajibu wetu wa Kikristo. Kuvaa mavazi yasiyo na mapambo, na kujiepusha na urembo na mapambo ya kila namna hayo yapatana na dini.” Ev, uk. 269.",
+            "ru": "«Любовь к одежде — это добровольно взращиваемая болезнь. Её не следует переносить в новую жизнь христианина… Самоотречение в одежде — часть нашего христианского долга. Скромная одежда, отказ от излишеств и украшений всякого рода соответствуют религии». Ev, с. 269.",
+            "en": "“Love of dress is a self-indulgent disease. It should not be brought into the new life of a Christian… Self-denial in dress is part of our Christian duty. Plain clothing and avoiding ornamentation and adornments of every kind are consistent with religion.” Ev, p. 269."
+          },
+          "muhtasari": {
+            "sw": "Isaya 3 inaonya dhidi ya majivuno yanayoonyeshwa kwa mapambo ya kujionyesha. Mkristo anapaswa kuchagua kiasi na unyenyekevu badala ya kujitukuza kwa mavazi.",
+            "ru": "Исаия 3 предостерегает от тщеславия, выражаемого показными украшениями. Христианину следует выбирать скромность и смирение, а не возвышать себя одеждой.",
+            "en": "Isaiah 3 warns against vanity expressed through showy adornment. A Christian should choose modesty and humility rather than self-exaltation through clothing."
+          }
+        },
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Mkristo huwaje kielelezo kwa dunia? 1 Yohana 2:15, 16.",
+            "ru": "Как христианин становится примером для мира? 1 Иоанна 2:15–16.",
+            "en": "How does a Christian become an example to the world? 1 John 2:15–16."
+          },
+          "refs": [
+            "1JN.2.15-16"
+          ],
+          "rasmi": {
+            "sw": "“Ili kuwafundisha wanaume na wanawake uduni wa dunia hii, inapas[a] kuwapeleka katika Chemichemi ya uzima, na hebu wamnywe Kristo, kisima cha maji yatokayo katika uzima wa milele.” Ev, uk. 272. “Wengi huvaa sawa na watu wa ulimwengu huu, ili kuwa na mvuto. Lakini sasa wanafanya kosa la huzuni ya mauti. Kama wana mvuto wa kweli, hebu waudumishe ushuhuda wao, wakionyesha imani yao kwa matendo yao ya haki. Maneno, mavazi na matendo yanapaswa kumshuhudia Mungu.” 1T, uk. 132.",
+            "ru": "«Чтобы показать мужчинам и женщинам ничтожность этого мира, их нужно привести к Источнику жизни и побудить пить Христа — источник воды, текущей в жизнь вечную». Ev, с. 272. «Многие одеваются так же, как люди этого мира, чтобы привлекать внимание. Но это прискорбная ошибка. Если у них есть подлинная привлекательность, пусть они сохраняют своё свидетельство, показывая веру праведными делами. Слова, одежда и поступки должны свидетельствовать о Боге». 1T, с. 132.",
+            "en": "“To teach men and women the emptiness of this world, they should be led to the Fountain of life and invited to drink of Christ, the well of water springing up into everlasting life.” Ev, p. 272. “Many dress like the people of this world in order to attract attention. But this is a sad mistake. If they have true attractiveness, let them maintain their testimony by showing their faith through righteous deeds. Words, dress, and actions should testify of God.” 1T, p. 132."
+          },
+          "muhtasari": {
+            "sw": "Mkristo huwa kielelezo kwa kutompenda ulimwengu na kwa kuonyesha imani kupitia matendo ya haki. Maneno, mavazi na matendo yake vinapaswa kumshuhudia Mungu.",
+            "ru": "Христианин становится примером, не любя мир и показывая веру праведными делами. Его слова, одежда и поступки должны свидетельствовать о Боге.",
+            "en": "A Christian becomes an example by not loving the world and by showing faith through righteous deeds. Their words, dress, and actions should testify of God."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mkristo huwaje kielelezo kwa dunia? 1 Yohana 2:15, 16.",
+              "ru": "Как христианин становится примером для мира? 1 Иоанна 2:15–16.",
+              "en": "How does a Christian become an example to the world? 1 John 2:15–16."
+            },
+            "options": [
+              {
+                "sw": "Mkristo anapaswa kuiga kila desturi ya dunia.",
+                "ru": "Христианин должен перенимать все обычаи мира.",
+                "en": "A Christian should imitate every custom of the world."
+              },
+              {
+                "sw": "Mkristo huonyesha imani kwa matendo ya haki na maisha yanayomshuhudia Mungu.",
+                "ru": "Христианин показывает веру праведными делами и жизнью, свидетельствующей о Боге.",
+                "en": "A Christian shows faith through righteous deeds and a life that testifies of God."
+              },
+              {
+                "sw": "Mavazi na matendo havihusiani na ushuhuda.",
+                "ru": "Одежда и поступки не связаны со свидетельством.",
+                "en": "Dress and actions have no connection with one's witness."
+              }
+            ],
+            "answer": 1,
+            "hint": "1JN.2.15-16"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Sifa za Tabia ya Mkristo",
+        "ru": "Черты характера христианина",
+        "en": "The Qualities of Christian Character"
+      },
+      "questions": [
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Kristo alituwekea kielelezo gani cha tabia njema? Mathayo 11:29; 1 Petro 2:21–23.",
+            "ru": "Какой пример доброго характера оставил нам Христос? Матфея 11:29; 1 Петра 2:21–23.",
+            "en": "What example of good character did Christ leave us? Matthew 11:29; 1 Peter 2:21–23."
+          },
+          "refs": [
+            "MAT.11.29",
+            "1PE.2.21-23"
+          ],
+          "rasmi": {
+            "sw": "“Ni nani kati yetu anafuata Kielelezo cha ukamilifu? Ni nani kati yetu aliyeanza na kuendelea kupigana na kiburi cha moyo? Ni nani kati yetu aliyepigana na ubinafsi, kwa bidii mpaka usiwepo tena moyoni na kudhihirika katika maisha? Kama tungepokea mafundisho tuliyopewa na Mungu, na kuutazama msalaba wa Kristo, na kuona ishara zikituelekeza karibu na hukumu, mioyo yetu ingeweza kuwa wanyenyekevu zaidi, kujikana nafsi zaidi, kuhurumiana sisi kwa sisi zaidi, na kuwa tayari kuchukuliana mizigo sisi kwa sisi zaidi kuliko tulivyo leo.” 5T, uk. 18.",
+            "ru": "«Кто из нас следует Совершенному Образцу? Кто из нас начал и продолжает бороться с гордостью сердца? Кто боролся с эгоизмом так усердно, чтобы он исчез из сердца и перестал проявляться в жизни? Если бы мы принимали данные нам Богом наставления, взирали на крест Христа и видели знамения, указывающие на приближение суда, наши сердца могли бы стать смиреннее, мы могли бы больше отрекаться от себя, больше сострадать друг другу и быть более готовыми носить бремена друг друга, чем сейчас». 5T, с. 18.",
+            "en": "“Who among us follows the Perfect Example? Who among us has begun and continued to fight against pride of heart? Who has struggled against selfishness so earnestly that it no longer remains in the heart or appears in the life? If we received the instruction God has given us, looked at the cross of Christ, and saw the signs pointing towards the judgment, our hearts could be more humble, more self-denying, more compassionate towards one another, and more ready to bear one another’s burdens than we are today.” 5T, p. 18."
+          },
+          "muhtasari": {
+            "sw": "Yesu alituwekea mfano wa unyenyekevu, upole, kutolipiza kisasi na kutenda mema hata tunapotendewa vibaya. Tunapaswa kufuata mfano wake na kupigana na kiburi na ubinafsi.",
+            "ru": "Иисус показал пример смирения, кротости, отказа от мести и добрых поступков даже тогда, когда с Ним поступали несправедливо. Нам следует следовать Его примеру и бороться с гордостью и эгоизмом.",
+            "en": "Jesus set an example of humility, gentleness, refusing revenge, and doing good even when treated unjustly. We should follow His example and resist pride and selfishness."
+          }
+        },
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Ni jinsi gani Roho Mtakatifu anatusaidia tupokee tabia njema? Wagalatia 5:22, 23; Wakolosai 3:12–14.",
+            "ru": "Как Святой Дух помогает нам приобрести добрый характер? Галатам 5:22–23; Колоссянам 3:12–14.",
+            "en": "How does the Holy Spirit help us develop good character? Galatians 5:22–23; Colossians 3:12–14."
+          },
+          "refs": [
+            "GAL.5.22-23",
+            "COL.3.12-14"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Roho Mtakatifu huzaa ndani yetu upendo, furaha, amani, uvumilivu, utu wema, fadhili, uaminifu, upole na kiasi. Hutusaidia kuvaa huruma, wema, unyenyekevu, upole na uvumilivu, na kuunganisha yote kwa upendo.",
+            "ru": "Святой Дух производит в нас любовь, радость, мир, долготерпение, благость, милосердие, верность, кротость и воздержание. Он помогает нам облечься в милосердие, благость, смирение, кротость и терпение, а всё это соединить любовью.",
+            "en": "The Holy Spirit produces love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control in us. He helps us put on compassion, kindness, humility, gentleness, and patience, binding them all together in love."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni jinsi gani Roho Mtakatifu anatusaidia tupokee tabia njema? Wagalatia 5:22, 23; Wakolosai 3:12–14.",
+              "ru": "Как Святой Дух помогает нам приобрести добрый характер? Галатам 5:22–23; Колоссянам 3:12–14.",
+              "en": "How does the Holy Spirit help us develop good character? Galatians 5:22–23; Colossians 3:12–14."
+            },
+            "options": [
+              {
+                "sw": "Roho Mtakatifu hutusaidia kukuza upendo, uvumilivu, upole na kiasi.",
+                "ru": "Святой Дух помогает развивать любовь, терпение, кротость и воздержание.",
+                "en": "The Holy Spirit helps us develop love, patience, gentleness, and self-control."
+              },
+              {
+                "sw": "Tabia njema hupatikana bila msaada wa Mungu.",
+                "ru": "Добрый характер приобретается без Божьей помощи.",
+                "en": "Good character is developed without God’s help."
+              },
+              {
+                "sw": "Roho Mtakatifu hutufundisha kuwa na kiburi.",
+                "ru": "Святой Дух учит нас гордости.",
+                "en": "The Holy Spirit teaches us to be proud."
+              }
+            ],
+            "answer": 0,
+            "hint": "GAL.5.22-23"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Mahusiano na Upole",
+        "ru": "Отношения с другими и кротость",
+        "en": "Relationships and Meekness"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Kuna kanuni gani ya uhusiano kati yetu na wengine? Wafilipi 2:3, 5; Warumi 12:10–21; 1 Wathesalonike 5:15, 22.",
+            "ru": "Каковы принципы наших отношений с другими людьми? Филиппийцам 2:3, 5; Римлянам 12:10–21; 1 Фессалоникийцам 5:15, 22.",
+            "en": "What principles should guide our relationships with others? Philippians 2:3, 5; Romans 12:10–21; 1 Thessalonians 5:15, 22."
+          },
+          "refs": [
+            "PHP.2.3",
+            "PHP.2.5",
+            "ROM.12.10-21",
+            "1TH.5.15",
+            "1TH.5.22"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Tunapaswa kuwaheshimu wengine, kutanguliza mahitaji yao, kuwa na nia ya Kristo, kulipa mabaya kwa mema, kutafuta amani na kujiepusha na kila namna ya uovu.",
+            "ru": "Нам следует уважать других, ставить их нужды выше собственных, иметь ум Христов, воздавать за зло добром, искать мира и воздерживаться от всякого рода зла.",
+            "en": "We should honour others, put their needs before our own, have the mind of Christ, repay evil with good, seek peace, and abstain from every form of evil."
+          }
+        },
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Yesu aliwaahidi nini wenye upole? Mathayo 5:5.",
+            "ru": "Что Иисус обещал кротким? Матфея 5:5.",
+            "en": "What did Jesus promise the meek? Matthew 5:5."
+          },
+          "refs": [
+            "MAT.5.5"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Yesu alisema kwamba wenye upole watairithi nchi. Upole si udhaifu, bali ni moyo wa unyenyekevu unaomtegemea Mungu.",
+            "ru": "Иисус сказал, что кроткие наследуют землю. Кротость — не слабость, а смиренное сердце, уповающее на Бога.",
+            "en": "Jesus said that the meek will inherit the earth. Meekness is not weakness, but a humble heart that trusts in God."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
