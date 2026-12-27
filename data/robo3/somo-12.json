@@ -1,0 +1,525 @@
+{
+  "title": {
+    "sw": "Uwakili wa Kikristo",
+    "ru": "Христианское домоправительство",
+    "en": "Christian Stewardship"
+  },
+  "fungu_ref": [
+    "1CO.4.2"
+  ],
+  "fungu": {
+    "sw": "“Hapo tena inayohitajika katika mawakili, ndiyo mtu aonekane kuwa mwaminifu.” 1 Wakorintho 4:2.",
+    "ru": "«От домостроителей требуется, чтобы каждый оказался верным». 1 Коринфянам 4:2.",
+    "en": "“Moreover it is required in stewards that one be found faithful.” 1 Corinthians 4:2."
+  },
+  "kusudi": {
+    "sw": "Kuelewa kwamba Mungu ametukabidhi vipawa na mali, na kwamba tunapaswa kuvitumia kwa uaminifu kwa utukufu wake na kwa huduma kwa wengine.",
+    "ru": "Понять, что Бог доверил нам дары и имущество и что мы должны верно использовать их для Его славы и служения другим.",
+    "en": "To understand that God has entrusted us with gifts and possessions, and that we should use them faithfully for His glory and in service to others."
+  },
+  "utangulizi": {
+    "sw": "“Wakili anatambulika kwa kufanana na Bwana wake. Hukubali majukumu ya wakili, na ni lazima asimame mahali pa bwana wake, akifanya yale ambayo bwana wake angefanya kama angaliongoza. Matakwa ya bwana wake yanakuwa yake.” (CS, uk. 113).",
+    "ru": "«Управитель узнаётся по сходству со своим господином. Он принимает обязанности управителя и должен действовать вместо господина, делая то, что тот сделал бы сам. Желания господина становятся его желаниями». (CS, с. 113).",
+    "en": "“A steward is recognized by his resemblance to his master. He accepts the responsibilities of a steward and must stand in his master’s place, doing what his master would do himself. His master’s interests become his own.” (CS, p. 113)."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Wote Wana Talanta",
+        "ru": "У всех есть таланты",
+        "en": "Everyone Has Talents"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "refs": [
+            "MAT.25.14",
+            "MAT.25.15",
+            "MAT.25.16",
+            "MAT.25.17",
+            "MAT.25.18",
+            "MAT.25.19",
+            "MAT.25.20",
+            "MAT.25.21",
+            "MAT.25.22",
+            "MAT.25.23",
+            "MAT.25.24",
+            "MAT.25.25",
+            "MAT.25.26",
+            "MAT.25.27",
+            "MAT.25.28",
+            "MAT.25.29",
+            "MAT.25.30"
+          ],
+          "swali": {
+            "sw": "Simulia mfano wa talanta. Mathayo 25:14–30.",
+            "ru": "Расскажите притчу о талантах. Матфея 25:14–30.",
+            "en": "Tell the parable of the talents. Matthew 25:14–30."
+          },
+          "muhtasari": {
+            "sw": "Yesu alisimulia kuhusu mtu aliyesafiri na kuwakabidhi watumishi wake mali yake: mmoja talanta tano, mwingine mbili, na mwingine moja, kila mmoja kwa kadiri ya uwezo wake. Wawili walizitumia na kupata faida; wa tatu aliificha talanta yake ardhini. Bwana aliporudi, aliwapongeza watumishi waaminifu na kumhukumu yule aliyeificha talanta.",
+            "ru": "Иисус рассказал о человеке, который, отправляясь в путь, доверил слугам своё имущество: одному пять талантов, другому два, третьему один — каждому по его способности. Двое пустили полученное в дело, а третий закопал талант. Вернувшись, господин похвалил верных слуг и осудил того, кто спрятал талант.",
+            "en": "Jesus told of a man who, before travelling, entrusted his property to his servants: five talents to one, two to another, and one to the third, each according to his ability. Two put what they received to work; the third buried his talent. When the master returned, he praised the faithful servants and judged the one who hid his talent."
+          },
+          "rasmi": {
+            "sw": "“Mfano wa talanta, ukifahamika sawasawa, utazua choyo, ambacho Mungu anaita ibada ya sanamu.” CS, uk. 114.\n\n“Watu wa Mungu inawapasa kufahamu kwamba Mungu hakuwapa talanta kwa ajili ya kujitajirisha wenyewe na mali za kidunia, bali ili waweze kuweka hazinani msingi mzuri zaidi ya wakati ujao, naam hata wa uzima wa milele.” CS, uk. 117.",
+            "ru": "«Притча о талантах, если понять её правильно, обличает корыстолюбие, которое Бог называет идолопоклонством». CS, с. 114.\n\n«Народ Божий должен понимать, что Бог дал ему таланты не для личного обогащения земными благами, а чтобы заложить доброе основание для будущего, даже для вечной жизни». CS, с. 117.",
+            "en": "“The parable of the talents, rightly understood, exposes selfishness, which God calls idolatry.” CS, p. 114.\n\n“God’s people should understand that God did not give them talents for personal enrichment with worldly possessions, but so that they might lay a good foundation for the future, even for eternal life.” CS, p. 117."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Katika mfano wa talanta, bwana aliwapa watumishi wake nini?",
+              "ru": "Что господин доверил слугам в притче о талантах?",
+              "en": "What did the master entrust to his servants in the parable of the talents?"
+            },
+            "options": [
+              {
+                "sw": "Mali yake, kila mmoja kwa kadiri ya uwezo wake.",
+                "ru": "Своё имущество, каждому по его способности.",
+                "en": "His property, to each according to his ability."
+              },
+              {
+                "sw": "Kazi ileile na kiasi kilekile kwa wote.",
+                "ru": "Одинаковую работу и одинаковую сумму каждому.",
+                "en": "The same task and the same amount to everyone."
+              },
+              {
+                "sw": "Hakuwapa chochote.",
+                "ru": "Он ничего им не доверил.",
+                "en": "He entrusted nothing to them."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.25.14–30"
+          }
+        },
+        {
+          "n": 2,
+          "refs": [
+            "MAT.25.21",
+            "MAT.25.23"
+          ],
+          "swali": {
+            "sw": "Kwa nini watumishi wawili walisifiwa? Mathayo 25:21, 23.",
+            "ru": "За что были похвалены два слуги? Матфея 25:21, 23.",
+            "en": "Why were the two servants praised? Matthew 25:21, 23."
+          },
+          "muhtasari": {
+            "sw": "Walisifiwa kwa sababu walikuwa waaminifu katika kutumia talanta walizokabidhiwa. Walitumia kwa bidii kile walichopewa na kupata faida. Bwana aliwaambia kuwa wamekuwa waaminifu katika machache na angewakabidhi mengi.",
+            "ru": "Их похвалили за верность в использовании доверенных им талантов. Они усердно распорядились полученным и приобрели прибыль. Господин сказал, что они были верны в малом, и обещал доверить им большее.",
+            "en": "They were praised for faithfully using the talents entrusted to them. They diligently put what they had received to work and gained more. The master said they had been faithful over a little and would be entrusted with more."
+          },
+          "rasmi": {
+            "sw": "“Hata kama ni chache kiasi gani, talanta zinatakiwa kutumiwa. Swali ambalo linatuhusu sana sio, Je, nimepata kiasi gani? Bali ni Je, ninafanya nini kile nilichonacho? Maendeleo ya nguvu zetu zote ni wajibu wa kwanza ambao tunawiwa na Mungu na wenzetu. Hakuna mtu ambaye haukuzi kila siku uwezo wake na kufaa kwake, awezaye kutimiza wajibu wake maishani.” COL, uk. 329.",
+            "ru": "«Как бы мало ни было дано, таланты необходимо использовать. Главный вопрос не в том: „Сколько я получил?“, а в том: „Что я делаю с тем, что имею?“ Развитие всех наших способностей — первая обязанность перед Богом и ближними. Никто, кто ежедневно не развивает свои способности и полезность, не может исполнить свой жизненный долг». COL, с. 329.",
+            "en": "“However small the talents may be, they are to be used. The question that concerns us most is not, ‘How much have I received?’ but, ‘What am I doing with what I have?’ The development of all our powers is the first duty we owe to God and our fellow human beings. No one who does not daily develop his abilities and usefulness can fulfil his duty in life.” COL, p. 329."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Hesabu ya Uwakili",
+        "ru": "Отчёт об управлении",
+        "en": "An Account of Stewardship"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "refs": [
+            "MAT.25.26",
+            "MAT.25.27",
+            "MAT.25.28"
+          ],
+          "swali": {
+            "sw": "Kwa nini mtumishi yule mwingine alihukumiwa? Mathayo 25:26–28.",
+            "ru": "Почему был осуждён другой слуга? Матфея 25:26–28.",
+            "en": "Why was the other servant condemned? Matthew 25:26–28."
+          },
+          "muhtasari": {
+            "sw": "Mtumishi huyo alihukumiwa kwa sababu hakuitumia talanta aliyokabidhiwa, bali aliificha. Bwana alimwita mtumishi mwovu na mvivu, na talanta yake ikachukuliwa na kupewa yule aliyekuwa na talanta kumi.",
+            "ru": "Слуга был осуждён потому, что не использовал доверенный ему талант, а спрятал его. Господин назвал его лукавым и ленивым, а его талант велел отдать тому, у кого было десять талантов.",
+            "en": "The servant was condemned because he did not use the talent entrusted to him but hid it. The master called him wicked and lazy and ordered that his talent be given to the one who had ten talents."
+          },
+          "rasmi": {
+            "sw": "“Kila talanta irudishwayo kwa Bwana, itachunguzwa. Matendo na matumaini ya watumishi wa Mungu hayatathiriwa kuwa jambo lisilokuwa na maana. Kila mmoja atatakiwa kutoa hesabu ya talanta alizopewa, kama alizitumia vizuri au alizitumia vibaya. Zawadi itakayotolewa italingana na talanta zilizotumiwa vizuri. Adhabu italingana na talanta zilizotumiwa vibaya.” CS, uk. 119–120.\n\n“Hakuna mtu yeyote, kwamba ni tajiri au maskini, awezaye kumtukuza Mungu kwa maisha ya uvivu. Mtaji wote ambao maskini wengi wanao ni wakati na nguvu za mwili; nazo hizi mara nyingi hupotezwa kwa kupenda raha na uzembe, na matokeo yake wanakuwa hawana la kumletea Bwana kama zaka na sadaka.” CS, uk. 121.",
+            "ru": "«Каждый талант, возвращённый Господу, будет рассмотрен. Каждый должен будет дать отчёт о доверенных ему талантах — использовал ли он их хорошо или плохо. Награда будет соответствовать тому, как таланты использованы; наказание — тому, как ими злоупотребляли». CS, с. 119–120.\n\n«Никто — ни богатый, ни бедный — не может прославлять Бога праздной жизнью. Единственный капитал многих бедных — время и физические силы; но часто они растрачиваются на удовольствия и праздность, и в результате человеку нечего принести Господу в виде десятин и приношений». CS, с. 121.",
+            "en": "“Every talent returned to the Lord will be examined. Each must give an account of the talents entrusted to him, whether he used them well or misused them. The reward will correspond to the talents rightly used; the punishment will correspond to the talents misused.” CS, pp. 119–120.\n\n“No one, whether rich or poor, can glorify God by a life of idleness. The only capital many poor people possess is time and physical strength; these are often wasted through love of pleasure and idleness, leaving them with nothing to bring to the Lord as tithes and offerings.” CS, p. 121."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kwa nini mtumishi aliyeficha talanta alihukumiwa?",
+              "ru": "Почему был осуждён слуга, спрятавший талант?",
+              "en": "Why was the servant who hid his talent condemned?"
+            },
+            "options": [
+              {
+                "sw": "Kwa sababu hakuitumia talanta aliyokabidhiwa.",
+                "ru": "Потому что он не использовал доверенный ему талант.",
+                "en": "Because he did not use the talent entrusted to him."
+              },
+              {
+                "sw": "Kwa sababu alikuwa na talanta moja tu.",
+                "ru": "Потому что у него был только один талант.",
+                "en": "Because he had only one talent."
+              },
+              {
+                "sw": "Kwa sababu alisafiri.",
+                "ru": "Потому что он отправился в путешествие.",
+                "en": "Because he travelled."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.25.26–28"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Wajibu Wetu kwa Mungu",
+        "ru": "Наш долг перед Богом",
+        "en": "Our Duty to God"
+      },
+      "questions": [
+        {
+          "n": 4,
+          "refs": [],
+          "swali": {
+            "sw": "Baadhi ya talanta tulizopewa ni nini?",
+            "ru": "Какие таланты были нам даны?",
+            "en": "What are some of the talents entrusted to us?"
+          },
+          "muhtasari": {
+            "sw": "Miongoni mwa talanta tulizopewa ni uwezo wa kunena, nguvu, miili yetu, mvuto na wakati. Vyote vinapaswa kutumiwa kwa uaminifu ili kumtukuza Mungu.",
+            "ru": "Среди данных нам талантов — речь, силы, наше тело, влияние и время. Всё это следует верно использовать для прославления Бога.",
+            "en": "Among the talents entrusted to us are speech, strength, our bodies, influence, and time. All should be used faithfully to glorify God."
+          },
+          "rasmi": {
+            "sw": "Kunena ni talanta. Hakuna kipawa kipendezacho zaidi ambacho jamii ya kibinadamu imepewa kuliko kipawa cha kuzungumza.\n\nNguvu ni talanta. Nayo inapaswa kutumiwa ili kumtukuza Mungu. Miili yetu ni mali yake.\n\nMvuto ni talanta. Nao ni uwezo mtakatifu wa Mungu tunaopaswa kuutumia kwa ajili ya kazi zetu zinazomtukuza Mungu.\n\nWakati ni talanta. Juu ya talanta zote ametupa uwezo wa kufanya hesabu kamili ya wakati wetu. COL, uk. 342.",
+            "ru": "Речь — это талант. Нет, пожалуй, более ценного дара, данного человеческому обществу, чем способность говорить.\n\nСила — это талант, и её следует использовать для прославления Бога. Наши тела принадлежат Ему.\n\nВлияние — это талант, священная возможность от Бога, которую следует использовать в делах, прославляющих Его.\n\nВремя — это талант. Нам дана возможность разумно распоряжаться своим временем. COL, с. 342.",
+            "en": "Speech is a talent. No gift given to human society is more valuable than the gift of speech.\n\nStrength is a talent, and it should be used to glorify God. Our bodies belong to Him.\n\nInfluence is a talent, a sacred ability from God that we should use in work that glorifies Him.\n\nTime is a talent. We have been given the ability to account carefully for our time. COL, p. 342."
+          }
+        },
+        {
+          "n": 5,
+          "refs": [
+            "HAG.1.3",
+            "HAG.1.4",
+            "HAG.1.5",
+            "HAG.1.6"
+          ],
+          "swali": {
+            "sw": "Watu wa Mungu walifanya kosa gani waliporudi utumwani? Hagai 1:3–6.",
+            "ru": "Какую ошибку совершил народ Божий после возвращения из плена? Аггея 1:3–6.",
+            "en": "What mistake did God’s people make after returning from captivity? Haggai 1:3–6."
+          },
+          "muhtasari": {
+            "sw": "Walijishughulisha na nyumba zao wenyewe huku nyumba ya Mungu ikiwa imeharibika. Walitanguliza maslahi yao binafsi badala ya kazi ya Mungu.",
+            "ru": "Они занимались собственными домами, тогда как дом Божий оставался в запустении. Они поставили личные интересы выше Божьего дела.",
+            "en": "They devoted themselves to their own houses while God’s house lay in ruins. They put their personal interests ahead of God’s work."
+          }
+        },
+        {
+          "n": 6,
+          "refs": [
+            "HAG.1.9"
+          ],
+          "swali": {
+            "sw": "Kwa nini hawakupata matarajio yao? Hagai 1:9.",
+            "ru": "Почему их ожидания не оправдались? Аггея 1:9.",
+            "en": "Why were their expectations not fulfilled? Haggai 1:9."
+          },
+          "muhtasari": {
+            "sw": "Kwa sababu walitanguliza kujenga na kupamba nyumba zao kuliko kusaidia kazi ya Mungu. Walifanya kazi kwa ubinafsi na uchoyo, hivyo Mungu hakuwabariki kama walivyotarajia.",
+            "ru": "Потому что они ставили строительство и украшение собственных домов выше поддержки Божьего дела. Они поступали эгоистично и корыстно, поэтому Бог не благословил их так, как они ожидали.",
+            "en": "Because they put building and decorating their own houses ahead of supporting God’s work. They acted selfishly and greedily, so God did not bless them as they had expected."
+          }
+        },
+        {
+          "n": 7,
+          "refs": [
+            "MAL.3.8",
+            "MAL.3.9"
+          ],
+          "swali": {
+            "sw": "Ni wapi tena katika Biblia tunasomapo juu ya Mungu akilaumu watu wake kwa sababu ya baraka zake? Malaki 3:8, 9.",
+            "ru": "Где ещё в Библии мы читаем, что Бог укоряет Свой народ за то, как тот распоряжается Его дарами? Малахии 3:8, 9.",
+            "en": "Where else in the Bible do we read that God rebukes His people concerning His blessings? Malachi 3:8, 9."
+          },
+          "muhtasari": {
+            "sw": "Katika Malaki 3:8, 9 Mungu anawauliza watu wake kama wanamwibia kwa zaka na sadaka. Kushindwa kurudisha zaka na sadaka ni kutokuwa waaminifu kwake.",
+            "ru": "В Малахии 3:8, 9 Бог спрашивает Свой народ, не обкрадывает ли тот Его десятинами и приношениями. Удерживать десятину и приношения — значит быть неверным Ему.",
+            "en": "In Malachi 3:8, 9, God asks His people whether they are robbing Him in tithes and offerings. Withholding tithes and offerings is unfaithfulness to Him."
+          },
+          "rasmi": {
+            "sw": "“Mfumo wa zaka na sadaka ulikusudiwa kuwafundisha watu ... kwamba Mungu ndiye chanzo cha kila baraka iendayo kwa viumbe wake, na kwamba mwanadamu anapaswa kumshukuru kwa ajili ya vipawa vyema vya ukarimu wake.” PP, uk. 525.\n\n“... Mungu anadai sehemu fulani ya vyote tulivyo navyo. Hii ni sehemu kwa ajili ya kuwezesha kazi ya kuhubiri injili. Na kwa njia hii ya kumrudishia Mungu, tunaonyesha shukrani zetu kwa zawadi alizotupatia. Lakini kama tunamnyima kile ambacho ni chake, tunawezaje kudai baraka zake? Kama tu mawakili wasio waaminifu wa vitu vya duniani, tunawezaje kumtarajia atupatie vitu vyake vya mbinguni? Inawezekana kuwa hapa pana siri ya maombi yasiyojibiwa.” COL, uk. 144. [REVIEW: maneno kadhaa kwenye picha yamefifia; nukuu imeandikwa kwa kusoma kwa muktadha.]",
+            "ru": "«Система десятин и приношений была предназначена научить людей тому, что Бог является источником каждого благословения, ниспосылаемого Его творениям, и что человек должен благодарить Его за щедрые дары». PP, с. 525.\n\n«Бог требует определённую часть всего, что у нас есть. Эта часть предназначена для поддержки дела проповеди Евангелия. Возвращая её Богу, мы выражаем благодарность за полученные дары. Но если мы удерживаем принадлежащее Ему, как можем ожидать Его благословений? Если мы неверные управители земных благ, как можем ожидать, что Он доверит нам небесные сокровища? Возможно, здесь кроется тайна некоторых неуслышанных молитв». COL, с. 144. [REVIEW: несколько слов на фотографии размыты; цитата восстановлена по читаемому контексту.]",
+            "en": "“The system of tithes and offerings was intended to teach people that God is the source of every blessing bestowed upon His creatures, and that human beings should thank Him for His generous gifts.” PP, p. 525.\n\n“God claims a certain portion of all that we possess. This portion is to support the work of preaching the gospel. By returning it to God, we show gratitude for the gifts He has given us. But if we withhold what belongs to Him, how can we claim His blessings? If we are unfaithful stewards of earthly things, how can we expect Him to entrust us with heavenly things? Perhaps this is the secret of some unanswered prayers.” COL, p. 144. [REVIEW: several words in the photograph are blurred; the quotation has been reconstructed from the legible context.]"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kulingana na Malaki 3:8, 9, watu walikuwa wanamwibia Mungu kwa njia gani?",
+              "ru": "Согласно Малахии 3:8, 9, каким образом народ обкрадывал Бога?",
+              "en": "According to Malachi 3:8, 9, how were the people robbing God?"
+            },
+            "options": [
+              {
+                "sw": "Kwa kutomrudishia zaka na sadaka.",
+                "ru": "Не возвращая Ему десятины и приношения.",
+                "en": "By withholding tithes and offerings from Him."
+              },
+              {
+                "sw": "Kwa kutosali kila siku.",
+                "ru": "Не молясь каждый день.",
+                "en": "By not praying every day."
+              },
+              {
+                "sw": "Kwa kutofanya kazi.",
+                "ru": "Не работая.",
+                "en": "By not working."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAL.3.8–9"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Sifa za Mawakala Waaminifu",
+        "ru": "Качества верных управителей",
+        "en": "Qualities of Faithful Stewards"
+      },
+      "questions": [
+        {
+          "n": 8,
+          "refs": [
+            "MAL.3.10",
+            "MAL.3.11",
+            "MAL.3.12"
+          ],
+          "swali": {
+            "sw": "Mtumishi mwaminifu atafanya nini, nayo thawabu yake itakuwa nini? Malaki 3:10–12.",
+            "ru": "Что сделает верный управитель и какова будет его награда? Малахии 3:10–12.",
+            "en": "What will a faithful steward do, and what will be the reward? Malachi 3:10–12."
+          },
+          "muhtasari": {
+            "sw": "Mtumishi mwaminifu atamrudishia Mungu zaka yote na kuleta sadaka. Mungu anaahidi kufungua madirisha ya mbinguni na kumimina baraka, na kulinda mavuno dhidi ya uharibifu.",
+            "ru": "Верный управитель возвратит Богу всю десятину и принесёт приношения. Бог обещает открыть небесные окна, излить благословение и защитить урожай от гибели.",
+            "en": "A faithful steward will return the full tithe to God and bring offerings. God promises to open the windows of heaven, pour out a blessing, and protect the harvest from destruction."
+          },
+          "rasmi": {
+            "sw": "Mungu anataka zaka yake yote irudishwe kwake. Kutoa zaka ya shilingi elfu moja au elfu mbili, bila kuhesabu sehemu ya kumi sawasawa, haikubaliwi na Mungu. Jumla ya mapato na mazidio, yawe ya mashambani mwetu, wanyama, mazao, mishahara, n.k. — ni lazima yagawanywe kwa kumi, ndipo sehemu kamili ya kumi itolewe. Kama hilo halifanyiki, unachotoa si zaka. Wakristo wengi hujaribu kumdanganya Mungu wanapompa pesa ambayo hasa si zaka yao. Wengi wanakosa kutimiza ahadi ya baraka kwa kufanya hivyo. [REVIEW: aya inaanza katikati ya maandishi yanayoonekana kwenye ukurasa wa 121; hakiki dhidi ya picha iliyo wazi zaidi.]",
+            "ru": "Бог желает, чтобы Ему возвращалась вся десятина. Нельзя считать десятиной произвольную сумму — тысячу или две тысячи шиллингов — не выделив точно десятую часть. Все доходы и прибытки, будь то с полей, от животных, урожая, заработной платы и т. п., следует разделить на десять и отдать полную десятую часть. Если этого не сделано, принесённое не является десятиной. Многие христиане пытаются обмануть Бога, отдавая деньги, которые на самом деле не составляют их десятину. Из-за этого многие лишаются обещанного благословения. [REVIEW: абзац начинается с середины видимого текста на странице 121; требуется сверка с более чётким изображением.]",
+            "en": "God wants His entire tithe returned to Him. Giving an arbitrary amount, such as one or two thousand shillings, without calculating the exact tenth, is not accepted as tithe. All income and increase—whether from fields, animals, crops, wages, and so on—must be divided by ten, and the full tenth given. If this is not done, what is given is not tithe. Many Christians try to deceive God by giving money that is not actually their tithe. Many miss the promised blessing by doing so. [REVIEW: the paragraph begins partway through the visible text on page 121; check against a clearer image.]"
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mtumishi mwaminifu anapaswa kufanya nini kulingana na Malaki 3:10?",
+              "ru": "Что должен делать верный управитель согласно Малахии 3:10?",
+              "en": "What should a faithful steward do according to Malachi 3:10?"
+            },
+            "options": [
+              {
+                "sw": "Kumrudishia Mungu zaka yote na kuleta sadaka.",
+                "ru": "Возвращать Богу всю десятину и приносить приношения.",
+                "en": "Return the full tithe to God and bring offerings."
+              },
+              {
+                "sw": "Kutoa sehemu yoyote bila mpango.",
+                "ru": "Отдавать любую сумму без расчёта.",
+                "en": "Give any amount without calculation."
+              },
+              {
+                "sw": "Kuhifadhi kila kitu kwa ajili yake mwenyewe.",
+                "ru": "Оставлять всё себе.",
+                "en": "Keep everything for oneself."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAL.3.10–12"
+          }
+        },
+        {
+          "n": 9,
+          "refs": [
+            "LUK.16.2",
+            "LUK.16.5"
+          ],
+          "swali": {
+            "sw": "Kila wakili inampasa kushika shughuli gani mbili? Luka 16:2, 5.",
+            "ru": "Какие две обязанности должен исполнять каждый управитель? Луки 16:2, 5.",
+            "en": "What two duties must every steward fulfil? Luke 16:2, 5."
+          },
+          "muhtasari": {
+            "sw": "Wakili anapaswa kuwa tayari kutoa hesabu ya uwakili wake na kujua kile anachodaiwa na bwana wake. Anapaswa kuwajibika kwa kile alichokabidhiwa.",
+            "ru": "Управитель должен быть готов дать отчёт о своём управлении и знать, что он должен своему господину. Он обязан отвечать за доверенное ему.",
+            "en": "A steward must be ready to give an account of his stewardship and know what he owes his master. He must be accountable for what has been entrusted to him."
+          },
+          "rasmi": {
+            "sw": "Uwe tayari ku “Toa hesabu ya uwakili wako”, na ujue kile unacho “... daiwa na bwana wangu.” Hizi ndizo kazi ambazo hazina budi kukumbukwa kila mara. Kumbukumbu za zaka zetu kwa Mungu zinawekwa huko mbinguni. Tunaweza kumdanganya mwanadamu, lakini hatuwezi kumdanganya Mungu.",
+            "ru": "Будь готов «дать отчёт в управлении твоём» и знать, что ты «должен господину своему». Эти обязанности необходимо постоянно помнить. Записи о наших десятинах Богу хранятся на небесах. Мы можем обмануть человека, но не можем обмануть Бога.",
+            "en": "Be ready to “give an account of your stewardship,” and know what you “owe my master.” These duties must always be remembered. The record of our tithes to God is kept in heaven. We may deceive a human being, but we cannot deceive God."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Uaminifu wa Wakili",
+        "ru": "Верность управителя",
+        "en": "The Faithfulness of a Steward"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "refs": [
+            "LUK.12.34",
+            "LUK.12.42"
+          ],
+          "swali": {
+            "sw": "Ni nini kimfanyacho wakili kuwa mwaminifu? Luka 12:34, 42.",
+            "ru": "Что делает управителя верным? Луки 12:34, 42.",
+            "en": "What makes a steward faithful? Luke 12:34, 42."
+          },
+          "muhtasari": {
+            "sw": "Wakili mwaminifu huweka hazina yake mahali pa Mungu, kwa maana moyo wake uko pale hazina yake ilipo. Anakuwa mwaminifu kwa kutekeleza kwa uangalifu wajibu aliopewa na bwana wake.",
+            "ru": "Верный управитель хранит своё сокровище у Бога, потому что сердце его там, где его сокровище. Он проявляет верность, тщательно исполняя порученные ему господином обязанности.",
+            "en": "A faithful steward lays up treasure with God, because his heart is where his treasure is. He shows faithfulness by carefully carrying out the duties entrusted to him by his master."
+          },
+          "rasmi": {
+            "sw": "“Watu ambao Mungu amewafanya kuwa mawakili wake katika ulimwengu huu, hata hawajapumbazwa na mali za ulimwengu huu, hata hawawambii Bwana zaka na sadaka, bali wanajibia wenyewe utajiri wa mali. Wangekuwa kujiongezea hazina yao ya mbinguni kwa kufanya kazi ambayo Bwana amewaachia kufanya, ambayo amewapa hizo pesa ili waiendeleze”. 2T, uk. 653. [REVIEW: baadhi ya maneno katika nukuu yamefifia na yameandikwa kwa kadiri yanavyosomeka.]",
+            "ru": "«Люди, которых Бог сделал Своими управителями в этом мире, не должны быть ослеплены земными богатствами и удерживать от Господа десятины и приношения, присваивая себе материальные сокровища. Им следует умножать небесное сокровище, исполняя работу, которую Господь поручил им и для развития которой дал им средства». 2T, с. 653. [REVIEW: некоторые слова цитаты размыты; перевод передаёт читаемый смысл.]",
+            "en": "“Those whom God has made His stewards in this world should not be blinded by worldly riches or withhold tithes and offerings from the Lord while appropriating material wealth to themselves. They should increase their heavenly treasure by doing the work the Lord has entrusted to them and for which He has given them means.” 2T, p. 653. [REVIEW: some words in the quotation are blurred; the translation conveys the readable meaning.]"
+          }
+        },
+        {
+          "n": 11,
+          "refs": [
+            "1PE.4.10"
+          ],
+          "swali": {
+            "sw": "Ni nini wajibu mwingine wa wakili mwema? 1 Petro 4:10.",
+            "ru": "Какова ещё одна обязанность доброго управителя? 1 Петра 4:10.",
+            "en": "What is another duty of a good steward? 1 Peter 4:10."
+          },
+          "muhtasari": {
+            "sw": "Kila mtu anapaswa kutumia kipawa alichopokea kuwahudumia wengine, kama wakili mwema wa neema mbalimbali za Mungu.",
+            "ru": "Каждый должен служить другим тем даром, который получил, как добрый управитель многоразличной благодати Божьей.",
+            "en": "Each person should use the gift he has received to serve others, as a good steward of God’s varied grace."
+          }
+        },
+        {
+          "n": 12,
+          "refs": [
+            "1CO.4.1",
+            "1CO.4.2"
+          ],
+          "swali": {
+            "sw": "Taja sifa ya mwisho ya wakili mwema. Je, unayo hiyo? 1 Wakorintho 4:1, 2.",
+            "ru": "Назовите последнее качество доброго управителя. Есть ли оно у вас? 1 Коринфянам 4:1, 2.",
+            "en": "Name the final quality of a good steward. Do you have it? 1 Corinthians 4:1, 2."
+          },
+          "muhtasari": {
+            "sw": "Sifa ya mwisho ni uaminifu. Wakili mwema anapaswa kuonekana kuwa mwaminifu katika mambo yote aliyokabidhiwa.",
+            "ru": "Последнее качество — верность. Добрый управитель должен оказаться верным во всём, что ему доверено.",
+            "en": "The final quality is faithfulness. A good steward must be found faithful in everything entrusted to him."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni sifa gani inayotakiwa kwa mawakili kulingana na 1 Wakorintho 4:2?",
+              "ru": "Какое качество требуется от управителей согласно 1 Коринфянам 4:2?",
+              "en": "What quality is required of stewards according to 1 Corinthians 4:2?"
+            },
+            "options": [
+              {
+                "sw": "Uaminifu.",
+                "ru": "Верность.",
+                "en": "Faithfulness."
+              },
+              {
+                "sw": "Utajiri.",
+                "ru": "Богатство.",
+                "en": "Wealth."
+              },
+              {
+                "sw": "Umaarufu.",
+                "ru": "Известность.",
+                "en": "Fame."
+              }
+            ],
+            "answer": 0,
+            "hint": "1CO.4.2"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa: MARUDIO",
+        "ru": "Пятница: ПОВТОРЕНИЕ",
+        "en": "Friday: REVIEW"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": []
+    }
+  ],
+  "review_notes": [
+    {
+      "question": 3,
+      "page": "119–120",
+      "note": "The explanation is partly visible across the page break. The summary follows Matthew 25:26–28; verify the full passage against a sharper scan."
+    },
+    {
+      "question": 4,
+      "page": 120,
+      "note": "The list of talents is readable, but some wording and punctuation are soft. The transcription has been normalized without changing the listed items."
+    },
+    {
+      "question": 7,
+      "page": "120–121",
+      "note": "Several words in the Ellen White quotation are blurred. The Swahili text and translations are reconstructed conservatively from the legible context; verify against a clearer scan."
+    },
+    {
+      "question": 8,
+      "page": 121,
+      "note": "The explanatory paragraph begins partway through the visible text on page 121. The transcription is based on the supplied image."
+    },
+    {
+      "question": 10,
+      "page": 122,
+      "note": "The quotation attributed to 2T, p. 653 is partly blurred. The Russian and English render the readable meaning and are not presented as verified word-for-word translations."
+    }
+  ]
+}
