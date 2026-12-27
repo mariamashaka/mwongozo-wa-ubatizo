@@ -1686,6 +1686,45 @@
         }
       ]
     },
+    "10": {
+      "title": {
+        "sw": "Zaka na Sadaka",
+        "ru": "Десятина и пожертвования",
+        "en": "Tithes and Offerings"
+      },
+      "points": [
+        {
+          "sw": "Mungu ndiye mmiliki wa dunia na vyote vilivyomo; sisi ni wasimamizi wa mali alizotukabidhi.",
+          "ru": "Бог — Владыка земли и всего, что на ней; мы — управители доверенного нам имущества.",
+          "en": "God owns the earth and everything in it; we are stewards of what He has entrusted to us."
+        },
+        {
+          "sw": "Zaka ni ya Mungu. Kuitoa ni kumheshimu na kukiri kwamba mali na mapato yetu vinatoka kwake.",
+          "ru": "Десятина принадлежит Богу. Возвращая её, мы чтим Его и признаём, что наше имущество и доходы исходят от Него.",
+          "en": "The tithe belongs to God. Returning it honors Him and acknowledges that our possessions and income come from Him."
+        },
+        {
+          "sw": "Biblia inaonyesha kwamba utoaji wa zaka ulifanyika tangu nyakati za zamani, kabla ya taifa la Israeli kuanzishwa.",
+          "ru": "Библия показывает, что десятину возвращали с древних времён, ещё до образования израильского народа.",
+          "en": "The Bible shows that tithing was practised in ancient times, before the nation of Israel was established."
+        },
+        {
+          "sw": "Mungu alitumia zaka kuwategemeza Walawi katika huduma yao; kanuni hiyo inahusishwa pia na kuwategemeza wahubiri wa Injili.",
+          "ru": "Бог предназначил десятину для содержания левитов в их служении; этот принцип также относится к поддержке проповедников Евангелия.",
+          "en": "God appointed the tithe to support the Levites in their ministry; the same principle is applied to supporting gospel ministers."
+        },
+        {
+          "sw": "Mbali na zaka, tunapaswa kumletea Mungu sadaka kwa moyo wa furaha na ukarimu, si kwa kulazimishwa.",
+          "ru": "Помимо десятины, мы должны приносить Богу пожертвования добровольно, щедро и с радостью, а не по принуждению.",
+          "en": "Besides the tithe, we should bring offerings to God willingly, generously, and cheerfully, not under compulsion."
+        },
+        {
+          "sw": "Mungu hupokea sadaka kulingana na kile mtu alicho nacho, si kwa kile asicho nacho; nia ya moyo ni muhimu.",
+          "ru": "Бог принимает приношение по тому, что человек имеет, а не по тому, чего у него нет; намерение сердца имеет значение.",
+          "en": "God accepts an offering according to what a person has, not according to what they do not have; the motive of the heart matters."
+        }
+      ]
+    },
     "11": {
       "title": {
         "sw": "Kuwa na Kiasi na Kujitawala",
