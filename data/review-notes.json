@@ -911,5 +911,44 @@
         "used_text": "Maandishi yamenakiliwa kwa karibu kadiri picha inavyoruhusu; sehemu zisizo na uhakika zimewekewa alama ya REVIEW."
       }
     ]
+  },
+  "robo4": {
+    "1": [
+      {
+        "id": "robo4-somo1-p124-q1",
+        "page": 124,
+        "location": "Jumapili, swali la 1, Maelezo",
+        "issue": "Several words at the right edge are blurred. The quotation attribution and page number after the statement about selling an item above/below its value are not legible. Some words in the student and worker examples were reconstructed from visible text.",
+        "used_text": "The paragraph was reconstructed in readable Swahili from legible wording; the uncertain bibliographic page detail remains indicated by an ellipsis."
+      },
+      {
+        "id": "robo4-somo1-p124-q2",
+        "page": 124,
+        "location": "Jumapili, swali la 2",
+        "issue": "The final Bible reference after Zaburi is cut off/blurred at the right edge. The visible references are Matendo 6:3; Mathayo 5:48; Zaburi 15, but the precise Psalm verse range cannot be confirmed.",
+        "used_text": "Zaburi 15 is retained as a chapter reference; verify the exact verse range against the printed book."
+      },
+      {
+        "id": "robo4-somo1-p126-q8-q9",
+        "page": 126,
+        "location": "Jumatano, maswali ya 8–9",
+        "issue": "The second reference in question 8 and the second reference in question 9 are blurred near the right edge. Question 8 is read as Mithali 5:18; question 9 is tentatively read as Malaki 3:5.",
+        "used_text": "The likely references Mithali 5:18 and Malaki 3:5 are included; compare with the printed copy."
+      },
+      {
+        "id": "robo4-somo1-p126-q10-q11",
+        "page": 126,
+        "location": "Alhamisi, maswali ya 10–11",
+        "issue": "The additional John reference after Yohana 14:6, 16–17 and the second reference after Zaburi 51:6 are blurred at the right edge. They are tentatively read as Yohana 1:14 and Mathayo 2:6.",
+        "used_text": "Yohana 1:14 and Mathayo 2:6 are included as the most likely readings; verify against the printed copy."
+      },
+      {
+        "id": "robo4-somo1-p126-q12",
+        "page": 126,
+        "location": "Alhamisi, swali la 12",
+        "issue": "The right edge obscures part of the final reference. It is tentatively read as Ezekieli 37:18–19.",
+        "used_text": "Ezekieli 37:18–19 is included; verify the exact verse range against the printed copy."
+      }
+    ]
   }
 }
