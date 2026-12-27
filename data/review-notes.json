@@ -949,6 +949,43 @@
         "issue": "The right edge obscures part of the final reference. It is tentatively read as Ezekieli 37:18–19.",
         "used_text": "Ezekieli 37:18–19 is included; verify the exact verse range against the printed copy."
       }
+    ],
+    "2": [
+      {
+        "id": "robo4-somo2-p127-q2",
+        "page": 127,
+        "location": "Jumapili, swali la 2, Maelezo",
+        "issue": "The paragraph is mostly readable. The cross-reference is printed as AA, p. 314; the abbreviation is retained.",
+        "used_text": "Transcribed from the visible page; verify exact punctuation and abbreviation against the printed source."
+      },
+      {
+        "id": "robo4-somo2-p128-q6",
+        "page": 128,
+        "location": "Jumatatu, swali la 6, Maelezo",
+        "issue": "The right edge is blurred and obscures several words in the explanatory note. The visible sense links sexual immorality with adultery and says the preceding passages also apply to adultery.",
+        "used_text": "The note is rendered conservatively from the readable words; exact wording needs confirmation."
+      },
+      {
+        "id": "robo4-somo2-p128-q7",
+        "page": 128,
+        "location": "Jumanne, swali la 7",
+        "issue": "The Gospel reference is blurred at the right edge. It appears to be Mark 7:20–23 based on the question wording and visible digits.",
+        "used_text": "Mark 7:20–23 is used as a likely reading; verify in the printed copy."
+      },
+      {
+        "id": "robo4-somo2-p128-q9",
+        "page": 128,
+        "location": "Jumatano, swali la 9",
+        "issue": "The first reference is partly obscured at the right edge; it appears to be Ephesians 4:29. Philippians 4:8 is clear.",
+        "used_text": "Ephesians 4:29 and Philippians 4:8 are used; verify the first reference."
+      },
+      {
+        "id": "robo4-somo2-p128-q10",
+        "page": 128,
+        "location": "Alhamisi, swali la 10",
+        "issue": "The second reference appears to be Galatians 2:20; verify against the original page.",
+        "used_text": "Colossians 3:5 and Galatians 2:20 are included as read from the image."
+      }
     ]
   }
 }
