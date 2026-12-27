@@ -1,0 +1,506 @@
+{
+  "title": {
+    "sw": "Ndoa na Familia",
+    "ru": "Брак и семья",
+    "en": "Marriage and Family"
+  },
+  "fungu_ref": [
+    "EPH.5.21"
+  ],
+  "fungu": {
+    "sw": "“Hali mnanyenyekeana katika kicho cha Kristo.” Waefeso 5:21",
+    "ru": "«Повинуясь друг другу в страхе Божием». Ефесянам 5:21",
+    "en": "“Submitting yourselves one to another in the fear of God.” Ephesians 5:21"
+  },
+  "kusudi": {
+    "sw": "Kuonyesha jinsi ilivyo muhimu kwa mume na mke kufanya kazi pamoja ya kuimarisha nyumba ya Kikristo.",
+    "ru": "Показать, насколько важно мужу и жене вместе трудиться над укреплением христианского дома.",
+    "en": "To show how important it is for husband and wife to work together to strengthen a Christian home."
+  },
+  "utangulizi": {
+    "sw": "Usafi wa maisha ni mojawapo ya matakwa ya kufanikiwa kwa ndoa. Kuna kanuni moja ya mwanamume na kanuni nyingine ya mwanamke. Wote wana wajibu kutoka kwa Mungu wa kuzifuata.",
+    "ru": "Чистота жизни — одно из условий успешного брака. Есть принципы, относящиеся к мужчине, и другие — к женщине. Оба получили от Бога обязанность следовать им.",
+    "en": "Purity of life is one of the requirements for a successful marriage. There are principles for the man and other principles for the woman. Both have a duty from God to follow them."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Ndoa ni Sheria Takatifu",
+        "ru": "Брак — священное установление",
+        "en": "Marriage Is a Sacred Institution"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Hapo mwanzo, Mungu alimfanyia mwanadamu nini? Mwanzo 2:18, 21, 22.",
+            "ru": "Что Бог сделал для человека в начале? Бытие 2:18, 21–22.",
+            "en": "What did God do for humanity in the beginning? Genesis 2:18, 21–22."
+          },
+          "refs": [
+            "GEN.2.18",
+            "GEN.2.21-22"
+          ],
+          "rasmi": {
+            "sw": "Msaidizi aliumbwa kwa ajili yake toka kwenye mwili wa mwanamume. Mungu hakumuumba kutoka miguuni mwa Adamu, ili kwamba aweze kuwa sababu ya kumshusha au kumfanya mtumwa; au kutoka kichwani, ili kwamba aweze kumtawala; bali alitoka kwenye ubavu wake, kutoka moyoni mwake. Hivyo mwanamke ilimpasa kusimama upande wa ubavu wake ili kuwa sawa naye.",
+            "ru": "Помощница была создана для него из тела мужчины. Бог не создал её из ног Адама, чтобы она стала поводом унижать её или делать рабыней, и не из головы, чтобы она господствовала над ним; она была взята из его ребра, рядом с его сердцем. Поэтому женщине надлежало стоять рядом с ним, как равной ему.",
+            "en": "The helper was created for him from the man’s body. God did not create her from Adam’s feet, to be a reason to demean or enslave her, nor from his head, to rule over him; she was taken from his side, near his heart. Thus the woman was to stand beside him as his equal."
+          },
+          "muhtasari": {
+            "sw": "Mungu alimfanya mwanamke kutoka katika ubavu wa Adamu ili awe msaidizi anayelingana naye. Hii inaonyesha ushirika na usawa katika ndoa, si utawala wa mmoja juu ya mwingine.",
+            "ru": "Бог создал женщину из ребра Адама как помощницу, соответствующую ему. Это показывает близость и равенство в браке, а не господство одного над другим.",
+            "en": "God made the woman from Adam’s side as a helper corresponding to him. This points to companionship and equality in marriage, not one partner ruling over the other."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Hapo mwanzo, Mungu alimfanyia mwanadamu nini? Mwanzo 2:18, 21, 22.",
+              "ru": "Что Бог сделал для человека в начале? Бытие 2:18, 21–22.",
+              "en": "What did God do for humanity in the beginning? Genesis 2:18, 21–22."
+            },
+            "options": [
+              {
+                "sw": "Mungu aliumba mwanamke kutoka ubavuni mwa Adamu kuwa msaidizi anayelingana naye.",
+                "ru": "Бог создал женщину из ребра Адама как помощницу, соответствующую ему.",
+                "en": "God created the woman from Adam’s side as a helper corresponding to him."
+              },
+              {
+                "sw": "Mungu alimuumba mwanamke awe mtumwa wa mwanamume.",
+                "ru": "Бог создал женщину рабыней мужчины.",
+                "en": "God created woman to be man’s servant."
+              },
+              {
+                "sw": "Mungu hakupanga ushirika wa mwanamume na mwanamke.",
+                "ru": "Бог не предназначал мужчине и женщине быть вместе.",
+                "en": "God did not intend companionship between man and woman."
+              }
+            ],
+            "answer": 0,
+            "hint": "GEN.2.18"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Biblia inasema kwamba mtu anaweza kuwa na wake wangapi? Tito 1:6; 1 Wakorintho 7:2.",
+            "ru": "Сколько жён, согласно Библии, может иметь мужчина? Титу 1:6; 1 Коринфянам 7:2.",
+            "en": "How many wives may a man have according to the Bible? Titus 1:6; 1 Corinthians 7:2."
+          },
+          "refs": [
+            "TIT.1.6",
+            "1CO.7.2"
+          ],
+          "rasmi": {
+            "sw": "Mungu angeweza kumpa Adamu wake kadhaa kwa urahisi, lakini huu haukuwa mpango wake. Mungu alijua kile kilichokuwa bora kwa Adamu ili kufanikiwa.",
+            "ru": "Бог мог бы легко дать Адаму несколько жён, но это не входило в Его замысел. Бог знал, что было лучше для Адама, чтобы его жизнь была благополучной.",
+            "en": "God could easily have given Adam several wives, but that was not His plan. God knew what was best for Adam to flourish."
+          },
+          "muhtasari": {
+            "sw": "Mafundisho ya Biblia yanaonyesha ndoa ya mume mmoja na mke mmoja. Waangalizi wa kanisa pia wanatajwa kuwa waume wa mke mmoja.",
+            "ru": "Библейское учение указывает на брак одного мужчины и одной женщины. Также говорится, что церковный служитель должен быть мужем одной жены.",
+            "en": "The Bible’s teaching points to marriage between one man and one woman. Church overseers are also described as husbands of one wife."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Uhusiano wa Ndoa na Amri za Mungu",
+        "ru": "Брак и Божьи заповеди",
+        "en": "Marriage and God’s Commandments"
+      },
+      "questions": [
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Kuna uhusiano gani kati ya mume na mke katika ndoa? Mwanzo 2:24; Mathayo 19:4–6.",
+            "ru": "Какие отношения должны быть между мужем и женой в браке? Бытие 2:24; Матфея 19:4–6.",
+            "en": "What relationship should exist between husband and wife in marriage? Genesis 2:24; Matthew 19:4–6."
+          },
+          "refs": [
+            "GEN.2.24",
+            "MAT.19.4-6"
+          ],
+          "rasmi": {
+            "sw": "Sheria ya ndoa iliamriwa na Mungu katika Edeni kabla ya mwanadamu kufanya dhambi. Kama Sabato, iliyotujia ikiwa baraka takatifu ya asili. Haikuamriwa kwa kusudi tu la kuzaana na kuijaza ulimwengu na kulidumisha taifa, bali kwa kusaidia kuudumisha kanuni ya upendo na furaha ya kibinadamu kwa watu wote. Asili ya ndoa inapofahamika, nazo kanuni takatifu ziisimamiwayo zinapotiwa, ndoa kwa hakika huwa baraka.",
+            "ru": "Брачный союз был установлен Богом в Едеме ещё до того, как человек согрешил. Подобно субботе, он был дан как изначальное святое благословение. Он был установлен не только для рождения детей, наполнения земли и сохранения народа, но и для поддержания принципов любви и человеческого счастья для всех людей. Когда понимают происхождение брака и соблюдают его священные принципы, брак действительно становится благословением.",
+            "en": "Marriage was ordained by God in Eden before humanity sinned. Like the Sabbath, it came to us as an original sacred blessing. It was not ordained only for procreation, filling the earth, and preserving a nation, but also to sustain the principles of love and human happiness for all people. When the origin of marriage is understood and its sacred principles are upheld, marriage truly becomes a blessing."
+          },
+          "muhtasari": {
+            "sw": "Mungu aliweka ndoa Edeni kabla ya dhambi. Mume na mke huwa mwili mmoja; ndoa ni agano la kudumu ambalo mwanadamu hapaswi kulitenganisha.",
+            "ru": "Бог установил брак в Едеме до грехопадения. Муж и жена становятся одной плотью; брак — это постоянный союз, который человек не должен расторгать.",
+            "en": "God established marriage in Eden before sin. Husband and wife become one flesh; marriage is a lasting union that people should not separate."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kuna uhusiano gani kati ya mume na mke katika ndoa? Mwanzo 2:24; Mathayo 19:4–6.",
+              "ru": "Какие отношения должны быть между мужем и женой в браке? Бытие 2:24; Матфея 19:4–6.",
+              "en": "What relationship should exist between husband and wife in marriage? Genesis 2:24; Matthew 19:4–6."
+            },
+            "options": [
+              {
+                "sw": "Ndoa ni mpango wa wanadamu tu.",
+                "ru": "Брак — исключительно человеческое установление.",
+                "en": "Marriage is only a human institution."
+              },
+              {
+                "sw": "Mume na mke huwa mwili mmoja katika agano la ndoa lililowekwa na Mungu.",
+                "ru": "Муж и жена становятся одной плотью в брачном союзе, установленном Богом.",
+                "en": "Husband and wife become one flesh in the marriage union established by God."
+              },
+              {
+                "sw": "Ndoa ilianzishwa baada ya dhambi.",
+                "ru": "Брак был установлен после грехопадения.",
+                "en": "Marriage was established after sin."
+              }
+            ],
+            "answer": 1,
+            "hint": "GEN.2.24"
+          }
+        },
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Ni amri gani inayohifadhi kawaida ya ndoa? Kutoka 20:14, 17.",
+            "ru": "Какие заповеди защищают святость брака? Исход 20:14, 17.",
+            "en": "Which commandments protect the sanctity of marriage? Exodus 20:14, 17."
+          },
+          "refs": [
+            "EXO.20.14",
+            "EXO.20.17"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Amri ya saba inakataza uzinzi, na ya kumi inakataza kutamani mke wa jirani. Amri hizi hulinda uaminifu na heshima katika ndoa.",
+            "ru": "Седьмая заповедь запрещает прелюбодеяние, а десятая — желать жену ближнего. Эти заповеди защищают верность и уважение в браке.",
+            "en": "The seventh commandment forbids adultery, and the tenth forbids coveting a neighbour’s wife. These commandments protect faithfulness and respect in marriage."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Imani Kama Sifa ya Mwenzi",
+        "ru": "Вера как качество супруга",
+        "en": "Faith as a Quality in a Spouse"
+      },
+      "questions": [
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Kumetolewa shauri gani juu ya kuoana na asiyeamini? Kumbukumbu la Torati 7:3, 4; 2 Wakorintho 6:14.",
+            "ru": "Какой совет дан относительно брака с неверующим? Второзаконие 7:3–4; 2 Коринфянам 6:14.",
+            "en": "What counsel is given about marrying an unbeliever? Deuteronomy 7:3–4; 2 Corinthians 6:14."
+          },
+          "refs": [
+            "DEU.7.3-4",
+            "2CO.6.14"
+          ],
+          "rasmi": {
+            "sw": "“Je, watu wawili wanaweza kutembea pamoja, wasipokuwa wamepatana?” (Amosi 3:3). Hii ni kweli katika muungano wa ndoa. Kutopatana kwa dini kila mara kutaleta matatizo. Mke/mume asiyeamini kila mara atawavuta watoto wasizifuate njia za Mungu. Mafundisho ya Mungu juu ya jambo hili ni lazima yafahamike na kutiiwa, ndoa inapofanyika.",
+            "ru": "«Пойдут ли двое вместе, не сговорившись между собою?» (Амос 3:3). Это верно и в брачном союзе. Различие в вере неизменно приносит трудности. Неверующий супруг будет увлекать детей от путей Божьих. Божье наставление по этому вопросу необходимо понять и исполнять при вступлении в брак.",
+            "en": "“Can two walk together, unless they are agreed?” (Amos 3:3). This is true in the marriage union. Religious disagreement will continually bring difficulties. An unbelieving spouse may draw the children away from God’s ways. God’s teaching on this matter must be understood and obeyed when entering marriage."
+          },
+          "muhtasari": {
+            "sw": "Biblia inashauri waamini wasifungwe nira pamoja na wasioamini. Tofauti ya imani inaweza kuleta migogoro na kuathiri malezi ya watoto na maisha ya kiroho ya familia.",
+            "ru": "Библия советует верующим не преклоняться под чужое ярмо с неверующими. Различие веры может привести к конфликтам и повлиять на воспитание детей и духовную жизнь семьи.",
+            "en": "The Bible advises believers not to be unequally yoked with unbelievers. Differences in faith can cause conflict and affect children’s upbringing and the family’s spiritual life."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Kumetolewa shauri gani juu ya kuoana na asiyeamini? Kumbukumbu la Torati 7:3, 4; 2 Wakorintho 6:14.",
+              "ru": "Какой совет дан относительно брака с неверующим? Второзаконие 7:3–4; 2 Коринфянам 6:14.",
+              "en": "What counsel is given about marrying an unbeliever? Deuteronomy 7:3–4; 2 Corinthians 6:14."
+            },
+            "options": [
+              {
+                "sw": "Tofauti ya imani haina athari katika ndoa.",
+                "ru": "Различие веры никак не влияет на брак.",
+                "en": "Differences in faith have no effect on marriage."
+              },
+              {
+                "sw": "Waamini wanapaswa kupuuza ushauri wa Biblia kuhusu ndoa.",
+                "ru": "Верующим следует игнорировать библейский совет о браке.",
+                "en": "Believers should ignore biblical counsel about marriage."
+              },
+              {
+                "sw": "Waamini wanaonywa wasifungwe nira pamoja na wasioamini.",
+                "ru": "Верующих предостерегают от брака с неверующими.",
+                "en": "Believers are warned against being unequally yoked with unbelievers."
+              }
+            ],
+            "answer": 2,
+            "hint": "2CO.6.14"
+          }
+        },
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Kumekuwa na matokeo gani ya kuasi amri hii? Mwanzo 6:2, 3; Yoshua 23:11–13; Nehemia 13:26.",
+            "ru": "К каким последствиям приводило непослушание этой заповеди? Бытие 6:2–3; Иисус Навин 23:11–13; Неемия 13:26.",
+            "en": "What have been the consequences of disobeying this command? Genesis 6:2–3; Joshua 23:11–13; Nehemiah 13:26."
+          },
+          "refs": [
+            "GEN.6.2-3",
+            "JOS.23.11-13",
+            "NEH.13.26"
+          ],
+          "rasmi": {
+            "sw": "“Ni jambo la hatari kujifungamanisha na dunia. Shetani anajua vyema kwamba mara vijana waumini wajifungamanishapo kwa ndoa na wasioamini papo hapo huifunga historia ya uzoefu wao wa kidini na historia ya kufaa kwao. Wamepotea na kujitenga na Kristo.” 4T, uk. 504. “Hapana ulinganifu kati ya Kristo na Beliali. Hawa wawili hawawezi kupatana. Kuunganishwa na asiyeamini ni kujiingiza mwenyewe katika uwajanja wa Shetani. Unamhuzunisha Roho wa Mungu na kuukosa ulinzi wake. Je, unaweza kuishi na kufa hizi zishindano nawe huku ukipigana vita vya uzima wa milele?” 5T, uk. 364, 365. “Usijiunge na mtu aliye adui wa Mungu, labda kama unataka uwe na nyumba ambayo vivuli haviiondoki kamwe.” 5T, uk. 363.",
+            "ru": "«Опасно связывать себя с миром. Сатана хорошо знает, что, когда верующие молодые люди вступают в брак с неверующими, их религиозный опыт и духовная жизнь оказываются под угрозой. Они теряются и отделяются от Христа». 4T, с. 504. «Между Христом и Велиаром нет согласия. Они не могут соединиться. Соединение с неверующим означает добровольно попасть в ловушку сатаны. Вы огорчаете Духа Божьего и лишаетесь Его защиты. Можете ли вы позволить себе такие препятствия, стремясь к вечной жизни?» 5T, с. 364–365. «Не соединяйтесь с человеком, который является врагом Бога, если только вы не хотите иметь дом, в котором никогда не исчезают тени». 5T, с. 363.",
+            "en": "“It is dangerous to bind yourself to the world. Satan knows well that when believing young people unite in marriage with unbelievers, their religious experience and spiritual life are placed in danger. They become lost and separated from Christ.” 4T, p. 504. “There is no harmony between Christ and Belial. They cannot agree. To unite with an unbeliever is to enter into Satan’s trap. You grieve the Spirit of God and lose His protection. Can you afford these hindrances while striving for eternal life?” 5T, pp. 364–365. “Do not unite with a person who is an enemy of God, unless you want a home from which shadows never depart.” 5T, p. 363."
+          },
+          "muhtasari": {
+            "sw": "Maandiko yanaonyesha kuwa kuasi agizo hili kunaweza kusababisha watu kuacha kumfuata Mungu, kuathiri maisha ya kiroho na kuleta matatizo katika familia. Mifano ya watu walioungana na wasiomtii Mungu inaonya kuhusu matokeo hayo.",
+            "ru": "Писание показывает, что непослушание этому наставлению может привести к отступлению от Бога, повредить духовной жизни и вызвать семейные трудности. Примеры людей, соединившихся с теми, кто не повиновался Богу, предупреждают об этих последствиях.",
+            "en": "Scripture shows that disregarding this counsel can lead people away from God, damage spiritual life, and bring difficulties into the family. The examples of those who joined themselves to people disobedient to God warn of these consequences."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Uhusiano Katika Ndoa ya Kikristo",
+        "ru": "Отношения в христианском браке",
+        "en": "Relationships in a Christian Marriage"
+      },
+      "questions": [
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Mume inampasa kumtendeaje mke wake? Waefeso 5:25–29; 1 Petro 3:7; Wakolosai 3:19.",
+            "ru": "Как муж должен относиться к своей жене? Ефесянам 5:25–29; 1 Петра 3:7; Колоссянам 3:19.",
+            "en": "How should a husband treat his wife? Ephesians 5:25–29; 1 Peter 3:7; Colossians 3:19."
+          },
+          "refs": [
+            "EPH.5.25-29",
+            "1PE.3.7",
+            "COL.3.19"
+          ],
+          "rasmi": {
+            "sw": "“Uwe na hakika kwamba hewa safi, na takatifu yaizunguka roho yako… Inakupasa kumfahamu Kristo kila siku. Kamwe, usiwe na roho ya kunenea nyumbani mwako. Mtu ambaye hivi anashirikiana na njia za kishetani. Mtii Mungu kwa nguvu zako. Fanya yote kwa nguvu zako ili kuyafanya maisha ya mke wako kuwa ya kupendeza na ya furaha. Lihifadhi neno la Mungu ambalo ni mshauri wako. Yadumishe mafundisho ya Neno nyumbani.” AH, uk. 213, 214.",
+            "ru": "«Позаботься о том, чтобы чистая и святая атмосфера окружала твою душу… Тебе необходимо каждый день познавать Христа. Никогда не допускай в своём доме духа раздражительности и резких слов. Человек, поступающий так, сотрудничает с сатанинскими путями. Повинуйся Богу всеми силами. Делай всё возможное, чтобы жизнь твоей жены была приятной и счастливой. Храни Слово Божье как своего советника. Поддерживай учение Слова в доме». AH, с. 213–214.",
+            "en": "“Be sure that a pure and holy atmosphere surrounds your soul… You need to know Christ every day. Never allow a spirit of harshness and angry speech in your home. A person who does this cooperates with satanic ways. Obey God with all your strength. Do everything you can to make your wife’s life pleasant and happy. Keep the Word of God as your counsellor. Maintain the teachings of the Word in the home.” AH, pp. 213–214."
+          },
+          "muhtasari": {
+            "sw": "Mume anapaswa kumpenda mke wake kama Kristo alivyolipenda kanisa, kumheshimu, kumtunza na kutokuwa mkali kwake. Anapaswa kujenga mazingira ya upendo na amani nyumbani.",
+            "ru": "Муж должен любить жену, как Христос возлюбил церковь, уважать её, заботиться о ней и не быть с ней суровым. Ему следует создавать дома атмосферу любви и мира.",
+            "en": "A husband should love his wife as Christ loved the church, respect and care for her, and not be harsh with her. He should build an atmosphere of love and peace at home."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mume inampasa kumtendeaje mke wake? Waefeso 5:25–29; 1 Petro 3:7; Wakolosai 3:19.",
+              "ru": "Как муж должен относиться к своей жене? Ефесянам 5:25–29; 1 Петра 3:7; Колоссянам 3:19.",
+              "en": "How should a husband treat his wife? Ephesians 5:25–29; 1 Peter 3:7; Colossians 3:19."
+            },
+            "options": [
+              {
+                "sw": "Mume anapaswa kumpenda mke wake, kumheshimu na kumtunza kama Kristo alivyolipenda kanisa.",
+                "ru": "Муж должен любить, уважать и заботиться о жене, как Христос возлюбил церковь.",
+                "en": "A husband should love, respect, and care for his wife as Christ loved the church."
+              },
+              {
+                "sw": "Mume anapaswa kuwa mkali ili atawale familia.",
+                "ru": "Муж должен быть суровым, чтобы управлять семьёй.",
+                "en": "A husband should be harsh to rule the family."
+              },
+              {
+                "sw": "Mume hana wajibu wa kujenga amani nyumbani.",
+                "ru": "Муж не обязан создавать мир в доме.",
+                "en": "A husband has no responsibility to build peace at home."
+              }
+            ],
+            "answer": 0,
+            "hint": "EPH.5.25"
+          }
+        },
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Uhusiano wa mke na mume unatakiwa kuwaje? Waefeso 5:22; 1 Petro 3:1–4.",
+            "ru": "Какими должны быть отношения жены с мужем? Ефесянам 5:22; 1 Петра 3:1–4.",
+            "en": "What should the relationship of a wife to her husband be like? Ephesians 5:22; 1 Peter 3:1–4."
+          },
+          "refs": [
+            "EPH.5.22",
+            "1PE.3.1-4"
+          ],
+          "rasmi": {
+            "sw": "“Hebu mke awe na wakati wa kusoma, afahamu vyema badala ya kujingiza katika kazi za kuchosha za … nyumbani, awe rafiki wa mumewe na azikize akili za watoto wake. Hebu atumie nafasi alizo nazo sasa ili awavute wengine katika maisha bora. Hebu amfanye Mwokozi mpendezwa naye. Rafiki wa kila siku. Hebu awe na wakati wa kujifunza neno… Hebu awe na furaha na mwenye matumaini.” AH, uk. 110.",
+            "ru": "«Пусть у жены будет время для чтения и приобретения знаний, вместо того чтобы погружаться в изнурительные домашние заботы… Пусть она будет другом своему мужу и прислушивается к детям. Пусть использует имеющиеся у неё возможности, чтобы вести других к лучшей жизни. Пусть Спаситель будет её ежедневным Другом. Пусть у неё будет время изучать Слово… Пусть она будет радостной и исполненной надежды». AH, с. 110.",
+            "en": "“Let the wife have time for reading and gaining knowledge instead of becoming absorbed in exhausting household tasks… Let her be a friend to her husband and listen to her children. Let her use the opportunities she has to draw others towards a better life. Let the Saviour be her daily Friend. Let her have time to study the Word… Let her be cheerful and hopeful.” AH, p. 110."
+          },
+          "muhtasari": {
+            "sw": "Mke anapaswa kumheshimu mumewe na kuwa na roho ya upole na utulivu. Uzuri wa ndani na tabia njema vina thamani kuliko mapambo ya nje.",
+            "ru": "Жене следует уважать мужа и иметь кроткий и спокойный дух. Внутренняя красота и добрый характер ценнее внешних украшений.",
+            "en": "A wife should respect her husband and have a gentle and quiet spirit. Inner beauty and good character are more valuable than outward adornment."
+          }
+        },
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Wazazi wanatakiwa kuwaleaje watoto wao? Waefeso 6:4; Wakolosai 3:21.",
+            "ru": "Как родители должны воспитывать своих детей? Ефесянам 6:4; Колоссянам 3:21.",
+            "en": "How should parents raise their children? Ephesians 6:4; Colossians 3:21."
+          },
+          "refs": [
+            "EPH.6.4",
+            "COL.3.21"
+          ],
+          "rasmi": {
+            "sw": "“Wazazi inawapasa kufanya kazi pamoja kama kitu kimoja. Haipasi kuwa na kutengana. Lakini wazazi wengi hufanya kazi katika makusudi yasiyopatana, hivyo watoto huharibiwa na uongozi mbaya… Wakati mwingine hutokea kwamba, baba na mama, mmoja ni mwema sana na mwingine ni mkali sana. Tofauti hii huua matokeo mema katika umbo la tabia ya watoto wao… Mama haimpaswi kumdanganya baba kuhusu makosa ya watoto, wala asiwawezeshe kufanya mambo yale ambayo baba amewakataza… kama akina baba na akina mama hawapatani, mmoja anampinga mwingine kwa kushindana vivyo hivyo jamii itakuwa katika hali ya machafuko, wala baba au mama hatapata heshima na tumaini ambayo ni muhimu katika jamii isimamimiwayo vizuri.” AH, uk. 312.",
+            "ru": "«Родителям следует трудиться вместе, как одно целое. Между ними не должно быть разногласия. Но многие родители действуют несогласованно, и поэтому дети страдают от плохого руководства… Иногда отец бывает очень добрым, а мать — строгой. Такое различие сводит на нет благотворное влияние на формирование характера детей… Мать не должна скрывать от отца проступки детей или позволять им делать то, что отец запретил… Если отец и мать не согласны и один противостоит другому, соперничая с ним, в семье воцарится беспорядок, и ни отец, ни мать не получат уважения и доверия, необходимых для хорошо устроенной семьи». AH, с. 312.",
+            "en": "“Parents should work together as one. There should be no division between them. Yet many parents work at cross-purposes, and the children suffer from poor guidance… Sometimes the father is very kind while the mother is severe. This difference undermines the good results in the formation of their children’s character… The mother should not conceal the children’s faults from the father or allow them to do what the father has forbidden… If fathers and mothers disagree and one opposes the other in rivalry, the family will be in confusion, and neither parent will receive the respect and confidence essential to a well-ordered family.” AH, p. 312."
+          },
+          "muhtasari": {
+            "sw": "Wazazi wanapaswa kushirikiana katika malezi, kuwa na msimamo mmoja na kuepuka kuharibiana mbele ya watoto. Upendo na nidhamu yenye hekima husaidia kujenga tabia njema.",
+            "ru": "Родители должны сотрудничать в воспитании, придерживаться единства и не подрывать авторитет друг друга перед детьми. Любовь и мудрая дисциплина помогают формировать хороший характер.",
+            "en": "Parents should cooperate in raising children, remain united, and avoid undermining each other in front of the children. Love and wise discipline help build good character."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Malezi na Heshima Katika Familia",
+        "ru": "Воспитание и уважение в семье",
+        "en": "Child-Rearing and Respect in the Family"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Wazazi inawapasaje kuendeleza kuwafundisha watoto wao? Mithali 22:6; Kumbukumbu la Torati 6:6, 7.",
+            "ru": "Как родители должны продолжать наставлять своих детей? Притчи 22:6; Второзаконие 6:6–7.",
+            "en": "How should parents continue teaching their children? Proverbs 22:6; Deuteronomy 6:6–7."
+          },
+          "refs": [
+            "PRO.22.6",
+            "DEU.6.6-7"
+          ],
+          "rasmi": {
+            "sw": "Kuendesha ibada ya jamaa, asubuhi na jioni, kuna maana sana katika kuweka misingi ya nyumba ya Kikristo. Watoto wanaweza kuchagua wimbo. Kunapasa kusomwa maneno mafupi ya Maandiko Matakatifu, ya kupendeza, kisha kumwomba Mungu ulinzi na uongozi wa nyumba za Kikristo. Watoto wanaweza kuchagua wimbo. Kunapasa kusomwa maneno mafupi ya Maandiko Matakatifu, ya kupendeza, kisha kumwomba Mungu ulinzi na uongozi wa nyumba ya Kikristo.",
+            "ru": "Проведение семейного богослужения утром и вечером имеет большое значение для заложения основ христианского дома. Дети могут выбрать песню. Следует прочитать короткий, интересный отрывок из Священного Писания, а затем попросить Бога о защите и руководстве христианским домом.",
+            "en": "Holding family worship morning and evening is very important for laying the foundations of a Christian home. The children may choose a song. A short, interesting passage from the Holy Scriptures should be read, and then God should be asked to protect and guide the Christian home."
+          },
+          "muhtasari": {
+            "sw": "Wazazi wanapaswa kuwafundisha watoto njia ya Mungu tangu utotoni na kuzungumza nao kuhusu Neno la Mungu katika maisha ya kila siku. Ibada ya familia asubuhi na jioni huimarisha misingi ya nyumba ya Kikristo.",
+            "ru": "Родителям следует с детства наставлять детей на Божий путь и говорить с ними о Слове Божьем в повседневной жизни. Семейное богослужение утром и вечером укрепляет основы христианского дома.",
+            "en": "Parents should teach children God’s way from an early age and speak with them about God’s Word in daily life. Family worship morning and evening strengthens the foundations of a Christian home."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Wazazi inawapasaje kuendeleza kuwafundisha watoto wao? Mithali 22:6; Kumbukumbu la Torati 6:6, 7.",
+              "ru": "Как родители должны продолжать наставлять своих детей? Притчи 22:6; Второзаконие 6:6–7.",
+              "en": "How should parents continue teaching their children? Proverbs 22:6; Deuteronomy 6:6–7."
+            },
+            "options": [
+              {
+                "sw": "Malezi ya watoto ni jukumu la shule pekee.",
+                "ru": "Воспитание детей — обязанность только школы.",
+                "en": "Raising children is solely the school’s responsibility."
+              },
+              {
+                "sw": "Wazazi wanapaswa kuwafundisha watoto Neno la Mungu na kuomba pamoja nao.",
+                "ru": "Родители должны учить детей Слову Божьему и молиться вместе с ними.",
+                "en": "Parents should teach children God’s Word and pray with them."
+              },
+              {
+                "sw": "Watoto hawahitaji mwongozo wa kiroho nyumbani.",
+                "ru": "Детям не нужно духовное руководство дома.",
+                "en": "Children do not need spiritual guidance at home."
+              }
+            ],
+            "answer": 1,
+            "hint": "DEU.6.6-7"
+          }
+        },
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Watoto inawapasa kuwaonyesha wazazi wao heshima gani? Waefeso 6:1; Wakolosai 3:20.",
+            "ru": "Какое уважение дети должны проявлять к родителям? Ефесянам 6:1; Колоссянам 3:20.",
+            "en": "What respect should children show their parents? Ephesians 6:1; Colossians 3:20."
+          },
+          "refs": [
+            "EPH.6.1",
+            "COL.3.20"
+          ],
+          "rasmi": {
+            "sw": "“Njia bora ya kuwaelemesha watoto ili wawaheshimu baba yao na mama yao ni kuwapa nafasi ya kumwona baba akimsiikiliza mama kwa upole, na mama akimheshimu baba. Ni upendo katika wazazi uwavutao watoto kutii amri ya tano na kuitii agizo hili, ‘Enyi watoto, watiini wazazi wenu katika Bwana, maana hii ndiyo haki’.” AH, uk. 198.",
+            "ru": "«Лучший способ научить детей уважать отца и мать — дать им возможность видеть, как отец с добротой относится к матери, а мать уважает отца. Именно любовь между родителями побуждает детей повиноваться пятой заповеди и исполнять наставление: „Дети, повинуйтесь своим родителям в Господе, ибо сего требует справедливость“». AH, с. 198.",
+            "en": "“The best way to teach children to honour their father and mother is to let them see the father treating the mother kindly and the mother respecting the father. It is the love between parents that draws children to obey the fifth commandment and follow this instruction: ‘Children, obey your parents in the Lord, for this is right.’” AH, p. 198."
+          },
+          "muhtasari": {
+            "sw": "Watoto wanapaswa kuwatii na kuwaheshimu wazazi wao katika Bwana. Mfano wa upendo na heshima kati ya wazazi huwasaidia watoto kujifunza heshima hiyo.",
+            "ru": "Дети должны повиноваться родителям и уважать их в Господе. Пример любви и уважения между родителями помогает детям научиться такому отношению.",
+            "en": "Children should obey and honour their parents in the Lord. The example of love and respect between parents helps children learn to show that respect."
+          }
+        },
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Nyumba ya Kikristo inahitajiwa baraka gani tukufu? Isaya 8:18; Isaya 49:25.",
+            "ru": "Какое великое благословение обещано христианскому дому? Исаия 8:18; 49:25.",
+            "en": "What great blessing is promised to the Christian home? Isaiah 8:18; 49:25."
+          },
+          "refs": [
+            "ISA.8.18",
+            "ISA.49.25"
+          ],
+          "rasmi": {
+            "sw": "“Wazazi wamepewa watoto wakiwa haki ya thamani, ambayo Mungu ataitaka mikononi mwao siku moja. Inatupasa kuwapa wakati zaidi wa kujifunza, kujali, na kuomba.” AH, uk. 161.",
+            "ru": "«Родителям доверены дети как драгоценное достояние, за которое однажды Бог спросит с них. Нам следует уделять им больше времени: учить, заботиться о них и молиться». AH, с. 161.",
+            "en": "“Children have been entrusted to parents as a precious possession, which God will one day require at their hands. We should give them more time for teaching, caring, and prayer.” AH, p. 161."
+          },
+          "muhtasari": {
+            "sw": "Watoto ni zawadi ya thamani na urithi kutoka kwa Mungu. Wazazi wanapaswa kuwalea, kuwalinda na kuwaombea, wakimtegemea Mungu kwa msaada wake.",
+            "ru": "Дети — драгоценный дар и наследие от Бога. Родителям следует воспитывать их, защищать и молиться о них, полагаясь на Божью помощь.",
+            "en": "Children are a precious gift and heritage from God. Parents should raise them, protect them, and pray for them, relying on His help."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
