@@ -37,3 +37,7 @@ summary{cursor:pointer;padding:12px 0;font-weight:700}
 .summary-text ol{margin:0;padding-left:24px}.summary-point{padding:0 0 10px}
 .path{margin-top:28px}
 .orig{font-weight:700;color:var(--green)}
+button.done,button.done.wide{background:#157a3c;border-color:#0b4d24;color:#fff}
+button.wrong,button.wrong.wide{background:#c8231c;border-color:#7d100c;color:#fff}
+button.done:before{content:"✓ ";font-weight:900}button.wrong:before{content:"✗ ";font-weight:900}
+div.done,div.wrong{font-weight:800;font-size:21px}div.done{color:#157a3c}div.wrong{color:#c8231c}
