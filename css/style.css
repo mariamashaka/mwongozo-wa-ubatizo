@@ -23,7 +23,7 @@ button,.btn,a.ref{font:inherit;font-weight:700;border:3px solid var(--ink);borde
 .step:after{content:"";position:absolute;top:calc(100% + 8px);left:50%;width:10px;height:24px;background:repeating-linear-gradient(var(--terra) 0 6px,transparent 6px 10px)}
 .step:nth-last-child(2):after{display:none}
 .num{flex:none;width:38px;height:38px;display:grid;place-items:center;background:var(--green);color:#fff;font-weight:800;border-radius:4px}
-.step.read{background:#dcebf0}.step.done{background:#dbead7}
+.step.started{background:#cfe4fb;border-color:#1456a8}.step.done{background:#cdeccf;border-color:#157a3c}.step.wrong{background:#fbd5d2;border-color:#c8231c}
 .step.soon{border-style:dashed;box-shadow:none}
 .flag{position:absolute;right:8px;top:-18px;width:32px;height:32px}
 .read{border-color:var(--water);color:var(--water)}.done{border-color:var(--green);color:var(--green)}.wrong{border-color:var(--terra);color:var(--terra)}
@@ -42,3 +42,10 @@ button.wrong,button.wrong.wide{background:#c8231c;border-color:#7d100c;color:#ff
 button.done:before{content:"✓ ";font-weight:900}button.wrong:before{content:"✗ ";font-weight:900}
 div.done,div.wrong{font-weight:800;font-size:21px}div.done{color:#157a3c}div.wrong{color:#c8231c}
 .book-ref{font-weight:700;color:var(--green);margin:6px 0}
+.badge{display:block;width:fit-content;margin-top:6px;padding:3px 10px;border-radius:5px;color:#fff;font-size:16px;font-weight:800}
+.badge.done{background:#157a3c}.badge.wrong{background:#c8231c}.badge.started{background:#1456a8}
+main>details.st-done{border-color:#157a3c;background:#cdeccf}main>details.st-wrong{border-color:#c8231c;background:#fbd5d2}main>details.st-started{border-color:#1456a8;background:#cfe4fb}
+button.mark,button.mark.wide{border-color:#1456a8;color:#1456a8}button.mark.on,button.mark.wide.on{background:#1456a8;border-color:#0b3a75;color:#fff}
+.status{border:3px solid;border-radius:8px;padding:12px;margin:14px 0;color:#fff;font-size:20px}
+.status.done{background:#157a3c;border-color:#0b4d24}.status.wrong{background:#c8231c;border-color:#7d100c}.status.started{background:#1456a8;border-color:#0b3a75}
+div.status,div.status.done,div.status.wrong,div.status.started{color:#fff}

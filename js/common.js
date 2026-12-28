@@ -17,8 +17,19 @@ function btn(p,text,fn,cls){const b=el("button",p,text,cls);b.onclick=fn;return 
 const BOOKURL=Object.fromEntries(Object.keys(BOOKS).map(b=>[b,b]));
 const synodal=n=>n<10||n>147?n:n===10?9:n<115?n-1:n===115?113:n===116?114:n<147?n-1:146;
 function ref(p,r){let [b,c,v]=r.split(".");b=b.replace(/\s/g,"");b={"1PET":"1PE","2PET":"2PE","1JHN":"1JN","2JHN":"2JN","3JHN":"3JN","1SAM":"1SA","2SAM":"2SA","1TIM":"1TI","2TIM":"2TI","1COR":"1CO","2COR":"2CO"}[b]||b;if(!BOOKS[b]){el("div",p,r,"book-ref");return}const name=BOOKS[b][t().i]||b;const box=el("details",p,"","scripture");el("summary",box,name+" "+(b==="PSA"&&M.lang==="ru"&&synodal(+c)!==+c?synodal(+c)+" ("+c+")":c)+":"+v);const bibleEdition=M.lang==="ru"?"russyn":M.lang==="en"?"engwebpb":"swhonen";const url="https://ebible.org/"+bibleEdition+"/"+BOOKURL[b]+String(b==="PSA"&&M.lang==="ru"?synodal(+c):c).padStart(b==="PSA"?3:2,"0")+".htm";const frame=el("iframe",box);frame.src=url;frame.title=name+" "+c;frame.loading="lazy";frame.referrerPolicy="no-referrer";frame.style="width:100%;height:360px;border:0;background:white";const a=el("a",box,M.lang==="ru"?"Открыть главу на eBible.org":M.lang==="en"?"Open chapter on eBible.org":"Fungua sura kwenye eBible.org");a.href=url;a.target="_blank";a.rel="noopener";}
-function state(sec,id){const qs=sec.questions.filter(q=>q.quiz),ans=qs.map(q=>M[id+":a"+q.n]);if(qs.some((q,i)=>ans[i]!==undefined&&ans[i]!==q.quiz.answer))return "wrong";if(qs.length&&qs.every((q,i)=>ans[i]===q.quiz.answer))return "done";return M[id+":read"+tr(sec.day)]?(qs.length?"read":"done"):""}
-function lessonState(id){if(M[id+":done"])return "done";return M[id+":read"]?"read":""}
+// Progress. A section is done when it is marked read and every answer is right.
+const P=()=>({sw:{done:"Imekamilika",wrong:"Jibu tena swali: ",started:"Umeanza",left:"Bado: ",q:"Rudi kwenye swali ",read:"Umesoma sehemu hii"},ru:{done:"Пройдено",wrong:"Ответь снова на вопрос: ",started:"Начато",left:"Остались: ",q:"Вернуться к вопросу ",read:"Раздел прочитан"},en:{done:"Completed",wrong:"Answer again, question: ",started:"Started",left:"Left: ",q:"Go to question ",read:"Section read"}})[M.lang];
+const readKey=(sec,id)=>id+":read"+(sec.day.sw||sec.day);
+const isRead=(sec,id)=>[sec.day,...Object.values(typeof sec.day==="string"?{}:sec.day)].some(d=>typeof d==="string"&&M[id+":read"+d]);
+function state(sec,id){const qs=sec.questions.filter(q=>q.quiz),a=q=>M[id+":a"+q.n],wrong=qs.filter(q=>a(q)!==undefined&&a(q)!==q.quiz.answer).map(q=>q.n),read=isRead(sec,id);const s=wrong.length?"wrong":read&&qs.every(q=>a(q)===q.quiz.answer)?"done":read||qs.some(q=>a(q)!==undefined)?"started":"";return {s,wrong}}
+function progress(L,id){const all=L.sections.map(sec=>({sec,...state(sec,id)}));const wrong=all.flatMap(x=>x.wrong),left=all.filter(x=>x.s!=="done"&&x.s!=="wrong").map(x=>tr(x.sec.day));const s=wrong.length?"wrong":all.every(x=>x.s==="done")?"done":all.some(x=>x.s)?"started":"";return {s,wrong,left}}
+const ICON={done:"✓ ",wrong:"✗ ",started:"… "};
+function label(x){return x.s==="wrong"?P().wrong+x.wrong.join(", "):x.s==="done"?P().done:x.s==="started"?P().started+(x.left?.length?". "+P().left+x.left.join(", "):""):""}
+function finish(L,id){const x=progress(L,id);M[id+":state"]=x.s;M[id+":done"]=x.s==="done";store()}
+const lessonCache={};
+const loadLesson=async id=>lessonCache[id]||(lessonCache[id]=await fetch(ROOT+path(id)).then(r=>r.json()));
+// recompute the lessons the learner has touched (also covers marks saved before)
+const refresh=ids=>Promise.all(ids.filter(id=>AVAILABLE.includes(id)&&Object.keys(M).some(k=>k.startsWith(id+":"))).map(id=>loadLesson(id).then(L=>finish(L,id)).catch(()=>{})));
 function frontText(obj){return obj?.[M.lang]||obj?.sw||""}
 function renderSummaryPoints(parent,points){const box=el("div",parent,"","summary-text card");const list=el("ol",box);points.forEach(p=>el("li",list,tr(p),"summary-point"))}
 function link(parent,href,text,cls){const a=el("a",parent,text,cls);a.href=ROOT+href;return a}
