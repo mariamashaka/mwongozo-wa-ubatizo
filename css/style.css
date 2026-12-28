@@ -49,3 +49,4 @@ button.mark,button.mark.wide{border-color:#1456a8;color:#1456a8}button.mark.on,b
 .status{border:3px solid;border-radius:8px;padding:12px;margin:14px 0;color:#fff;font-size:20px}
 .status.done{background:#157a3c;border-color:#0b4d24}.status.wrong{background:#c8231c;border-color:#7d100c}.status.started{background:#1456a8;border-color:#0b3a75}
 div.status,div.status.done,div.status.wrong,div.status.started{color:#fff}
+.verse-link{color:var(--green);font-weight:700;text-decoration:underline;cursor:pointer}

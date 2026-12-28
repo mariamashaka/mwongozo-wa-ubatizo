@@ -42,7 +42,26 @@ function renderSummaryPoints(parent,points){const box=el("div",parent,"","summar
 function link(parent,href,text,cls){const a=el("a",parent,text,cls);a.href=ROOT+href;return a}
 function pic(parent,name,cls){const i=el("img",parent,null,cls||"");i.src=ROOT+"img/"+name+".png?v=25";i.alt="";return i}
 function bar(back){const n=el("nav",app,null,"bar");if(back)link(n,back,t().back,"btn");el("span",n,"","grow");for(const l of ["sw","en","ru"])btn(n,l.toUpperCase(),()=>{M.lang=l;store();draw()},M.lang===l?"lang on":"lang")}
-function start(page){draw=()=>{const y=scrollY;app.textContent="";page();scrollTo(0,y)};
+// Verse references written inside the text become tappable; the text itself is not changed.
+const EXTRA={GEN:["Бытии","Бытия"],EXO:["Исходе","Исходу","Исхода"],LEV:["Walawi"],DEU:["Torati","Второзакония"],JOS:["Навин"],NEH:["Nehemia","Неемия","Неемии"],
+"1SA":["1 Царств"],"2SA":["2 Царств"],"2CO":["2 Wakor."],"2TI":["2 Tim."],"1KI":["3 Царств"],"2KI":["4 Царств"],"1CH":["1 Nyakati"],"2CH":["2 Nyakati"],JOB:["Иов","Иова"],PSA:["Zaburi","Psalms","Psalm","Псалом","Псалмы","Псалтирь"],
+PRO:["Притчах","Притчей"],ECC:["Екклесиастом","Екклесиаста"],ISA:["Исаии","Исаия","Исайя","Исайи"],DAN:["Daniel","Даниила","Даниил"],MIC:["Михей","Михея"],HAG:["Аггей","Аггея"],MAL:["Малахии"],REV:["Откровении","Откровения"]};
+let VERSE_RE,VERSE_ID;
+function verseRe(){if(VERSE_RE)return VERSE_RE;VERSE_ID={};const key=n=>n.toLowerCase().replace(/\s/g,"");
+ for(const [id,v] of Object.entries(BOOKS))for(const n of [v[0],v[2],v[3],...(EXTRA[id]||[])])if(n)VERSE_ID[key(n)]=id;
+ const names=[...new Set(Object.entries(BOOKS).flatMap(([id,v])=>[v[0],v[2],v[3],...(EXTRA[id]||[])]).filter(Boolean))].sort((a,b)=>b.length-a.length).map(n=>n.replace(/^([1-4]) /,"$1\\s?").replace(/ /g,"\\s").replace(/\./g,"\\."));
+ const verse="\\d{1,3}(?:\\s?[-–]\\s?\\d{1,3}(?![\\d:]))?";const part="\\d{1,3}:"+verse+"(?:,\\s?"+verse+"(?![\\d:]|\\s?\\p{L}))*";
+ return VERSE_RE=new RegExp("(?:(?<![\\p{L}\\p{N}])|(?<=\\\\n))("+names.join("|")+")\\s("+part+"(?:[;,]\\s?"+part+")*)","gu")}
+function linkVerses(root){const re=verseRe(),walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];
+ while(walker.nextNode()){const n=walker.currentNode;if(!n.parentElement.closest("button,a,summary,nav,h1,h2,.scripture,.verse-link"))nodes.push(n)}
+ for(const node of nodes){const text=node.textContent,found=[...text.matchAll(re)];if(!found.length)continue;const out=document.createDocumentFragment();let at=0;
+  for(const m of found){const id=VERSE_ID[m[1].toLowerCase().replace(/\s/g,"")];let pos=m.index;
+   m[2].split(/[;,](?=\s?\d{1,3}:)/).forEach((piece,i)=>{const label=(i?piece:m[1]+" "+piece).trim(),from=text.indexOf(piece.trim(),pos),start=i?from:m.index,end=from+piece.trim().length;
+    out.append(text.slice(at,start));const a=document.createElement("span");a.className="verse-link";a.textContent=text.slice(start,end);a.setAttribute("role","button");a.tabIndex=0;
+    const [c,v]=piece.trim().split(":");a.onclick=()=>{if(a.box){a.box.remove();a.box=null;return}const tmp=document.createElement("div");ref(tmp,id+"."+c+"."+v);a.box=tmp.firstChild;a.box.open=true;let after=a;const next=a.nextSibling,p=next&&next.nodeType===3&&next.textContent.match(/^[.,;:!?)\]»”"]+/);if(p){next.splitText(p[0].length);after=next}after.after(a.box)};
+    out.append(a);at=pos=end})}
+  out.append(text.slice(at));node.replaceWith(out)}}
+function start(page){draw=()=>{const y=scrollY;app.textContent="";page();linkVerses(app);scrollTo(0,y)};
  const get=f=>fetch(ROOT+"data/"+f+".json").then(r=>r.json());
  Promise.all([get("lessons"),get("summaries"),get("frontmatter")]).then(([j,k,f])=>{LIST=j;SUMMARIES=k;FRONT=f;draw()}).catch(e=>app.textContent="Data loading error: "+e.message)}
 addEventListener("pageshow",e=>{if(e.persisted)location.reload()});
