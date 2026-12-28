@@ -21,6 +21,10 @@ function ref(p,r){let [b,c,v]=r.split(".");b=b.replace(/\s/g,"");b={"1PET":"1PE"
 const P=()=>({sw:{done:"Imekamilika",wrong:"Jibu tena swali: ",started:"Umeanza",left:"Bado: ",q:"Rudi kwenye swali ",read:"Umesoma sehemu hii"},ru:{done:"Пройдено",wrong:"Ответь снова на вопрос: ",started:"Начато",left:"Остались: ",q:"Вернуться к вопросу ",read:"Раздел прочитан"},en:{done:"Completed",wrong:"Answer again, question: ",started:"Started",left:"Left: ",q:"Go to question ",read:"Section read"}})[M.lang];
 const readKey=(sec,id)=>id+":read"+(sec.day.sw||sec.day);
 const isRead=(sec,id)=>[sec.day,...Object.values(typeof sec.day==="string"?{}:sec.day)].some(d=>typeof d==="string"&&M[id+":read"+d]);
+// Neighbouring verses of one chapter become one link: 12,13,14,15 -> 12–15
+function refs(p,list){const groups=[];for(const r of list){const m=r.match(/^(.+)\.(\d+)\.(\d+)(?:[-–](\d+))?$/);if(!m){groups.push({raw:r});continue}
+ const key=m[1]+"."+m[2],last=groups[groups.length-1],g=last&&last.key===key?last:groups[groups.push({key,v:new Set()})-1];for(let v=+m[3];v<=+(m[4]||m[3]);v++)g.v.add(v)}
+ for(const g of groups){if(g.raw){ref(p,g.raw);continue}const n=[...g.v].sort((a,b)=>a-b),out=[];for(let i=0,j;i<n.length;i=j+1){j=i;while(n[j+1]===n[j]+1)j++;out.push(j>i?n[i]+"–"+n[j]:""+n[i])}ref(p,g.key+"."+out.join(", "))}}
 function state(sec,id){const qs=sec.questions.filter(q=>q.quiz),a=q=>M[id+":a"+q.n],wrong=qs.filter(q=>a(q)!==undefined&&a(q)!==q.quiz.answer).map(q=>q.n),read=isRead(sec,id);const s=wrong.length?"wrong":read&&qs.every(q=>a(q)===q.quiz.answer)?"done":read||qs.some(q=>a(q)!==undefined)?"started":"";return {s,wrong}}
 function progress(L,id){const all=L.sections.map(sec=>({sec,...state(sec,id)}));const wrong=all.flatMap(x=>x.wrong),left=all.filter(x=>x.s!=="done"&&x.s!=="wrong").map(x=>tr(x.sec.day));const s=wrong.length?"wrong":all.every(x=>x.s==="done")?"done":all.some(x=>x.s)?"started":"";return {s,wrong,left}}
 const ICON={done:"✓ ",wrong:"✗ ",started:"… "};
