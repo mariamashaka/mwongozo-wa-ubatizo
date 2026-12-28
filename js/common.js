@@ -11,7 +11,10 @@ let M={},LIST={},SUMMARIES={},FRONT={},draw=()=>{};
 try{M=JSON.parse(localStorage.getItem("ubatizo"))||{}}catch(e){}
 if(!["sw","ru","en"].includes(M.lang))M.lang="sw";
 const store=()=>{try{localStorage.setItem("ubatizo",JSON.stringify(M))}catch(e){}},t=()=>T[M.lang],L3=(sw,ru,en)=>M.lang==="ru"?ru:M.lang==="en"?en:sw;
-const tr=x=>typeof x==="string"?(M.lang==="en"?"[English translation pending]":x):(x?.[M.lang||"sw"]||(M.lang==="en"?"[English translation pending]":x?.sw||""));
+// Our own review marks stay in the data files but are not shown to the reader.
+const clean=s=>typeof s!=="string"?s:s.replace(/\s*\[(?:REVIEW|MAELEZO|ПРИМЕЧАНИЕ|NOTE)(?=[:\]])[^\]]*\]/g,"").replace(/\s*\[[^\]]*(?:kwenye picha|на фотографии|in the photograph)[^\]]*\]/g,"").replace(/\[(?:HAISOMEKI|НЕРАЗБОРЧИВО|ILLEGIBLE)[^\]]*\]/g,"…").replace(/\s*(?:Maelezo ya mwisho ya aya yamekamilishwa|Конец объяснения восстановлен|The end of the explanation has been reconstructed)[^]*?REVIEW\./g,"").replace(/;\s*(?:baadhi ya maneno ya nukuu yanahitaji kuhakikiwa|некоторые слова цитаты требуют проверки|some words in the quotation need checking)/g,"");
+const tr0=x=>typeof x==="string"?(M.lang==="en"?"[English translation pending]":x):(x?.[M.lang||"sw"]||(M.lang==="en"?"[English translation pending]":x?.sw||""));
+const tr=x=>clean(tr0(x));
 function el(tag,parent,text,cls){const e=document.createElement(tag);if(text!==undefined&&text!==null)e.textContent=text;if(cls)e.className=cls;parent.appendChild(e);return e}
 function btn(p,text,fn,cls){const b=el("button",p,text,cls);b.onclick=fn;return b}
 const BOOKURL=Object.fromEntries(Object.keys(BOOKS).map(b=>[b,b]));

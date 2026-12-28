@@ -583,6 +583,45 @@
           "en": "The resurrection of Jesus is foundational to Christian faith and confirms the hope of eternal life."
         }
       ]
+    },
+    "1": {
+      "title": {
+        "sw": "Kitabu Kinachomfunua Mungu",
+        "ru": "Книга, открывающая нам Бога",
+        "en": "The Book That Reveals God"
+      },
+      "points": [
+        {
+          "sw": "Biblia ni Neno la Mungu lililoandikwa, ambalo kwalo Mungu anajifunua kwa wanadamu.",
+          "ru": "Библия — это записанное Слово Божье, в котором Бог открывает Себя людям.",
+          "en": "The Bible is the written Word of God, through which God reveals Himself to people."
+        },
+        {
+          "sw": "Maandiko yalitolewa na Mungu; watu watakatifu waliandika wakiongozwa na Roho Mtakatifu, si kwa mapenzi yao wenyewe.",
+          "ru": "Писание дано Богом: святые люди писали под руководством Святого Духа, а не по своей воле.",
+          "en": "Scripture was given by God: holy people wrote as the Holy Spirit led them, not by their own will."
+        },
+        {
+          "sw": "Ujumbe haukutamkwa tu bali uliandikwa pia; wanadamu walikuwa vyombo vya kuufikisha.",
+          "ru": "Весть не только произносилась, но и записывалась; люди были орудиями, передававшими её.",
+          "en": "The message was not only spoken but also written; people were the instruments who delivered it."
+        },
+        {
+          "sw": "Waandishi wapatao arobaini, watu wa kila daraja, waliandika vitabu 66.",
+          "ru": "Около сорока авторов из самых разных слоёв общества написали 66 книг.",
+          "en": "About forty writers from every walk of life wrote the 66 books."
+        },
+        {
+          "sw": "Neno la Mungu humpa msomaji hekima iletayo wokovu na lina nguvu ya kubadilisha moyo.",
+          "ru": "Слово Божье даёт читателю мудрость ко спасению и способно изменить сердце.",
+          "en": "God’s Word gives the reader wisdom for salvation and has power to change the heart."
+        },
+        {
+          "sw": "Biblia hutuongoza katika maisha ya kila siku, na Neno la Mungu linadumu milele.",
+          "ru": "Библия направляет нас в повседневной жизни, а Слово Божье пребывает вечно.",
+          "en": "The Bible guides daily life, and the Word of God stands forever."
+        }
+      ]
     }
   },
   "2": {
@@ -1766,6 +1805,45 @@
           "sw": "Kila tunachokula na kunywa kinapaswa kufanywa kwa utukufu wa Mungu; tuepuke kinachodhuru na kutumia kwa busara kilicho na manufaa.",
           "ru": "Всё, что мы едим и пьём, должно совершаться во славу Божью; следует избегать вредного и разумно использовать полезное.",
           "en": "Everything we eat and drink should be done to God’s glory; we should avoid what is harmful and wisely use what is beneficial."
+        }
+      ]
+    },
+    "12": {
+      "title": {
+        "sw": "Uwakili wa Kikristo",
+        "ru": "Христианское домоправительство",
+        "en": "Christian Stewardship"
+      },
+      "points": [
+        {
+          "sw": "Mungu humkabidhi kila mtu talanta kulingana na uwezo wake; hazikutolewa kwa ajili ya kujitajirisha.",
+          "ru": "Бог доверяет каждому таланты по его силе; они даны не для собственного обогащения.",
+          "en": "God entrusts talents to each person according to their ability; they are not given for self-enrichment."
+        },
+        {
+          "sw": "Kila mmoja atatoa hesabu ya alivyotumia alichopewa; kuificha talanta ni kutokuwa mwaminifu.",
+          "ru": "Каждый даст отчёт, как использовал полученное; зарыть талант — значит быть неверным.",
+          "en": "Each one will give account of how they used what they received; hiding a talent is unfaithfulness."
+        },
+        {
+          "sw": "Kunena, nguvu, mvuto na wakati ni talanta za kutumiwa kwa utukufu wa Mungu.",
+          "ru": "Дар речи, силы, влияние и время — это таланты, которые нужно использовать во славу Божью.",
+          "en": "Speech, strength, influence and time are talents to be used for God’s glory."
+        },
+        {
+          "sw": "Kama ilivyokuwa wakati wa Hagai, kutanguliza maslahi yetu kuliko kazi ya Mungu hukosesha baraka.",
+          "ru": "Как во времена Аггея, когда свои интересы ставят выше Божьего дела, лишаются благословения.",
+          "en": "As in Haggai’s day, putting our own interests before God’s work forfeits blessing."
+        },
+        {
+          "sw": "Wakili mwaminifu humrudishia Mungu zaka kamili na sadaka, na Mungu ameahidi baraka.",
+          "ru": "Верный управитель возвращает Богу полную десятину и приношения, и Бог обещает благословение.",
+          "en": "A faithful steward returns a full tithe and offerings to God, and God promises blessing."
+        },
+        {
+          "sw": "Wakili mwema huwahudumia wengine kwa kipawa alichopokea, na sifa yake kuu ni uaminifu.",
+          "ru": "Добрый управитель служит другим полученным даром, и главное его качество — верность.",
+          "en": "A good steward serves others with the gift received, and the chief quality is faithfulness."
         }
       ]
     }
