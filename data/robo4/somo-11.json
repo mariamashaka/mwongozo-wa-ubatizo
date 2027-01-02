@@ -1,0 +1,474 @@
+{
+  "title": {
+    "sw": "Milenia na Mwisho wa Dhambi",
+    "ru": "Тысячелетие и окончательное уничтожение греха",
+    "en": "The Millennium and the End of Sin"
+  },
+  "fungu_ref": [
+    "MAT.3.12"
+  ],
+  "fungu": {
+    "sw": "“Bali makapi ayateketeza kwa moto usiozimika.” Mathayo 3:12.",
+    "ru": "«А солому сожжёт огнём неугасимым». Матфея 3:12.",
+    "en": "“But He will burn up the chaff with unquenchable fire.” Matthew 3:12."
+  },
+  "kusudi": {
+    "sw": "Kufahamu ni kwa nini Mungu atawaangamiza wenye dhambi wote baadaye.",
+    "ru": "Понять, почему Бог в конце концов уничтожит всех грешников.",
+    "en": "To understand why God will eventually destroy all sinners."
+  },
+  "utangulizi": {
+    "sw": "Mungu anawavumilia wenye dhambi, na hataki ye yote apotee, lakini wakati unakuja ambapo ni lazima dhambi na wenye dhambi waondolewe ulimwenguni. Dhambi haina nafasi katika serikali ya Mungu.",
+    "ru": "Бог долготерпит грешников и не хочет, чтобы кто-либо погиб, но наступит время, когда грех и грешники должны будут быть удалены из мира. Греху нет места в правлении Бога.",
+    "en": "God is patient with sinners and does not want anyone to perish, but a time is coming when sin and sinners must be removed from the world. Sin has no place in God’s government."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Maana ya “mauti ya pili” ni nini?",
+        "ru": "Что означает «вторая смерть»?",
+        "en": "What does “the second death” mean?"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Zawadi ya Waovu ni nini Kristo arudipo? 2 Wathesalonike 1:7-9.",
+            "ru": "Что ожидает нечестивых, когда Христос вернётся? 2 Фессалоникийцам 1:7–9.",
+            "en": "What will happen to the wicked when Christ returns? 2 Thessalonians 1:7–9."
+          },
+          "refs": [
+            "2TH.1.7",
+            "2TH.1.8",
+            "2TH.1.9"
+          ],
+          "rasmi": {
+            "sw": "Hakuna ufufuo wa waovu, kama ilivyo kwa wenye haki, Kristo akirudi. Inawapasa kungojea “ufufuo wa hukumu”. Yohana 5:29. Waovu watakaokufa Kristo atakapokuja watalala juu ya nchi bila kuzikwa. Ndege wa angani watawala. Ufunuo 19:17, 18.",
+            "ru": "Когда Христос вернётся, нечестивые не воскреснут, как праведники. Им предстоит ожидать «воскресения осуждения» (Иоанна 5:29). Нечестивые, которые погибнут при пришествии Христа, останутся лежать на земле непогребёнными. Птицы небесные будут питаться ими. Откровение 19:17, 18.",
+            "en": "There will be no resurrection of the wicked when Christ returns, as there will be for the righteous. They must wait for the “resurrection of condemnation” (John 5:29). The wicked who die when Christ comes will lie on the earth unburied. The birds of the air will feed on them. Revelation 19:17, 18."
+          },
+          "muhtasari": {
+            "sw": "Kristo atakapodhihirishwa kutoka mbinguni, waovu watapata adhabu ya uharibifu wa milele, mbali na uso wa Bwana na utukufu wa uweza wake.",
+            "ru": "Когда Христос явится с неба, нечестивые понесут наказание — вечную погибель, удалённые от лица Господа и славы Его могущества.",
+            "en": "When Christ is revealed from heaven, the wicked will suffer the punishment of eternal destruction, away from the presence of the Lord and the glory of His power."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Zawadi ya Waovu ni nini Kristo arudipo? 2 Wathesalonike 1:7-9.",
+              "ru": "Что ожидает нечестивых, когда Христос вернётся? 2 Фессалоникийцам 1:7–9.",
+              "en": "What will happen to the wicked when Christ returns? 2 Thessalonians 1:7–9."
+            },
+            "options": [
+              {
+                "sw": "Watapata adhabu ya uharibifu wa milele mbali na uso wa Bwana.",
+                "ru": "Они понесут наказание — вечную погибель, удалённые от лица Господа.",
+                "en": "They will suffer eternal destruction away from the presence of the Lord."
+              },
+              {
+                "sw": "Watafufuliwa mara moja ili waishi milele.",
+                "ru": "Они немедленно воскреснут для вечной жизни.",
+                "en": "They will immediately be raised to eternal life."
+              },
+              {
+                "sw": "Watapewa nafasi nyingine ya kuchagua wokovu.",
+                "ru": "Им будет дана ещё одна возможность избрать спасение.",
+                "en": "They will be given another opportunity to choose salvation."
+              }
+            ],
+            "answer": 0,
+            "hint": "2TH.1.7-9"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Kwa nini waovu wanakufa? 2 Wathesalonike 2:10.",
+            "ru": "Почему погибают нечестивые? 2 Фессалоникийцам 2:10.",
+            "en": "Why do the wicked perish? 2 Thessalonians 2:10."
+          },
+          "refs": [
+            "2TH.2.10"
+          ],
+          "muhtasari": {
+            "sw": "Waovu wanaangamia kwa sababu hawakupokea kuipenda kweli ili waokolewe; walikataa kweli na kufurahia udhalimu.",
+            "ru": "Нечестивые погибают потому, что не приняли любви к истине для своего спасения; они отвергли истину и возлюбили неправду.",
+            "en": "The wicked perish because they did not receive the love of the truth so that they might be saved; they rejected the truth and took pleasure in unrighteousness."
+          }
+        },
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Je, wenye dhambi wanaifikia adhabu yao mara moja baada ya mauti? Yohana 5:28, 29; 2 Petro 3:7.",
+            "ru": "Получают ли грешники своё наказание сразу после смерти? Иоанна 5:28, 29; 2 Петра 3:7.",
+            "en": "Do sinners receive their punishment immediately after death? John 5:28, 29; 2 Peter 3:7."
+          },
+          "refs": [
+            "JHN.5.28",
+            "JHN.5.29",
+            "2PE.3.7"
+          ],
+          "rasmi": {
+            "sw": "Waovu hawaendi kuzimu au mahali pa ahera pa kutakasia dhambi ndogo wakati wa kufa. Sheria ya mauti inawahusu wote wafao. Hawajui neno lo lote. Mungu anawaweka wasio haki hata siku ya hukumu ili waadhibiwe.",
+            "ru": "После смерти нечестивые не отправляются ни в ад, ни в какое-либо чистилище для очищения от малых грехов. Закон смерти распространяется на всех умерших. Они ничего не знают. Бог сохраняет неправедных до дня суда, чтобы они понесли наказание.",
+            "en": "The wicked do not go to hell or to a purgatory to cleanse them of minor sins when they die. The law of death applies to all who die. They know nothing. God keeps the unrighteous until the day of judgment so that they may be punished."
+          },
+          "muhtasari": {
+            "sw": "Hapana. Wafu hawajui neno lo lote; waovu wanangojea siku ya hukumu, wakati watakapopata adhabu yao.",
+            "ru": "Нет. Мёртвые ничего не знают; нечестивые ожидают дня суда, когда и понесут своё наказание.",
+            "en": "No. The dead know nothing; the wicked await the day of judgment, when they will receive their punishment."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Waovu watakuwa wapi katika muda huu wa miaka elfu moja wenye haki wakiwa mbinguni? Ufunuo 20:5.",
+            "ru": "Где будут нечестивые в течение тысячи лет, пока праведники находятся на небе? Откровение 20:5.",
+            "en": "Where will the wicked be during the thousand years while the righteous are in heaven? Revelation 20:5."
+          },
+          "refs": [
+            "REV.20.5"
+          ],
+          "muhtasari": {
+            "sw": "Waovu watabaki katika makaburi yao; hawatafufuliwa mpaka miaka elfu moja itimie.",
+            "ru": "Нечестивые останутся в своих могилах; они не воскреснут, пока не окончится тысяча лет.",
+            "en": "The wicked will remain in their graves; they will not be raised until the thousand years are ended."
+          }
+        },
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Ni jambo gani litakaloamua hatima yao? Ufunuo 20:11-15.",
+            "ru": "Что определит их участь? Откровение 20:11–15.",
+            "en": "What will determine their fate? Revelation 20:11–15."
+          },
+          "refs": [
+            "REV.20.11",
+            "REV.20.12",
+            "REV.20.13",
+            "REV.20.14",
+            "REV.20.15"
+          ],
+          "rasmi": {
+            "sw": "Mauti ya pili ni ya mwisho. Hakuna kuikimbia. Watakaopona ni wale washindi tu: “Yeye ashindaye hatapatikana na madhara ya mauti ya pili.” Ufunuo 2:11.",
+            "ru": "Вторая смерть окончательна, и от неё невозможно укрыться. Избегнут её только победившие: «Побеждающий не потерпит вреда от второй смерти». Откровение 2:11.",
+            "en": "The second death is final. There is no escaping it. Only the overcomers will be spared: “He that overcometh shall not be hurt of the second death.” Revelation 2:11."
+          },
+          "muhtasari": {
+            "sw": "Mauti ya pili ndiyo mwisho wa waovu. Ni wale washindao tu ambao hawatapata madhara ya mauti ya pili.",
+            "ru": "Вторая смерть станет окончательным исходом для нечестивых. Только победившие не потерпят вреда от второй смерти.",
+            "en": "The second death is the final end of the wicked. Only the overcomers will not be hurt by the second death."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Mauti Ya Mvunja Sheria",
+        "ru": "Смерть нарушителя закона",
+        "en": "The Death of the Transgressor"
+      },
+      "questions": [
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Mshahara wa dhambi ni nini? Warumi 6:23.",
+            "ru": "Какова плата за грех? Римлянам 6:23.",
+            "en": "What is the wages of sin? Romans 6:23."
+          },
+          "refs": [
+            "ROM.6.23"
+          ],
+          "muhtasari": {
+            "sw": "Mshahara wa dhambi ni mauti, bali karama ya Mungu ni uzima wa milele katika Kristo Yesu Bwana wetu.",
+            "ru": "Возмездие за грех — смерть, а дар Божий — вечная жизнь во Христе Иисусе, Господе нашем.",
+            "en": "The wages of sin is death, but the gift of God is eternal life through Jesus Christ our Lord."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mshahara wa dhambi ni nini? Warumi 6:23.",
+              "ru": "Какова плата за грех? Римлянам 6:23.",
+              "en": "What is the wages of sin? Romans 6:23."
+            },
+            "options": [
+              {
+                "sw": "Mauti.",
+                "ru": "Смерть.",
+                "en": "Death."
+              },
+              {
+                "sw": "Utajiri wa dunia.",
+                "ru": "Земное богатство.",
+                "en": "Earthly riches."
+              },
+              {
+                "sw": "Maisha marefu duniani.",
+                "ru": "Долгая жизнь на земле.",
+                "en": "A long life on earth."
+              }
+            ],
+            "answer": 0,
+            "hint": "ROM.6.23"
+          }
+        },
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Ni akina nani watakaoshiriki katika ziwa la moto? Mathayo 25:41.",
+            "ru": "Кто будет участником огненного озера? Матфея 25:41.",
+            "en": "Who will share in the lake of fire? Matthew 25:41."
+          },
+          "refs": [
+            "MAT.25.41"
+          ],
+          "rasmi": {
+            "sw": "Unaitwa moto wa “Milele” kwa sababu ya aina ya kazi uifanyayo; kama utajwavyo kuwa “usiozimika” ina maana hakuna awezaye kuuzima, na kwamba hautazimika hadi utakapomaliza kazi yake, na matokeo ya kazi yake ni ya “milele”.",
+            "ru": "Он называется «вечным» огнём из-за характера совершаемой им работы. Выражение «неугасимый» означает, что никто не может его потушить и что он не погаснет, пока не завершит своё дело; результат же его действия будет вечным.",
+            "en": "It is called “everlasting” fire because of the kind of work it performs. Being described as “unquenchable” means that no one can put it out and that it will not go out until it has completed its work; the result of its work is “everlasting”."
+          },
+          "muhtasari": {
+            "sw": "Ibilisi na malaika zake, pamoja na wale watakaohukumiwa kuwa upande wake, watatupwa katika moto wa milele ulioandaliwa kwa ajili yao.",
+            "ru": "Дьявол и его ангелы, а также те, кто окажется на его стороне, будут отправлены в вечный огонь, приготовленный для них.",
+            "en": "The devil and his angels, together with those judged to be on his side, will be sent into the everlasting fire prepared for them."
+          }
+        },
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Waovu wataangamizwa? Malaki 4:1, 3; Obadia 1:16; Zaburi 37:10.",
+            "ru": "Будут ли нечестивые уничтожены? Малахия 4:1, 3; Авдий 1:16; Псалом 36:10.",
+            "en": "Will the wicked be destroyed? Malachi 4:1, 3; Obadiah 1:16; Psalm 37:10."
+          },
+          "refs": [
+            "MAL.4.1",
+            "MAL.4.3",
+            "OBA.1.16",
+            "PSA.37.10"
+          ],
+          "rasmi": {
+            "sw": "Waovu wataangamizwa kabisa – watateketezwa, na kuwa majivu. Wamekosa uzima wa milele, kwa kuwa hawakujiepusha na dhambi, hivyo walichagua njia ya mauti na uharibifu. Kwa sababu hii wanafananishwa na makapi, miiba, n.k. Kuangamizwa kwao baadaye, hakutakuwa na hasara. Wao wenyewe watakuwa wameipoteza nafasi yao ya kupata uzima wa milele. Kuangamizwa kwao kutakuwa kitendo cha upendo na rehema za Mungu. Hakutakuwa na kitu cho chote cha thamani kitakachopotea – hakuna kitakachopotea kilicho na thamani ya kuwepo.",
+            "ru": "Нечестивые будут полностью уничтожены — сожжены и превращены в пепел. Они лишились вечной жизни, потому что не удалились от греха и тем самым избрали путь смерти и разрушения. Поэтому они сравниваются с мякиной, тернием и тому подобным. Их окончательное уничтожение не принесёт ущерба: они сами утратили возможность обрести вечную жизнь. Их уничтожение станет проявлением любви и милости Бога. Не погибнет ничего ценного — ничто, имеющее право на существование, не будет утрачено.",
+            "en": "The wicked will be completely destroyed—they will be burned up and become ashes. They have forfeited eternal life because they did not turn away from sin; thus they chose the way of death and destruction. For this reason they are compared to chaff, thorns, and the like. Their eventual destruction will involve no loss. They themselves will have lost the opportunity to receive eternal life. Their destruction will be an act of God’s love and mercy. Nothing of value will be lost—nothing worthy of existence will perish."
+          },
+          "muhtasari": {
+            "sw": "Ndiyo. Waovu wataangamizwa kabisa; watateketezwa na kuwa majivu, na hawatabaki milele wakiishi katika mateso.",
+            "ru": "Да. Нечестивые будут полностью уничтожены: сгорят и станут пеплом; они не будут вечно жить в мучениях.",
+            "en": "Yes. The wicked will be completely destroyed; they will be burned up and become ashes, not live forever in torment."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Waovu wataangamizwa? Malaki 4:1, 3; Obadia 1:16; Zaburi 37:10.",
+              "ru": "Будут ли нечестивые уничтожены? Малахия 4:1, 3; Авдий 1:16; Псалом 36:10.",
+              "en": "Will the wicked be destroyed? Malachi 4:1, 3; Obadiah 1:16; Psalm 37:10."
+            },
+            "options": [
+              {
+                "sw": "Hapana, wataishi milele katika mateso.",
+                "ru": "Нет, они будут вечно жить в мучениях.",
+                "en": "No, they will live forever in torment."
+              },
+              {
+                "sw": "Ndiyo, wataangamizwa kabisa na kuwa majivu.",
+                "ru": "Да, они будут полностью уничтожены и станут пеплом.",
+                "en": "Yes, they will be completely destroyed and become ashes."
+              },
+              {
+                "sw": "Watahamishiwa mahali pengine na kuendelea kuishi.",
+                "ru": "Их перенесут в другое место, где они продолжат жить.",
+                "en": "They will be moved elsewhere and continue living."
+              }
+            ],
+            "answer": 1,
+            "hint": "MAL.4.1,3; OBA.1.16; PSA.37.10"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Dhambi itaangamizwa? 2 Petro 3:7, 10, 12.",
+            "ru": "Будет ли уничтожен грех? 2 Петра 3:7, 10, 12.",
+            "en": "Will sin be destroyed? 2 Peter 3:7, 10, 12."
+          },
+          "refs": [
+            "2PE.3.7",
+            "2PE.3.10",
+            "2PE.3.12"
+          ],
+          "muhtasari": {
+            "sw": "Ndiyo. Siku ya Bwana itakuja, na vitu vya duniani vitateketezwa kwa moto; mbingu zitapita na vitu vilivyomo vitateketea.",
+            "ru": "Да. Наступит день Господень, и земные дела и стихии будут сожжены огнём; небеса пройдут, и всё находящееся на них разрушится.",
+            "en": "Yes. The day of the Lord will come, and the elements and works on the earth will be burned up; the heavens will pass away and the elements will melt with fervent heat."
+          }
+        },
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Je, Malaika watasaidia katika kuisafisha dhambi mara ya mwisho? Mathayo 13:41, 42.",
+            "ru": "Помогут ли ангелы в окончательном очищении от греха? Матфея 13:41, 42.",
+            "en": "Will angels help in the final cleansing of sin? Matthew 13:41, 42."
+          },
+          "refs": [
+            "MAT.13.41",
+            "MAT.13.42"
+          ],
+          "muhtasari": {
+            "sw": "Ndiyo. Mwana wa Adamu atawatuma malaika zake, nao watakusanya kutoka katika ufalme wake vitu vyote vikosavyo na wale watendao maasi, na kuvitupa katika tanuru ya moto.",
+            "ru": "Да. Сын Человеческий пошлёт Своих ангелов, и они соберут из Его Царства всё, что вводит в грех, и делающих беззаконие, и бросят их в огненную печь.",
+            "en": "Yes. The Son of Man will send His angels, and they will gather out of His kingdom all things that cause sin and those who do iniquity, and cast them into the furnace of fire."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, Malaika watasaidia katika kuisafisha dhambi mara ya mwisho? Mathayo 13:41, 42.",
+              "ru": "Помогут ли ангелы в окончательном очищении от греха? Матфея 13:41, 42.",
+              "en": "Will angels help in the final cleansing of sin? Matthew 13:41, 42."
+            },
+            "options": [
+              {
+                "sw": "Hapana, malaika hawahusiki na kazi hiyo.",
+                "ru": "Нет, ангелы не участвуют в этой работе.",
+                "en": "No, angels have no part in this work."
+              },
+              {
+                "sw": "Ndiyo, watakusanya vitu vyote vinavyosababisha dhambi na watendao maasi.",
+                "ru": "Да, они соберут всё, что вводит в грех, и делающих беззаконие.",
+                "en": "Yes, they will gather all things that cause sin and those who do iniquity."
+              },
+              {
+                "sw": "Ndiyo, lakini watawaokoa wote waovu.",
+                "ru": "Да, но они спасут всех нечестивых.",
+                "en": "Yes, but they will save all the wicked."
+              }
+            ],
+            "answer": 1,
+            "hint": "MAT.13.41-42"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Je, watu watakuwa na nafasi ya pili?",
+        "ru": "Будет ли у людей второй шанс?",
+        "en": "Will People Have a Second Chance?"
+      },
+      "questions": [
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Kwa nini Mungu hawapi wenye dhambi nafasi ya pili? Waebrania 9:27, Luka 16:31.",
+            "ru": "Почему Бог не даёт грешникам второго шанса? Евреям 9:27; Луки 16:31.",
+            "en": "Why does God not give sinners a second chance? Hebrews 9:27; Luke 16:31."
+          },
+          "refs": [
+            "HEB.9.27",
+            "LUK.16.31"
+          ],
+          "muhtasari": {
+            "sw": "Kwa sababu mwanadamu hufa mara moja, kisha hukumu hufuata; na wale wasiosikiliza Neno la Mungu na manabii hawatashawishika hata mtu akifufuka kutoka kwa wafu.",
+            "ru": "Потому что человеку надлежит однажды умереть, а затем наступает суд; те, кто не слушает Слово Божье и пророков, не убедятся даже если кто-нибудь воскреснет из мёртвых.",
+            "en": "Because people are appointed to die once, and after that comes judgment; those who do not listen to God’s Word and the prophets will not be persuaded even if someone rises from the dead."
+          }
+        },
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Ni onyo gani liwahusu wote? Waebrania 3:7-8, 13.",
+            "ru": "Какое предостережение относится ко всем? Евреям 3:7–8, 13.",
+            "en": "What warning applies to everyone? Hebrews 3:7–8, 13."
+          },
+          "refs": [
+            "HEB.3.7",
+            "HEB.3.8",
+            "HEB.3.13"
+          ],
+          "muhtasari": {
+            "sw": "Leo, tunaposikia sauti ya Mungu, tusifanye mioyo yetu kuwa migumu; tunapaswa kuonyana kila siku ili tusidanganywe na dhambi na kuifanya mioyo yetu kuwa migumu.",
+            "ru": "Сегодня, когда мы слышим голос Бога, не будем ожесточать сердца; нам следует ежедневно увещевать друг друга, чтобы не быть обманутыми грехом и не ожесточить сердца.",
+            "en": "Today, when we hear God’s voice, we must not harden our hearts; we should encourage one another daily so that we are not deceived by sin and hardened in our hearts."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni onyo gani liwahusu wote? Waebrania 3:7-8, 13.",
+              "ru": "Какое предостережение относится ко всем? Евреям 3:7–8, 13.",
+              "en": "What warning applies to everyone? Hebrews 3:7–8, 13."
+            },
+            "options": [
+              {
+                "sw": "Tusikilize sauti ya Mungu leo na tusifanye mioyo yetu kuwa migumu.",
+                "ru": "Сегодня будем слушать голос Бога и не ожесточать сердца.",
+                "en": "Listen to God’s voice today and do not harden your hearts."
+              },
+              {
+                "sw": "Tungoje hadi mwisho wa maisha ndipo tuamue.",
+                "ru": "Подождём до конца жизни, прежде чем принять решение.",
+                "en": "Wait until the end of life before making a decision."
+              },
+              {
+                "sw": "Tusiwasikilize wengine wanapotukumbusha kuhusu dhambi.",
+                "ru": "Не будем слушать тех, кто напоминает нам о грехе.",
+                "en": "Do not listen to others when they remind us about sin."
+              }
+            ],
+            "answer": 0,
+            "hint": "HEB.3.7-8,13"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
