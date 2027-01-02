@@ -1155,6 +1155,43 @@
         "issue": "The quotation is readable, but source abbreviation and punctuation may require checking.",
         "used_text": "Transcribed the visible wording and retained Psalm 37:10 and Obadiah 16."
       }
+    ],
+    "11": [
+      {
+        "id": "robo4-somo11-p154-q1",
+        "page": 154,
+        "location": "Jumapili, swali la 1",
+        "issue": "The question wording is slightly blurred and reads “Zawadi ya Waovu ni nini Kristo arudipo?” Confirm whether the printed copy uses “Zawadi” or a similar word.",
+        "used_text": "Translated according to the visible scan as asking what will happen to the wicked when Christ returns."
+      },
+      {
+        "id": "robo4-somo11-p154-q1-explanation",
+        "page": 154,
+        "location": "Jumapili, swali la 1, Maelezo",
+        "issue": "A few words and punctuation in the explanation are softened by the scan.",
+        "used_text": "Transcribed the legible wording and retained John 5:29 and Revelation 19:17–18."
+      },
+      {
+        "id": "robo4-somo11-p155-q5-explanation",
+        "page": 155,
+        "location": "Jumatatu, swali la 5, Maelezo",
+        "issue": "The explanation begins at the top of page 155 and continues the previous page’s question 5.",
+        "used_text": "Attached the paragraph beginning “Mauti ya pili ni ya mwisho” to question 5."
+      },
+      {
+        "id": "robo4-somo11-p155-q7-explanation",
+        "page": 155,
+        "location": "Jumanne, swali la 7, Maelezo",
+        "issue": "The phrase defining “moto wa Milele” is readable, but the exact punctuation and quotation marks should be checked against the printed copy.",
+        "used_text": "Rendered the visible explanation about everlasting/unquenchable fire and its lasting result."
+      },
+      {
+        "id": "robo4-somo11-p155-q8-explanation",
+        "page": 155,
+        "location": "Jumanne, swali la 8, Maelezo",
+        "issue": "The explanation is readable; some line-end punctuation and the phrasing around the comparison with chaff and thorns may need verification.",
+        "used_text": "Transcribed the full visible paragraph without shortening it."
+      }
     ]
   }
 }
