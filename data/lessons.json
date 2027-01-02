@@ -141,14 +141,14 @@
     {"sw": "Usafi wa Maisha", "ru": "Чистота жизни", "en": "Purity of Life"},
     {"sw": "Mavazi na Tabia ya Mkristo", "ru": "Одежда и характер христианина", "en": "The Christian’s Dress and Character"},
     {"sw": "Ndoa na Familia", "ru": "Брак и семья", "en": "Marriage and Family"},
-    "Kristo Kuhani Wetu Mkuu",
+    {"sw": "Kristo Kuhani Wetu Mkuu", "ru": "Христос — наш Первосвященник", "en": "Christ Our High Priest"},
     {"sw": "Hukumu", "ru": "Суд", "en": "Judgment"},
     {"sw": "Ishara za Kurudi kwa Yesu", "ru": "Признаки возвращения Иисуса", "en": "Signs of Jesus’ Return"},
     {"sw": "Yesu Anapokuja Tena", "ru": "Иисус придёт снова", "en": "Jesus Comes Again"},
     {"sw": "Hali ya Wafu", "ru": "Состояние мёртвых", "en": "The State of the Dead"},
-    "Ufufuo",
-    "Milenia na Mwisho wa Dhambi",
-    "Nchi Mpya: Thawabu ya Wenye Haki",
-    "Jikumbushe: robo nzima"
+    {"sw": "Ufufuo", "ru": "Воскресение", "en": "The Resurrection"},
+    {"sw": "Milenia na Mwisho wa Dhambi", "ru": "Тысячелетие и окончательное уничтожение греха", "en": "The Millennium and the End of Sin"},
+    {"sw": "Nchi Mpya: Thawabu ya Wenye Haki", "ru": "Новая Земля — награда праведных", "en": "The New Earth — The Reward of the Righteous"},
+    {"sw": "Jikumbushe: robo nzima", "ru": "Повторение уроков всего квартала", "en": "Review of the Entire Quarter"}
   ]
 }
