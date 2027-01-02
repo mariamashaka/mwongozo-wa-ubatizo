@@ -1118,6 +1118,43 @@
         "issue": "No separate explanation is printed under these questions.",
         "used_text": "Concise study summaries supplied; not presented as source quotations."
       }
+    ],
+    "10": [
+      {
+        "id": "robo4-somo10-p151-q1-q2",
+        "page": 151,
+        "location": "Jumapili, maswali ya 1–2, Maelezo",
+        "issue": "The scan is readable overall, but minor letter/word-form details in the quotation and bibliographic abbreviation may need checking against the printed copy.",
+        "used_text": "Transcribed the visible quotation as printed and translated it without adding material."
+      },
+      {
+        "id": "robo4-somo10-p152-q5-explanation",
+        "page": 152,
+        "location": "Jumanne, swali la 5, Maelezo",
+        "issue": "Several words in the long quotation from 6BC are blurred by the scan; exact wording of a few phrases cannot be guaranteed.",
+        "used_text": "Used a context-based transcription of the legible text; verify the exact quotation and punctuation against the book."
+      },
+      {
+        "id": "robo4-somo10-p152-q8-explanation",
+        "page": 152,
+        "location": "Jumatano, swali la 8, Maelezo",
+        "issue": "The long quotation from GC is mostly legible, but some punctuation and wording at line breaks may need comparison with the printed copy.",
+        "used_text": "Preserved the visible quotation and its reference to 1 Corinthians 15:55."
+      },
+      {
+        "id": "robo4-somo10-p152-153-q9-explanation",
+        "page": 153,
+        "location": "Jumatano, swali la 9, Maelezo",
+        "issue": "The explanation continues after the page break; its beginning is visible at the top of page 153.",
+        "used_text": "Joined the explanation across pages 152–153 and retained its cited Bible references."
+      },
+      {
+        "id": "robo4-somo10-p153-q12-explanation",
+        "page": 153,
+        "location": "Alhamisi, swali la 12, Maelezo",
+        "issue": "The quotation is readable, but source abbreviation and punctuation may require checking.",
+        "used_text": "Transcribed the visible wording and retained Psalm 37:10 and Obadiah 16."
+      }
     ]
   }
 }
