@@ -1192,6 +1192,36 @@
         "issue": "The explanation is readable; some line-end punctuation and the phrasing around the comparison with chaff and thorns may need verification.",
         "used_text": "Transcribed the full visible paragraph without shortening it."
       }
+    ],
+    "12": [
+      {
+        "id": "robo4-somo12-p156-157-q8",
+        "page": 156,
+        "location": "Jumatano, swali la 8, Maelezo",
+        "issue": "The paragraph continues across the page break to page 157. Wording around the two fulfilments and the conditional prophecy should be checked against the print edition.",
+        "used_text": "Joined the paragraph across pages 156–157 and retained Isaiah 42:6 and Matthew 22:30."
+      },
+      {
+        "id": "robo4-somo12-p157-q9",
+        "page": 157,
+        "location": "Jumatano, swali la 9, Maelezo",
+        "issue": "The book prints 375 miles per side. Retained the stated figure and unit; verify against the source edition if needed.",
+        "used_text": "Transcribed the city description and its measurement as shown."
+      },
+      {
+        "id": "robo4-somo12-p157-q10",
+        "page": 157,
+        "location": "Alhamisi, swali la 10, Maelezo",
+        "issue": "The quotation from PP is legible; punctuation and exact source-title wording may vary by edition.",
+        "used_text": "Translated the visible quotation and retained PP, page 62."
+      },
+      {
+        "id": "robo4-somo12-p157-q11",
+        "page": 157,
+        "location": "Alhamisi, swali la 11, Maelezo",
+        "issue": "The quotation from GC is readable, with line-break joins and a phrase about the heavenly Shepherd requiring careful checking.",
+        "used_text": "Joined the quotation across the page break and retained GC, page 675."
+      }
     ]
   }
 }
