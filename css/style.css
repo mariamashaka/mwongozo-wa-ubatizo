@@ -50,3 +50,19 @@ button.mark,button.mark.wide{border-color:#1456a8;color:#1456a8}button.mark.on,b
 .status.done{background:#157a3c;border-color:#0b4d24}.status.wrong{background:#c8231c;border-color:#7d100c}.status.started{background:#1456a8;border-color:#0b3a75}
 div.status,div.status.done,div.status.wrong,div.status.started{color:#fff}
 .verse-link{color:var(--green);font-weight:700;text-decoration:underline;cursor:pointer}
+
+/* Baptismal vows — a distinct horizontal feature in the home page */
+.vow-link{display:flex;align-items:center;gap:14px;background:#e8a33d;color:#22201c;border-color:#22201c;padding:12px 16px;min-height:78px}
+.vow-link .vow-art{width:54px;height:54px;object-fit:contain;flex:none;margin:0}
+.vow-copy{display:flex;flex-direction:column;gap:1px;min-width:0}
+.vow-copy b{font-size:20px;line-height:1.2;color:#22201c}
+.vow-copy small{font-size:13px;line-height:1.35;font-weight:650;color:#22201c}
+.vow-page-title{margin-top:14px}
+.vow-intro{margin:4px 0 16px;color:var(--terra);font-weight:650}
+.vow-item{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;background:var(--paper);border:2px solid var(--ink);border-radius:7px;padding:12px;margin:10px 0}
+.vow-number{display:grid;place-items:center;width:30px;height:30px;background:var(--green);color:#fff;font-weight:800;border-radius:4px}
+.vow-item p{margin:1px 0 0;white-space:pre-wrap}
+.vow-fields{margin-top:20px;padding:14px;border:3px solid var(--ink);border-radius:8px;background:#ecdfbf}
+.vow-line{display:flex;gap:10px;align-items:end;margin:14px 0 4px;font-weight:700}
+.vow-line span{flex:1;border-bottom:2px solid var(--ink);min-height:24px}
+@media(max-width:390px){.vow-link{gap:10px;padding:10px}.vow-link .vow-art{width:44px;height:44px}.vow-copy b{font-size:18px}.vow-copy small{font-size:12px}}
