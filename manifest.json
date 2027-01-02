@@ -3,7 +3,7 @@
  "short_name": "Ubatizo",
  "start_url": "./index.html",
  "scope": "./",
- "display": "browser",
+ "display": "standalone",
  "background_color": "#1f4d36",
  "theme_color": "#1f4d36",
  "icons": [
