@@ -1074,6 +1074,50 @@
         "issue": "Text is mostly legible; a few words in the long quotation for question 11 are blurred.",
         "used_text": "Transcribed the visible text and preserved the source references."
       }
+    ],
+    "5": [
+      {
+        "id": "robo4-somo5-p136-q13-q15",
+        "page": 136,
+        "location": "Jumapili, maswali ya 13–15, Maelezo",
+        "issue": "The explanation for question 15 continues onto page 137; the scan makes the line break visible.",
+        "used_text": "Combined the continuation from page 137."
+      },
+      {
+        "id": "robo4-somo5-p137-q16",
+        "page": 137,
+        "location": "Jumatatu, swali la 16, Maelezo",
+        "issue": "The explanatory sentence cites Hebrews 9:22 although that verse is not repeated in the question’s reference list.",
+        "used_text": "Retained the citation included in the source explanation."
+      },
+      {
+        "id": "robo4-somo5-p137-q17",
+        "page": 137,
+        "location": "Jumatatu, swali la 17",
+        "issue": "No separate explanation is printed under this question.",
+        "used_text": "No explanation added beyond a concise study summary."
+      },
+      {
+        "id": "robo4-somo5-p137-q19",
+        "page": 137,
+        "location": "Jumanne, swali la 19",
+        "issue": "No separate explanation is printed under this question.",
+        "used_text": "No explanation added beyond a concise study summary."
+      },
+      {
+        "id": "robo4-somo5-p138-q21-q22",
+        "page": 138,
+        "location": "Jumatano, maswali ya 21–22",
+        "issue": "Question 21’s reference is slightly blurred but reads Hebrews 2:17. A single explanation follows question 22 and is treated as applying to the section.",
+        "used_text": "Reference read as Waebrania 2:17; explanation transcribed under question 22."
+      },
+      {
+        "id": "robo4-somo5-p138-q23-q24",
+        "page": 138,
+        "location": "Alhamisi, maswali ya 23–24",
+        "issue": "No separate explanation is printed under these questions.",
+        "used_text": "Concise study summaries supplied; not presented as source quotations."
+      }
     ]
   }
 }
