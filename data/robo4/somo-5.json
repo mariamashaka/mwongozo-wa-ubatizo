@@ -1,0 +1,501 @@
+{
+  "title": {
+    "sw": "Kristo Kuhani Wetu Mkuu",
+    "ru": "Христос — наш Первосвященник",
+    "en": "Christ Our High Priest"
+  },
+  "fungu_ref": [
+    "HEB.3.1"
+  ],
+  "fungu": {
+    "sw": "“Mtafakarini sana Mtume na Kuhani Mkuu wa maungamo yetu.” Waebrania 3:1.",
+    "ru": "«Вникайте в Посланника и Первосвященника исповедания нашего». Евреям 3:1.",
+    "en": "“Consider the Apostle and High Priest of our profession, Christ Jesus.” Hebrews 3:1."
+  },
+  "kusudi": {
+    "sw": "Kuifahamu kazi ya ukuhani ya Kristo.",
+    "ru": "Понять священническое служение Христа.",
+    "en": "To understand the priestly ministry of Christ."
+  },
+  "utangulizi": {
+    "sw": "Kristo ametu wakilisha mbele ya kiti cha enzi cha baba yake tangu apate mbinguni. Sasa ni kuhani wetu Mkuu, na ni mwombezi wetu huko mbinguni.",
+    "ru": "Христос представляет нас перед престолом Своего Отца с тех пор, как вознёсся на небо. Теперь Он наш Первосвященник и Ходатай на небесах.",
+    "en": "Christ has represented us before the throne of His Father since His ascension to heaven. He is now our High Priest and our Intercessor in heaven."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Mwonekano wa Patakatifu pa Duniani",
+        "ru": "Устройство земного святилища",
+        "en": "The Arrangement of the Earthly Sanctuary"
+      },
+      "questions": [
+        {
+          "n": 13,
+          "swali": {
+            "sw": "Mungu, kwa mkono wa Musa, aliwaamuru Waisraeli wafanye nini? Kutoka 25:8.",
+            "ru": "Что Бог повелел израильтянам через Моисея? Исход 25:8.",
+            "en": "What did God command the Israelites to do through Moses? Exodus 25:8."
+          },
+          "refs": [
+            "EXO.25.8"
+          ],
+          "rasmi": {
+            "sw": "Patakatifu palikusudiwa kuwa makao ya Mungu katikati ya wanadamu. Makao hayo yalitakiwa kujengwa katika namna itakayowafanya wanaoabudu wamwelewe Mungu na mpango wake wa wokovu kupitia muundo na taratibu zake za ibada.",
+            "ru": "Святилище предназначалось быть жилищем Бога среди людей. Его следовало построить так, чтобы поклоняющиеся могли понять Бога и Его план спасения через устройство святилища и порядок богослужения.",
+            "en": "The sanctuary was intended to be God’s dwelling among humanity. It was to be built in a way that would help worshippers understand God and His plan of salvation through its structure and services."
+          },
+          "muhtasari": {
+            "sw": "Mungu aliwaamuru Waisraeli wamjengee patakatifu ili akae katikati yao. Patakatifu na huduma zake zilifundisha kuhusu Mungu na mpango wake wa wokovu.",
+            "ru": "Бог повелел израильтянам построить Ему святилище, чтобы Он пребывал среди них. Святилище и служение в нём учили о Боге и Его плане спасения.",
+            "en": "God commanded the Israelites to build Him a sanctuary so that He could dwell among them. The sanctuary and its services taught about God and His plan of salvation."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mungu, kwa mkono wa Musa, aliwaamuru Waisraeli wafanye nini? Kutoka 25:8.",
+              "ru": "Что Бог повелел израильтянам через Моисея? Исход 25:8.",
+              "en": "What did God command the Israelites to do through Moses? Exodus 25:8."
+            },
+            "options": [
+              {
+                "sw": "Kujenga patakatifu ili Mungu akae katikati yao.",
+                "ru": "Построить святилище, чтобы Бог пребывал среди них.",
+                "en": "Build a sanctuary so that God could dwell among them."
+              },
+              {
+                "sw": "Kujenga jumba la mfalme.",
+                "ru": "Построить царский дворец.",
+                "en": "Build a royal palace."
+              },
+              {
+                "sw": "Kujenga mnara wa ulinzi.",
+                "ru": "Построить сторожевую башню.",
+                "en": "Build a watchtower."
+              }
+            ],
+            "answer": 1,
+            "hint": "EXO.25.8"
+          }
+        },
+        {
+          "n": 14,
+          "swali": {
+            "sw": "Mlikuwa na nini katika chumba cha kwanza, au patakatifu? Waebrania 9:2.",
+            "ru": "Что находилось в первой комнате, то есть во Святом? Евреям 9:2.",
+            "en": "What was in the first room, the Holy Place? Hebrews 9:2."
+          },
+          "refs": [
+            "HEB.9.2"
+          ],
+          "rasmi": {
+            "sw": "Kinara cha mshumaa cha dhahabu, ambacho nuru yake ilipaangaza patakatifu, ilisimama badala ya Kristo, nuru ya ulimwengu, Yohana 8:12. Meza ya mikate ya wonyesho ilisimama badala ya Kristo, Mkate wa Uzima, Yohana 6:33. Mlikuwamo na ubani pia katika chumba hiki, nao ubani ulisimama badala ya maombi ya watu wa Mungu yanayokubalika kwa sababu ya kafara ya Kristo.",
+            "ru": "Золотой светильник, освещавший святилище, символизировал Христа — Свет миру (Иоанна 8:12). Стол с хлебами предложения символизировал Христа — Хлеб жизни (Иоанна 6:33). В этой комнате также находился фимиам, символизировавший молитвы народа Божьего, принимаемые благодаря жертве Христа.",
+            "en": "The golden lampstand, whose light illuminated the sanctuary, represented Christ, the Light of the world (John 8:12). The table of showbread represented Christ, the Bread of Life (John 6:33). Incense was also offered in this room, representing the prayers of God’s people, accepted through Christ’s sacrifice."
+          },
+          "muhtasari": {
+            "sw": "Katika chumba cha kwanza kulikuwa na kinara cha taa, meza ya mikate ya wonyesho na madhabahu ya kufukizia ubani. Vitu hivi vilielekeza kwa Kristo kama nuru ya ulimwengu, Mkate wa Uzima na Mwombezi anayefanya maombi yetu yakubalike.",
+            "ru": "В первой комнате находились светильник, стол с хлебами предложения и жертвенник для каждения. Эти предметы указывали на Христа как Свет мира, Хлеб жизни и Ходатая, благодаря которому наши молитвы принимаются.",
+            "en": "The first room contained the lampstand, the table of showbread, and the altar of incense. These items pointed to Christ as the Light of the world, the Bread of Life, and the Intercessor through whom our prayers are accepted."
+          }
+        },
+        {
+          "n": 15,
+          "swali": {
+            "sw": "Mlikuwa na nini katika chumba cha pili, au patakatifu sana? Kutoka 26:34; Waebrania 9:3, 4.",
+            "ru": "Что находилось во второй комнате, то есть во Святом святых? Исход 26:34; Евреям 9:3–4.",
+            "en": "What was in the second room, the Most Holy Place? Exodus 26:34; Hebrews 9:3–4."
+          },
+          "refs": [
+            "EXO.26.34",
+            "HEB.9.3-4"
+          ],
+          "rasmi": {
+            "sw": "Sanduku la dhahabu lilikuwa na mbao mbili za mawe ambazo ziliandikwa amri kumi. Kulikuwa na kiti cha rehema juu ya sanduku hili, kilichofunikwa na makerubi wawili. Hapa ndipo mahali ambapo Mungu alionekana alipokuwa katika patakatifu pake duniani. Kiti cha rehema kilikuwa kati yake na sheria ambayo mwanadamu alikuwa ameivunja.",
+            "ru": "В золотом ковчеге находились две каменные скрижали, на которых были написаны десять заповедей. Над ковчегом находилась крышка — престол благодати, над которым были два херувима. Это было место, где Бог являл Своё присутствие в земном святилище. Крышка ковчега находилась над законом, который человек нарушил.",
+            "en": "The golden ark contained two stone tablets on which the Ten Commandments were written. Above the ark was the mercy seat, overshadowed by two cherubim. This was where God manifested His presence in the earthly sanctuary. The mercy seat stood above the law that humanity had broken."
+          },
+          "muhtasari": {
+            "sw": "Katika Patakatifu pa Patakatifu kulikuwa na sanduku la agano lenye mbao mbili za mawe zilizoandikwa Amri Kumi. Juu yake palikuwa na kiti cha rehema na makerubi wawili. Hapo ndipo Mungu alipoonyesha uwepo wake.",
+            "ru": "Во Святом святых находился ковчег завета с двумя каменными скрижалями, на которых были написаны Десять заповедей. Над ним располагались крышка ковчега и два херувима. Там Бог являл Своё присутствие.",
+            "en": "The Most Holy Place contained the ark of the covenant with the two stone tablets bearing the Ten Commandments. Above it were the mercy seat and two cherubim. There God manifested His presence."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "Mfumo wa Ibada",
+        "ru": "Порядок богослужения",
+        "en": "The Sanctuary Service"
+      },
+      "questions": [
+        {
+          "n": 16,
+          "swali": {
+            "sw": "Ibada ziliendeshwaje? Waebrania 9:6, 7.",
+            "ru": "Как совершалось богослужение? Евреям 9:6–7.",
+            "en": "How was the worship service conducted? Hebrews 9:6–7."
+          },
+          "refs": [
+            "HEB.9.6-7"
+          ],
+          "rasmi": {
+            "sw": "Mwenye dhambi alitakiwa kuleta mwana kondoo asiye na ila. Aliweka mikono yake juu ya mwana kondoo huyu na kuungama dhambi zake. Mwana kondoo alichinjwa, damu yake ilipelekwa patakatifu, ili kumfundisha mwenye dhambi kwamba pasipo kumwaga damu hakuna ondoleo la dhambi. Waebrania 9:22.",
+            "ru": "Грешник должен был привести непорочного агнца. Он возлагал руки на агнца и исповедовал свои грехи. Агнца закалывали, а его кровь относили в святилище, чтобы научить грешника: без пролития крови нет прощения грехов. Евреям 9:22.",
+            "en": "The sinner had to bring an unblemished lamb. He placed his hands on the lamb and confessed his sins. The lamb was slaughtered, and its blood was taken into the sanctuary to teach the sinner that without the shedding of blood there is no forgiveness of sins. Hebrews 9:22."
+          },
+          "muhtasari": {
+            "sw": "Mwenye dhambi alileta mnyama asiye na ila, akaungama dhambi zake huku akiweka mikono juu yake. Mnyama alitolewa dhabihu na damu yake kutumika katika huduma ya patakatifu. Hii ilifundisha kwamba msamaha wa dhambi unahitaji dhabihu.",
+            "ru": "Грешник приводил животное без порока и исповедовал свои грехи, возлагая на него руки. Животное приносили в жертву, а его кровь использовали в служении святилища. Это учило тому, что прощение грехов связано с жертвой.",
+            "en": "The sinner brought an unblemished animal and confessed his sins while placing his hands on it. The animal was sacrificed and its blood used in the sanctuary service. This taught that forgiveness of sins requires a sacrifice."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ibada ziliendeshwaje? Waebrania 9:6, 7.",
+              "ru": "Как совершалось богослужение? Евреям 9:6–7.",
+              "en": "How was the worship service conducted? Hebrews 9:6–7."
+            },
+            "options": [
+              {
+                "sw": "Mwenye dhambi alileta dhabihu, akaungama dhambi zake na damu ikatumika katika huduma ya patakatifu.",
+                "ru": "Грешник приносил жертву, исповедовал грехи, а кровь использовалась в служении святилища.",
+                "en": "The sinner brought a sacrifice, confessed sins, and its blood was used in the sanctuary service."
+              },
+              {
+                "sw": "Mwenye dhambi alijisafisha mwenyewe bila dhabihu.",
+                "ru": "Грешник очищал себя сам без жертвы.",
+                "en": "The sinner cleansed himself without a sacrifice."
+              },
+              {
+                "sw": "Hakukuwa na huduma ya upatanisho.",
+                "ru": "Служения примирения не существовало.",
+                "en": "There was no ministry of atonement."
+              }
+            ],
+            "answer": 0,
+            "hint": "HEB.9.6-7"
+          }
+        },
+        {
+          "n": 17,
+          "swali": {
+            "sw": "Sadaka zilikuwa mfano wa nani? Yohana 1:29; Isaya 53:6, 7; Ufunuo 13:8, sehemu ya mwisho.",
+            "ru": "Жертвы были прообразом кого? Иоанна 1:29; Исаии 53:6–7; Откровение 13:8, последняя часть.",
+            "en": "Whom did the sacrifices represent? John 1:29; Isaiah 53:6–7; Revelation 13:8, last part."
+          },
+          "refs": [
+            "JHN.1.29",
+            "ISA.53.6-7",
+            "REV.13.8"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Sadaka za wanyama zilikuwa mfano wa Yesu Kristo, Mwana-Kondoo wa Mungu, ambaye alijitoa ili kubeba na kuondoa dhambi za ulimwengu.",
+            "ru": "Жертвенные животные символизировали Иисуса Христа, Агнца Божьего, Который отдал Себя, чтобы понести и удалить грех мира.",
+            "en": "The animal sacrifices represented Jesus Christ, the Lamb of God, who gave Himself to bear and take away the sin of the world."
+          }
+        },
+        {
+          "n": 18,
+          "swali": {
+            "sw": "Hekalu la duniani, au hema ya ibada, ilimaliza kazi yake lini? Mathayo 27:50, 51.",
+            "ru": "Когда земное святилище, или скиния, завершило своё служение? Матфея 27:50–51.",
+            "en": "When did the earthly sanctuary, or tabernacle, complete its work? Matthew 27:50–51."
+          },
+          "refs": [
+            "MAT.27.50-51"
+          ],
+          "rasmi": {
+            "sw": "Kafara ya Mwana Kondoo wa Mungu juu ya kalwari ilizitimiza ibada za hekalu za aina yote. Kafara kamili ya dhambi ilikuwa imetolewa. Pazia lililotenga vyumba viwili lilipasuliwa vipande viwili na mkono usioonekana, kwa kuonyesha mwisho wa kutumiwa kwa hekalu la duniani. Tokea hapo mwanadamu ikampasa kulitazama hekalu lililoko mbinguni.",
+            "ru": "Жертва Агнца Божьего на Голгофе исполнила прообразное значение всех храмовых служений. Совершенная жертва за грех была принесена. Завеса, разделявшая две комнаты, разорвалась надвое невидимой рукой, показывая, что служение земного святилища завершилось. С этого времени людям следовало обращать взор к небесному святилищу.",
+            "en": "The sacrifice of the Lamb of God at Calvary fulfilled the meaning of all the sanctuary services. The perfect sacrifice for sin had been offered. The curtain separating the two rooms was torn in two by an unseen hand, showing that the ministry of the earthly sanctuary had ended. From then on, humanity was to look to the sanctuary in heaven."
+          },
+          "muhtasari": {
+            "sw": "Kifo cha Yesu msalabani kilitimiza huduma za mfano za patakatifu pa duniani. Pazia lilipopasuka wakati wa kifo chake, lilionyesha kwamba huduma ya patakatifu pa duniani ilikuwa imefikia mwisho na kuelekeza kwa huduma ya Kristo mbinguni.",
+            "ru": "Смерть Иисуса на кресте исполнила прообразные служения земного святилища. Разрыв завесы во время Его смерти показал, что служение земного святилища завершилось, и указал на служение Христа в небесном святилище.",
+            "en": "Jesus’ death on the cross fulfilled the symbolic services of the earthly sanctuary. The tearing of the curtain at His death showed that the earthly sanctuary ministry had ended and pointed to Christ’s ministry in the heavenly sanctuary."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Hekalu la duniani, au hema ya ibada, ilimaliza kazi yake lini? Mathayo 27:50, 51.",
+              "ru": "Когда земное святилище, или скиния, завершило своё служение? Матфея 27:50–51.",
+              "en": "When did the earthly sanctuary, or tabernacle, complete its work? Matthew 27:50–51."
+            },
+            "options": [
+              {
+                "sw": "Wakati Musa alipokufa.",
+                "ru": "Когда умер Моисей.",
+                "en": "When Moses died."
+              },
+              {
+                "sw": "Wakati hekalu la Yerusalemu lilipojengwa.",
+                "ru": "Когда был построен Иерусалимский храм.",
+                "en": "When the Jerusalem temple was built."
+              },
+              {
+                "sw": "Yesu alipokufa msalabani na pazia likapasuka.",
+                "ru": "Когда Иисус умер на кресте и завеса разорвалась.",
+                "en": "When Jesus died on the cross and the curtain was torn."
+              }
+            ],
+            "answer": 2,
+            "hint": "MAT.27.50-51"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "Hekalu la Mbinguni",
+        "ru": "Небесное святилище",
+        "en": "The Heavenly Sanctuary"
+      },
+      "questions": [
+        {
+          "n": 19,
+          "swali": {
+            "sw": "Je, hekalu la hema ya duniani lilikuwa mfano wa hekalu kuu? Ufunuo 15:5; 11:19; Waebrania 8:2, 5.",
+            "ru": "Была ли земная скиния образцом великого святилища? Откровение 15:5; 11:19; Евреям 8:2, 5.",
+            "en": "Was the earthly tabernacle a model of the great sanctuary? Revelation 15:5; 11:19; Hebrews 8:2, 5."
+          },
+          "refs": [
+            "REV.15.5",
+            "REV.11.19",
+            "HEB.8.2",
+            "HEB.8.5"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Patakatifu pa duniani palikuwa mfano na kivuli cha patakatifu pa mbinguni. Huduma za makuhani duniani zilikuwa mfano wa huduma ya Kristo katika patakatifu pa mbinguni.",
+            "ru": "Земное святилище было образом и тенью небесного святилища. Служение земных священников было прообразом служения Христа в небесном святилище.",
+            "en": "The earthly sanctuary was a pattern and shadow of the heavenly sanctuary. The ministry of the earthly priests foreshadowed Christ’s ministry in the heavenly sanctuary."
+          }
+        },
+        {
+          "n": 20,
+          "swali": {
+            "sw": "Ni nani atumikaye katika hekalu la mbinguni? Waebrania 3:1; 9:12, 24.",
+            "ru": "Кто служит в небесном святилище? Евреям 3:1; 9:12, 24.",
+            "en": "Who ministers in the heavenly sanctuary? Hebrews 3:1; 9:12, 24."
+          },
+          "refs": [
+            "HEB.3.1",
+            "HEB.9.12",
+            "HEB.9.24"
+          ],
+          "rasmi": {
+            "sw": "“Ingawa huduma iliondolewa katika hekalu la duniani na kupelekwa katika hekalu la mbinguni, ingawa patakatifu na kuhani wetu mkuu havikuonekana kwa macho ya kibinadamu, mitume hawakupata hasara kwa sababu hii. Walifahamu kwamba hakukuwa na utengano katika ushirika wao, nayo nguvu haikupungua kwa sababu ya kutokuwapo kwa Mwokozi. Yesu angali mhudumu wa kanisa la duniani kwa njia ya Roho, huku akihudumu katika patakatifu pa mbinguni.” DA, uk. 166.",
+            "ru": "«Хотя служение было перенесено из земного святилища в небесное и небесное святилище с нашим Первосвященником не было видно человеческому глазу, ученики не понесли от этого ущерба. Они понимали, что их общение с Ним не прервалось и что Его сила не уменьшилась из-за отсутствия Спасителя. Иисус по-прежнему служит земной церкви через Святого Духа, одновременно совершая служение в небесном святилище». DA, с. 166.",
+            "en": "“Although the ministration was removed from the earthly sanctuary to the heavenly, and the sanctuary and our great High Priest were invisible to human eyes, the disciples suffered no loss. They understood that their fellowship with Him was not broken and that His power was not diminished by the Saviour’s absence. Jesus still ministers to the church on earth through the Holy Spirit while ministering in the heavenly sanctuary.” DA, p. 166."
+          },
+          "muhtasari": {
+            "sw": "Yesu Kristo ndiye Kuhani Mkuu anayehudumu katika patakatifu pa mbinguni. Ingawa haonekani kwa macho, anaendelea kulihudumia kanisa lake duniani kupitia Roho Mtakatifu.",
+            "ru": "Иисус Христос — Первосвященник, совершающий служение в небесном святилище. Хотя Его не видно человеческому глазу, Он продолжает служить Своей церкви на земле через Святого Духа.",
+            "en": "Jesus Christ is the High Priest ministering in the heavenly sanctuary. Though invisible to human eyes, He continues to minister to His church on earth through the Holy Spirit."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nani atumikaye katika hekalu la mbinguni? Waebrania 3:1; 9:12, 24.",
+              "ru": "Кто служит в небесном святилище? Евреям 3:1; 9:12, 24.",
+              "en": "Who ministers in the heavenly sanctuary? Hebrews 3:1; 9:12, 24."
+            },
+            "options": [
+              {
+                "sw": "Musa.",
+                "ru": "Моисей.",
+                "en": "Moses."
+              },
+              {
+                "sw": "Yesu Kristo, Kuhani Mkuu wetu.",
+                "ru": "Иисус Христос, наш Первосвященник.",
+                "en": "Jesus Christ, our High Priest."
+              },
+              {
+                "sw": "Makuhani wa Israeli pekee.",
+                "ru": "Только израильские священники.",
+                "en": "The priests of Israel alone."
+              }
+            ],
+            "answer": 1,
+            "hint": "HEB.3.1"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "Kazi ya Kristo Mbinguni",
+        "ru": "Служение Христа на небесах",
+        "en": "Christ’s Ministry in Heaven"
+      },
+      "questions": [
+        {
+          "n": 21,
+          "swali": {
+            "sw": "Sisi tunaye Kuhani Mkuu wa aina gani? Waebrania 2:17.",
+            "ru": "Какой Первосвященник у нас есть? Евреям 2:17.",
+            "en": "What kind of High Priest do we have? Hebrews 2:17."
+          },
+          "refs": [
+            "HEB.2.17"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Yesu ni Kuhani Mkuu mwenye rehema na mwaminifu katika mambo ya Mungu. Alifanyika kama ndugu zake ili aweze kuwa dhabihu ya upatanisho kwa dhambi za watu.",
+            "ru": "Иисус — милосердный и верный Первосвященник в служении Богу. Он уподобился Своим братьям, чтобы стать умилостивительной жертвой за грехи людей.",
+            "en": "Jesus is a merciful and faithful High Priest in the service of God. He became like His brothers so that He could make atonement for the sins of the people."
+          }
+        },
+        {
+          "n": 22,
+          "swali": {
+            "sw": "Kuhani wetu anasimamaje badala yetu huko mbinguni? 1 Yohana 2:1, 2.",
+            "ru": "Как наш Первосвященник выступает за нас на небесах? 1 Иоанна 2:1–2.",
+            "en": "How does our High Priest represent us in heaven? 1 John 2:1–2."
+          },
+          "refs": [
+            "1JN.2.1-2"
+          ],
+          "rasmi": {
+            "sw": "“Wote ambao wametubu dhambi kwa hakika, na kuikiri damu ya Kristo kwa imani iwe dhabihu yao, majina yao yamesamehewa na kuingizwa katika vitabu vya mbinguni kwa kuwa washiriki wa haki ya Kristo, na tabia zao zionekane kuwa sawa na sheria ya Mungu, dhambi zao zitafutwa, na wao wenyewe watahesabiwa kustahili uzima wa milele.” GC, uk. 483.",
+            "ru": "«Все, кто искренне раскаялся в грехах и верой принял кровь Христа как свою жертву, получают прощение; их имена вносятся в небесные книги как причастных к праведности Христа. Если их характеры соответствуют Божьему закону, их грехи будут изглажены, а они сами будут признаны достойными вечной жизни». GC, с. 483.",
+            "en": "“All who have truly repented of sin and by faith claimed the blood of Christ as their sacrifice have had pardon entered against their names in the books of heaven; as they have become partakers of the righteousness of Christ, and their characters are found in harmony with the law of God, their sins will be blotted out, and they themselves will be accounted worthy of eternal life.” GC, p. 483."
+          },
+          "muhtasari": {
+            "sw": "Yesu Kristo ni Mwombezi wetu mbele za Baba. Kwa msingi wa dhabihu yake, anatusaidia tunapotubu na kutetea wale wanaomwamini dhidi ya dhambi.",
+            "ru": "Иисус Христос — наш Ходатай перед Отцом. На основании Своей жертвы Он помогает нам, когда мы каемся, и выступает за верующих перед лицом греха.",
+            "en": "Jesus Christ is our Advocate with the Father. On the basis of His sacrifice, He helps us when we repent and represents believers in the face of sin."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Damu na Huduma ya Kuhani Mkuu",
+        "ru": "Кровь и служение Первосвященника",
+        "en": "The Blood and Ministry of the High Priest"
+      },
+      "questions": [
+        {
+          "n": 23,
+          "swali": {
+            "sw": "Damu yake ina nguvu jinsi gani kuondoa dhambi zetu? Waebrania 7:25; 1 Yohana 1:7.",
+            "ru": "Насколько действенна Его кровь в очищении нас от греха? Евреям 7:25; 1 Иоанна 1:7.",
+            "en": "How effective is His blood in cleansing us from our sins? Hebrews 7:25; 1 John 1:7."
+          },
+          "refs": [
+            "HEB.7.25",
+            "1JN.1.7"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Damu ya Yesu Kristo hutusafisha na dhambi zote. Kwa kuwa anaishi daima ili kutuombea, anaweza kuwaokoa kabisa wale wanaomjia Mungu kwa njia yake.",
+            "ru": "Кровь Иисуса Христа очищает нас от всякого греха. Поскольку Он всегда жив, чтобы ходатайствовать за нас, Он может полностью спасать приходящих через Него к Богу.",
+            "en": "The blood of Jesus Christ cleanses us from all sin. Because He always lives to intercede for us, He is able to save completely those who come to God through Him."
+          }
+        },
+        {
+          "n": 24,
+          "swali": {
+            "sw": "Tuna wito gani wa kumfikia Kuhani wetu Mkuu? Waebrania 4:14–16.",
+            "ru": "К чему мы призваны, обращаясь к нашему Первосвященнику? Евреям 4:14–16.",
+            "en": "What are we invited to do as we approach our High Priest? Hebrews 4:14–16."
+          },
+          "refs": [
+            "HEB.4.14-16"
+          ],
+          "rasmi": {
+            "sw": "",
+            "ru": "",
+            "en": ""
+          },
+          "muhtasari": {
+            "sw": "Tunaitwa kushikilia sana ungamo letu la imani na kukikaribia kiti cha neema kwa ujasiri, ili tupate rehema na neema ya kutusaidia wakati wa mahitaji.",
+            "ru": "Мы призваны твёрдо держаться нашего исповедания и с дерзновением приступать к престолу благодати, чтобы получить милость и благодать для своевременной помощи.",
+            "en": "We are invited to hold firmly to our confession and approach the throne of grace with confidence, so that we may receive mercy and grace to help us in our time of need."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Tuna wito gani wa kumfikia Kuhani wetu Mkuu? Waebrania 4:14–16.",
+              "ru": "К чему мы призваны, обращаясь к нашему Первосвященнику? Евреям 4:14–16.",
+              "en": "What are we invited to do as we approach our High Priest? Hebrews 4:14–16."
+            },
+            "options": [
+              {
+                "sw": "Kukaribia kiti cha neema kwa ujasiri ili kupata rehema na msaada.",
+                "ru": "С дерзновением приступать к престолу благодати, чтобы получить милость и помощь.",
+                "en": "Approach the throne of grace with confidence to receive mercy and help."
+              },
+              {
+                "sw": "Kuepuka kumwomba Mungu msaada.",
+                "ru": "Не обращаться к Богу за помощью.",
+                "en": "Avoid asking God for help."
+              },
+              {
+                "sw": "Kujitegemea bila kumwamini Kristo.",
+                "ru": "Полагаться только на себя, не доверяя Христу.",
+                "en": "Rely on ourselves without trusting Christ."
+              }
+            ],
+            "answer": 0,
+            "hint": "HEB.4.14-16"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
