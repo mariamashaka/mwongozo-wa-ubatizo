@@ -1,5 +1,44 @@
 {
   "1": {
+    "1": {
+      "title": {
+        "sw": "Kitabu Kinachomfunua Mungu",
+        "ru": "Книга, открывающая нам Бога",
+        "en": "The Book That Reveals God"
+      },
+      "points": [
+        {
+          "sw": "Biblia ni Neno la Mungu lililoandikwa, ambalo kwalo Mungu anajifunua kwa wanadamu.",
+          "ru": "Библия — это записанное Слово Божье, в котором Бог открывает Себя людям.",
+          "en": "The Bible is the written Word of God, through which God reveals Himself to people."
+        },
+        {
+          "sw": "Maandiko yalitolewa na Mungu; watu watakatifu waliandika wakiongozwa na Roho Mtakatifu, si kwa mapenzi yao wenyewe.",
+          "ru": "Писание дано Богом: святые люди писали под руководством Святого Духа, а не по своей воле.",
+          "en": "Scripture was given by God: holy people wrote as the Holy Spirit led them, not by their own will."
+        },
+        {
+          "sw": "Ujumbe haukutamkwa tu bali uliandikwa pia; wanadamu walikuwa vyombo vya kuufikisha.",
+          "ru": "Весть не только произносилась, но и записывалась; люди были орудиями, передававшими её.",
+          "en": "The message was not only spoken but also written; people were the instruments who delivered it."
+        },
+        {
+          "sw": "Waandishi wapatao arobaini, watu wa kila daraja, waliandika vitabu 66.",
+          "ru": "Около сорока авторов из самых разных слоёв общества написали 66 книг.",
+          "en": "About forty writers from every walk of life wrote the 66 books."
+        },
+        {
+          "sw": "Neno la Mungu humpa msomaji hekima iletayo wokovu na lina nguvu ya kubadilisha moyo.",
+          "ru": "Слово Божье даёт читателю мудрость ко спасению и способно изменить сердце.",
+          "en": "God’s Word gives the reader wisdom for salvation and has power to change the heart."
+        },
+        {
+          "sw": "Biblia hutuongoza katika maisha ya kila siku, na Neno la Mungu linadumu milele.",
+          "ru": "Библия направляет нас в повседневной жизни, а Слово Божье пребывает вечно.",
+          "en": "The Bible guides daily life, and the Word of God stands forever."
+        }
+      ]
+    },
     "2": {
       "title": {
         "sw": "Kujifunza Kitabu cha Mungu",
@@ -581,45 +620,6 @@
           "sw": "Ufufuo wa Yesu ni msingi wa imani ya Kikristo na uthibitisho wa tumaini la uzima wa milele.",
           "ru": "Воскресение Иисуса — основание христианской веры и подтверждение надежды на вечную жизнь.",
           "en": "The resurrection of Jesus is foundational to Christian faith and confirms the hope of eternal life."
-        }
-      ]
-    },
-    "1": {
-      "title": {
-        "sw": "Kitabu Kinachomfunua Mungu",
-        "ru": "Книга, открывающая нам Бога",
-        "en": "The Book That Reveals God"
-      },
-      "points": [
-        {
-          "sw": "Biblia ni Neno la Mungu lililoandikwa, ambalo kwalo Mungu anajifunua kwa wanadamu.",
-          "ru": "Библия — это записанное Слово Божье, в котором Бог открывает Себя людям.",
-          "en": "The Bible is the written Word of God, through which God reveals Himself to people."
-        },
-        {
-          "sw": "Maandiko yalitolewa na Mungu; watu watakatifu waliandika wakiongozwa na Roho Mtakatifu, si kwa mapenzi yao wenyewe.",
-          "ru": "Писание дано Богом: святые люди писали под руководством Святого Духа, а не по своей воле.",
-          "en": "Scripture was given by God: holy people wrote as the Holy Spirit led them, not by their own will."
-        },
-        {
-          "sw": "Ujumbe haukutamkwa tu bali uliandikwa pia; wanadamu walikuwa vyombo vya kuufikisha.",
-          "ru": "Весть не только произносилась, но и записывалась; люди были орудиями, передававшими её.",
-          "en": "The message was not only spoken but also written; people were the instruments who delivered it."
-        },
-        {
-          "sw": "Waandishi wapatao arobaini, watu wa kila daraja, waliandika vitabu 66.",
-          "ru": "Около сорока авторов из самых разных слоёв общества написали 66 книг.",
-          "en": "About forty writers from every walk of life wrote the 66 books."
-        },
-        {
-          "sw": "Neno la Mungu humpa msomaji hekima iletayo wokovu na lina nguvu ya kubadilisha moyo.",
-          "ru": "Слово Божье даёт читателю мудрость ко спасению и способно изменить сердце.",
-          "en": "God’s Word gives the reader wisdom for salvation and has power to change the heart."
-        },
-        {
-          "sw": "Biblia hutuongoza katika maisha ya kila siku, na Neno la Mungu linadumu milele.",
-          "ru": "Библия направляет нас в повседневной жизни, а Слово Божье пребывает вечно.",
-          "en": "The Bible guides daily life, and the Word of God stands forever."
         }
       ]
     }
@@ -2067,6 +2067,60 @@
           "sw": "Watoto wanapaswa kuwatii na kuwaheshimu wazazi wao katika Bwana; watoto ni urithi wa thamani kutoka kwa Mungu.",
           "ru": "Дети должны повиноваться родителям и уважать их в Господе; дети — драгоценное наследие от Бога.",
           "en": "Children should obey and honour their parents in the Lord; children are a precious heritage from God."
+        }
+      ]
+    },
+    "5": {
+      "title": {
+        "sw": "Kristo Kuhani Wetu Mkuu",
+        "ru": "Христос — наш Первосвященник",
+        "en": "Christ Our High Priest"
+      },
+      "points": [
+        {
+          "sw": "Mungu aliwaamuru Waisraeli wamjengee patakatifu ili akae katikati yao; patakatifu palifundisha mpango wa wokovu.",
+          "ru": "Бог повелел израильтянам построить святилище, чтобы пребывать среди них; святилище открывало план спасения.",
+          "en": "God commanded the Israelites to build a sanctuary so He could dwell among them; the sanctuary revealed the plan of salvation."
+        },
+        {
+          "sw": "Vitu vilivyokuwa katika chumba cha kwanza vilielekeza kwa Kristo kama nuru ya ulimwengu, Mkate wa Uzima na Mwombezi wetu.",
+          "ru": "Предметы первой комнаты указывали на Христа как Свет мира, Хлеб жизни и нашего Ходатая.",
+          "en": "The objects in the first room pointed to Christ as the Light of the world, the Bread of Life, and our Intercessor."
+        },
+        {
+          "sw": "Patakatifu pa Patakatifu palikuwa na sanduku la agano lenye Amri Kumi, kiti cha rehema na makerubi.",
+          "ru": "Во Святом святых находились ковчег завета с Десятью заповедями, крышка ковчега и херувимы.",
+          "en": "The Most Holy Place contained the ark of the covenant with the Ten Commandments, the mercy seat, and cherubim."
+        },
+        {
+          "sw": "Dhabihu za wanyama zilikuwa mfano wa Kristo, Mwana-Kondoo wa Mungu.",
+          "ru": "Жертвы животных символизировали Христа, Агнца Божьего.",
+          "en": "Animal sacrifices foreshadowed Christ, the Lamb of God."
+        },
+        {
+          "sw": "Kifo cha Kristo msalabani kilitimiza huduma za mfano za patakatifu pa duniani na kuelekeza kwa patakatifu pa mbinguni.",
+          "ru": "Смерть Христа на кресте исполнила прообразные служения земного святилища и указала на небесное святилище.",
+          "en": "Christ’s death on the cross fulfilled the symbolic services of the earthly sanctuary and pointed to the heavenly sanctuary."
+        },
+        {
+          "sw": "Patakatifu pa duniani palikuwa mfano wa patakatifu pa mbinguni, ambako Yesu anahudumu kama Kuhani Mkuu.",
+          "ru": "Земное святилище было образом небесного, где Иисус служит как Первосвященник.",
+          "en": "The earthly sanctuary was a pattern of the heavenly sanctuary, where Jesus ministers as High Priest."
+        },
+        {
+          "sw": "Yesu ni Kuhani Mkuu mwenye rehema na mwaminifu, na ni Mwombezi wetu mbele za Baba.",
+          "ru": "Иисус — милосердный и верный Первосвященник и наш Ходатай перед Отцом.",
+          "en": "Jesus is a merciful and faithful High Priest and our Advocate with the Father."
+        },
+        {
+          "sw": "Damu ya Kristo husafisha dhambi, naye anaweza kuwaokoa kabisa wale wanaomjia Mungu kwa njia yake.",
+          "ru": "Кровь Христа очищает от греха, и Он может полностью спасти приходящих через Него к Богу.",
+          "en": "Christ’s blood cleanses from sin, and He is able to save completely those who come to God through Him."
+        },
+        {
+          "sw": "Tunapaswa kushikilia imani yetu na kukikaribia kiti cha neema kwa ujasiri ili kupata rehema na msaada.",
+          "ru": "Нам следует твёрдо держаться веры и с дерзновением приступать к престолу благодати, чтобы получить милость и помощь.",
+          "en": "We should hold firmly to our faith and approach the throne of grace with confidence to receive mercy and help."
         }
       ]
     },
