@@ -66,3 +66,18 @@ div.status,div.status.done,div.status.wrong,div.status.started{color:#fff}
 .vow-line{display:flex;gap:10px;align-items:end;margin:14px 0 4px;font-weight:700}
 .vow-line span{flex:1;border-bottom:2px solid var(--ink);min-height:24px}
 @media(max-width:390px){.vow-link{gap:10px;padding:10px}.vow-link .vow-art{width:44px;height:44px}.vow-copy b{font-size:18px}.vow-copy small{font-size:12px}}
+
+/* Print-ready baptismal vows */
+.vow-print{margin:18px 0 8px;background:var(--green);color:#fff;border-color:var(--ink);text-align:center}
+@media print{
+ @page{size:A4;margin:16mm}
+ body{background:#fff!important;color:#111!important;font-size:11pt}
+ main{max-width:none!important;margin:0!important;padding:0!important}
+ main>.bar,.vow-print,.mr-sign{display:none!important}
+ .vow-page-title{font-size:22pt;color:#111!important;margin:0 0 5mm!important}
+ .vow-intro{color:#333!important;margin-bottom:6mm}
+ .vow-item{break-inside:avoid;page-break-inside:avoid;border:1px solid #555;background:#fff!important;margin:0 0 3mm;padding:3mm;grid-template-columns:9mm 1fr;gap:3mm}
+ .vow-number{background:#eee!important;color:#111!important;border:1px solid #555}
+ .vow-fields{break-inside:avoid;page-break-inside:avoid;background:#fff!important;border:1px solid #555;margin-top:8mm}
+ .vow-line span{min-height:9mm}
+}
