@@ -1,0 +1,474 @@
+{
+  "title": {
+    "sw": "Ufufuo",
+    "ru": "Воскресение",
+    "en": "The Resurrection"
+  },
+  "fungu_ref": [
+    "JHN.11.25"
+  ],
+  "fungu": {
+    "sw": "“Yesu akamwambia, Mimi ndimi huo ufufuo, na uzima.” Yohana 11:25.",
+    "ru": "«Иисус сказал ей: Я есмь воскресение и жизнь». Иоанна 11:25.",
+    "en": "“Jesus said to her, ‘I am the resurrection and the life.’” John 11:25."
+  },
+  "kusudi": {
+    "sw": "Kuufahamu ufufuo wa mara ya pili ambao Yesu aliunena.",
+    "ru": "Понять второе воскресение, о котором говорил Иисус.",
+    "en": "To understand the second resurrection that Jesus spoke of."
+  },
+  "utangulizi": {
+    "sw": "Mwanadamu, aliyeumbwa kutoka mavumbini, hurudi mavumbini wakati wa kufa. Na hapo hulala katika mavumbi ya ardhi. Ikiwa kama alikufa katika Bwana atangojea mpaka atakapofufuliwa tena wakati wa kurudi kwa Kristo.",
+    "ru": "Человек, созданный из праха, при смерти возвращается в прах. Там он спит в земном прахе. Если он умер в Господе, то будет ожидать воскресения при возвращении Христа.",
+    "en": "Humanity, created from the dust, returns to the dust at death. There the person sleeps in the dust of the earth. If someone died in the Lord, they will wait until they are raised again at Christ’s return."
+  },
+  "sections": [
+    {
+      "day": {
+        "sw": "Jumapili",
+        "ru": "Воскресенье",
+        "en": "Sunday"
+      },
+      "title": {
+        "sw": "Yesu na Ufufuo",
+        "ru": "Иисус и воскресение",
+        "en": "Jesus and the Resurrection"
+      },
+      "questions": [
+        {
+          "n": 1,
+          "swali": {
+            "sw": "Mtu alileta nini ulimwenguni? 1 Wakorintho 15:21, sehemu ya kwanza.",
+            "ru": "Что человек принёс в мир? 1 Коринфянам 15:21, первая часть.",
+            "en": "What did man bring into the world? 1 Corinthians 15:21, first part."
+          },
+          "refs": [
+            "1CO.15.21"
+          ],
+          "muhtasari": {
+            "sw": "Mtu alileta mauti ulimwenguni; kwa njia ya mtu mmoja mauti iliingia.",
+            "ru": "Человек принёс в мир смерть; через одного человека смерть вошла в мир.",
+            "en": "Man brought death into the world; through one man death entered."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Mtu alileta nini ulimwenguni? 1 Wakorintho 15:21, sehemu ya kwanza.",
+              "ru": "Что человек принёс в мир? 1 Коринфянам 15:21, первая часть.",
+              "en": "What did man bring into the world? 1 Corinthians 15:21, first part."
+            },
+            "options": [
+              {
+                "sw": "Mauti.",
+                "ru": "Смерть.",
+                "en": "Death."
+              },
+              {
+                "sw": "Uzima wa milele.",
+                "ru": "Вечную жизнь.",
+                "en": "Eternal life."
+              },
+              {
+                "sw": "Ufufuo wa kwanza.",
+                "ru": "Первое воскресение.",
+                "en": "The first resurrection."
+              }
+            ],
+            "answer": 1,
+            "hint": "1CO.15.21"
+          }
+        },
+        {
+          "n": 2,
+          "swali": {
+            "sw": "Ni nani peke yake awezaye kumfufua mtu? 1 Wakorintho 15:21, 22.",
+            "ru": "Кто один только может воскресить человека? 1 Коринфянам 15:21, 22.",
+            "en": "Who alone can raise a person from the dead? 1 Corinthians 15:21, 22."
+          },
+          "refs": [
+            "1CO.15.21",
+            "1CO.15.22"
+          ],
+          "rasmi": {
+            "sw": "“Kristo alikuwa wa mwili mmoja nasi, ili kwamba tuweze kuwa wa roho moja pamoja naye. Tunafufuka toka kaburini kwa uwezo wa umoja huu — si tu kama udhihirisho wa uwezo wa Kristo, bali ni kwa sababu, uzima wake umekuwa wetu kwa njia ya imani. Wale wamwonao Kristo katika tabia yake halisi, na kumpokea moyoni, wana uzima wa milele. Kristo anakaa ndani yetu kwa njia ya Roho; na anapokewa moyoni kwa imani, ni mwanzo wa uzima wa milele.” DA, uk. 388.",
+            "ru": "«Христос стал единым с нами по плоти, чтобы мы могли стать едиными с Ним по духу. Мы восстаём из могилы благодаря этому единству — не просто как проявлению силы Христа, но потому, что Его жизнь стала нашей через веру. Те, кто видит Христа в Его истинном характере и принимает Его в сердце, имеют вечную жизнь. Христос пребывает в нас посредством Духа; и когда Он принимается сердцем через веру, это становится началом вечной жизни». ЖВ, с. 388.",
+            "en": "“Christ became one with us in the flesh so that we might become one with Him in spirit. We rise from the tomb through this union—not merely as a manifestation of Christ’s power, but because His life has become ours through faith. Those who see Christ in His true character and receive Him into their hearts have eternal life. Christ dwells within us through the Spirit; and when He is received into the heart by faith, it is the beginning of eternal life.” DA, p. 388."
+          },
+          "muhtasari": {
+            "sw": "Yesu Kristo ndiye awezaye kuwafufua wafu. Uzima wake huwa wetu kwa njia ya imani, na yeye ndiye mwanzo wa uzima wa milele ndani yetu.",
+            "ru": "Только Иисус Христос может воскресить умерших. Через веру Его жизнь становится нашей, и Он — начало вечной жизни в нас.",
+            "en": "Jesus Christ alone can raise the dead. Through faith, His life becomes ours, and He is the beginning of eternal life within us."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatatu",
+        "ru": "Понедельник",
+        "en": "Monday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 3,
+          "swali": {
+            "sw": "Kristo alishinda mauti kwa kitendo gani? Matendo 13:30; Yohana 11:25; Ufunuo 1:18.",
+            "ru": "Каким действием Христос победил смерть? Деяния 13:30; Иоанна 11:25; Откровение 1:18.",
+            "en": "By what act did Christ conquer death? Acts 13:30; John 11:25; Revelation 1:18."
+          },
+          "refs": [
+            "ACT.13.30",
+            "JHN.11.25",
+            "REV.1.18"
+          ],
+          "muhtasari": {
+            "sw": "Kristo alishinda mauti kwa kufufuka kutoka kwa wafu. Yeye ndiye ufufuo na uzima, naye aliinuka kutoka kaburini.",
+            "ru": "Христос победил смерть, воскреснув из мёртвых. Он есть воскресение и жизнь, и Он восстал из могилы.",
+            "en": "Christ conquered death by rising from the dead. He is the resurrection and the life, and He rose from the grave."
+          }
+        },
+        {
+          "n": 4,
+          "swali": {
+            "sw": "Ni makundi mangapi yatakayofufuliwa? Matendo 24:15; Yohana 5:28, 29.",
+            "ru": "Сколько групп воскреснет? Деяния 24:15; Иоанна 5:28, 29.",
+            "en": "How many groups will be raised? Acts 24:15; John 5:28, 29."
+          },
+          "refs": [
+            "ACT.24.15",
+            "JHN.5.28",
+            "JHN.5.29"
+          ],
+          "muhtasari": {
+            "sw": "Kutakuwa na makundi mawili: wenye haki, watakaofufuliwa kwa uzima, na waovu, watakaofufuliwa kwa hukumu.",
+            "ru": "Будут две группы: праведники, которые воскреснут для жизни, и нечестивые, которые воскреснут для осуждения.",
+            "en": "There will be two groups: the righteous, who will be raised to life, and the wicked, who will be raised for judgment."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni makundi mangapi yatakayofufuliwa? Matendo 24:15; Yohana 5:28, 29.",
+              "ru": "Сколько групп воскреснет? Деяния 24:15; Иоанна 5:28, 29.",
+              "en": "How many groups will be raised? Acts 24:15; John 5:28, 29."
+            },
+            "options": [
+              {
+                "sw": "Kundi moja tu.",
+                "ru": "Только одна группа.",
+                "en": "Only one group."
+              },
+              {
+                "sw": "Makundi mawili: wenye haki na waovu.",
+                "ru": "Две группы: праведники и нечестивые.",
+                "en": "Two groups: the righteous and the wicked."
+              },
+              {
+                "sw": "Makundi matatu.",
+                "ru": "Три группы.",
+                "en": "Three groups."
+              }
+            ],
+            "answer": 2,
+            "hint": "ACT.24.15; JHN.5.28-29"
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumanne",
+        "ru": "Вторник",
+        "en": "Tuesday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 5,
+          "swali": {
+            "sw": "Ufufuo wa kwanza utakuwa lini? 1 Wathesalonike 4:16; 1 Wakorintho 15:23.",
+            "ru": "Когда произойдёт первое воскресение? 1 Фессалоникийцам 4:16; 1 Коринфянам 15:23.",
+            "en": "When will the first resurrection take place? 1 Thessalonians 4:16; 1 Corinthians 15:23."
+          },
+          "refs": [
+            "1TH.4.16",
+            "1CO.15.23"
+          ],
+          "rasmi": {
+            "sw": "“Mungu atawaamsha wafu, akiwapa tena pumzi ya uhai, na kuiamuru mifupa ipate kuishi. Atatupatia mwili ule ule, lakini hautakuwa na ugonjwa na mawaa. Unaishi tena, tena, ikiwa na maumbile yale yale, ili kwamba marafiki wafahamiane. Mungu atampa mwenye haki mwili ambao utampendeza. Paulo anaeleza jambo hili kama mbegu ya kokwa inapopandwa shambani. Mbegu ipandwayo huoza, lakini kunatokea mbegu mpya. Kitu cha asili kilicho ndani ya mbegu ambacho huzaa hakikui kamwe kama kilivyokuwa hapo mwanzo, lakini Mungu hutoa mwili ulio bora zaidi kama impendezavyo. Mwili wa mwanadamu utakuwa mzuri zaidi, kwa maana utakuwa kiumbe kipya, na kuzaliwa upya. Unazikwa mwili wa asili, na kufufuliwa mwili wa kiroho.” 6BC, uk. 1093.",
+            "ru": "«Бог пробудит умерших, вновь даровав им дыхание жизни, и повелит костям ожить. Он даст нам то же тело, но оно уже не будет больным и повреждённым. Оно снова оживёт, сохранив прежние черты, чтобы друзья могли узнать друг друга. Бог даст праведнику тело, которое будет Ему угодно. Павел объясняет это на примере семени, посеянного в поле. Посеянное семя разлагается, но появляется новое растение. То, что было заложено в семени и давало начало растению, никогда не вырастает в точности таким, каким было прежде; Бог даёт тело более совершенное, какое Ему угодно. Человеческое тело станет прекраснее, потому что человек будет новым творением, рождённым заново. Погребается тело естественное, а воскресает тело духовное». Библейский комментарий АСД, т. 6, с. 1093.",
+            "en": "“God will awaken the dead, giving them again the breath of life, and commanding the bones to live. He will give us the same body, but it will no longer have disease or blemish. It will live again, retaining the same features, so that friends may recognize one another. God will give the righteous a body that pleases Him. Paul explains this by comparing it to a seed planted in a field. The seed that is planted decays, but a new plant appears. The original thing within the seed that produces the plant never grows exactly as it was at first; God gives a better body as He pleases. The human body will be more beautiful, for it will be a new creation, born anew. The natural body is buried, and the spiritual body is raised.” 6BC, p. 1093."
+          },
+          "muhtasari": {
+            "sw": "Ufufuo wa kwanza utakuwa Kristo atakaporudi. Wafu walio katika Kristo watafufuliwa kwanza.",
+            "ru": "Первое воскресение произойдёт при возвращении Христа. Умершие во Христе воскреснут прежде.",
+            "en": "The first resurrection will take place when Christ returns. The dead in Christ will rise first."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ufufuo wa kwanza utakuwa lini? 1 Wathesalonike 4:16; 1 Wakorintho 15:23.",
+              "ru": "Когда произойдёт первое воскресение? 1 Фессалоникийцам 4:16; 1 Коринфянам 15:23.",
+              "en": "When will the first resurrection take place? 1 Thessalonians 4:16; 1 Corinthians 15:23."
+            },
+            "options": [
+              {
+                "sw": "Mwisho wa miaka elfu moja.",
+                "ru": "В конце тысячи лет.",
+                "en": "At the end of the thousand years."
+              },
+              {
+                "sw": "Wakati Kristo atakaporudi.",
+                "ru": "Когда вернётся Христос.",
+                "en": "When Christ returns."
+              },
+              {
+                "sw": "Baada ya hukumu ya mwisho.",
+                "ru": "После окончательного суда.",
+                "en": "After the final judgment."
+              }
+            ],
+            "answer": 2,
+            "hint": "1TH.4.16; 1CO.15.23"
+          }
+        },
+        {
+          "n": 6,
+          "swali": {
+            "sw": "Ufufuo huu una jina gani? Luka 14:14.",
+            "ru": "Как называется это воскресение? Луки 14:14.",
+            "en": "What is this resurrection called? Luke 14:14."
+          },
+          "refs": [
+            "LUK.14.14"
+          ],
+          "muhtasari": {
+            "sw": "Unaitwa ufufuo wa wenye haki.",
+            "ru": "Оно называется воскресением праведных.",
+            "en": "It is called the resurrection of the righteous."
+          }
+        },
+        {
+          "n": 7,
+          "swali": {
+            "sw": "Ni akina nani pia watakaobadilika wakati wa ufufuo? 1 Wathesalonike 4:17.",
+            "ru": "Кто ещё изменится во время воскресения? 1 Фессалоникийцам 4:17.",
+            "en": "Who else will be changed at the time of the resurrection? 1 Thessalonians 4:17."
+          },
+          "refs": [
+            "1TH.4.17"
+          ],
+          "muhtasari": {
+            "sw": "Wenye haki watakaokuwa hai wakati Kristo atakaporudi nao watabadilika na kunyakuliwa pamoja na wale waliofufuliwa ili kumlaki Bwana hewani.",
+            "ru": "Праведники, которые будут живы при возвращении Христа, также изменятся и будут восхищены вместе с воскресшими, чтобы встретить Господа на воздухе.",
+            "en": "The righteous who are alive when Christ returns will also be changed and caught up together with those who have been raised to meet the Lord in the air."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Jumatano",
+        "ru": "Среда",
+        "en": "Wednesday"
+      },
+      "title": {
+        "sw": "",
+        "ru": "",
+        "en": ""
+      },
+      "questions": [
+        {
+          "n": 8,
+          "swali": {
+            "sw": "Eleza badiliko litakalotokea wakati wa ufufuo huu. 1 Wakorintho 15:51-54.",
+            "ru": "Опишите изменение, которое произойдёт во время этого воскресения. 1 Коринфянам 15:51–54.",
+            "en": "Describe the change that will take place at this resurrection. 1 Corinthians 15:51–54."
+          },
+          "refs": [
+            "1CO.15.51",
+            "1CO.15.52",
+            "1CO.15.53",
+            "1CO.15.54"
+          ],
+          "rasmi": {
+            "sw": "“Sauti ya Mwana wa Mungu itawaita watakatifu waliolala. Atatazama makaburi ya wenye haki kisha atanyosha mikono yake mbinguni akipaza sauti, ‘Amkeni, amkeni, amkeni ninyi mlalao mavumbini, inukeni.’ Wafu wataisikia sauti hiyo, katika ulimwengu mzima; nao hao watakaoisikia wataishi. Ulimwengu mzima utavuma kelele za jeshi kuu la kila taifa, na kabila, na lugha na jamaa. Watatoka katika gereza la mauti, wakiwa wamevikwa vazi la milele la utukufu, wakipaza sauti, ‘U wapi, ewe mauti, kushinda kwako? U wapi, ewe mauti, uchungu wako?’ 1 Wakorintho 15:55. Nao wenye haki walio hai na waliofufuliwa wataunganisha sauti zao, wakishangilia ushindi.” GC, uk. 644.",
+            "ru": "«Голос Сына Божьего призовёт спящих святых. Он посмотрит на могилы праведников, затем прострёт руки к небу и громко воззовёт: “Пробудитесь, пробудитесь, пробудитесь, спящие в прахе, восстаньте”. Мёртвые по всему миру услышат этот голос, и услышавшие его оживут. Весь мир наполнится шумом великого множества людей из каждого народа, племени, языка и рода. Они выйдут из темницы смерти, облечённые в вечную одежду славы, и воскликнут: “Смерть! где твоё жало? ад! где твоя победа?” (1 Коринфянам 15:55). Живые праведники и воскресшие соединят свои голоса, ликуя победе». Великая борьба, с. 644.",
+            "en": "“The voice of the Son of God will call the sleeping saints. He will look upon the graves of the righteous, then stretch His hands toward heaven and cry aloud, ‘Awake, awake, awake, you who sleep in the dust, arise.’ The dead throughout the world will hear that voice, and those who hear it will live. The whole world will resound with the shout of a great multitude from every nation, tribe, language, and family. They will come out of the prison house of death, clothed in the everlasting garment of glory, crying, ‘O death, where is thy sting? O grave, where is thy victory?’ (1 Corinthians 15:55). The living righteous and those who have been raised will unite their voices in joyful triumph.” GC, p. 644."
+          },
+          "muhtasari": {
+            "sw": "Wafu watafufuliwa katika hali ya kutokuharibika, na walio hai watabadilishwa. Mwili wa kufa utavaa kutokufa, na mwili wa kuharibika utavaa kutokuharibika.",
+            "ru": "Мёртвые воскреснут нетленными, а живые изменятся. Смертное облечётся в бессмертие, а тленное — в нетление.",
+            "en": "The dead will be raised imperishable, and the living will be changed. The mortal will put on immortality, and the corruptible will put on incorruption."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Eleza badiliko litakalotokea wakati wa ufufuo huu. 1 Wakorintho 15:51-54.",
+              "ru": "Опишите изменение, которое произойдёт во время этого воскресения. 1 Коринфянам 15:51–54.",
+              "en": "Describe the change that will take place at this resurrection. 1 Corinthians 15:51–54."
+            },
+            "options": [
+              {
+                "sw": "Wote watabaki na miili ya kufa na kuharibika.",
+                "ru": "Все сохранят смертные и тленные тела.",
+                "en": "All will remain in mortal and corruptible bodies."
+              },
+              {
+                "sw": "Wafu watafufuliwa bila kuharibika, na walio hai watabadilishwa na kuvaa kutokufa.",
+                "ru": "Мёртвые воскреснут нетленными, а живые изменятся и облекутся в бессмертие.",
+                "en": "The dead will be raised incorruptible, and the living will be changed and put on immortality."
+              },
+              {
+                "sw": "Watu wote watarudi kuishi duniani kama walivyokuwa.",
+                "ru": "Все люди вернутся к прежней земной жизни.",
+                "en": "Everyone will return to earthly life as before."
+              }
+            ],
+            "answer": 2,
+            "hint": "1CO.15.51-54"
+          }
+        },
+        {
+          "n": 9,
+          "swali": {
+            "sw": "Kutotokea nini kwa wale watakaofufuliwa wakati Kristo atakaporudi? Ufunuo 20:6.",
+            "ru": "Ni nini ambacho hakitawatokea wale watakaofufuliwa Kristo atakaporudi? Ufunuo 20:6.",
+            "en": "What will not happen to those who are raised when Christ returns? Revelation 20:6."
+          },
+          "refs": [
+            "REV.20.6"
+          ],
+          "rasmi": {
+            "sw": "Mtume Paulo anaeleza kwamba wenye haki “watamlaki Bwana hewani”. Hawatabakia katika ulimwengu huu. Kristo amewaandalia mahali sawasawa na ahadi yake katika Yohana 14:2, 3. Watakapofika mbinguni watashiriki katika kazi ya kuhukumu kama ilivyoelezewa katika 1 Wakorintho 6:2. Kazi hii itadumu kwa miaka elfu moja. Ufunuo 20:6.",
+            "ru": "Апостол Павел объясняет, что праведники «будут восхищены… на облаках в сретение Господу на воздухе». Они не останутся в этом мире. Христос приготовил для них место, как и обещал в Иоанна 14:2, 3. Когда они придут на небо, то примут участие в суде, как сказано в 1 Коринфянам 6:2. Эта работа будет продолжаться тысячу лет. Откровение 20:6.",
+            "en": "The apostle Paul explains that the righteous “will be caught up… in the clouds to meet the Lord in the air.” They will not remain in this world. Christ has prepared a place for them, according to His promise in John 14:2, 3. When they reach heaven, they will take part in the work of judgment, as described in 1 Corinthians 6:2. This work will last for a thousand years. Revelation 20:6."
+          },
+          "muhtasari": {
+            "sw": "Mauti ya pili haitakuwa na nguvu juu yao. Wataishi na Kristo na kushiriki katika kazi ya hukumu wakati wa miaka elfu moja.",
+            "ru": "Вторая смерть не будет иметь над ними власти. Они будут жить со Христом и участвовать в суде в течение тысячи лет.",
+            "en": "The second death will have no power over them. They will live with Christ and take part in the work of judgment during the thousand years."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Alhamisi",
+        "ru": "Четверг",
+        "en": "Thursday"
+      },
+      "title": {
+        "sw": "Ufufuo wa Pili",
+        "ru": "Второе воскресение",
+        "en": "The Second Resurrection"
+      },
+      "questions": [
+        {
+          "n": 10,
+          "swali": {
+            "sw": "Ufufuo wa pili utakuwepo baada ya muda gani? Ufunuo 20:5.",
+            "ru": "Через какое время произойдёт второе воскресение? Откровение 20:5.",
+            "en": "How long after the first resurrection will the second resurrection take place? Revelation 20:5."
+          },
+          "refs": [
+            "REV.20.5"
+          ],
+          "rasmi": {
+            "sw": "Kwa kuwa waovu hawataweza kwenda mbinguni kwa sababu hawakumpokea Kristo kama Mwokozi wao, hawana sababu ya kufufuka Kristo atakaporudi katika ulimwengu huu. Watabakia katika makaburi yao mpaka miaka elfu imalizike. Ndipo watafufuliwa ili wapate hukumu yao. Wenye haki wataridhika na kusema kwamba Mungu ni mwenye haki watakapokuwa wamezichunguza kesi za waovu.",
+            "ru": "Поскольку нечестивые не смогут попасть на небо, потому что не приняли Христа как своего Спасителя, им нет причины воскресать, когда Христос вернётся в этот мир. Они останутся в своих могилах до окончания тысячи лет. Тогда они воскреснут, чтобы предстать перед судом. Праведники убедятся и скажут, что Бог справедлив, когда рассмотрят дела нечестивых.",
+            "en": "Because the wicked cannot go to heaven, since they did not receive Christ as their Saviour, there is no reason for them to be raised when Christ returns to this world. They will remain in their graves until the thousand years are ended. Then they will be raised to receive their judgment. The righteous will be satisfied and will declare that God is just when they have examined the cases of the wicked."
+          },
+          "muhtasari": {
+            "sw": "Ufufuo wa pili utatokea baada ya miaka elfu moja, wakati waovu watakapofufuliwa kwa ajili ya hukumu.",
+            "ru": "Второе воскресение произойдёт через тысячу лет, когда нечестивые воскреснут для суда.",
+            "en": "The second resurrection will take place after one thousand years, when the wicked are raised for judgment."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ufufuo wa pili utakuwepo baada ya muda gani? Ufunuo 20:5.",
+              "ru": "Через какое время произойдёт второе воскресение? Откровение 20:5.",
+              "en": "How long after the first resurrection will the second resurrection take place? Revelation 20:5."
+            },
+            "options": [
+              {
+                "sw": "Baada ya miaka mia moja.",
+                "ru": "Через сто лет.",
+                "en": "After one hundred years."
+              },
+              {
+                "sw": "Baada ya miaka elfu moja.",
+                "ru": "Через тысячу лет.",
+                "en": "After one thousand years."
+              },
+              {
+                "sw": "Mara tu Kristo atakaporudi.",
+                "ru": "Сразу после возвращения Христа.",
+                "en": "Immediately when Christ returns."
+              }
+            ],
+            "answer": 2,
+            "hint": "REV.20.5"
+          }
+        },
+        {
+          "n": 11,
+          "swali": {
+            "sw": "Mwishoni mwa miaka elfu waovu watafufuliwa kwa kusudi gani? Ufunuo 20:12-15.",
+            "ru": "С какой целью нечестивые воскреснут в конце тысячи лет? Откровение 20:12–15.",
+            "en": "For what purpose will the wicked be raised at the end of the thousand years? Revelation 20:12–15."
+          },
+          "refs": [
+            "REV.20.12",
+            "REV.20.13",
+            "REV.20.14",
+            "REV.20.15"
+          ],
+          "muhtasari": {
+            "sw": "Waovu watafufuliwa ili wasimame mbele za Mungu katika hukumu na kuhukumiwa kulingana na matendo yao.",
+            "ru": "Нечестивые воскреснут, чтобы предстать перед Богом на суде и быть судимыми по своим делам.",
+            "en": "The wicked will be raised to stand before God in judgment and be judged according to their deeds."
+          }
+        },
+        {
+          "n": 12,
+          "swali": {
+            "sw": "Ni watu wa namna gani watakaopata adhabu wakati huu? Ufunuo 21:8.",
+            "ru": "Какие люди понесут наказание в это время? Откровение 21:8.",
+            "en": "What kind of people will receive punishment at this time? Revelation 21:8."
+          },
+          "refs": [
+            "REV.21.8"
+          ],
+          "rasmi": {
+            "sw": "“Kwa vile haiwezekani kwa Mungu, kumwokoa mwenye dhambi katika dhambi zake, anamwondolea uzima ambao ulipotewa na dhambi zake, ambazo zimemshuhudia kwamba hana thamani. Mwandishi asema, ‘Maana bado kitambo kidogo asiye haki hatakuwapo, utapaangalia mahali pake wala hatakuwapo.’ Zaburi 37:10. Na mwingine anasema, ‘Nao watakuwa kana kwamba hawakuwako kamwe.’ Obadia 16.” GC, uk. 544.",
+            "ru": "«Поскольку Бог не может спасти грешника, оставив его во грехе, Он отнимает у него жизнь, утраченную из-за его грехов, свидетельствующих о том, что он недостоин её. Писание говорит: “Ещё немного, и не станет нечестивого; посмотришь на его место, и нет его”. Псалом 36:10. Другой пророк говорит: “И будут как бы не существовавшие”. Авдий 16». Великая борьба, с. 544.",
+            "en": "“Since it is impossible for God to save the sinner in his sins, He removes the life that has been forfeited through his sins, which have testified that he is unworthy of it. The writer says, ‘For yet a little while, and the wicked shall not be: yea, thou shalt diligently consider his place, and it shall not be.’ Psalm 37:10. Another says, ‘They shall be as though they had not been.’ Obadiah 16.” GC, p. 544."
+          },
+          "muhtasari": {
+            "sw": "Adhabu itawapata waoga, wasioamini, wachukizao, wauaji, wazinzi, wachawi, waabudu sanamu na wote wapendao uongo.",
+            "ru": "Наказание постигнет боязливых, неверующих, скверных, убийц, блудников, чародеев, идолослужителей и всех любящих ложь.",
+            "en": "Punishment will come upon the cowardly, unbelieving, vile, murderers, sexually immoral, sorcerers, idolaters, and all who love falsehood."
+          }
+        }
+      ]
+    },
+    {
+      "day": {
+        "sw": "Ijumaa",
+        "ru": "Пятница",
+        "en": "Friday"
+      },
+      "title": {
+        "sw": "MARUDIO",
+        "ru": "ПОВТОРЕНИЕ",
+        "en": "REVIEW"
+      },
+      "questions": []
+    }
+  ]
+}
