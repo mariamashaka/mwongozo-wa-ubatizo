@@ -44,6 +44,32 @@
             "sw": "Wenye upole watairithi nchi.",
             "ru": "Кроткие наследуют землю.",
             "en": "The meek will inherit the earth."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni akina nani wanaotakiwa kurithi nchi? Mathayo 5:5.",
+              "ru": "Кто наследует землю? Матфея 5:5.",
+              "en": "Who will inherit the earth? Matthew 5:5."
+            },
+            "options": [
+              {
+                "sw": "Wenye upole.",
+                "ru": "Кроткие.",
+                "en": "The meek."
+              },
+              {
+                "sw": "Wenye nguvu za dunia.",
+                "ru": "Обладающие земной властью.",
+                "en": "Those with earthly power."
+              },
+              {
+                "sw": "Wenye mali nyingi.",
+                "ru": "Богатые.",
+                "en": "The wealthy."
+              }
+            ],
+            "answer": 0,
+            "hint": "MAT.5.5"
           }
         },
         {
@@ -91,6 +117,32 @@
             "sw": "Mauti, maombolezo, kilio na maumivu hayatakuwapo tena.",
             "ru": "Там больше не будет смерти, плача, вопля и боли.",
             "en": "There will be no more death, mourning, crying, or pain."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Ni nini ambacho hakitakuwamo katika makao mapya? Ufunuo 21:4.",
+              "ru": "Чего не будет в новом жилище? Откровение 21:4.",
+              "en": "What will not be found in the new home? Revelation 21:4."
+            },
+            "options": [
+              {
+                "sw": "Mauti, maombolezo, kilio na maumivu.",
+                "ru": "Смерти, плача, вопля и боли.",
+                "en": "Death, mourning, crying, and pain."
+              },
+              {
+                "sw": "Miti na mito.",
+                "ru": "Деревьев и рек.",
+                "en": "Trees and rivers."
+              },
+              {
+                "sw": "Watu na wanyama.",
+                "ru": "Людей и животных.",
+                "en": "People and animals."
+              }
+            ],
+            "answer": 0,
+            "hint": "REV.21.4"
           }
         },
         {
@@ -141,6 +193,32 @@
             "sw": "Wanyama hawatadhuru wala kuharibu; viumbe vitaishi kwa amani.",
             "ru": "Животные не будут причинять вреда и губить; творения будут жить в мире.",
             "en": "Animals will neither hurt nor destroy; creatures will live in peace."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Maisha ya nchi mpya yatakuwa salama jinsi gani? Isaya 11:6–9; Isaya 65:25.",
+              "ru": "Насколько безопасной будет жизнь на новой земле? Исаия 11:6–9; Исаия 65:25.",
+              "en": "How safe will life on the new earth be? Isaiah 11:6–9; Isaiah 65:25."
+            },
+            "options": [
+              {
+                "sw": "Wanyama wote watakuwa hatari zaidi.",
+                "ru": "Все животные станут ещё опаснее.",
+                "en": "All animals will become more dangerous."
+              },
+              {
+                "sw": "Hakutakuwa na kudhuru wala kuharibu; viumbe vitaishi kwa amani.",
+                "ru": "Не будет вреда и разрушения; творения будут жить в мире.",
+                "en": "There will be no harm or destruction; creatures will live in peace."
+              },
+              {
+                "sw": "Watu wataishi mbali na viumbe vyote.",
+                "ru": "Люди будут жить отдельно от всех животных.",
+                "en": "People will live apart from all animals."
+              }
+            ],
+            "answer": 1,
+            "hint": "ISA.11.6-9; ISA.65.25"
           }
         },
         {
@@ -207,6 +285,32 @@
             "sw": "Watoto hawatazaliwa kwa ajili ya msiba, wala watu hawatafanya kazi bure. Kabla hawajaita, Mungu atajibu.",
             "ru": "Дети не будут рождаться для бедствия, и люди не будут трудиться напрасно. Прежде чем они воззовут, Бог ответит.",
             "en": "Children will not be born for calamity, and people will not labour in vain. Before they call, God will answer."
+          },
+          "quiz": {
+            "q": {
+              "sw": "Je, maisha mapya yatakuwa tofauti kiasi gani na ya sasa? Isaya 65:23, 24.",
+              "ru": "Насколько новая жизнь будет отличаться от нынешней? Исаия 65:23, 24.",
+              "en": "How different will the new life be from the present one?"
+            },
+            "options": [
+              {
+                "sw": "Watu watafanya kazi bure na watoto watazaliwa kwa msiba.",
+                "ru": "Люди будут трудиться напрасно, а дети будут рождаться для бедствия.",
+                "en": "People will labour in vain, and children will be born for calamity."
+              },
+              {
+                "sw": "Mungu atajibu kabla hawajaita, na kazi yao haitakuwa bure.",
+                "ru": "Бог ответит прежде, чем они воззовут, и их труд не будет напрасным.",
+                "en": "God will answer before they call, and their labour will not be in vain."
+              },
+              {
+                "sw": "Hakutakuwa na mawasiliano kati ya watu na Mungu.",
+                "ru": "Между людьми и Богом не будет общения.",
+                "en": "There will be no communication between people and God."
+              }
+            ],
+            "answer": 1,
+            "hint": "ISA.65.23-24"
           }
         },
         {
@@ -235,7 +339,33 @@
             "ru": "Это Новый Иерусалим, святой город, сходящий с неба от Бога.",
             "en": "It is the New Jerusalem, the holy city coming down out of heaven from God."
           },
-          "rasmi": "Mji huu mkubwa uko katika umbo la mraba. Kila upande una maili 375. Umejengwa huko mbinguni. Wenye haki wataishi ndani yake kwa miaka elfu moja. Baadaye, utateremka hapa ulimwenguni, waovu watakapohukumiwa na kuangamizwa."
+          "rasmi": "Mji huu mkubwa uko katika umbo la mraba. Kila upande una maili 375. Umejengwa huko mbinguni. Wenye haki wataishi ndani yake kwa miaka elfu moja. Baadaye, utateremka hapa ulimwenguni, waovu watakapohukumiwa na kuangamizwa.",
+          "quiz": {
+            "q": {
+              "sw": "Mji mkubwa wa nchi mpya ni upi? Ufunuo 21:10–21.",
+              "ru": "Какой великий город будет на новой земле? Откровение 21:10–21.",
+              "en": "What is the great city of the new earth?"
+            },
+            "options": [
+              {
+                "sw": "Yerusalemu mpya.",
+                "ru": "Новый Иерусалим.",
+                "en": "The New Jerusalem."
+              },
+              {
+                "sw": "Babeli.",
+                "ru": "Вавилон.",
+                "en": "Babylon."
+              },
+              {
+                "sw": "Nazareti.",
+                "ru": "Назарет.",
+                "en": "Nazareth."
+              }
+            ],
+            "answer": 0,
+            "hint": "REV.21.10-21"
+          }
         }
       ]
     },
