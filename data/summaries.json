@@ -2329,6 +2329,60 @@
           "en": "The lesson asks how we receive eternal life, to whom it is promised, and who will give it to us."
         }
       ]
+    },
+    "10": {
+      "title": {
+        "sw": "Ufufuo",
+        "ru": "Воскресение",
+        "en": "The Resurrection"
+      },
+      "points": [
+        {
+          "sw": "Mauti iliingia ulimwenguni kupitia dhambi ya Adamu; Yesu Kristo ndiye chanzo cha uzima na ndiye awezaye kuwafufua wafu.",
+          "ru": "Смерть вошла в мир через грех Адама; Иисус Христос — источник жизни и Тот, Кто может воскресить умерших.",
+          "en": "Death entered the world through Adam’s sin; Jesus Christ is the source of life and the One who can raise the dead."
+        },
+        {
+          "sw": "Kristo alishinda mauti kwa kufufuka, na kwa njia ya imani uzima wake huwa wetu.",
+          "ru": "Христос победил смерть воскресением, и через веру Его жизнь становится нашей.",
+          "en": "Christ conquered death through His resurrection, and through faith His life becomes ours."
+        },
+        {
+          "sw": "Biblia inafundisha kuhusu ufufuo wa wenye haki na ufufuo wa waovu; wa kwanza ni wa uzima, wa pili ni wa hukumu.",
+          "ru": "Библия учит о воскресении праведных и воскресении нечестивых: первое — для жизни, второе — для суда.",
+          "en": "The Bible teaches of the resurrection of the righteous and the resurrection of the wicked: the first is to life, the second is for judgment."
+        },
+        {
+          "sw": "Ufufuo wa kwanza utatokea Kristo atakaporudi; wafu walio katika Kristo watafufuliwa.",
+          "ru": "Первое воскресение произойдёт при возвращении Христа; умершие во Христе воскреснут.",
+          "en": "The first resurrection will take place when Christ returns; the dead in Christ will rise."
+        },
+        {
+          "sw": "Wenye haki watakaokuwa hai wakati huo watabadilishwa na kunyakuliwa pamoja na waliofufuliwa ili kumlaki Bwana hewani.",
+          "ru": "Праведники, которые будут живы в то время, изменятся и будут восхищены вместе с воскресшими, чтобы встретить Господа на воздухе.",
+          "en": "The righteous who are alive at that time will be changed and caught up with the resurrected to meet the Lord in the air."
+        },
+        {
+          "sw": "Katika ufufuo wa kwanza, wafu watafufuliwa bila kuharibika na walio hai watavaa kutokufa.",
+          "ru": "При первом воскресении мёртвые воскреснут нетленными, а живые облекутся в бессмертие.",
+          "en": "At the first resurrection, the dead will be raised incorruptible and the living will put on immortality."
+        },
+        {
+          "sw": "Wenye haki watakuwa pamoja na Kristo na kushiriki katika kazi ya hukumu wakati wa miaka elfu moja; mauti ya pili haitakuwa na nguvu juu yao.",
+          "ru": "Праведники будут со Христом и примут участие в суде в течение тысячи лет; вторая смерть не будет иметь над ними власти.",
+          "en": "The righteous will be with Christ and take part in the judgment during the thousand years; the second death will have no power over them."
+        },
+        {
+          "sw": "Baada ya miaka elfu moja, waovu watafufuliwa ili wasimame mbele za Mungu kwa hukumu.",
+          "ru": "Через тысячу лет нечестивые воскреснут, чтобы предстать перед Богом на суде.",
+          "en": "After the thousand years, the wicked will be raised to stand before God in judgment."
+        },
+        {
+          "sw": "Ufunuo 21:8 unaorodhesha watu watakaopata adhabu: waoga, wasioamini, wachukizao, wauaji, wazinzi, wachawi, waabudu sanamu na wapendao uongo.",
+          "ru": "В Откровении 21:8 перечислены те, кто понесёт наказание: боязливые, неверующие, скверные, убийцы, блудники, чародеи, идолослужители и любящие ложь.",
+          "en": "Revelation 21:8 lists those who will be punished: the cowardly, unbelieving, vile, murderers, sexually immoral, sorcerers, idolaters, and those who love falsehood."
+        }
+      ]
     }
   }
 }
